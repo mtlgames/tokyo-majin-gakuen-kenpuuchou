@@ -26,5 +26,24 @@ def test_add_glyphs_real_font():
     assert int.from_bytes(y[8:12], 'little') == len(y)
 
 
+def test_patch_all_keeps_japanese_and_maps_latin():
+    if not util.has_rom():
+        print('skip'); return
+    import glyphs, pak
+    before = pak.parse(util.main_pak())
+    after = pak.parse(util.main_pak())
+    done = font.patch_all(after)
+    assert len(done) == 11
+    sample = list(range(0x3041, 0x3100)) + [ord(c) for c in '京一醍醐美里葵学園新宿']
+    for path in done:
+        x, y = pak.read(before, path), pak.read(after, path)
+        n = font.info(x)[2]
+        for c in sample:
+            if font.lookup(x, c) is not None:
+                assert font.lookup(y, c) == font.lookup(x, c), (path, hex(c))
+        for ch in glyphs.LATIN:
+            assert font.lookup(y, ord(glyphs.game_char(ch))) >= n, (path, ch)
+
+
 if __name__ == '__main__':
     util.run(globals())

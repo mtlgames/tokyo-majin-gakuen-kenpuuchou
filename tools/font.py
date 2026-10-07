@@ -63,6 +63,7 @@ def render(rows, cell_w, cell_h):
 
 
 def lookup(x, code):
+    """Glyph index as the game finds it: the FIRST CMAP block whose range holds the code decides."""
     p, = struct.unpack_from('<I', x, 0x10 + 0x18)
     while p:
         b = p - 8
@@ -74,18 +75,34 @@ def lookup(x, code):
                 return struct.unpack_from('<H', x, d)[0] + code - first
             if typ == 1:
                 g, = struct.unpack_from('<H', x, d + 2 * (code - first))
-                if g != 0xFFFF:
+                return None if g == 0xFFFF else g
+            for k in range(struct.unpack_from('<H', x, d)[0]):
+                c, g = struct.unpack_from('<HH', x, d + 2 + 4 * k)
+                if c == code:
                     return g
-            else:
-                for k in range(struct.unpack_from('<H', x, d)[0]):
-                    c, g = struct.unpack_from('<HH', x, d + 2 + 4 * k)
-                    if c == code:
-                        return g
+            return None
         p = nxt
     return None
 
 
+def _map_code(blk, code, idx):
+    """Point `code` at glyph `idx` inside the CMAP block that owns its range."""
+    first, typ = struct.unpack_from('<H', blk, 8)[0], struct.unpack_from('<H', blk, 0xC)[0]
+    if typ == 1:
+        struct.pack_into('<H', blk, 0x14 + 2 * (code - first), idx)
+    elif typ == 2:
+        count, = struct.unpack_from('<H', blk, 0x14)
+        pairs = dict(struct.unpack_from('<HH', blk, 0x16 + 4 * k) for k in range(count))
+        pairs[code] = idx                       # the game binary-searches, so keep codes sorted
+        blk[:] = _pad(blk[:0x14] + struct.pack('<H', len(pairs))
+                      + b''.join(struct.pack('<HH', c, g) for c, g in sorted(pairs.items())))
+    else:
+        raise ValueError(f'U+{code:04X} falls in a direct CMAP block')
+
+
 def add_glyphs(x, new):
+    """Append glyphs and map their codes in the existing CMAP chain. The game stops at the first
+    CMAP block whose range holds a code, so new codes must go into the block that owns them."""
     head, blocks = _blocks(x)
     tags = [t for t, _ in blocks]
     finf, cglp, cwdh = (blocks[tags.index(t)][1] for t in (b'FNIF', b'PLGC', b'HDWC'))
@@ -93,28 +110,36 @@ def add_glyphs(x, new):
     first, last = struct.unpack_from('<HH', cwdh, 8)
     if first != 0:
         raise ValueError('expected a single CWDH block covering all glyphs')
+    at, p = {}, len(head)                       # original chain, followed by pointer
+    for _, b in blocks:
+        at[p + 8] = b
+        p += len(b)
+    chain, ptr = [], struct.unpack_from('<I', finf, 0x18)[0]
+    while ptr:
+        chain.append(at[ptr])
+        ptr, = struct.unpack_from('<I', at[ptr], 0x10)
     n = last + 1
     codes = sorted(new)
     cglp[:] = _pad(cglp[:0x10 + n * cs] + b''.join(new[c][0] for c in codes))
     cwdh[:] = _pad(cwdh[:0x10 + 3 * n] + b''.join(bytes(new[c][1:]) for c in codes))
     struct.pack_into('<H', cwdh, 0xA, n + len(codes) - 1)
-    cmap = _pad(b'PAMC' + bytes(4) + struct.pack('<HHHHIH', 0, 0xFFFF, 2, 0, 0, len(codes))
-                + b''.join(struct.pack('<HH', c, n + k) for k, c in enumerate(codes)))
-    old_cmaps = [b for t, b in blocks if t == b'PAMC']
-    blocks.append([b'PAMC', cmap])
+    for k, c in enumerate(codes):
+        owner = next((b for b in chain if struct.unpack_from('<H', b, 8)[0] <= c
+                      <= struct.unpack_from('<H', b, 0xA)[0]), None)
+        if owner is None:
+            raise ValueError(f'no CMAP block covers U+{c:04X}')
+        _map_code(owner, c, n + k)
     offs, p = [], len(head)
     for _, b in blocks:
         struct.pack_into('<I', b, 4, len(b))
         offs.append(p)
         p += len(b)
     ptr = {id(b): o + 8 for (_, b), o in zip(blocks, offs)}
-    struct.pack_into('<III', finf, 0x10, ptr[id(cglp)], ptr[id(cwdh)], ptr[id(cmap)])
-    chain = [cmap] + old_cmaps                 # ours is searched first, then the original chain
+    struct.pack_into('<III', finf, 0x10, ptr[id(cglp)], ptr[id(cwdh)], ptr[id(chain[0])])
     for a, b in zip(chain, chain[1:] + [None]):
         struct.pack_into('<I', a, 0x10, ptr[id(b)] if b is not None else 0)
     hdr = bytearray(head)
     struct.pack_into('<I', hdr, 8, p)
-    struct.pack_into('<H', hdr, 0xE, len(blocks))
     return bytes(hdr) + b''.join(b for _, b in blocks)
 
 

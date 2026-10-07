@@ -1,24 +1,46 @@
 import util
 import glyphs
-from glyphs import Glyph
-
-T = {chr(c): Glyph(['.'] * 12, 5) for c in range(0x20, 0x7E)}   # every char 5px wide
 
 
-def test_encode_letters_space_and_tokens():
-    assert glyphs.encode('Hi {pm}!') == 'Ｈｉ＿'.encode('cp932') + b'pm' + '！'.encode('cp932')
+def code(pair):
+    return glyphs.pair_code(pair).encode('cp932')
 
 
-def test_encode_specials():
-    assert glyphs.encode("-'\"") == '‐’”'.encode('cp932')
+def test_pairs_pack_and_pad_around_tokens():
+    glyphs.reset()
+    assert glyphs.encode('Hi {pm}!') == code('Hi') + code('  ') + b'pm' + code('! ')
+    assert glyphs.encode('abc') == code('ab') + code('c ')
+
+
+def test_same_pair_same_code():
+    glyphs.reset()
+    a = glyphs.pair_code('ab')
+    assert glyphs.pair_code('cd') != a and glyphs.pair_code('ab') == a
+    assert list(glyphs.PAIRS) == ['ab', 'cd']
+
+
+def test_reserved_codes_are_skipped():
+    glyphs.reset()
+    glyphs.RESERVED = {ord(glyphs.POOL[0])}
+    try:
+        assert glyphs.pair_code('xy') == glyphs.POOL[1]
+    finally:
+        glyphs.RESERVED = set()
+        glyphs.reset()
+
+
+def test_pool_is_two_byte_kanji():
+    assert len(glyphs.POOL) > 3000
+    assert all(len(c.encode('cp932')) == 2 for c in glyphs.POOL)
 
 
 def test_normalize_typography():
+    glyphs.reset()
     assert glyphs.encode('It’s “ok”… — fine') == glyphs.encode('It\'s "ok"... -- fine')
 
 
 def test_unsupported_raises():
-    for bad in ['a~b', 'back\\slash', 'あ', 'snake_case']:
+    for bad in ['あ', 'tab\there']:
         try:
             glyphs.encode(bad)
             assert False, bad
@@ -26,33 +48,32 @@ def test_unsupported_raises():
             pass
 
 
-def test_space_and_underscore_do_not_share_a_code():
-    codes = [glyphs.game_char(c) for c in glyphs.LATIN]
-    assert len(codes) == len(set(codes))
+def test_all_printable_ascii_encodable():
+    glyphs.encode(''.join(chr(c) for c in range(0x20, 0x7F)))
 
 
-def test_width_and_tokens():
-    assert glyphs.width('abc', T) == 15
-    assert glyphs.width('{pm}', T) == 48
-    assert glyphs.width('{pr02}', T) == 84
+def test_width():
+    assert glyphs.width('abc') == 24
+    assert glyphs.width('{pm}') == 48
+    assert glyphs.width('ab{pm}c') == 12 + 48 + 12
+    assert glyphs.width('{pr02}') == 84
 
 
 def test_wrap():
-    assert glyphs.wrap('aaa bbb ccc', 35, T) == ['aaa bbb', 'ccc']
-    assert glyphs.wrap('aa\nbb', 100, T) == ['aa', 'bb']
+    assert glyphs.wrap('aaa bbb ccc', 48) == ['aaa bbb', 'ccc']
+    assert glyphs.wrap('aa\nbb', 100) == ['aa', 'bb']
 
 
 def test_wrap_word_too_wide():
     try:
-        glyphs.wrap('a' * 10, 20, T)
+        glyphs.wrap('a' * 10, 48)
         assert False
     except ValueError:
         pass
 
 
 def test_latin_file_complete():
-    expected = {chr(c) for c in range(0x20, 0x7E)} - {'\\', '_'}
-    assert set(glyphs.LATIN) == expected
+    assert set(glyphs.LATIN) == {chr(c) for c in range(0x20, 0x7F)}
     assert all(len(g.rows) == 12 for g in glyphs.LATIN.values())
 
 

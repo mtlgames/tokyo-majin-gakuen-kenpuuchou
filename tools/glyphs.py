@@ -1,7 +1,9 @@
 """English text -> game bytes, widths and word wrap.
 
-Latin letters are stored as standard full-width code points (U+FF01-FF5E plus a few symbols),
-which the engine already converts from Shift-JIS; font.py draws proportional glyphs for them.
+The dialogue renderer steps a fixed 12 px per character, so English is drawn as letter pairs:
+each pair gets its own 12x12 glyph (two 6 px letters, see font.py) under a code point borrowed
+from the JIS level-2 kanji block. Pairs are assigned codes on first use (PAIRS), skipping codes
+the game's fonts already use (RESERVED, set by the build from the ROM).
 Lowercase ASCII inside a script text line is a control code, so it is only emitted for name tokens.
 """
 import re
@@ -14,8 +16,6 @@ TOKEN = re.compile(r'\{(pr\d+|pm|pn|pa)\}')
 _SPLIT = re.compile(r'(\{(?:pr\d+|pm|pn|pa)\})')
 NAME_PX = {'pm': 4 * FW_PX, 'pn': 4 * FW_PX, 'pa': 4 * FW_PX}  # ponytail: assumes names <= 4 chars
 PR_PX = 7 * FW_PX                                              # ponytail: longest cast name is 7 chars
-SPECIAL = {' ': '＿', '-': '‐', "'": '’', '"': '”'}
-UNSUPPORTED = set('~\\_')       # ~ \ map differently between SJIS tables; _ shares U+FF3F with space
 NORMALIZE = str.maketrans({'‘': "'", '’': "'", '“': '"', '”': '"', '—': '--', '–': '-',
                            '…': '...', ' ': ' '})
 
@@ -38,60 +38,84 @@ def load_latin(path=LATIN_TXT) -> dict:
         rows = lines[i + 1:i + 13]
         if len(rows) != 12 or len({len(r) for r in rows}) != 1 or len(rows[0]) > 11:
             raise ValueError(f'latin.txt: bad glyph {code}')
-        if chr(int(code, 16)) not in UNSUPPORTED:
-            out[chr(int(code, 16))] = Glyph(rows, int(adv))
+        out[chr(int(code, 16))] = Glyph(rows, int(adv))
         i += 13
     return out
 
 
+def _kanji_pool():
+    pool = []
+    for lead in range(0x98, 0xEB):
+        for trail in [*range(0x40, 0x7F), *range(0x80, 0xFD)]:
+            if 0x989F <= lead << 8 | trail <= 0xEAA4:
+                try:
+                    pool.append(bytes([lead, trail]).decode('cp932'))
+                except UnicodeDecodeError:
+                    pass
+    return pool
+
+
 LATIN = load_latin() if LATIN_TXT.exists() else {}
+POOL = _kanji_pool()            # JIS level-2 kanji, rarely used by this game's text
+RESERVED = set()                # code points the ROM's fonts already map; never reused
+PAIRS = {}                      # 'ab' -> borrowed kanji char, in order of first use
+
+
+def reset():
+    PAIRS.clear()
+
+
+def pair_code(pair: str) -> str:
+    if pair not in PAIRS:
+        used = set(PAIRS.values())
+        PAIRS[pair] = next(c for c in POOL if ord(c) not in RESERVED and c not in used)
+    return PAIRS[pair]
 
 
 def normalize(text: str) -> str:
     return text.translate(NORMALIZE)
 
 
-def game_char(c: str) -> str:
-    if c in SPECIAL:
-        return SPECIAL[c]
-    if '!' <= c <= '}' and c not in UNSUPPORTED:
-        return chr(0xFF00 + ord(c) - 0x20)
-    raise ValueError(f'unsupported character {c!r}')
+def _segments(text):
+    """Yield (token, None) or (None, literal) parts of normalized text."""
+    for part in _SPLIT.split(normalize(text)):
+        m = TOKEN.fullmatch(part)
+        if m:
+            yield m.group(1), None
+        elif part:
+            bad = [c for c in part if c not in LATIN]
+            if bad:
+                raise ValueError(f'unsupported character {bad[0]!r}')
+            yield None, part
 
 
 def encode(text: str) -> bytes:
     out = bytearray()
-    for part in _SPLIT.split(normalize(text)):
-        m = TOKEN.fullmatch(part)
-        out += m.group(1).encode('ascii') if m else ''.join(map(game_char, part)).encode('cp932')
+    for tok, lit in _segments(text):
+        if tok:
+            out += tok.encode('ascii')
+            continue
+        lit += ' ' * (len(lit) % 2)
+        for i in range(0, len(lit), 2):
+            out += pair_code(lit[i:i + 2]).encode('cp932')
     return bytes(out)
 
 
-def width(text: str, table=None) -> int:
-    table = table or LATIN
-    px = 0
-    for part in _SPLIT.split(normalize(text)):
-        m = TOKEN.fullmatch(part)
-        if m:
-            px += NAME_PX.get(m.group(1), PR_PX)
-            continue
-        for c in part:
-            if c not in table:
-                raise ValueError(f'unsupported character {c!r}')
-            px += table[c].advance
-    return px
+def width(text: str) -> int:
+    return sum(NAME_PX.get(tok, PR_PX) if tok else FW_PX * ((len(lit) + 1) // 2)
+               for tok, lit in _segments(text))
 
 
-def wrap(text: str, max_px: int, table=None) -> list:
+def wrap(text: str, max_px: int) -> list:
     rows = []
     for para in normalize(text).split('\n'):
         row = ''
         for word in para.split():
             cand = f'{row} {word}' if row else word
-            if width(cand, table) <= max_px:
+            if width(cand) <= max_px:
                 row = cand
                 continue
-            if not row or width(word, table) > max_px:
+            if not row or width(word) > max_px:
                 raise ValueError(f'word too wide for row: {word!r}')
             rows.append(row)
             row = word

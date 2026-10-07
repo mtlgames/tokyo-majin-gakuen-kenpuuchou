@@ -26,24 +26,41 @@ def test_add_glyphs_real_font():
     assert int.from_bytes(y[8:12], 'little') == len(y)
 
 
-def test_patch_all_keeps_japanese_and_maps_latin():
+def test_pair_rows_put_letters_side_by_side():
+    import glyphs
+    rows = font.pair_rows('Hi')
+    assert len(rows) == 12 and all(len(r) == 12 for r in rows)
+    assert [r[:6] for r in rows] == glyphs.LATIN['H'].rows
+    assert [r[6:] for r in rows] == glyphs.LATIN['i'].rows
+
+
+def test_patch_all_adds_pairs_and_keeps_japanese():
     if not util.has_rom():
         print('skip'); return
     import glyphs, pak
     before = pak.parse(util.main_pak())
     after = pak.parse(util.main_pak())
-    done = font.patch_all(after)
+    glyphs.reset()
+    glyphs.RESERVED = font.used_codes(before)
+    try:
+        glyphs.encode('Hello there, Tatsuma.')
+        done = font.patch_all(after)
+    finally:
+        glyphs.RESERVED = set()
     assert len(done) == 12 and (2, 14, 1) in done
     pak.build(after)                                  # compact PAK (2,14) must still fit
     sample = list(range(0x3041, 0x3100)) + [ord(c) for c in '京一醍醐美里葵学園新宿']
     for path in done:
         x, y = pak.read(before, path), pak.read(after, path)
         n = font.info(x)[2]
+        assert not {ord(c) for c in glyphs.PAIRS.values()} & font.codes(x)
         for c in sample:
             if font.lookup(x, c) is not None:
                 assert font.lookup(y, c) == font.lookup(x, c), (path, hex(c))
-        for ch in glyphs.LATIN:
-            assert font.lookup(y, ord(glyphs.game_char(ch))) >= n, (path, ch)
+        for pair, ch in glyphs.PAIRS.items():
+            g = font.lookup(y, ord(ch))
+            assert g >= n and font.glyph(y, g) == font.render(font.pair_rows(pair), 12, font.info(y)[1])
+    glyphs.reset()
 
 
 if __name__ == '__main__':

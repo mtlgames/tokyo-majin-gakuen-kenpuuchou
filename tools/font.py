@@ -143,19 +143,53 @@ def add_glyphs(x, new):
     return bytes(hdr) + b''.join(b for _, b in blocks)
 
 
-def patch_all(p):
-    """Add the Latin glyphs to every dialogue-size font (cell width 12, >= 1000 glyphs)."""
-    done = []
+def codes(x) -> set:
+    """Every code any CMAP block of the font maps."""
+    out = set()
+    p, = struct.unpack_from('<I', x, 0x10 + 0x18)
+    while p:
+        b = p - 8
+        first, last, typ = struct.unpack_from('<HHH', x, b + 8)
+        d = b + 0x14
+        if typ == 0:
+            out.update(range(first, last + 1))
+        elif typ == 1:
+            out.update(c for c in range(first, last + 1)
+                       if struct.unpack_from('<H', x, d + 2 * (c - first))[0] != 0xFFFF)
+        else:
+            out.update(struct.unpack_from('<H', x, d + 2 + 4 * k)[0]
+                       for k in range(struct.unpack_from('<H', x, d)[0]))
+        p, = struct.unpack_from('<I', x, b + 0x10)
+    return out
+
+
+def pair_rows(pair):
+    """12x12 stroke rows: first letter in columns 0-5, second in 6-11."""
+    a, b = (glyphs.LATIN[c].rows for c in pair)
+    return [ra.ljust(6, '.') + rb.ljust(6, '.') for ra, rb in zip(a, b)]
+
+
+def _dialogue_fonts(p):
+    """(path, font bytes) of every dialogue-size font (cell width 12, >= 1000 glyphs)."""
     for path, e in pak.leaves(p):
         head = lz11.decompress(e.data, 4) if e.flag == 1 else e.data[:4]
-        if head != b'RTFN':
-            continue
-        x = pak.read(p, path)
-        w, h, n = info(x)
-        if w != 12 or n < 1000:
-            continue
-        new = {ord(glyphs.game_char(c)): (render(g.rows, w, h), 0, len(g.rows[0]) + 1, g.advance)
-               for c, g in glyphs.LATIN.items()}
+        if head == b'RTFN':
+            x = pak.read(p, path)
+            w, _, n = info(x)
+            if w == 12 and n >= 1000:
+                yield path, x
+
+
+def used_codes(p) -> set:
+    return set().union(*(codes(x) for _, x in _dialogue_fonts(p)))
+
+
+def patch_all(p):
+    """Add a glyph for every letter pair in glyphs.PAIRS to every dialogue-size font."""
+    done = []
+    for path, x in list(_dialogue_fonts(p)):
+        h = info(x)[1]
+        new = {ord(ch): (render(pair_rows(pair), 12, h), 0, 12, 12) for pair, ch in glyphs.PAIRS.items()}
         pak.write(p, path, add_glyphs(x, new))
         done.append(path)
     return done

@@ -1,5 +1,9 @@
 {
- "speakers": {},
+ "speakers": {
+  "男生徒Ａ": "Student A",
+  "男生徒Ｂ": "Student B",
+  "男生徒Ｃ": "Student C"
+ },
  "terms": {},
  "notes": "Keep Japanese flavor: honorifics (-kun/-san/-senpai), given name first (Tatsuma Hiyuu), anime romanization (Kyouichi, Daigo). Technique names romanized, English gloss when helpful."
 }

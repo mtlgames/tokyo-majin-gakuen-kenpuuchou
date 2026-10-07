@@ -172,3 +172,10 @@ Tested in DeSmuME. The `--play-movie` input script reaches the first dialogue at
 - **Path A fails.** The dialogue renderer uses a fixed 12 px pitch and ignores NFTR advance widths. It centers each glyph in its 12 px cell using the glyph width.
 - Fixed: space and `_` both mapped to U+FF3F. `_` is now unsupported.
 - Next: path B (digraph glyphs) or path C (armips VWF). This needs the user's decision and a follow-up plan.
+
+### Path B result (2026-10-08)
+
+- Digraph glyphs work: letters at a 6 px pitch, no overflow, row 2 aligned under row 1. Checked in DeSmuME (automated movie with touch-to-advance).
+- Letter source: X11 misc-fixed 6x12 (public domain). Pairs take code points from the JIS level-2 kanji block, skipping codes any font already maps.
+- `MAX_ROWS = 2`: the box shows 2 rows, and a 3rd row scrolls the first one away.
+- Cosmetic: an odd-length speaker name shows a padding space before `】`.

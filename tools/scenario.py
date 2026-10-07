@@ -18,7 +18,7 @@ import pak
 
 SCRIPTS = (1, 10)
 ROW_PX = 21 * glyphs.FW_PX     # widest Japanese row is 21 full-width columns, tag included
-MAX_ROWS = 2
+MAX_ROWS = 2                   # box shows 2 rows; a 3rd scrolls the first away (spike, 2026-10-08)
 TAG_EXTRA_PX = 24              # '[ ' and ' ]' as half-width ASCII; confirmed in the Task 7 spike
 FW_SPACE = '　'
 TAG = re.compile(r'\[ (.*?) \]')

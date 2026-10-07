@@ -1,4 +1,4 @@
-"""Custom nested PAK archive (main.pak).
+r"""Custom nested PAK archive (main.pak).
 
 Header: 'PAK\0', u16 flags, u16 count, u32 hash, then
   normal  (flags & 0x10 == 0): u32 data_start; entries at 0x10, 9 bytes: u8 flag, u32 hash, u32 end

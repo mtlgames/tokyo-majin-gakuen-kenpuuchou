@@ -19,3 +19,21 @@ def rom_path() -> Path:
 def load():
     rom = ndspy.rom.NintendoDSRom.fromFile(str(rom_path()))
     return rom, pak.parse(rom.getFileByName('main.pak'))
+
+
+import subprocess
+
+
+def main():
+    rom, p = load()
+    rom.setFileByName('main.pak', pak.build(p))
+    OUT.mkdir(exist_ok=True)
+    out = OUT / 'tmgk-en.nds'
+    rom.saveToFile(str(out))
+    subprocess.run(['xdelta3', '-e', '-f', '-s', str(rom_path()), str(out),
+                    str(OUT / 'tmgk-en.xdelta')], check=True)
+    print('wrote', out)
+
+
+if __name__ == '__main__':
+    main()

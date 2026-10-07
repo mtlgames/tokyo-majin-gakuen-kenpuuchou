@@ -25,5 +25,24 @@ def test_rejects_non_lz11():
         pass
 
 
+def test_compress_shrinks_and_roundtrips_long_matches():
+    data = (b'abcdefgh' * 5000) + bytes(70000) + bytes(range(256)) * 20
+    c = lz11.compress(data)
+    assert lz11.decompress(c) == data
+    assert len(c) < len(data) // 20
+
+
+def test_compress_real_font_close_to_original():
+    if not util.has_rom():
+        print('skip'); return
+    import pak
+    p = pak.parse(util.main_pak())
+    e = pak.entry(p, (2, 14, 1))
+    raw = lz11.decompress(e.data)
+    c = lz11.compress(raw)
+    assert lz11.decompress(c) == raw
+    assert len(c) <= len(e.data) * 1.1, (len(c), len(e.data))
+
+
 if __name__ == '__main__':
     util.run(globals())

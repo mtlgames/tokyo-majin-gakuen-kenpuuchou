@@ -33,7 +33,8 @@ def test_patch_all_keeps_japanese_and_maps_latin():
     before = pak.parse(util.main_pak())
     after = pak.parse(util.main_pak())
     done = font.patch_all(after)
-    assert len(done) == 11
+    assert len(done) == 12 and (2, 14, 1) in done
+    pak.build(after)                                  # compact PAK (2,14) must still fit
     sample = list(range(0x3041, 0x3100)) + [ord(c) for c in '京一醍醐美里葵学園新宿']
     for path in done:
         x, y = pak.read(before, path), pak.read(after, path)

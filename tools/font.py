@@ -144,20 +144,15 @@ def add_glyphs(x, new):
 
 
 def patch_all(p):
-    """Add the Latin glyphs to every dialogue-size font (cell width 12, >= 1000 glyphs).
-    Fonts inside compact PAKs are skipped: literal-only LZ11 would overflow their 16-bit offsets."""
+    """Add the Latin glyphs to every dialogue-size font (cell width 12, >= 1000 glyphs)."""
     done = []
     for path, e in pak.leaves(p):
-        parent = pak.entry(p, path[:-1]).data if len(path) > 1 else p
         head = lz11.decompress(e.data, 4) if e.flag == 1 else e.data[:4]
         if head != b'RTFN':
             continue
         x = pak.read(p, path)
         w, h, n = info(x)
         if w != 12 or n < 1000:
-            continue
-        if parent.flags & 0x10:
-            print('skipped font in compact PAK:', path)   # ponytail: needs a real LZ11 matcher if it matters
             continue
         new = {ord(glyphs.game_char(c)): (render(g.rows, w, h), 0, len(g.rows[0]) + 1, g.advance)
                for c, g in glyphs.LATIN.items()}

@@ -22,7 +22,7 @@ MAX_ROWS = 2                   # box shows 2 rows; a 3rd scrolls the first away 
 TAG_EXTRA_PX = 24              # '[ ' and ' ]' as half-width ASCII; confirmed in the Task 7 spike
 FW_SPACE = '　'
 TAG = re.compile(r'\[ (.*?) \]')
-END = re.compile(r'(wc_?|w\d+c)$')
+END = re.compile(r'(wc_?|w\d+c|w|c)$')       # bare w / c also occur (rare)
 RUBY = re.compile(r'l([^(]+)\(([^)]*)\)')
 VAR = re.compile(r'pr\d+|pm|pn|pa')
 

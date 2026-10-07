@@ -23,6 +23,12 @@ def test_parse():
     assert k.text == '{pm}《タイショー》、{pr02}だ。' and k.end == 'wc_' and k.eol == '\r'
 
 
+def test_bare_c_and_w_end_codes():
+    data = '[ 京一 ]ぐはッ！！c\r\n[ 京一 ]うおおッ！！w\r\n'.encode('cp932')
+    a, b = scenario.parse(data, 's999')
+    assert (a.text, a.end) == ('ぐはッ！！', 'c') and (b.text, b.end) == ('うおおッ！！', 'w')
+
+
 def test_insert_noop_is_identical():
     assert scenario.insert(SAMPLE, 's999', {}, SPEAKERS) == SAMPLE
 

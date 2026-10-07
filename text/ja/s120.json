@@ -1,0 +1,7402 @@
+[
+ {
+  "id": "s120-0001",
+  "kind": "dialog",
+  "first": 3,
+  "last": 4,
+  "speaker": "六道",
+  "text": "うッ…、\nうう……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0002",
+  "kind": "dialog",
+  "first": 6,
+  "last": 7,
+  "speaker": "六道",
+  "text": "あッ、あたし…、\nあたしは―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0003",
+  "kind": "dialog",
+  "first": 8,
+  "last": 8,
+  "speaker": "醍醐",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0004",
+  "kind": "dialog",
+  "first": 9,
+  "last": 9,
+  "speaker": "六道",
+  "text": "一体、なに…を…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0005",
+  "kind": "dialog",
+  "first": 10,
+  "last": 11,
+  "speaker": "六道",
+  "text": "うッ…、\n{pm}…くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0006",
+  "kind": "dialog",
+  "first": 13,
+  "last": 14,
+  "speaker": "六道",
+  "text": "うぅ…、\n出てって―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0007",
+  "kind": "dialog",
+  "first": 15,
+  "last": 16,
+  "speaker": "六道",
+  "text": "あたしの中から…、\n出てって…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0008",
+  "kind": "dialog",
+  "first": 17,
+  "last": 18,
+  "speaker": "小蒔",
+  "text": "どッ、どうしたの？\nこの娘《コ》、なんか様子がヘンだよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0009",
+  "kind": "dialog",
+  "first": 19,
+  "last": 19,
+  "speaker": "醍醐",
+  "text": "あッ、あァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0010",
+  "kind": "dialog",
+  "first": 20,
+  "last": 21,
+  "speaker": "六道",
+  "text": "やめてェ…。\nもう…やめてェ…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0011",
+  "kind": "dialog",
+  "first": 22,
+  "last": 23,
+  "speaker": "六道",
+  "text": "あたし…、\nあなたを……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0012",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "小蒔",
+  "text": "―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0013",
+  "kind": "dialog",
+  "first": 33,
+  "last": 33,
+  "speaker": "六道",
+  "text": "あァァ…ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0014",
+  "kind": "dialog",
+  "first": 41,
+  "last": 41,
+  "speaker": "六道",
+  "text": "いやあああァァァッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0015",
+  "kind": "dialog",
+  "first": 52,
+  "last": 53,
+  "speaker": "六道",
+  "text": "うッ…、\nごめんな…さい…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0016",
+  "kind": "dialog",
+  "first": 55,
+  "last": 56,
+  "speaker": "六道",
+  "text": "あたしを、\n心配してくれるの…？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0017",
+  "kind": "dialog",
+  "first": 58,
+  "last": 58,
+  "speaker": "六道",
+  "text": "ありが…とう…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0018",
+  "kind": "dialog",
+  "first": 60,
+  "last": 60,
+  "speaker": "六道",
+  "text": "{pm}くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0019",
+  "kind": "dialog",
+  "first": 61,
+  "last": 61,
+  "speaker": "六道",
+  "text": "あたし…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0020",
+  "kind": "dialog",
+  "first": 63,
+  "last": 63,
+  "speaker": "六道",
+  "text": "うぅ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0021",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "六道",
+  "text": "い…いや…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0022",
+  "kind": "dialog",
+  "first": 67,
+  "last": 68,
+  "speaker": "六道",
+  "text": "あたしの中に、もうひとり…、\n違うあたしがいる…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0023",
+  "kind": "dialog",
+  "first": 73,
+  "last": 74,
+  "speaker": "六道",
+  "text": "そいつがいうの。\nあたしに……、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0024",
+  "kind": "dialog",
+  "first": 75,
+  "last": 76,
+  "speaker": "六道",
+  "text": "あなたを…、\nあなたを――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0025",
+  "kind": "dialog",
+  "first": 83,
+  "last": 83,
+  "speaker": "六道",
+  "text": "あァァ…ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0026",
+  "kind": "dialog",
+  "first": 84,
+  "last": 84,
+  "speaker": "六道",
+  "text": "いやあああああァァァッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0027",
+  "kind": "dialog",
+  "first": 89,
+  "last": 89,
+  "speaker": "醍醐",
+  "text": "おッ、おい、大丈夫か！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0028",
+  "kind": "dialog",
+  "first": 90,
+  "last": 91,
+  "speaker": "美里",
+  "text": "しっかりして。\n今、傷の手当を―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0029",
+  "kind": "dialog",
+  "first": 92,
+  "last": 92,
+  "speaker": "六道",
+  "text": "うッ…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0030",
+  "kind": "dialog",
+  "first": 94,
+  "last": 94,
+  "speaker": "六道",
+  "text": "さ…触るなあッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0031",
+  "kind": "dialog",
+  "first": 95,
+  "last": 95,
+  "speaker": "美里",
+  "text": "きゃッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0032",
+  "kind": "dialog",
+  "first": 96,
+  "last": 96,
+  "speaker": "小蒔",
+  "text": "葵ッ―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0033",
+  "kind": "dialog",
+  "first": 97,
+  "last": 97,
+  "speaker": "小蒔",
+  "text": "キミッ、なにすんだよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0034",
+  "kind": "dialog",
+  "first": 98,
+  "last": 98,
+  "speaker": "六道",
+  "text": "我が使命…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0035",
+  "kind": "dialog",
+  "first": 99,
+  "last": 99,
+  "speaker": "六道",
+  "text": "我が使命はあああああああッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0036",
+  "kind": "dialog",
+  "first": 103,
+  "last": 103,
+  "speaker": "醍醐",
+  "text": "な…なんだッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0037",
+  "kind": "dialog",
+  "first": 111,
+  "last": 111,
+  "speaker": "京一",
+  "text": "―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0038",
+  "kind": "dialog",
+  "first": 116,
+  "last": 116,
+  "speaker": "六道",
+  "text": "くっくっく…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0039",
+  "kind": "dialog",
+  "first": 117,
+  "last": 118,
+  "speaker": "六道",
+  "text": "今こそ開く、\n時逆《ときさか》の迷宮―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0040",
+  "kind": "dialog",
+  "first": 119,
+  "last": 120,
+  "speaker": "六道",
+  "text": "すべては、{pm}　{pn}、\n貴様の存在を無に帰す為《ため》に―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0041",
+  "kind": "dialog",
+  "first": 121,
+  "last": 121,
+  "speaker": "美里",
+  "text": "誰…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0042",
+  "kind": "dialog",
+  "first": 122,
+  "last": 122,
+  "speaker": "京一",
+  "text": "こッ、こいつは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0043",
+  "kind": "dialog",
+  "first": 123,
+  "last": 123,
+  "speaker": "六道",
+  "text": "くっくっく…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0044",
+  "kind": "dialog",
+  "first": 124,
+  "last": 125,
+  "speaker": "六道",
+  "text": "六道《こやつ》は、刻《とき》を視《み》る者にして、万物《は゛んふ゛つ》の\n六道輪廻《ろくと゛うりんね》を司《つかさと゛》る《力》をもつ者。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0045",
+  "kind": "dialog",
+  "first": 126,
+  "last": 126,
+  "speaker": "醍醐",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0046",
+  "kind": "dialog",
+  "first": 127,
+  "last": 128,
+  "speaker": "六道",
+  "text": "ひとつの時代に、\nふたりの《器《うつわ》たる者》はいらぬ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0047",
+  "kind": "dialog",
+  "first": 129,
+  "last": 130,
+  "speaker": "六道",
+  "text": "我が手の内にある《器》こそが\nこの時代を制する者也《なり》。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0048",
+  "kind": "dialog",
+  "first": 134,
+  "last": 134,
+  "speaker": "六道",
+  "text": "六道《こやつ》を使った真の意味は、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0049",
+  "kind": "dialog",
+  "first": 135,
+  "last": 136,
+  "speaker": "六道",
+  "text": "{pm}　{pn}―――貴様を\n刻《とき》の彼方へ封印する事よ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0050",
+  "kind": "dialog",
+  "first": 140,
+  "last": 141,
+  "speaker": "六道",
+  "text": "その空間を自在に操る\n《力》によって、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0051",
+  "kind": "dialog",
+  "first": 142,
+  "last": 143,
+  "speaker": "六道",
+  "text": "{pm}　{pn}―――、貴様を\n相応《ふさわ》しい世界へと帰してやろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0052",
+  "kind": "dialog",
+  "first": 151,
+  "last": 151,
+  "speaker": "小蒔",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0053",
+  "kind": "dialog",
+  "first": 152,
+  "last": 152,
+  "speaker": "六道",
+  "text": "さらばだ、{pm}　{pn}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0054",
+  "kind": "dialog",
+  "first": 156,
+  "last": 157,
+  "speaker": "六道",
+  "text": "刻《とき》は戻る。\n過《あやま》ちの原点《け゛んてん》へ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0055",
+  "kind": "dialog",
+  "first": 158,
+  "last": 159,
+  "speaker": "六道",
+  "text": "汝《なんし゛》は帰る。\n相応しき世界へ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0056",
+  "kind": "dialog",
+  "first": 161,
+  "last": 161,
+  "speaker": "六道",
+  "text": "あーはははははッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0057",
+  "kind": "dialog",
+  "first": 169,
+  "last": 169,
+  "speaker": "醍醐",
+  "text": "{pr02}ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0058",
+  "kind": "dialog",
+  "first": 170,
+  "last": 170,
+  "speaker": "小蒔",
+  "text": "{pr03}ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0059",
+  "kind": "dialog",
+  "first": 171,
+  "last": 171,
+  "speaker": "京一",
+  "text": "くそッ！！{pr00}ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0060",
+  "kind": "dialog",
+  "first": 172,
+  "last": 172,
+  "speaker": "美里",
+  "text": "{pr01}…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0061",
+  "kind": "dialog",
+  "first": 173,
+  "last": 173,
+  "speaker": "美里",
+  "text": "{pr01}――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0062",
+  "kind": "dialog",
+  "first": 184,
+  "last": 184,
+  "speaker": "女生徒",
+  "text": "ねェねェ、知ってる？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0063",
+  "kind": "dialog",
+  "first": 185,
+  "last": 186,
+  "speaker": "女生徒",
+  "text": "今日、うちのクラスに\n転校生が来るッてハナシ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0064",
+  "kind": "dialog",
+  "first": 187,
+  "last": 187,
+  "speaker": "女生徒",
+  "text": "聞いた聞いたッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0065",
+  "kind": "dialog",
+  "first": 188,
+  "last": 189,
+  "speaker": "女生徒",
+  "text": "職員室で、教頭がマリア先生と\n話してたんでしょ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0066",
+  "kind": "dialog",
+  "first": 191,
+  "last": 191,
+  "speaker": "女生徒",
+  "text": "男子だってハナシじゃない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0067",
+  "kind": "dialog",
+  "first": 192,
+  "last": 193,
+  "speaker": "女生徒",
+  "text": "でも、口がきけないんだって\n誰かいってたよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0068",
+  "kind": "dialog",
+  "first": 194,
+  "last": 195,
+  "speaker": "女生徒",
+  "text": "うそ～ッ、\nなんか、カワイソーッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0069",
+  "kind": "dialog",
+  "first": 199,
+  "last": 199,
+  "speaker": "女生徒",
+  "text": "あッ、噂をすれば…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0070",
+  "kind": "dialog",
+  "first": 202,
+  "last": 202,
+  "speaker": "女生徒",
+  "text": "起立《きりーつ》",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0071",
+  "kind": "dialog",
+  "first": 203,
+  "last": 203,
+  "speaker": "女生徒",
+  "text": "礼《れぇー》",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0072",
+  "kind": "dialog",
+  "first": 204,
+  "last": 204,
+  "speaker": "女生徒",
+  "text": "着席《ちゃくせーき》",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0073",
+  "kind": "dialog",
+  "first": 208,
+  "last": 209,
+  "speaker": "女の先生",
+  "text": "ＧｏｏｄＭｏｒｎｉｎｇ《お　　　は　　　よ　　　う》\nＥｖｅｒｙｂｏｄｙ《み　　　ん　　　な》．",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0074",
+  "kind": "dialog",
+  "first": 210,
+  "last": 211,
+  "speaker": "生徒たち",
+  "text": "ＧｏｏｄＭｏｒｎｉｎｇ《お　は　よ　う　こ゛さ゛い　ま　す》\nＭｉｓｓ．Ｍａｒｉａ《マ　リ　ア　せ　ん　せ　い》．",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0075",
+  "kind": "dialog",
+  "first": 212,
+  "last": 213,
+  "speaker": "マリア",
+  "text": "おはよう。\nみんな揃《そろ》ってるかしら。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0076",
+  "kind": "dialog",
+  "first": 214,
+  "last": 215,
+  "speaker": "マリア",
+  "text": "もう知ってるヒトもいると\nおもうけど…",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0077",
+  "kind": "dialog",
+  "first": 218,
+  "last": 218,
+  "speaker": "マリア",
+  "text": "ホームルームに入る前に…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0078",
+  "kind": "dialog",
+  "first": 219,
+  "last": 220,
+  "speaker": "マリア",
+  "text": "今日からこの真神学園《まか゛みか゛くえん》で\n一緒に勉強する事になった",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0079",
+  "kind": "dialog",
+  "first": 221,
+  "last": 221,
+  "speaker": "マリア",
+  "text": "転校生のコを紹介します。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0080",
+  "kind": "dialog",
+  "first": 222,
+  "last": 223,
+  "speaker": "マリア",
+  "text": "名前は、\n―――{pm}　{pn}クン。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0081",
+  "kind": "dialog",
+  "first": 224,
+  "last": 225,
+  "speaker": "マリア",
+  "text": "{pm}クンは、１ヶ月ほど前に\n御家庭の事情で、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0082",
+  "kind": "dialog",
+  "first": 226,
+  "last": 227,
+  "speaker": "マリア",
+  "text": "こちらに引っ越してきた\nばかりなの…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0083",
+  "kind": "dialog",
+  "first": 228,
+  "last": 229,
+  "speaker": "マリア",
+  "text": "それから、{pm}クンは\n大きな事故にあって、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0084",
+  "kind": "dialog",
+  "first": 230,
+  "last": 230,
+  "speaker": "マリア",
+  "text": "今は声を出すことができません。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0085",
+  "kind": "dialog",
+  "first": 231,
+  "last": 232,
+  "speaker": "マリア",
+  "text": "その時のショックで、記憶の方も\nまだ少し混乱したままなので、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0086",
+  "kind": "dialog",
+  "first": 233,
+  "last": 234,
+  "speaker": "マリア",
+  "text": "わからないトコロが多くて\nとまどうかもしれないから、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0087",
+  "kind": "dialog",
+  "first": 235,
+  "last": 236,
+  "speaker": "マリア",
+  "text": "みんな、イロイロ、{pm}クンに\n教えてあげてね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0088",
+  "kind": "dialog",
+  "first": 237,
+  "last": 237,
+  "speaker": "生徒たち",
+  "text": "…は～いッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0089",
+  "kind": "dialog",
+  "first": 238,
+  "last": 238,
+  "speaker": "マリア",
+  "text": "ウフフッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0090",
+  "kind": "dialog",
+  "first": 239,
+  "last": 240,
+  "speaker": "マリア",
+  "text": "{pm}クン、それじゃキミの\n席は…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0091",
+  "kind": "dialog",
+  "first": 241,
+  "last": 242,
+  "speaker": "マリア",
+  "text": "そうね。確か…、\n美里《みさと》サンの隣が空《あ》いていたわね",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0092",
+  "kind": "dialog",
+  "first": 243,
+  "last": 244,
+  "speaker": "マリア",
+  "text": "美里サンは、\nクラス委員長だから、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0093",
+  "kind": "dialog",
+  "first": 245,
+  "last": 246,
+  "speaker": "マリア",
+  "text": "いろいろ教えて\nもらうといいわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0094",
+  "kind": "dialog",
+  "first": 247,
+  "last": 247,
+  "speaker": "マリア",
+  "text": "美里サン、よろしくネ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0095",
+  "kind": "dialog",
+  "first": 250,
+  "last": 251,
+  "speaker": "マリア",
+  "text": "それじゃ、ホームルームを\n始めましょう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0096",
+  "kind": "dialog",
+  "first": 252,
+  "last": 253,
+  "speaker": "マリア",
+  "text": "今日の議題は、旧校舎《きゅうこうしゃ》跡地の\n利用案について…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0097",
+  "kind": "caption",
+  "first": 260,
+  "last": 260,
+  "speaker": null,
+  "text": "３―Ｃ教室―――休み時間",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s120-0098",
+  "kind": "dialog",
+  "first": 261,
+  "last": 261,
+  "speaker": "美里",
+  "text": "{pm}くん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0099",
+  "kind": "dialog",
+  "first": 265,
+  "last": 265,
+  "speaker": "美里",
+  "text": "こんにちは。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0100",
+  "kind": "dialog",
+  "first": 267,
+  "last": 268,
+  "speaker": "美里",
+  "text": "さっきは、すぐにホームルームに\n入ってしまって、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0101",
+  "kind": "dialog",
+  "first": 269,
+  "last": 270,
+  "speaker": "美里",
+  "text": "挨拶《あいさつ》もできなかったけれど、\n…ごめんなさい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0102",
+  "kind": "dialog",
+  "first": 271,
+  "last": 271,
+  "speaker": "美里",
+  "text": "私、美里《みさと》　葵《あおい》っていいます。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0103",
+  "kind": "dialog",
+  "first": 272,
+  "last": 273,
+  "speaker": "美里",
+  "text": "美里は、美しいにふる里の里。\n葵は、葵草《あおいそう》の葵―――。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0104",
+  "kind": "dialog",
+  "first": 275,
+  "last": 275,
+  "speaker": "美里",
+  "text": "これからよろしく…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0105",
+  "kind": "dialog",
+  "first": 276,
+  "last": 277,
+  "speaker": "美里",
+  "text": "…あ、無理しなくていいの。\n首を縦か横に振ってくれれば、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0106",
+  "kind": "dialog",
+  "first": 278,
+  "last": 279,
+  "speaker": "美里",
+  "text": "大体のコミュニケーションは\nとれるもの…ね？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0107",
+  "kind": "dialog",
+  "first": 282,
+  "last": 283,
+  "speaker": "美里",
+  "text": "うふふッ…、\nよろしくね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0108",
+  "kind": "dialog",
+  "first": 286,
+  "last": 286,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0109",
+  "kind": "dialog",
+  "first": 289,
+  "last": 290,
+  "speaker": "美里",
+  "text": "学校の事で、わからない事が\nあったら、いつでも聞いて。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0110",
+  "kind": "dialog",
+  "first": 291,
+  "last": 291,
+  "speaker": "女生徒",
+  "text": "あ～お～いッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0111",
+  "kind": "dialog",
+  "first": 293,
+  "last": 293,
+  "speaker": "美里",
+  "text": "きゃッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0112",
+  "kind": "dialog",
+  "first": 297,
+  "last": 297,
+  "speaker": "女生徒",
+  "text": "へへへ―――ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0113",
+  "kind": "dialog",
+  "first": 298,
+  "last": 298,
+  "speaker": "美里",
+  "text": "小蒔《こまき》―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0114",
+  "kind": "dialog",
+  "first": 299,
+  "last": 299,
+  "speaker": "小蒔",
+  "text": "葵も、やるねェ～。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0115",
+  "kind": "dialog",
+  "first": 300,
+  "last": 301,
+  "speaker": "小蒔",
+  "text": "早速《さっそく》、転校生クンをナンパに\nかかるとは―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0116",
+  "kind": "dialog",
+  "first": 302,
+  "last": 302,
+  "speaker": "美里",
+  "text": "えッ…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0117",
+  "kind": "dialog",
+  "first": 304,
+  "last": 304,
+  "speaker": "小蒔",
+  "text": "うんうん―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0118",
+  "kind": "dialog",
+  "first": 305,
+  "last": 306,
+  "speaker": "小蒔",
+  "text": "葵がよ～やく、男に興味を\n示してくれて、ボクもうれしいよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0119",
+  "kind": "dialog",
+  "first": 307,
+  "last": 307,
+  "speaker": "美里",
+  "text": "――――――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0120",
+  "kind": "dialog",
+  "first": 309,
+  "last": 310,
+  "speaker": "小蒔",
+  "text": "へへへッ、\n転校生クン、はじめまして。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0121",
+  "kind": "dialog",
+  "first": 311,
+  "last": 311,
+  "speaker": "小蒔",
+  "text": "ボク、桜井《さくらい》　小蒔《こまき》。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0122",
+  "kind": "dialog",
+  "first": 312,
+  "last": 313,
+  "speaker": "小蒔",
+  "text": "花の桜に、井戸の井。\n小さいに、種蒔き《たねま》の蒔。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0123",
+  "kind": "dialog",
+  "first": 316,
+  "last": 317,
+  "speaker": "小蒔",
+  "text": "まッ、これから１年間、\n仲良くしよッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0124",
+  "kind": "dialog",
+  "first": 320,
+  "last": 320,
+  "speaker": "小蒔",
+  "text": "うんッ、そうだね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0125",
+  "kind": "dialog",
+  "first": 321,
+  "last": 322,
+  "speaker": "小蒔",
+  "text": "キミ、悪いヒトじゃなさそうだし、\n仲良くやってけるとおもうよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0126",
+  "kind": "dialog",
+  "first": 324,
+  "last": 324,
+  "speaker": "小蒔",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0127",
+  "kind": "dialog",
+  "first": 325,
+  "last": 325,
+  "speaker": "小蒔",
+  "text": "じゃあ、イイ事教えてあげるよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0128",
+  "kind": "dialog",
+  "first": 327,
+  "last": 327,
+  "speaker": "小蒔",
+  "text": "ちょっと、耳貸して…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0129",
+  "kind": "dialog",
+  "first": 329,
+  "last": 329,
+  "speaker": "小蒔",
+  "text": "あのねェ…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0130",
+  "kind": "dialog",
+  "first": 330,
+  "last": 331,
+  "speaker": "小蒔",
+  "text": "葵って、こう見えても\nカレシいないんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0131",
+  "kind": "dialog",
+  "first": 332,
+  "last": 333,
+  "speaker": "小蒔",
+  "text": "声は、結構掛けられてる\nみたいだけど…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0132",
+  "kind": "dialog",
+  "first": 334,
+  "last": 334,
+  "speaker": "小蒔",
+  "text": "全部断ってるし…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0133",
+  "kind": "dialog",
+  "first": 335,
+  "last": 336,
+  "speaker": "小蒔",
+  "text": "別に話を聞くと、理想が高いって\nワケでもないんだけど。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0134",
+  "kind": "dialog",
+  "first": 337,
+  "last": 338,
+  "speaker": "小蒔",
+  "text": "{pm}クンなら、イイ線いくと\nおもうんだけどなァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0135",
+  "kind": "dialog",
+  "first": 340,
+  "last": 340,
+  "speaker": "小蒔",
+  "text": "まッ、いずれにしても―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0136",
+  "kind": "dialog",
+  "first": 341,
+  "last": 342,
+  "speaker": "小蒔",
+  "text": "恋敵《ライハ゛ル》が多いのは、\n覚悟した方がイイよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0137",
+  "kind": "dialog",
+  "first": 343,
+  "last": 344,
+  "speaker": "小蒔",
+  "text": "葵は、男に対する免疫《めんえき》がないから\nたいへんだとおもうけど、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0138",
+  "kind": "dialog",
+  "first": 345,
+  "last": 346,
+  "speaker": "小蒔",
+  "text": "玉砕《き゛ょくさい》しても、骨ぐらいは\n拾ってあげるからさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0139",
+  "kind": "dialog",
+  "first": 347,
+  "last": 348,
+  "speaker": "美里",
+  "text": "小蒔…。\n聞こえてるわよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0140",
+  "kind": "dialog",
+  "first": 350,
+  "last": 350,
+  "speaker": "小蒔",
+  "text": "いやァ～、へへへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0141",
+  "kind": "dialog",
+  "first": 351,
+  "last": 351,
+  "speaker": "美里",
+  "text": "…小蒔ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0142",
+  "kind": "dialog",
+  "first": 353,
+  "last": 354,
+  "speaker": "小蒔",
+  "text": "{pm}クン、\nボク応援してるからねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0143",
+  "kind": "dialog",
+  "first": 356,
+  "last": 356,
+  "speaker": "小蒔",
+  "text": "がんばりなよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0144",
+  "kind": "dialog",
+  "first": 360,
+  "last": 361,
+  "speaker": "美里",
+  "text": "あッ、ちょっと…、\nもうッ、小蒔ったらッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0145",
+  "kind": "dialog",
+  "first": 363,
+  "last": 364,
+  "speaker": "美里",
+  "text": "あ…あの…、\n小蒔が、変な事いっちゃって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0146",
+  "kind": "dialog",
+  "first": 365,
+  "last": 365,
+  "speaker": "美里",
+  "text": "その…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0147",
+  "kind": "dialog",
+  "first": 367,
+  "last": 368,
+  "speaker": "美里",
+  "text": "ほ…本当に、\nごめんなさい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0148",
+  "kind": "dialog",
+  "first": 370,
+  "last": 370,
+  "speaker": "男生徒",
+  "text": "あ～あ～、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0149",
+  "kind": "dialog",
+  "first": 371,
+  "last": 372,
+  "speaker": "男生徒",
+  "text": "あんなにカオ真《ま》っ赤《か》に\nしちゃってカワイイねェ～。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0150",
+  "kind": "dialog",
+  "first": 375,
+  "last": 375,
+  "speaker": "小蒔",
+  "text": "なんだよ、その態度ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0151",
+  "kind": "dialog",
+  "first": 377,
+  "last": 377,
+  "speaker": "小蒔",
+  "text": "あきれたね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0152",
+  "kind": "dialog",
+  "first": 378,
+  "last": 379,
+  "speaker": "小蒔",
+  "text": "初対面の相手にとる態度とは\nおもえないよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0153",
+  "kind": "dialog",
+  "first": 381,
+  "last": 382,
+  "speaker": "小蒔",
+  "text": "葵ッ―――、\nこんなヤツほっとこッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0154",
+  "kind": "dialog",
+  "first": 383,
+  "last": 383,
+  "speaker": "美里",
+  "text": "小蒔ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0155",
+  "kind": "dialog",
+  "first": 384,
+  "last": 385,
+  "speaker": "美里",
+  "text": "{pm}くん、きっとまだ転校して\nきたばかりで、緊張してるのよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0156",
+  "kind": "dialog",
+  "first": 386,
+  "last": 387,
+  "speaker": "美里",
+  "text": "あんまり責めては、\nかわいそうだわ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0157",
+  "kind": "dialog",
+  "first": 388,
+  "last": 388,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0158",
+  "kind": "dialog",
+  "first": 390,
+  "last": 390,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0159",
+  "kind": "dialog",
+  "first": 392,
+  "last": 393,
+  "speaker": "小蒔",
+  "text": "……わかったよ。\n葵が、そういうなら…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0160",
+  "kind": "dialog",
+  "first": 395,
+  "last": 395,
+  "speaker": "小蒔",
+  "text": "キミッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0161",
+  "kind": "dialog",
+  "first": 396,
+  "last": 397,
+  "speaker": "小蒔",
+  "text": "葵に免じて、今回は\n許してあげるけど…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0162",
+  "kind": "dialog",
+  "first": 399,
+  "last": 400,
+  "speaker": "小蒔",
+  "text": "他の人には、そういう態度\n…しない方がいいよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0163",
+  "kind": "dialog",
+  "first": 401,
+  "last": 401,
+  "speaker": "小蒔",
+  "text": "いこ、葵。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0164",
+  "kind": "dialog",
+  "first": 402,
+  "last": 402,
+  "speaker": "美里",
+  "text": "あッ…、小蒔。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0165",
+  "kind": "dialog",
+  "first": 403,
+  "last": 403,
+  "speaker": "小蒔",
+  "text": "じゃあね、転校生クン。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0166",
+  "kind": "dialog",
+  "first": 407,
+  "last": 407,
+  "speaker": "男生徒",
+  "text": "あ～あ～。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0167",
+  "kind": "dialog",
+  "first": 408,
+  "last": 409,
+  "speaker": "男生徒",
+  "text": "あんなに怒らせちまって\nどーすんだよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0168",
+  "kind": "dialog",
+  "first": 413,
+  "last": 413,
+  "speaker": "男生徒",
+  "text": "よォ、転校生。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0169",
+  "kind": "dialog",
+  "first": 414,
+  "last": 414,
+  "speaker": "男生徒",
+  "text": "俺は、蓬莱寺《ほうらいし゛》　京一《きょういち》。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0170",
+  "kind": "dialog",
+  "first": 415,
+  "last": 416,
+  "speaker": "京一",
+  "text": "これでも、剣道部の\n主将をやってんだ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0171",
+  "kind": "dialog",
+  "first": 418,
+  "last": 419,
+  "speaker": "京一",
+  "text": "まァ、縁《えん》あって同じクラスに\nなったんだ、仲良くしようぜ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0172",
+  "kind": "dialog",
+  "first": 421,
+  "last": 421,
+  "speaker": "京一",
+  "text": "こっちこそよろしくな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0173",
+  "kind": "dialog",
+  "first": 424,
+  "last": 425,
+  "speaker": "京一",
+  "text": "おいおい、\n俺がなんかいったか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0174",
+  "kind": "dialog",
+  "first": 426,
+  "last": 426,
+  "speaker": "京一",
+  "text": "そんな顔すんなよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0175",
+  "kind": "dialog",
+  "first": 429,
+  "last": 429,
+  "speaker": "京一",
+  "text": "そうだ――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0176",
+  "kind": "dialog",
+  "first": 430,
+  "last": 430,
+  "speaker": "京一",
+  "text": "ひとつ忠告しておくが…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0177",
+  "kind": "dialog",
+  "first": 431,
+  "last": 432,
+  "speaker": "京一",
+  "text": "あんまり、目立ったマネは\nしない方が、身のためだぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0178",
+  "kind": "dialog",
+  "first": 433,
+  "last": 434,
+  "speaker": "京一",
+  "text": "学園の聖女《マト゛ンナ》を崇拝《すうはい》してる奴は\nいくらでもいるって事さ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0179",
+  "kind": "dialog",
+  "first": 435,
+  "last": 435,
+  "speaker": "京一",
+  "text": "特に、この３ーＣ《クラス》には―――",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0180",
+  "kind": "dialog",
+  "first": 439,
+  "last": 440,
+  "speaker": "京一",
+  "text": "頭に血が上《のほ゛》り易《やす》い奴らが\n多いしな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0181",
+  "kind": "dialog",
+  "first": 443,
+  "last": 443,
+  "speaker": "京一",
+  "text": "ま、そういうこった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0182",
+  "kind": "dialog",
+  "first": 444,
+  "last": 444,
+  "speaker": "京一",
+  "text": "無事に学園《こうこう》生活を送りたいなら、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0183",
+  "kind": "dialog",
+  "first": 445,
+  "last": 446,
+  "speaker": "京一",
+  "text": "それ相応《そうおう》の処世術《マ　ナ　ー》も\n必要って事さ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0184",
+  "kind": "dialog",
+  "first": 448,
+  "last": 448,
+  "speaker": "京一",
+  "text": "じゃ、また後でな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0185",
+  "kind": "dialog",
+  "first": 455,
+  "last": 455,
+  "speaker": "女生徒",
+  "text": "起立《きりーつ》",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0186",
+  "kind": "caption",
+  "first": 462,
+  "last": 462,
+  "speaker": null,
+  "text": "３―Ｃ教室―――放課後",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s120-0187",
+  "kind": "dialog",
+  "first": 464,
+  "last": 464,
+  "speaker": "不良生徒Ａ",
+  "text": "転校生…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0188",
+  "kind": "dialog",
+  "first": 465,
+  "last": 465,
+  "speaker": "杏子",
+  "text": "――――――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0189",
+  "kind": "dialog",
+  "first": 466,
+  "last": 466,
+  "speaker": "不良生徒Ｂ",
+  "text": "ちょっと、面《カオ》貸せや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0190",
+  "kind": "dialog",
+  "first": 469,
+  "last": 470,
+  "speaker": "杏子",
+  "text": "チョッ、チョットッ、\nアンタたち、待ちなさいよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0191",
+  "kind": "dialog",
+  "first": 471,
+  "last": 471,
+  "speaker": "不良生徒Ａ",
+  "text": "なんだァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0192",
+  "kind": "dialog",
+  "first": 472,
+  "last": 472,
+  "speaker": "不良生徒Ｂ",
+  "text": "文句あんのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0193",
+  "kind": "dialog",
+  "first": 474,
+  "last": 475,
+  "speaker": "杏子",
+  "text": "文句あんのか？―――\nじゃないわよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0194",
+  "kind": "dialog",
+  "first": 476,
+  "last": 477,
+  "speaker": "杏子",
+  "text": "アンタたち、\n{pm}君をどうするつもりッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0195",
+  "kind": "dialog",
+  "first": 478,
+  "last": 478,
+  "speaker": "不良生徒Ｂ",
+  "text": "ケッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0196",
+  "kind": "dialog",
+  "first": 479,
+  "last": 480,
+  "speaker": "不良生徒Ａ",
+  "text": "てめェみたいな、新聞屋《フ゛ンヤ》に\nいうつもりはねェな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0197",
+  "kind": "dialog",
+  "first": 481,
+  "last": 482,
+  "speaker": "不良生徒Ｂ",
+  "text": "そうそう、\nおめェみたいな女は、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0198",
+  "kind": "dialog",
+  "first": 483,
+  "last": 484,
+  "speaker": "不良生徒Ｂ",
+  "text": "男に尻尾だけ\n振ってりゃイイんだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0199",
+  "kind": "dialog",
+  "first": 486,
+  "last": 486,
+  "speaker": "杏子",
+  "text": "フンッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0200",
+  "kind": "dialog",
+  "first": 487,
+  "last": 488,
+  "speaker": "杏子",
+  "text": "アンタたちこそ、そのデカイ図体《す゛うたい》の\n使いみち考えたら？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0201",
+  "kind": "dialog",
+  "first": 489,
+  "last": 490,
+  "speaker": "杏子",
+  "text": "今なら、ウチの部で\n荷物持ちぐらいになら、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0202",
+  "kind": "dialog",
+  "first": 491,
+  "last": 491,
+  "speaker": "杏子",
+  "text": "雇《やと》ってあげてもいいわよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0203",
+  "kind": "dialog",
+  "first": 492,
+  "last": 492,
+  "speaker": "不良生徒Ｂ",
+  "text": "なんだとォ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0204",
+  "kind": "dialog",
+  "first": 494,
+  "last": 495,
+  "speaker": "杏子",
+  "text": "へェ～、アンタたちにも、\nプライドなんてモンあんの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0205",
+  "kind": "dialog",
+  "first": 496,
+  "last": 496,
+  "speaker": "不良生徒Ｂ",
+  "text": "…このアマァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0206",
+  "kind": "dialog",
+  "first": 498,
+  "last": 498,
+  "speaker": "杏子",
+  "text": "いっとくけど…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0207",
+  "kind": "dialog",
+  "first": 499,
+  "last": 500,
+  "speaker": "杏子",
+  "text": "アタシの新聞部は、\nアンタたちみたいな、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0208",
+  "kind": "dialog",
+  "first": 501,
+  "last": 502,
+  "speaker": "杏子",
+  "text": "能無しに売られた喧嘩《けんか》なら\nいつでも買ってやるわよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0209",
+  "kind": "dialog",
+  "first": 504,
+  "last": 504,
+  "speaker": "杏子",
+  "text": "そうねェ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0210",
+  "kind": "dialog",
+  "first": 505,
+  "last": 506,
+  "speaker": "杏子",
+  "text": "なんなら、真神《まか゛み》新聞の一面《トッフ゜》を\n飾ってあげましょうか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0211",
+  "kind": "dialog",
+  "first": 507,
+  "last": 507,
+  "speaker": "不良生徒Ｂ",
+  "text": "うッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0212",
+  "kind": "dialog",
+  "first": 508,
+  "last": 508,
+  "speaker": "不良生徒Ａ",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0213",
+  "kind": "dialog",
+  "first": 509,
+  "last": 509,
+  "speaker": "不良生徒Ｂ",
+  "text": "チッ、佐久間《さ　く　ま》さんッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0214",
+  "kind": "dialog",
+  "first": 510,
+  "last": 511,
+  "speaker": "佐久間",
+  "text": "…しょうがねェな、\nおめェらは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0215",
+  "kind": "dialog",
+  "first": 516,
+  "last": 516,
+  "speaker": "佐久間",
+  "text": "使いも満足にできねェのかよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0216",
+  "kind": "dialog",
+  "first": 517,
+  "last": 518,
+  "speaker": "不良生徒Ａ・Ｂ",
+  "text": "すッ、\nすいませんッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0217",
+  "kind": "dialog",
+  "first": 519,
+  "last": 519,
+  "speaker": "杏子",
+  "text": "佐久間、アンタ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0218",
+  "kind": "dialog",
+  "first": 520,
+  "last": 520,
+  "speaker": "佐久間",
+  "text": "遠野《とおの》、少し黙ってろや…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0219",
+  "kind": "dialog",
+  "first": 521,
+  "last": 521,
+  "speaker": "佐久間",
+  "text": "俺は、コイツに用があんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0220",
+  "kind": "dialog",
+  "first": 522,
+  "last": 522,
+  "speaker": "杏子",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0221",
+  "kind": "dialog",
+  "first": 525,
+  "last": 526,
+  "speaker": "佐久間",
+  "text": "へッ…。\n{pm}とかいったな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0222",
+  "kind": "dialog",
+  "first": 528,
+  "last": 529,
+  "speaker": "佐久間",
+  "text": "ずいぶんと、女に囲まれて\n御満悦《こ゛まんえつ》じゃねェか…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0223",
+  "kind": "dialog",
+  "first": 532,
+  "last": 532,
+  "speaker": "佐久間",
+  "text": "そォかい、そォかい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0224",
+  "kind": "dialog",
+  "first": 533,
+  "last": 533,
+  "speaker": "佐久間",
+  "text": "そんなに女が好きかい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0225",
+  "kind": "dialog",
+  "first": 534,
+  "last": 534,
+  "speaker": "佐久間",
+  "text": "じゃあ、せーぜェ、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0226",
+  "kind": "dialog",
+  "first": 535,
+  "last": 536,
+  "speaker": "佐久間",
+  "text": "病院の看護師のネーちゃんに\nサービスしてもらうこった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0227",
+  "kind": "dialog",
+  "first": 538,
+  "last": 539,
+  "speaker": "佐久間",
+  "text": "まだ、そんな気分で\nいられたら、な…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0228",
+  "kind": "dialog",
+  "first": 542,
+  "last": 542,
+  "speaker": "佐久間",
+  "text": "チッ、気に入らねェな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0229",
+  "kind": "dialog",
+  "first": 543,
+  "last": 544,
+  "speaker": "佐久間",
+  "text": "てめェの、その面《つら》を\n柿《かき》みてェに潰《つふ゛》してやる。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0230",
+  "kind": "dialog",
+  "first": 547,
+  "last": 548,
+  "speaker": "佐久間",
+  "text": "さいわい、あの剣道バカは\nいねェし―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0231",
+  "kind": "dialog",
+  "first": 549,
+  "last": 550,
+  "speaker": "佐久間",
+  "text": "俺たちだけで\n話《ナシ》つけようじゃねェか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0232",
+  "kind": "dialog",
+  "first": 551,
+  "last": 552,
+  "speaker": "杏子",
+  "text": "ダメよ、{pm}クン。\nこいつは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0233",
+  "kind": "dialog",
+  "first": 554,
+  "last": 554,
+  "speaker": "佐久間",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0234",
+  "kind": "dialog",
+  "first": 555,
+  "last": 556,
+  "speaker": "佐久間",
+  "text": "体育館の裏まで、来いや。\n逃げんじゃねェぜ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0235",
+  "kind": "dialog",
+  "first": 557,
+  "last": 557,
+  "speaker": "佐久間",
+  "text": "まァ…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0236",
+  "kind": "dialog",
+  "first": 558,
+  "last": 559,
+  "speaker": "佐久間",
+  "text": "イヤだといっても一緒に\n来てもらうまでだがな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0237",
+  "kind": "caption",
+  "first": 563,
+  "last": 563,
+  "speaker": null,
+  "text": "真神学園体育館裏",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s120-0238",
+  "kind": "dialog",
+  "first": 565,
+  "last": 565,
+  "speaker": "佐久間",
+  "text": "オイッ、おめェら。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0239",
+  "kind": "dialog",
+  "first": 566,
+  "last": 566,
+  "speaker": "佐久間",
+  "text": "誰か来ないか見張ってろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0240",
+  "kind": "dialog",
+  "first": 568,
+  "last": 569,
+  "speaker": "佐久間",
+  "text": "終わるまで、誰も\n近づけんじゃねェぞ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0241",
+  "kind": "dialog",
+  "first": 570,
+  "last": 570,
+  "speaker": "不良生徒Ａ・Ｂ",
+  "text": "オスッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0242",
+  "kind": "dialog",
+  "first": 573,
+  "last": 573,
+  "speaker": "佐久間",
+  "text": "{pm}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0243",
+  "kind": "dialog",
+  "first": 574,
+  "last": 575,
+  "speaker": "佐久間",
+  "text": "てめェに、この学園《か゛っこう》の\n流儀《ルール》ってヤツを教えてやる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0244",
+  "kind": "dialog",
+  "first": 576,
+  "last": 577,
+  "speaker": "不良生徒Ａ",
+  "text": "{pm}よォ、\nてめェもついてねェぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0245",
+  "kind": "dialog",
+  "first": 578,
+  "last": 578,
+  "speaker": "不良生徒Ａ",
+  "text": "佐久間さんに、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0246",
+  "kind": "dialog",
+  "first": 579,
+  "last": 580,
+  "speaker": "不良生徒Ａ",
+  "text": "目ェつけられちまう\nなんてよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0247",
+  "kind": "dialog",
+  "first": 581,
+  "last": 582,
+  "speaker": "不良生徒Ｂ",
+  "text": "転校してきて、\nいきなり入院たァ、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0248",
+  "kind": "dialog",
+  "first": 583,
+  "last": 583,
+  "speaker": "不良生徒Ｂ",
+  "text": "かわいそうになァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0249",
+  "kind": "dialog",
+  "first": 584,
+  "last": 585,
+  "speaker": "佐久間",
+  "text": "……ケッ、\n覚悟しな、転校生ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0250",
+  "kind": "dialog",
+  "first": 588,
+  "last": 588,
+  "speaker": "佐久間",
+  "text": "うらあッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0251",
+  "kind": "dialog",
+  "first": 594,
+  "last": 594,
+  "speaker": "佐久間",
+  "text": "ケケッ、おらッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0252",
+  "kind": "dialog",
+  "first": 600,
+  "last": 601,
+  "speaker": "不良生徒Ａ",
+  "text": "くーッ、\nたまんねェな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0253",
+  "kind": "dialog",
+  "first": 602,
+  "last": 603,
+  "speaker": "不良生徒Ｂ",
+  "text": "へッ、こいつは間違いなく\n病院直行ルートだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0254",
+  "kind": "dialog",
+  "first": 604,
+  "last": 605,
+  "speaker": "佐久間",
+  "text": "おらおら、\nどうしたッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0255",
+  "kind": "dialog",
+  "first": 617,
+  "last": 618,
+  "speaker": "佐久間",
+  "text": "…ケケケッ、\n―――死ねやッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0256",
+  "kind": "dialog",
+  "first": 619,
+  "last": 619,
+  "speaker": "京一",
+  "text": "オイオイッ―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0257",
+  "kind": "dialog",
+  "first": 628,
+  "last": 629,
+  "speaker": "京一",
+  "text": "ちょっと転校生をからかうに\nしちゃァ、度が過ぎてるぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0258",
+  "kind": "dialog",
+  "first": 630,
+  "last": 630,
+  "speaker": "不良生徒Ａ・Ｂ",
+  "text": "――――――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0259",
+  "kind": "dialog",
+  "first": 631,
+  "last": 631,
+  "speaker": "佐久間",
+  "text": "てめェ、蓬莱寺《ほうらいし゛》…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0260",
+  "kind": "dialog",
+  "first": 632,
+  "last": 632,
+  "speaker": "男生徒",
+  "text": "そこまでだ、佐久間ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0261",
+  "kind": "dialog",
+  "first": 637,
+  "last": 637,
+  "speaker": "佐久間",
+  "text": "醍醐《た゛いこ゛》――――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0262",
+  "kind": "dialog",
+  "first": 639,
+  "last": 640,
+  "speaker": "醍醐",
+  "text": "そこらへんでやめとけ、\n佐久間……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0263",
+  "kind": "dialog",
+  "first": 644,
+  "last": 644,
+  "speaker": "美里",
+  "text": "佐久間くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0264",
+  "kind": "dialog",
+  "first": 645,
+  "last": 645,
+  "speaker": "佐久間",
+  "text": "美里……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0265",
+  "kind": "dialog",
+  "first": 646,
+  "last": 646,
+  "speaker": "美里",
+  "text": "もう止めて、佐久間くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0266",
+  "kind": "dialog",
+  "first": 649,
+  "last": 650,
+  "speaker": "醍醐",
+  "text": "佐久間…。お前の処分は\n後日あらためて決定する。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0267",
+  "kind": "dialog",
+  "first": 651,
+  "last": 652,
+  "speaker": "醍醐",
+  "text": "今日はもう帰宅しろ。\n…いいなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0268",
+  "kind": "dialog",
+  "first": 655,
+  "last": 655,
+  "speaker": "佐久間",
+  "text": "…ちッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0269",
+  "kind": "dialog",
+  "first": 656,
+  "last": 656,
+  "speaker": "佐久間",
+  "text": "行くぞ、てめェらッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0270",
+  "kind": "dialog",
+  "first": 657,
+  "last": 657,
+  "speaker": "不良学生Ａ・Ｂ",
+  "text": "オ…オスッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0271",
+  "kind": "dialog",
+  "first": 662,
+  "last": 663,
+  "speaker": "醍醐",
+  "text": "まったく…、\n仕様のない奴だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0272",
+  "kind": "dialog",
+  "first": 665,
+  "last": 666,
+  "speaker": "京一",
+  "text": "…あーあー、\n大丈夫かよ、{pm}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0273",
+  "kind": "dialog",
+  "first": 669,
+  "last": 670,
+  "speaker": "京一",
+  "text": "ッたく、弱いクセに粋がってるから\nこんな事になんだぜ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0274",
+  "kind": "dialog",
+  "first": 671,
+  "last": 672,
+  "speaker": "京一",
+  "text": "俺がちゃんと、\n忠告してやったのによ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0275",
+  "kind": "dialog",
+  "first": 675,
+  "last": 676,
+  "speaker": "醍醐",
+  "text": "仕方ないさ。誰でも自分の度量を\n試してみたくなる時はある。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0276",
+  "kind": "dialog",
+  "first": 678,
+  "last": 678,
+  "speaker": "醍醐",
+  "text": "転校生―――{pm}とかいったか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0277",
+  "kind": "dialog",
+  "first": 679,
+  "last": 680,
+  "speaker": "醍醐",
+  "text": "レスリング部《う　　　　ち》の部員がいいがかりを\nつけたようですまなかったな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0278",
+  "kind": "dialog",
+  "first": 682,
+  "last": 683,
+  "speaker": "醍醐",
+  "text": "だが、これに懲りたら二度と\nあいつらには関わらん事だ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0279",
+  "kind": "dialog",
+  "first": 685,
+  "last": 685,
+  "speaker": "醍醐",
+  "text": "わかったな？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0280",
+  "kind": "dialog",
+  "first": 687,
+  "last": 687,
+  "speaker": "醍醐",
+  "text": "ああ、それでいい。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0281",
+  "kind": "dialog",
+  "first": 689,
+  "last": 689,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0282",
+  "kind": "dialog",
+  "first": 692,
+  "last": 693,
+  "speaker": "醍醐",
+  "text": "佐久間はあの通り、\nどうしようもない半端者だが、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0283",
+  "kind": "dialog",
+  "first": 694,
+  "last": 695,
+  "speaker": "醍醐",
+  "text": "実際、喧嘩もレスリングも、\nなかなかの腕だからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0284",
+  "kind": "dialog",
+  "first": 696,
+  "last": 697,
+  "speaker": "醍醐",
+  "text": "君とは住む世界が違うと\nおもった方がいいだろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0285",
+  "kind": "dialog",
+  "first": 698,
+  "last": 699,
+  "speaker": "京一",
+  "text": "それにしても、\nよくここがわかったな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0286",
+  "kind": "dialog",
+  "first": 700,
+  "last": 700,
+  "speaker": "醍醐",
+  "text": "あァ、それなんだが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0287",
+  "kind": "dialog",
+  "first": 701,
+  "last": 701,
+  "speaker": "醍醐",
+  "text": "美里に感謝するんだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0288",
+  "kind": "dialog",
+  "first": 702,
+  "last": 703,
+  "speaker": "醍醐",
+  "text": "彼女が、真《ま》っ先《さき》に俺に\n知らせてくれたんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0289",
+  "kind": "dialog",
+  "first": 706,
+  "last": 706,
+  "speaker": "美里",
+  "text": "あ…あの、私…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0290",
+  "kind": "dialog",
+  "first": 707,
+  "last": 708,
+  "speaker": "醍醐",
+  "text": "あの慌《あわ》て方は、尋常《し゛んし゛ょう》じゃ\nなかったぜ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0291",
+  "kind": "dialog",
+  "first": 709,
+  "last": 709,
+  "speaker": "醍醐",
+  "text": "{pm}くんが危ない、ってな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0292",
+  "kind": "dialog",
+  "first": 711,
+  "last": 711,
+  "speaker": "美里",
+  "text": "もうッ、醍醐くん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0293",
+  "kind": "dialog",
+  "first": 712,
+  "last": 712,
+  "speaker": "醍醐",
+  "text": "はははははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0294",
+  "kind": "dialog",
+  "first": 715,
+  "last": 716,
+  "speaker": "醍醐",
+  "text": "まァ、いずれにせよ、\nよく来たな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0295",
+  "kind": "dialog",
+  "first": 717,
+  "last": 717,
+  "speaker": "醍醐",
+  "text": "ようこそ、我が…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0296",
+  "kind": "dialog",
+  "first": 718,
+  "last": 718,
+  "speaker": "醍醐",
+  "text": "真神学園へ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0297",
+  "kind": "dialog",
+  "first": 721,
+  "last": 722,
+  "speaker": "京一",
+  "text": "なんの変哲《へんてつ》もねェ、\n平凡なガッコだけどよ、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0298",
+  "kind": "dialog",
+  "first": 723,
+  "last": 723,
+  "speaker": "京一",
+  "text": "まッ、住めば都っていうしな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0299",
+  "kind": "dialog",
+  "first": 724,
+  "last": 725,
+  "speaker": "小蒔",
+  "text": "…あれ～ッ！？\nケンカ、もう終わっちゃったの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0300",
+  "kind": "dialog",
+  "first": 728,
+  "last": 728,
+  "speaker": "小蒔",
+  "text": "せっかく、見物に来たのになァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0301",
+  "kind": "dialog",
+  "first": 729,
+  "last": 729,
+  "speaker": "京一",
+  "text": "おう、遅いぜ、野次馬ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0302",
+  "kind": "dialog",
+  "first": 730,
+  "last": 730,
+  "speaker": "美里",
+  "text": "小蒔ったら…なにいってるの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0303",
+  "kind": "dialog",
+  "first": 731,
+  "last": 732,
+  "speaker": "美里",
+  "text": "{pm}くんが\nこんなに怪我してるのに。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0304",
+  "kind": "dialog",
+  "first": 733,
+  "last": 733,
+  "speaker": "小蒔",
+  "text": "あらら…、大丈夫？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0305",
+  "kind": "dialog",
+  "first": 734,
+  "last": 735,
+  "speaker": "小蒔",
+  "text": "まったく、佐久間クンも\n手加減知らないんだから…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0306",
+  "kind": "dialog",
+  "first": 736,
+  "last": 736,
+  "speaker": "小蒔",
+  "text": "でも…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0307",
+  "kind": "dialog",
+  "first": 737,
+  "last": 738,
+  "speaker": "小蒔",
+  "text": "{pm}クンってなんか\n強そうな気がしたんだけどな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0308",
+  "kind": "dialog",
+  "first": 740,
+  "last": 741,
+  "speaker": "小蒔",
+  "text": "{pm}クン…。\n今の、本気だったの？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0309",
+  "kind": "dialog",
+  "first": 743,
+  "last": 743,
+  "speaker": "小蒔",
+  "text": "そっか……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0310",
+  "kind": "dialog",
+  "first": 744,
+  "last": 744,
+  "speaker": "小蒔",
+  "text": "…ボクの勘違いかあ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0311",
+  "kind": "dialog",
+  "first": 746,
+  "last": 746,
+  "speaker": "小蒔",
+  "text": "そうなの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0312",
+  "kind": "dialog",
+  "first": 747,
+  "last": 748,
+  "speaker": "小蒔",
+  "text": "それにしたって、ちょっと\nガマンし過ぎなんじゃないの？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0313",
+  "kind": "dialog",
+  "first": 750,
+  "last": 750,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0314",
+  "kind": "dialog",
+  "first": 753,
+  "last": 753,
+  "speaker": "京一",
+  "text": "いいじゃねェか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0315",
+  "kind": "dialog",
+  "first": 754,
+  "last": 755,
+  "speaker": "京一",
+  "text": "喧嘩の強さだけが\n男の価値ってわけでもねェし。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0316",
+  "kind": "dialog",
+  "first": 756,
+  "last": 757,
+  "speaker": "京一",
+  "text": "それより、どうせだから\n{pm}の歓迎会もかねて―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0317",
+  "kind": "dialog",
+  "first": 758,
+  "last": 758,
+  "speaker": "小蒔",
+  "text": "ラーメン食べに行こうッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0318",
+  "kind": "dialog",
+  "first": 759,
+  "last": 759,
+  "speaker": "京一",
+  "text": "おッ、わかってんじゃねェかッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0319",
+  "kind": "dialog",
+  "first": 760,
+  "last": 760,
+  "speaker": "小蒔",
+  "text": "えへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0320",
+  "kind": "dialog",
+  "first": 761,
+  "last": 762,
+  "speaker": "美里",
+  "text": "でも…下校途中の寄り道は\n校則違反だわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0321",
+  "kind": "dialog",
+  "first": 764,
+  "last": 765,
+  "speaker": "京一",
+  "text": "まあまあ、\n今日は特別って事で…な？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0322",
+  "kind": "dialog",
+  "first": 768,
+  "last": 769,
+  "speaker": "小蒔",
+  "text": "そうだよッ、\n今日は葵も一緒に行こッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0323",
+  "kind": "dialog",
+  "first": 770,
+  "last": 771,
+  "speaker": "小蒔",
+  "text": "生徒会長サマの引率《いんそつ》だもんッ。\n万事ＯＫだよねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0324",
+  "kind": "dialog",
+  "first": 772,
+  "last": 772,
+  "speaker": "美里",
+  "text": "もう…小蒔ったら。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0325",
+  "kind": "dialog",
+  "first": 775,
+  "last": 775,
+  "speaker": "醍醐",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0326",
+  "kind": "dialog",
+  "first": 777,
+  "last": 778,
+  "speaker": "醍醐",
+  "text": "それじゃあ、\nみんなで行くとするか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0327",
+  "kind": "dialog",
+  "first": 779,
+  "last": 779,
+  "speaker": "醍醐",
+  "text": "行くぞ{pm}―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0328",
+  "kind": "caption",
+  "first": 788,
+  "last": 788,
+  "speaker": null,
+  "text": "新宿通り",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s120-0329",
+  "kind": "dialog",
+  "first": 791,
+  "last": 791,
+  "speaker": "小蒔",
+  "text": "…そういえば、京一。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0330",
+  "kind": "dialog",
+  "first": 792,
+  "last": 793,
+  "speaker": "小蒔",
+  "text": "この前の、渋谷のナントカいう\n高校とのケンカ、どうなったの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0331",
+  "kind": "dialog",
+  "first": 795,
+  "last": 795,
+  "speaker": "京一",
+  "text": "あァ、あれか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0332",
+  "kind": "dialog",
+  "first": 797,
+  "last": 798,
+  "speaker": "京一",
+  "text": "向こうを仕切ってる金髪野郎が\n妙な棒術を使うんだけどよ、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0333",
+  "kind": "dialog",
+  "first": 799,
+  "last": 800,
+  "speaker": "京一",
+  "text": "これがまた、悔しいことに\nなかなかのもんなんだよな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0334",
+  "kind": "dialog",
+  "first": 801,
+  "last": 802,
+  "speaker": "醍醐",
+  "text": "なんだ、\nそれじゃあ、負けたのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0335",
+  "kind": "dialog",
+  "first": 803,
+  "last": 804,
+  "speaker": "京一",
+  "text": "別に、負けちゃいねェよ。\nただ、警察に踏み込まれて、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0336",
+  "kind": "dialog",
+  "first": 805,
+  "last": 805,
+  "speaker": "京一",
+  "text": "勝負はお預け…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0337",
+  "kind": "dialog",
+  "first": 807,
+  "last": 807,
+  "speaker": "京一",
+  "text": "―――と、おおッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0338",
+  "kind": "dialog",
+  "first": 808,
+  "last": 808,
+  "speaker": "美里",
+  "text": "どうしたの？　京一くん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0339",
+  "kind": "dialog",
+  "first": 810,
+  "last": 811,
+  "speaker": "京一",
+  "text": "あの野郎、デカイ面して\n新宿を歩きやがって…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0340",
+  "kind": "dialog",
+  "first": 813,
+  "last": 813,
+  "speaker": "京一",
+  "text": "おい、雨紋―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0341",
+  "kind": "dialog",
+  "first": 818,
+  "last": 819,
+  "speaker": "雨紋",
+  "text": "なンだ、誰かとおもえば\n真神の蓬莱寺じゃねえか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0342",
+  "kind": "dialog",
+  "first": 820,
+  "last": 821,
+  "speaker": "雨紋",
+  "text": "あン？　そっちの大ケガ野郎は\n見たことない顔だな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0343",
+  "kind": "dialog",
+  "first": 822,
+  "last": 823,
+  "speaker": "京一",
+  "text": "こいつは今日転校してきたんだ。\nてめェにゃ関係ねェよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0344",
+  "kind": "dialog",
+  "first": 825,
+  "last": 825,
+  "speaker": "雨紋",
+  "text": "ふーん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0345",
+  "kind": "dialog",
+  "first": 826,
+  "last": 827,
+  "speaker": "雨紋",
+  "text": "オレ様は急いでんだ。\n用がないなら行かせてもらうぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0346",
+  "kind": "dialog",
+  "first": 828,
+  "last": 828,
+  "speaker": "雨紋",
+  "text": "行こうぜ、亮《・》一《・》。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0347",
+  "kind": "dialog",
+  "first": 831,
+  "last": 831,
+  "speaker": "唐栖",
+  "text": "ククク…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0348",
+  "kind": "dialog",
+  "first": 832,
+  "last": 833,
+  "speaker": "唐栖",
+  "text": "まったく、雷人《らいと》にも\n困ったものだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0349",
+  "kind": "dialog",
+  "first": 834,
+  "last": 834,
+  "speaker": "雨紋",
+  "text": "ふンッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0350",
+  "kind": "dialog",
+  "first": 835,
+  "last": 835,
+  "speaker": "唐栖",
+  "text": "クククッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0351",
+  "kind": "dialog",
+  "first": 836,
+  "last": 836,
+  "speaker": "雨紋",
+  "text": "いいから、行くぞッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0352",
+  "kind": "dialog",
+  "first": 838,
+  "last": 838,
+  "speaker": "唐栖",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0353",
+  "kind": "dialog",
+  "first": 839,
+  "last": 840,
+  "speaker": "唐栖",
+  "text": "それじゃ、君たち、\nこれで、失礼するよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0354",
+  "kind": "dialog",
+  "first": 843,
+  "last": 844,
+  "speaker": "京一",
+  "text": "…けッ、相変わらず\nむかつく野郎だぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0355",
+  "kind": "dialog",
+  "first": 845,
+  "last": 846,
+  "speaker": "京一",
+  "text": "次に会った時が\nてめェの命日《めいにち》とおもえよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0356",
+  "kind": "dialog",
+  "first": 848,
+  "last": 849,
+  "speaker": "醍醐",
+  "text": "やめろ、京一。\n…みっともない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0357",
+  "kind": "dialog",
+  "first": 850,
+  "last": 851,
+  "speaker": "醍醐",
+  "text": "お前がどこで誰とやり合おうと\n勝手だが、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0358",
+  "kind": "dialog",
+  "first": 852,
+  "last": 853,
+  "speaker": "醍醐",
+  "text": "勝っても負けても、真神の看板に\n泥を塗るような真似は許さんぞ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0359",
+  "kind": "dialog",
+  "first": 854,
+  "last": 855,
+  "speaker": "京一",
+  "text": "へいへい、\nわかってますよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0360",
+  "kind": "dialog",
+  "first": 858,
+  "last": 859,
+  "speaker": "小蒔",
+  "text": "まったく…、\n馬鹿なことばっかりいってないで、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0361",
+  "kind": "dialog",
+  "first": 860,
+  "last": 860,
+  "speaker": "小蒔",
+  "text": "早く、ラーメン食べに行こッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0362",
+  "kind": "dialog",
+  "first": 861,
+  "last": 861,
+  "speaker": "美里",
+  "text": "うふふ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0363",
+  "kind": "caption",
+  "first": 870,
+  "last": 870,
+  "speaker": null,
+  "text": "江戸川区―――目黄不動",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s120-0364",
+  "kind": "dialog",
+  "first": 874,
+  "last": 875,
+  "speaker": "京一",
+  "text": "やれやれ、なにが悲しくて寺なんか\n見て歩かなきゃなんねェんだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0365",
+  "kind": "dialog",
+  "first": 877,
+  "last": 877,
+  "speaker": "京一",
+  "text": "あーあ、かったりィ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0366",
+  "kind": "dialog",
+  "first": 879,
+  "last": 880,
+  "speaker": "小蒔",
+  "text": "仕方ないだろッ。日本史の授業で\n出された課題なんだから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0367",
+  "kind": "dialog",
+  "first": 881,
+  "last": 882,
+  "speaker": "小蒔",
+  "text": "明日は、豊島《としま》区の目白不動《めし゛ろふと゛う》に\n行くんだからねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0368",
+  "kind": "dialog",
+  "first": 883,
+  "last": 883,
+  "speaker": "京一",
+  "text": "う…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0369",
+  "kind": "dialog",
+  "first": 886,
+  "last": 886,
+  "speaker": "美里",
+  "text": "うふふ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0370",
+  "kind": "dialog",
+  "first": 888,
+  "last": 889,
+  "speaker": "美里",
+  "text": "今日行った目黄不動《めきふと゛う》も、\n江戸五色不動《え　と゛　こ゛　し　き》のひとつなのよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0371",
+  "kind": "dialog",
+  "first": 890,
+  "last": 890,
+  "speaker": "美里",
+  "text": "由緒《ゆいしょ》正しいお寺なんだから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0372",
+  "kind": "dialog",
+  "first": 892,
+  "last": 893,
+  "speaker": "京一",
+  "text": "五色《こ゛しき》だか、六色《ろくしき》だか知らねェが、\nまったく、迷惑な話だぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0373",
+  "kind": "dialog",
+  "first": 897,
+  "last": 897,
+  "speaker": "少年の声",
+  "text": "やッ、やめてくれ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0374",
+  "kind": "dialog",
+  "first": 898,
+  "last": 898,
+  "speaker": "別の少年の声",
+  "text": "うるせェんだよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0375",
+  "kind": "dialog",
+  "first": 899,
+  "last": 899,
+  "speaker": "京一",
+  "text": "ん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0376",
+  "kind": "dialog",
+  "first": 900,
+  "last": 901,
+  "speaker": "別の少年の声",
+  "text": "おとなしく、\nカネ置いてきなッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0377",
+  "kind": "dialog",
+  "first": 905,
+  "last": 905,
+  "speaker": "少年の声",
+  "text": "やッ…やめて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0378",
+  "kind": "dialog",
+  "first": 906,
+  "last": 906,
+  "speaker": "京一",
+  "text": "おいッ、醍醐―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0379",
+  "kind": "dialog",
+  "first": 909,
+  "last": 909,
+  "speaker": "醍醐",
+  "text": "ああ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0380",
+  "kind": "dialog",
+  "first": 910,
+  "last": 911,
+  "speaker": "醍醐",
+  "text": "{pm}、お前は、\n美里たちとここで、待ってろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0381",
+  "kind": "dialog",
+  "first": 912,
+  "last": 912,
+  "speaker": "小蒔",
+  "text": "気をつけてねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0382",
+  "kind": "dialog",
+  "first": 913,
+  "last": 914,
+  "speaker": "醍醐",
+  "text": "まかせとけ。\n行くぞ、京一ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0383",
+  "kind": "dialog",
+  "first": 916,
+  "last": 916,
+  "speaker": "京一",
+  "text": "よっしゃ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0384",
+  "kind": "dialog",
+  "first": 918,
+  "last": 919,
+  "speaker": "少女の声",
+  "text": "あんたたち、\n何やってんだッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0385",
+  "kind": "dialog",
+  "first": 920,
+  "last": 920,
+  "speaker": "京一",
+  "text": "おッ―――？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0386",
+  "kind": "dialog",
+  "first": 921,
+  "last": 921,
+  "speaker": "別の少年の声",
+  "text": "げッ、藤咲《ふし゛さき》だッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0387",
+  "kind": "dialog",
+  "first": 924,
+  "last": 925,
+  "speaker": "藤咲",
+  "text": "こそこそ、弱い者イジメなんて\n男のやるコトじゃないねッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0388",
+  "kind": "dialog",
+  "first": 926,
+  "last": 926,
+  "speaker": "藤咲",
+  "text": "ダセェ真似《ま　ね》してんじゃないよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0389",
+  "kind": "dialog",
+  "first": 927,
+  "last": 927,
+  "speaker": "別の少年の声",
+  "text": "くッ、くそッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0390",
+  "kind": "dialog",
+  "first": 930,
+  "last": 931,
+  "speaker": "藤咲",
+  "text": "何なら、あたしが相手に\nなってやってもいいんだよ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0391",
+  "kind": "dialog",
+  "first": 932,
+  "last": 932,
+  "speaker": "別の少年の声",
+  "text": "くッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0392",
+  "kind": "dialog",
+  "first": 933,
+  "last": 934,
+  "speaker": "別の少年の声",
+  "text": "おッ、おい。\n行こうぜ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0393",
+  "kind": "dialog",
+  "first": 938,
+  "last": 938,
+  "speaker": "藤咲",
+  "text": "フンッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0394",
+  "kind": "dialog",
+  "first": 939,
+  "last": 939,
+  "speaker": "少年の声",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0395",
+  "kind": "dialog",
+  "first": 942,
+  "last": 943,
+  "speaker": "少年",
+  "text": "あの…ありがとう。\n亜里沙《あ　り　さ》…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0396",
+  "kind": "dialog",
+  "first": 944,
+  "last": 945,
+  "speaker": "藤咲",
+  "text": "まったく…、あんたも、\nしっかりしなよ、麗司《れいし゛》。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0397",
+  "kind": "dialog",
+  "first": 946,
+  "last": 946,
+  "speaker": "嵯峨野",
+  "text": "う…うん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0398",
+  "kind": "dialog",
+  "first": 949,
+  "last": 950,
+  "speaker": "藤咲",
+  "text": "…まッ、あんたに\nケンカしろって方が無理か。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0399",
+  "kind": "dialog",
+  "first": 951,
+  "last": 951,
+  "speaker": "嵯峨野",
+  "text": "へへへ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0400",
+  "kind": "dialog",
+  "first": 952,
+  "last": 952,
+  "speaker": "藤咲",
+  "text": "やれやれ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0401",
+  "kind": "dialog",
+  "first": 953,
+  "last": 954,
+  "speaker": "藤咲",
+  "text": "じゃ、途中まで一緒に\n送ってやるから、帰ろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0402",
+  "kind": "dialog",
+  "first": 955,
+  "last": 955,
+  "speaker": "嵯峨野",
+  "text": "うん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0403",
+  "kind": "dialog",
+  "first": 959,
+  "last": 959,
+  "speaker": "小蒔",
+  "text": "カッコイイ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0404",
+  "kind": "dialog",
+  "first": 961,
+  "last": 961,
+  "speaker": "京一",
+  "text": "すげェ女だな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0405",
+  "kind": "dialog",
+  "first": 963,
+  "last": 964,
+  "speaker": "小蒔",
+  "text": "きょーいちー、\nナンパしてみたら？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0406",
+  "kind": "dialog",
+  "first": 965,
+  "last": 966,
+  "speaker": "醍醐",
+  "text": "はははッ。\nそれは、見物《みもの》だな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0407",
+  "kind": "dialog",
+  "first": 968,
+  "last": 968,
+  "speaker": "小蒔",
+  "text": "あはははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0408",
+  "kind": "dialog",
+  "first": 969,
+  "last": 969,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0409",
+  "kind": "dialog",
+  "first": 970,
+  "last": 971,
+  "speaker": "醍醐",
+  "text": "それじゃ、\nそろそろ、新宿に帰るか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0410",
+  "kind": "dialog",
+  "first": 973,
+  "last": 973,
+  "speaker": "小蒔",
+  "text": "そうだねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0411",
+  "kind": "caption",
+  "first": 980,
+  "last": 980,
+  "speaker": null,
+  "text": "新宿通り",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s120-0412",
+  "kind": "dialog",
+  "first": 981,
+  "last": 981,
+  "speaker": "醍醐",
+  "text": "やっと、帰って来たな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0413",
+  "kind": "dialog",
+  "first": 982,
+  "last": 982,
+  "speaker": "美里",
+  "text": "うふふ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0414",
+  "kind": "dialog",
+  "first": 983,
+  "last": 984,
+  "speaker": "京一",
+  "text": "おいッ、信号が変わる。\n走ろうぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0415",
+  "kind": "dialog",
+  "first": 989,
+  "last": 989,
+  "speaker": "少女",
+  "text": "きゃッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0416",
+  "kind": "dialog",
+  "first": 991,
+  "last": 991,
+  "speaker": "少女",
+  "text": "痛たた…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0417",
+  "kind": "dialog",
+  "first": 996,
+  "last": 997,
+  "speaker": "栗色の髪の少女",
+  "text": "ごめんなさい。\nボーッとしてて。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0418",
+  "kind": "dialog",
+  "first": 1010,
+  "last": 1011,
+  "speaker": "栗色の髪の少女",
+  "text": "お怪我は\nないですか？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0419",
+  "kind": "dialog",
+  "first": 1014,
+  "last": 1015,
+  "speaker": "栗色の髪の少女",
+  "text": "そうですか…。\nよかったァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0420",
+  "kind": "dialog",
+  "first": 1016,
+  "last": 1016,
+  "speaker": "栗色の髪の少女",
+  "text": "本当にごめんなさい。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0421",
+  "kind": "dialog",
+  "first": 1019,
+  "last": 1019,
+  "speaker": "栗色の髪の少女",
+  "text": "大丈夫ですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0422",
+  "kind": "dialog",
+  "first": 1020,
+  "last": 1021,
+  "speaker": "栗色の髪の少女",
+  "text": "…本当に\nごめんなさい。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0423",
+  "kind": "dialog",
+  "first": 1023,
+  "last": 1023,
+  "speaker": "栗色の髪の少女",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0424",
+  "kind": "dialog",
+  "first": 1025,
+  "last": 1026,
+  "speaker": "栗色の髪の少女",
+  "text": "あの…もしかして、\nあなた、言葉が…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0425",
+  "kind": "dialog",
+  "first": 1027,
+  "last": 1027,
+  "speaker": "栗色の髪の少女",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0426",
+  "kind": "dialog",
+  "first": 1029,
+  "last": 1029,
+  "speaker": "栗色の髪の少女",
+  "text": "あッ、ごめんなさい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0427",
+  "kind": "dialog",
+  "first": 1030,
+  "last": 1031,
+  "speaker": "栗色の髪の少女",
+  "text": "初めて会ったはずなのに\nなんだか…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0428",
+  "kind": "dialog",
+  "first": 1032,
+  "last": 1033,
+  "speaker": "栗色の髪の少女",
+  "text": "昔…\nどこかで―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0429",
+  "kind": "dialog",
+  "first": 1043,
+  "last": 1043,
+  "speaker": "栗色の髪の少女",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0430",
+  "kind": "dialog",
+  "first": 1046,
+  "last": 1046,
+  "speaker": "美里の声",
+  "text": "{pm}くん―――？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0431",
+  "kind": "dialog",
+  "first": 1048,
+  "last": 1048,
+  "speaker": "栗色の髪の少女",
+  "text": "あ……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0432",
+  "kind": "dialog",
+  "first": 1049,
+  "last": 1050,
+  "speaker": "栗色の髪の少女",
+  "text": "変なこといって\nごめんなさい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0433",
+  "kind": "dialog",
+  "first": 1052,
+  "last": 1053,
+  "speaker": "栗色の髪の少女",
+  "text": "また…\n会えるといいですね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0434",
+  "kind": "dialog",
+  "first": 1055,
+  "last": 1055,
+  "speaker": "栗色の髪の少女",
+  "text": "それじゃあ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0435",
+  "kind": "dialog",
+  "first": 1060,
+  "last": 1060,
+  "speaker": "美里",
+  "text": "{pm}くんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0436",
+  "kind": "dialog",
+  "first": 1062,
+  "last": 1062,
+  "speaker": "美里",
+  "text": "よかった…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0437",
+  "kind": "dialog",
+  "first": 1063,
+  "last": 1064,
+  "speaker": "美里",
+  "text": "いつの間にか\nいなくなっちゃうから…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0438",
+  "kind": "dialog",
+  "first": 1067,
+  "last": 1068,
+  "speaker": "美里",
+  "text": "みんなも待ってるわ。\n行きましょう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0439",
+  "kind": "caption",
+  "first": 1076,
+  "last": 1076,
+  "speaker": null,
+  "text": "杉並区―――工事現場",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s120-0440",
+  "kind": "dialog",
+  "first": 1079,
+  "last": 1079,
+  "speaker": "醍醐",
+  "text": "まだ、ここ残ってたんだな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0441",
+  "kind": "dialog",
+  "first": 1080,
+  "last": 1080,
+  "speaker": "小蒔",
+  "text": "なんなの、ここ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0442",
+  "kind": "dialog",
+  "first": 1082,
+  "last": 1082,
+  "speaker": "醍醐",
+  "text": "あ、ああ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0443",
+  "kind": "dialog",
+  "first": 1083,
+  "last": 1084,
+  "speaker": "醍醐",
+  "text": "昔、俺がよく溜《たま》り場に\nしていた場所さ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0444",
+  "kind": "dialog",
+  "first": 1085,
+  "last": 1085,
+  "speaker": "醍醐",
+  "text": "俺の想い出の場所だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0445",
+  "kind": "dialog",
+  "first": 1086,
+  "last": 1086,
+  "speaker": "小蒔",
+  "text": "ふーん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0446",
+  "kind": "dialog",
+  "first": 1089,
+  "last": 1089,
+  "speaker": "男の声",
+  "text": "よォ、醍醐…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0447",
+  "kind": "dialog",
+  "first": 1091,
+  "last": 1091,
+  "speaker": "醍醐",
+  "text": "ん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0448",
+  "kind": "dialog",
+  "first": 1092,
+  "last": 1092,
+  "speaker": "醍醐",
+  "text": "凶津《まか゛つ》―――ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0449",
+  "kind": "dialog",
+  "first": 1096,
+  "last": 1096,
+  "speaker": "凶津",
+  "text": "久しぶりだな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0450",
+  "kind": "dialog",
+  "first": 1097,
+  "last": 1097,
+  "speaker": "醍醐",
+  "text": "ああ…、お前こそ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0451",
+  "kind": "dialog",
+  "first": 1098,
+  "last": 1098,
+  "speaker": "凶津",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0452",
+  "kind": "dialog",
+  "first": 1099,
+  "last": 1099,
+  "speaker": "醍醐",
+  "text": "今、何やってんだ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0453",
+  "kind": "dialog",
+  "first": 1100,
+  "last": 1100,
+  "speaker": "凶津",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0454",
+  "kind": "dialog",
+  "first": 1101,
+  "last": 1101,
+  "speaker": "凶津",
+  "text": "自動車の修理工を…な。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0455",
+  "kind": "dialog",
+  "first": 1102,
+  "last": 1102,
+  "speaker": "醍醐",
+  "text": "凶津…俺は…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0456",
+  "kind": "dialog",
+  "first": 1103,
+  "last": 1103,
+  "speaker": "凶津",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0457",
+  "kind": "dialog",
+  "first": 1104,
+  "last": 1104,
+  "speaker": "凶津",
+  "text": "…クククッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0458",
+  "kind": "dialog",
+  "first": 1105,
+  "last": 1105,
+  "speaker": "醍醐",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0459",
+  "kind": "dialog",
+  "first": 1107,
+  "last": 1108,
+  "speaker": "凶津",
+  "text": "ははははッ、相変わらず\nクソ真面目な奴だぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0460",
+  "kind": "dialog",
+  "first": 1110,
+  "last": 1111,
+  "speaker": "凶津",
+  "text": "今度、久しぶりに、\nどっか行こうぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0461",
+  "kind": "dialog",
+  "first": 1112,
+  "last": 1112,
+  "speaker": "醍醐",
+  "text": "凶津…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0462",
+  "kind": "dialog",
+  "first": 1113,
+  "last": 1113,
+  "speaker": "凶津",
+  "text": "待ってるぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0463",
+  "kind": "dialog",
+  "first": 1114,
+  "last": 1115,
+  "speaker": "醍醐",
+  "text": "ああ…、そうだな。\n今度の休みにでも。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0464",
+  "kind": "dialog",
+  "first": 1116,
+  "last": 1117,
+  "speaker": "凶津",
+  "text": "それじゃ、\n必ず連絡くれよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0465",
+  "kind": "dialog",
+  "first": 1118,
+  "last": 1118,
+  "speaker": "凶津",
+  "text": "じゃ、またな―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0466",
+  "kind": "dialog",
+  "first": 1122,
+  "last": 1122,
+  "speaker": "小蒔",
+  "text": "…派手な人ォ～。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0467",
+  "kind": "dialog",
+  "first": 1123,
+  "last": 1124,
+  "speaker": "小蒔",
+  "text": "あの人、\n醍醐クンの知り合いなの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0468",
+  "kind": "dialog",
+  "first": 1126,
+  "last": 1126,
+  "speaker": "醍醐",
+  "text": "ああ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0469",
+  "kind": "dialog",
+  "first": 1128,
+  "last": 1129,
+  "speaker": "醍醐",
+  "text": "中学の頃の同級生で、まあその、\n親友―――いや悪友という奴さ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0470",
+  "kind": "dialog",
+  "first": 1130,
+  "last": 1131,
+  "speaker": "醍醐",
+  "text": "外見はああだが、\n根はいい奴なんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0471",
+  "kind": "dialog",
+  "first": 1133,
+  "last": 1134,
+  "speaker": "醍醐",
+  "text": "そうだ、お前たちにも\n今度、紹介するよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0472",
+  "kind": "dialog",
+  "first": 1135,
+  "last": 1135,
+  "speaker": "小蒔",
+  "text": "うんッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0473",
+  "kind": "caption",
+  "first": 1142,
+  "last": 1142,
+  "speaker": null,
+  "text": "３―Ｃ教室―――早朝",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s120-0474",
+  "kind": "dialog",
+  "first": 1145,
+  "last": 1145,
+  "speaker": "女生徒",
+  "text": "おはよーッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0475",
+  "kind": "dialog",
+  "first": 1146,
+  "last": 1146,
+  "speaker": "女生徒",
+  "text": "おはよう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0476",
+  "kind": "dialog",
+  "first": 1147,
+  "last": 1147,
+  "speaker": "男生徒",
+  "text": "おーすッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0477",
+  "kind": "dialog",
+  "first": 1148,
+  "last": 1149,
+  "speaker": "女生徒",
+  "text": "そーいえば、知ってる？\n空手部優勝したんだって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0478",
+  "kind": "dialog",
+  "first": 1150,
+  "last": 1150,
+  "speaker": "女生徒",
+  "text": "すっごーいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0479",
+  "kind": "dialog",
+  "first": 1153,
+  "last": 1153,
+  "speaker": "男生徒",
+  "text": "おいッ、{pm}―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0480",
+  "kind": "dialog",
+  "first": 1157,
+  "last": 1157,
+  "speaker": "京一",
+  "text": "ちょっと、これ見てくれよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0481",
+  "kind": "dialog",
+  "first": 1161,
+  "last": 1162,
+  "speaker": "京一",
+  "text": "今世紀最後のアイドル―――\n舞園　さやかのグラビアだぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0482",
+  "kind": "dialog",
+  "first": 1163,
+  "last": 1163,
+  "speaker": "京一",
+  "text": "へへへッ、かわいいよなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0483",
+  "kind": "dialog",
+  "first": 1172,
+  "last": 1172,
+  "speaker": "京一",
+  "text": "ん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0484",
+  "kind": "dialog",
+  "first": 1173,
+  "last": 1173,
+  "speaker": "京一",
+  "text": "どうしたんだよ、{pm}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0485",
+  "kind": "dialog",
+  "first": 1176,
+  "last": 1176,
+  "speaker": "京一",
+  "text": "ヘンなヤツだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0486",
+  "kind": "dialog",
+  "first": 1178,
+  "last": 1179,
+  "speaker": "京一",
+  "text": "さては、さやかちゃんの肢体《したい》に\nクラッときたな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0487",
+  "kind": "dialog",
+  "first": 1180,
+  "last": 1180,
+  "speaker": "京一",
+  "text": "いやァ、わかるぜ、その気持ち。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0488",
+  "kind": "dialog",
+  "first": 1183,
+  "last": 1183,
+  "speaker": "女生徒",
+  "text": "起立《きりーつ》。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0489",
+  "kind": "dialog",
+  "first": 1184,
+  "last": 1184,
+  "speaker": "京一",
+  "text": "じゃ、また後でな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0490",
+  "kind": "dialog",
+  "first": 1192,
+  "last": 1192,
+  "speaker": "女生徒",
+  "text": "礼《れーい》。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0491",
+  "kind": "caption",
+  "first": 1199,
+  "last": 1199,
+  "speaker": null,
+  "text": "桜ヶ丘中央病院前",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s120-0492",
+  "kind": "dialog",
+  "first": 1205,
+  "last": 1206,
+  "speaker": "京一",
+  "text": "{pm}、知ってっか？\nこの病院の噂…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0493",
+  "kind": "dialog",
+  "first": 1207,
+  "last": 1207,
+  "speaker": "京一",
+  "text": "何でも、で《・》る《・》んだってよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0494",
+  "kind": "dialog",
+  "first": 1208,
+  "last": 1208,
+  "speaker": "醍醐",
+  "text": "でッ…でるって？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0495",
+  "kind": "dialog",
+  "first": 1209,
+  "last": 1210,
+  "speaker": "京一",
+  "text": "世にも恐ろしい、\n巨大な女の化け物がよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0496",
+  "kind": "dialog",
+  "first": 1211,
+  "last": 1211,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0497",
+  "kind": "dialog",
+  "first": 1213,
+  "last": 1214,
+  "speaker": "京一",
+  "text": "身の丈は、３ｍぐらいは、\nあるって話だぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0498",
+  "kind": "dialog",
+  "first": 1215,
+  "last": 1215,
+  "speaker": "小蒔",
+  "text": "ウソくさいなァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0499",
+  "kind": "dialog",
+  "first": 1217,
+  "last": 1217,
+  "speaker": "京一",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0500",
+  "kind": "dialog",
+  "first": 1218,
+  "last": 1218,
+  "speaker": "醍醐",
+  "text": "お前なァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0501",
+  "kind": "dialog",
+  "first": 1220,
+  "last": 1220,
+  "speaker": "少女の声",
+  "text": "あッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0502",
+  "kind": "dialog",
+  "first": 1225,
+  "last": 1225,
+  "speaker": "栗色の髪の少女",
+  "text": "{pm}さんッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0503",
+  "kind": "dialog",
+  "first": 1226,
+  "last": 1226,
+  "speaker": "京一",
+  "text": "お…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0504",
+  "kind": "dialog",
+  "first": 1227,
+  "last": 1227,
+  "speaker": "栗色の髪の少女",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0505",
+  "kind": "dialog",
+  "first": 1228,
+  "last": 1229,
+  "speaker": "京一",
+  "text": "キミ…、\n{pm}の知り合い？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0506",
+  "kind": "dialog",
+  "first": 1230,
+  "last": 1230,
+  "speaker": "栗色の髪の少女",
+  "text": "え…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0507",
+  "kind": "dialog",
+  "first": 1231,
+  "last": 1232,
+  "speaker": "京一",
+  "text": "俺―――蓬莱寺　京一。\nよろしく。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0508",
+  "kind": "dialog",
+  "first": 1234,
+  "last": 1234,
+  "speaker": "栗色の髪の少女",
+  "text": "あッ、わたし―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0509",
+  "kind": "dialog",
+  "first": 1236,
+  "last": 1237,
+  "speaker": "栗色の髪の少女",
+  "text": "比良坂《ひらさか》　紗夜《さ　よ》って\nいいます。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0510",
+  "kind": "dialog",
+  "first": 1238,
+  "last": 1238,
+  "speaker": "比良坂",
+  "text": "はじめまして、蓬莱寺さん。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0511",
+  "kind": "dialog",
+  "first": 1239,
+  "last": 1240,
+  "speaker": "比良坂",
+  "text": "{pm}さんも…、\nこんにちは。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0512",
+  "kind": "dialog",
+  "first": 1251,
+  "last": 1251,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0513",
+  "kind": "dialog",
+  "first": 1252,
+  "last": 1252,
+  "speaker": "男の声",
+  "text": "紗夜…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0514",
+  "kind": "dialog",
+  "first": 1254,
+  "last": 1254,
+  "speaker": "比良坂",
+  "text": "あッ、兄《にい》さん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0515",
+  "kind": "dialog",
+  "first": 1257,
+  "last": 1257,
+  "speaker": "男の声",
+  "text": "ここに、いたのか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0516",
+  "kind": "dialog",
+  "first": 1258,
+  "last": 1259,
+  "speaker": "比良坂",
+  "text": "…紹介しますね。\nわたしの兄の――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0517",
+  "kind": "dialog",
+  "first": 1261,
+  "last": 1261,
+  "speaker": "英司",
+  "text": "比良坂　英司《えいし゛》です。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0518",
+  "kind": "dialog",
+  "first": 1262,
+  "last": 1263,
+  "speaker": "英司",
+  "text": "…初めまして、\n{pm}　{pn}君。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0519",
+  "kind": "dialog",
+  "first": 1274,
+  "last": 1274,
+  "speaker": "英司",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0520",
+  "kind": "dialog",
+  "first": 1275,
+  "last": 1275,
+  "speaker": "醍醐",
+  "text": "おい、{pm}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0521",
+  "kind": "dialog",
+  "first": 1276,
+  "last": 1277,
+  "speaker": "英司",
+  "text": "…どうかしたのかい？\n僕の顔に何か…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0522",
+  "kind": "dialog",
+  "first": 1287,
+  "last": 1287,
+  "speaker": "英司",
+  "text": "{pm}　{pn}君…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0523",
+  "kind": "dialog",
+  "first": 1290,
+  "last": 1290,
+  "speaker": "比良坂",
+  "text": "{pm}さん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0524",
+  "kind": "dialog",
+  "first": 1300,
+  "last": 1301,
+  "speaker": "比良坂",
+  "text": "どうしたんですか！？\n{pm}さん―――ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0525",
+  "kind": "dialog",
+  "first": 1302,
+  "last": 1302,
+  "speaker": "美里",
+  "text": "{pm}くんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0526",
+  "kind": "dialog",
+  "first": 1306,
+  "last": 1306,
+  "speaker": "比良坂",
+  "text": "{pm}さん―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0527",
+  "kind": "dialog",
+  "first": 1311,
+  "last": 1312,
+  "speaker": "比良坂",
+  "text": "あの…、どこか\n具合いが悪いんじゃ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0528",
+  "kind": "dialog",
+  "first": 1313,
+  "last": 1313,
+  "speaker": "小蒔",
+  "text": "{pm}クン、顔色悪いよ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0529",
+  "kind": "dialog",
+  "first": 1317,
+  "last": 1317,
+  "speaker": "京一",
+  "text": "大丈夫かよ、お前。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0530",
+  "kind": "dialog",
+  "first": 1318,
+  "last": 1318,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0531",
+  "kind": "dialog",
+  "first": 1319,
+  "last": 1319,
+  "speaker": "英司",
+  "text": "紗夜、そろそろ―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0532",
+  "kind": "dialog",
+  "first": 1320,
+  "last": 1320,
+  "speaker": "比良坂",
+  "text": "あッ、はい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0533",
+  "kind": "dialog",
+  "first": 1323,
+  "last": 1324,
+  "speaker": "比良坂",
+  "text": "ごめんなさい。\nわたし、もう行かないと。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0534",
+  "kind": "dialog",
+  "first": 1325,
+  "last": 1325,
+  "speaker": "京一",
+  "text": "あッ、ああ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0535",
+  "kind": "dialog",
+  "first": 1326,
+  "last": 1326,
+  "speaker": "比良坂",
+  "text": "それじゃあ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0536",
+  "kind": "dialog",
+  "first": 1330,
+  "last": 1330,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0537",
+  "kind": "dialog",
+  "first": 1331,
+  "last": 1332,
+  "speaker": "京一",
+  "text": "かわいいなァ…、\n紗夜ちゃん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0538",
+  "kind": "dialog",
+  "first": 1333,
+  "last": 1333,
+  "speaker": "小蒔",
+  "text": "また、始まったよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0539",
+  "kind": "dialog",
+  "first": 1334,
+  "last": 1334,
+  "speaker": "小蒔",
+  "text": "ほらッ、行こう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0540",
+  "kind": "caption",
+  "first": 1344,
+  "last": 1344,
+  "speaker": null,
+  "text": "真神学園正門前―――放課後",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s120-0541",
+  "kind": "dialog",
+  "first": 1347,
+  "last": 1347,
+  "speaker": "少女",
+  "text": "あ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0542",
+  "kind": "dialog",
+  "first": 1348,
+  "last": 1348,
+  "speaker": "少女",
+  "text": "{pm}さん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0543",
+  "kind": "dialog",
+  "first": 1357,
+  "last": 1357,
+  "speaker": "比良坂",
+  "text": "こんにちは。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0544",
+  "kind": "dialog",
+  "first": 1358,
+  "last": 1358,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0545",
+  "kind": "dialog",
+  "first": 1360,
+  "last": 1361,
+  "speaker": "比良坂",
+  "text": "あの…わたし、どうしても\nもう一度、会いたくて。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0546",
+  "kind": "dialog",
+  "first": 1363,
+  "last": 1364,
+  "speaker": "比良坂",
+  "text": "少し…、わたしと\n話をしてもらえませんか？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0547",
+  "kind": "dialog",
+  "first": 1367,
+  "last": 1368,
+  "speaker": "比良坂",
+  "text": "本当ですか！？\n…よかったァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0548",
+  "kind": "dialog",
+  "first": 1369,
+  "last": 1370,
+  "speaker": "比良坂",
+  "text": "いきなり押し掛けて、\nこんなこというなんて…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0549",
+  "kind": "dialog",
+  "first": 1371,
+  "last": 1372,
+  "speaker": "比良坂",
+  "text": "おかしな娘《こ》だっておもわれたら\nどうしようかとおもってました。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0550",
+  "kind": "dialog",
+  "first": 1375,
+  "last": 1375,
+  "speaker": "比良坂",
+  "text": "そうですか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0551",
+  "kind": "dialog",
+  "first": 1376,
+  "last": 1376,
+  "speaker": "比良坂",
+  "text": "でも、わたし…、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0552",
+  "kind": "dialog",
+  "first": 1379,
+  "last": 1380,
+  "speaker": "比良坂",
+  "text": "どうしても、あなたとは\n初めて会った気がしないんです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0553",
+  "kind": "dialog",
+  "first": 1381,
+  "last": 1382,
+  "speaker": "比良坂",
+  "text": "蓬莱寺さんから、\n{pm}さんは、事故のせいで、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0554",
+  "kind": "dialog",
+  "first": 1383,
+  "last": 1384,
+  "speaker": "比良坂",
+  "text": "記憶が少し、混乱していると\n聞きました…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0555",
+  "kind": "dialog",
+  "first": 1385,
+  "last": 1385,
+  "speaker": "比良坂",
+  "text": "だから―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0556",
+  "kind": "dialog",
+  "first": 1386,
+  "last": 1387,
+  "speaker": "比良坂",
+  "text": "もしかして、わたしたちどこかで\n会っているんじゃないかって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0557",
+  "kind": "dialog",
+  "first": 1388,
+  "last": 1388,
+  "speaker": "比良坂",
+  "text": "わたし、そうおもうんです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0558",
+  "kind": "dialog",
+  "first": 1389,
+  "last": 1390,
+  "speaker": "比良坂",
+  "text": "嫌になったら、すぐ帰っても\n構いませんから、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0559",
+  "kind": "dialog",
+  "first": 1391,
+  "last": 1392,
+  "speaker": "比良坂",
+  "text": "今日は…少しだけ、\n私に付き合ってください。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0560",
+  "kind": "dialog",
+  "first": 1393,
+  "last": 1393,
+  "speaker": "比良坂",
+  "text": "お願いします…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0561",
+  "kind": "caption",
+  "first": 1399,
+  "last": 1399,
+  "speaker": null,
+  "text": "品川公園",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s120-0562",
+  "kind": "dialog",
+  "first": 1402,
+  "last": 1403,
+  "speaker": "比良坂",
+  "text": "ここの水族館、\nとっても綺麗《キレイ》だったでしょう？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0563",
+  "kind": "dialog",
+  "first": 1404,
+  "last": 1405,
+  "speaker": "比良坂",
+  "text": "わたし、大好きなんです。\n水族館とか、動物園とか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0564",
+  "kind": "dialog",
+  "first": 1406,
+  "last": 1407,
+  "speaker": "比良坂",
+  "text": "人間もそうだけど、命あるものは\nみんな綺麗…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0565",
+  "kind": "dialog",
+  "first": 1409,
+  "last": 1410,
+  "speaker": "比良坂",
+  "text": "きっとそれは、一生懸命生きよう\nって頑張るからなんですよね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0566",
+  "kind": "dialog",
+  "first": 1411,
+  "last": 1411,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0567",
+  "kind": "dialog",
+  "first": 1418,
+  "last": 1418,
+  "speaker": "比良坂",
+  "text": "きもちいい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0568",
+  "kind": "dialog",
+  "first": 1419,
+  "last": 1419,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0569",
+  "kind": "dialog",
+  "first": 1421,
+  "last": 1421,
+  "speaker": "比良坂",
+  "text": "{pm}さん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0570",
+  "kind": "dialog",
+  "first": 1422,
+  "last": 1422,
+  "speaker": "比良坂",
+  "text": "ひとつ聞いていいですか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0571",
+  "kind": "dialog",
+  "first": 1424,
+  "last": 1424,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0572",
+  "kind": "dialog",
+  "first": 1426,
+  "last": 1427,
+  "speaker": "比良坂",
+  "text": "{pm}さんは、奇跡って\n信じますか？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0573",
+  "kind": "dialog",
+  "first": 1428,
+  "last": 1429,
+  "speaker": "比良坂",
+  "text": "…わたしも、\n信じています。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0574",
+  "kind": "dialog",
+  "first": 1431,
+  "last": 1432,
+  "speaker": "比良坂",
+  "text": "ホントに、そう\nおもっていますか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0575",
+  "kind": "dialog",
+  "first": 1434,
+  "last": 1435,
+  "speaker": "比良坂",
+  "text": "{pm}さんって、ウソを\nつくのが、下手なんですね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0576",
+  "kind": "dialog",
+  "first": 1436,
+  "last": 1436,
+  "speaker": "比良坂",
+  "text": "わたし、信じています。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0577",
+  "kind": "dialog",
+  "first": 1437,
+  "last": 1437,
+  "speaker": "比良坂",
+  "text": "きっと、奇跡はあるって…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0578",
+  "kind": "dialog",
+  "first": 1446,
+  "last": 1447,
+  "speaker": "比良坂",
+  "text": "いったい、何が奇跡と\n呼べるのかはわかりません。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0579",
+  "kind": "dialog",
+  "first": 1448,
+  "last": 1449,
+  "speaker": "比良坂",
+  "text": "でも…、\nわたしは信じています。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0580",
+  "kind": "dialog",
+  "first": 1450,
+  "last": 1450,
+  "speaker": "比良坂",
+  "text": "奇跡を…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0581",
+  "kind": "dialog",
+  "first": 1453,
+  "last": 1453,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0582",
+  "kind": "dialog",
+  "first": 1454,
+  "last": 1454,
+  "speaker": "比良坂",
+  "text": "あッ―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0583",
+  "kind": "dialog",
+  "first": 1457,
+  "last": 1458,
+  "speaker": "比良坂",
+  "text": "懐かしいなあ…、\nほら、水飲み場。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0584",
+  "kind": "dialog",
+  "first": 1459,
+  "last": 1460,
+  "speaker": "比良坂",
+  "text": "子どもの頃は遊び疲れると\n公園の水、飲みませんでしたか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0585",
+  "kind": "dialog",
+  "first": 1461,
+  "last": 1462,
+  "speaker": "比良坂",
+  "text": "今はすぐ、自動販売機で\nなにか買ってしまうけど…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0586",
+  "kind": "dialog",
+  "first": 1463,
+  "last": 1463,
+  "speaker": "比良坂",
+  "text": "えへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0587",
+  "kind": "dialog",
+  "first": 1472,
+  "last": 1472,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0588",
+  "kind": "dialog",
+  "first": 1473,
+  "last": 1473,
+  "speaker": "比良坂",
+  "text": "ねェ、{pm}さん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0589",
+  "kind": "dialog",
+  "first": 1475,
+  "last": 1476,
+  "speaker": "比良坂",
+  "text": "わたしね…、\n夢があるんです…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0590",
+  "kind": "dialog",
+  "first": 1477,
+  "last": 1477,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0591",
+  "kind": "dialog",
+  "first": 1479,
+  "last": 1480,
+  "speaker": "比良坂",
+  "text": "えへへッ、\n笑わないでくださいね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0592",
+  "kind": "dialog",
+  "first": 1482,
+  "last": 1482,
+  "speaker": "比良坂",
+  "text": "それはね…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0593",
+  "kind": "dialog",
+  "first": 1483,
+  "last": 1483,
+  "speaker": "比良坂",
+  "text": "看護師さんになる事―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0594",
+  "kind": "dialog",
+  "first": 1484,
+  "last": 1484,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0595",
+  "kind": "dialog",
+  "first": 1488,
+  "last": 1489,
+  "speaker": "比良坂",
+  "text": "わたし…、小さい頃に\n両親を亡くしてるんです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0596",
+  "kind": "dialog",
+  "first": 1490,
+  "last": 1490,
+  "speaker": "比良坂",
+  "text": "飛行機事故で…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0597",
+  "kind": "dialog",
+  "first": 1499,
+  "last": 1500,
+  "speaker": "比良坂",
+  "text": "たくさんの人が、その事故で\n死にました。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0598",
+  "kind": "dialog",
+  "first": 1501,
+  "last": 1501,
+  "speaker": "比良坂",
+  "text": "わたしは…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0599",
+  "kind": "dialog",
+  "first": 1502,
+  "last": 1503,
+  "speaker": "比良坂",
+  "text": "父と母に護られて、ほとんど\nケガもなかったそうです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0600",
+  "kind": "dialog",
+  "first": 1504,
+  "last": 1504,
+  "speaker": "比良坂",
+  "text": "でも、父と母は―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0601",
+  "kind": "dialog",
+  "first": 1505,
+  "last": 1505,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0602",
+  "kind": "dialog",
+  "first": 1506,
+  "last": 1507,
+  "speaker": "比良坂",
+  "text": "だからかも、しれません。\n看護師さんに憧れるのは―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0603",
+  "kind": "dialog",
+  "first": 1508,
+  "last": 1509,
+  "speaker": "比良坂",
+  "text": "看護師さんになって、\n苦しんでいる人を助けたり、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0604",
+  "kind": "dialog",
+  "first": 1510,
+  "last": 1510,
+  "speaker": "比良坂",
+  "text": "誰かの命を救ってあげたい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0605",
+  "kind": "dialog",
+  "first": 1512,
+  "last": 1512,
+  "speaker": "比良坂",
+  "text": "誰かの命を…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0606",
+  "kind": "dialog",
+  "first": 1523,
+  "last": 1523,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0607",
+  "kind": "dialog",
+  "first": 1524,
+  "last": 1525,
+  "speaker": "比良坂",
+  "text": "人は、みんな何か得るために、\n何かを失いながら生きている。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0608",
+  "kind": "dialog",
+  "first": 1526,
+  "last": 1526,
+  "speaker": "比良坂",
+  "text": "現在《い　ま》の生活《くらし》を護るために―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0609",
+  "kind": "dialog",
+  "first": 1527,
+  "last": 1527,
+  "speaker": "比良坂",
+  "text": "愛する人を護るために―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0610",
+  "kind": "dialog",
+  "first": 1536,
+  "last": 1537,
+  "speaker": "比良坂",
+  "text": "どうして、人は、\n失ってしまうのかしら。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0611",
+  "kind": "dialog",
+  "first": 1538,
+  "last": 1538,
+  "speaker": "比良坂",
+  "text": "大切な記憶さえも―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0612",
+  "kind": "dialog",
+  "first": 1539,
+  "last": 1539,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0613",
+  "kind": "dialog",
+  "first": 1542,
+  "last": 1542,
+  "speaker": "比良坂",
+  "text": "{pm}さん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0614",
+  "kind": "dialog",
+  "first": 1546,
+  "last": 1546,
+  "speaker": "比良坂",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0615",
+  "kind": "dialog",
+  "first": 1547,
+  "last": 1548,
+  "speaker": "比良坂",
+  "text": "どうしたんですか…、\nすごい汗…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0616",
+  "kind": "dialog",
+  "first": 1552,
+  "last": 1552,
+  "speaker": "比良坂",
+  "text": "{pm}さん―――ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0617",
+  "kind": "dialog",
+  "first": 1556,
+  "last": 1556,
+  "speaker": "比良坂",
+  "text": "{pm}さんッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0618",
+  "kind": "dialog",
+  "first": 1565,
+  "last": 1565,
+  "speaker": "比良坂",
+  "text": "止めてッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0619",
+  "kind": "dialog",
+  "first": 1566,
+  "last": 1566,
+  "speaker": "死蝋",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0620",
+  "kind": "dialog",
+  "first": 1568,
+  "last": 1568,
+  "speaker": "比良坂",
+  "text": "止めて…兄《・》さ《・》ん《・》。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0621",
+  "kind": "dialog",
+  "first": 1569,
+  "last": 1569,
+  "speaker": "死蝋",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0622",
+  "kind": "dialog",
+  "first": 1572,
+  "last": 1573,
+  "speaker": "比良坂",
+  "text": "わたしは、兄さんの\nも《・》の《・》じゃないわッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0623",
+  "kind": "dialog",
+  "first": 1574,
+  "last": 1574,
+  "speaker": "比良坂",
+  "text": "わたしは、生きているのッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0624",
+  "kind": "dialog",
+  "first": 1575,
+  "last": 1576,
+  "speaker": "比良坂",
+  "text": "わたしは、自分で\n考えられるのッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0625",
+  "kind": "dialog",
+  "first": 1577,
+  "last": 1578,
+  "speaker": "比良坂",
+  "text": "兄さんが創《つく》った怪物たちと\n一緒にしないでッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0626",
+  "kind": "dialog",
+  "first": 1579,
+  "last": 1579,
+  "speaker": "死蝋",
+  "text": "紗夜…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0627",
+  "kind": "dialog",
+  "first": 1581,
+  "last": 1582,
+  "speaker": "比良坂",
+  "text": "もう、こんな事は\n終わりにしましょう…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0628",
+  "kind": "dialog",
+  "first": 1583,
+  "last": 1584,
+  "speaker": "比良坂",
+  "text": "病院から死体を盗んだり、\n人をさらったり―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0629",
+  "kind": "dialog",
+  "first": 1586,
+  "last": 1587,
+  "speaker": "比良坂",
+  "text": "こんな事をして、\n何になるっていうの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0630",
+  "kind": "dialog",
+  "first": 1588,
+  "last": 1589,
+  "speaker": "比良坂",
+  "text": "兄さんは、あ《・》い《・》つ《・》ら《・》に\n騙されているのよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0631",
+  "kind": "dialog",
+  "first": 1590,
+  "last": 1591,
+  "speaker": "比良坂",
+  "text": "いいように、利用されている\nだけだわ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0632",
+  "kind": "dialog",
+  "first": 1592,
+  "last": 1592,
+  "speaker": "死蝋",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0633",
+  "kind": "dialog",
+  "first": 1595,
+  "last": 1595,
+  "speaker": "死蝋",
+  "text": "お前も、僕を裏切るのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0634",
+  "kind": "dialog",
+  "first": 1596,
+  "last": 1597,
+  "speaker": "死蝋",
+  "text": "薄汚い人間たちと\n同じように…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0635",
+  "kind": "dialog",
+  "first": 1598,
+  "last": 1598,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0636",
+  "kind": "dialog",
+  "first": 1599,
+  "last": 1600,
+  "speaker": "死蝋",
+  "text": "強欲《こ゛うよく》で身勝手な人間たちと\n同じように…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0637",
+  "kind": "dialog",
+  "first": 1602,
+  "last": 1602,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0638",
+  "kind": "dialog",
+  "first": 1604,
+  "last": 1604,
+  "speaker": "死蝋",
+  "text": "{pm}　{pn}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0639",
+  "kind": "dialog",
+  "first": 1605,
+  "last": 1606,
+  "speaker": "死蝋",
+  "text": "お前さえいなければ、\n紗夜は、僕のものだった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0640",
+  "kind": "dialog",
+  "first": 1607,
+  "last": 1607,
+  "speaker": "死蝋",
+  "text": "お前さえいなければ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0641",
+  "kind": "dialog",
+  "first": 1609,
+  "last": 1609,
+  "speaker": "比良坂",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0642",
+  "kind": "dialog",
+  "first": 1613,
+  "last": 1613,
+  "speaker": "死蝋",
+  "text": "ククク…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0643",
+  "kind": "dialog",
+  "first": 1614,
+  "last": 1614,
+  "speaker": "死蝋",
+  "text": "そうだよ、簡単な事じゃないか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0644",
+  "kind": "dialog",
+  "first": 1616,
+  "last": 1617,
+  "speaker": "死蝋",
+  "text": "{pm}　{pn}―――。\nお前が死ねばいいんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0645",
+  "kind": "dialog",
+  "first": 1618,
+  "last": 1619,
+  "speaker": "死蝋",
+  "text": "お前が死ねば、紗夜は、\n僕の元へ帰って来る。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0646",
+  "kind": "dialog",
+  "first": 1621,
+  "last": 1621,
+  "speaker": "死蝋",
+  "text": "腐童《ふと゛う》―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0647",
+  "kind": "dialog",
+  "first": 1626,
+  "last": 1626,
+  "speaker": "腐童",
+  "text": "ううぅぅぅっ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0648",
+  "kind": "dialog",
+  "first": 1627,
+  "last": 1627,
+  "speaker": "比良坂",
+  "text": "兄さんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0649",
+  "kind": "dialog",
+  "first": 1628,
+  "last": 1629,
+  "speaker": "死蝋",
+  "text": "腐童…、こいつを殺せ。\nこの男を―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0650",
+  "kind": "dialog",
+  "first": 1630,
+  "last": 1630,
+  "speaker": "腐童",
+  "text": "ううぅぅぅっ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0651",
+  "kind": "dialog",
+  "first": 1632,
+  "last": 1632,
+  "speaker": "比良坂",
+  "text": "止めて、兄さんッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0652",
+  "kind": "dialog",
+  "first": 1633,
+  "last": 1633,
+  "speaker": "死蝋",
+  "text": "殺《や》れッ、腐童ッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0653",
+  "kind": "dialog",
+  "first": 1637,
+  "last": 1637,
+  "speaker": "比良坂",
+  "text": "危ない、{pm}さん―――ッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0654",
+  "kind": "dialog",
+  "first": 1646,
+  "last": 1646,
+  "speaker": "死蝋",
+  "text": "ば…ばかな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0655",
+  "kind": "dialog",
+  "first": 1651,
+  "last": 1651,
+  "speaker": "腐童",
+  "text": "うおぉぉぉ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0656",
+  "kind": "dialog",
+  "first": 1659,
+  "last": 1659,
+  "speaker": "腐童",
+  "text": "うおぉぉぉおぉぉぉぉッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0657",
+  "kind": "dialog",
+  "first": 1667,
+  "last": 1667,
+  "speaker": "死蝋",
+  "text": "ふッ、腐童が…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0658",
+  "kind": "dialog",
+  "first": 1682,
+  "last": 1682,
+  "speaker": "腐童",
+  "text": "うおぉぉぉ―――ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0659",
+  "kind": "dialog",
+  "first": 1695,
+  "last": 1695,
+  "speaker": "死蝋",
+  "text": "クッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0660",
+  "kind": "dialog",
+  "first": 1697,
+  "last": 1697,
+  "speaker": "死蝋",
+  "text": "崩れる…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0661",
+  "kind": "dialog",
+  "first": 1698,
+  "last": 1698,
+  "speaker": "死蝋",
+  "text": "ば…ばかな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0662",
+  "kind": "dialog",
+  "first": 1700,
+  "last": 1700,
+  "speaker": "死蝋",
+  "text": "これ程の《力》とは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0663",
+  "kind": "dialog",
+  "first": 1701,
+  "last": 1701,
+  "speaker": "死蝋",
+  "text": "さすが、《器《うつわ》》の資格をもつ者よ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0664",
+  "kind": "dialog",
+  "first": 1704,
+  "last": 1704,
+  "speaker": "死蝋",
+  "text": "ふっふっふ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0665",
+  "kind": "dialog",
+  "first": 1705,
+  "last": 1706,
+  "speaker": "死蝋",
+  "text": "待っているぞ。\n貴様が帰って来るのを。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0666",
+  "kind": "dialog",
+  "first": 1708,
+  "last": 1709,
+  "speaker": "死蝋",
+  "text": "その時こそ、雌雄《しゆう》を\n決《けっ》しようぞ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0667",
+  "kind": "dialog",
+  "first": 1711,
+  "last": 1711,
+  "speaker": "死蝋",
+  "text": "あーはははははッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0668",
+  "kind": "dialog",
+  "first": 1723,
+  "last": 1723,
+  "speaker": "比良坂",
+  "text": "{pr24}―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0669",
+  "kind": "dialog",
+  "first": 1725,
+  "last": 1725,
+  "speaker": "比良坂",
+  "text": "{pr24}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0670",
+  "kind": "dialog",
+  "first": 1727,
+  "last": 1727,
+  "speaker": "比良坂",
+  "text": "ありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0671",
+  "kind": "dialog",
+  "first": 1728,
+  "last": 1728,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0672",
+  "kind": "dialog",
+  "first": 1729,
+  "last": 1730,
+  "speaker": "比良坂",
+  "text": "自分がいた世界へ…\n戻るのね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0673",
+  "kind": "dialog",
+  "first": 1731,
+  "last": 1731,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0674",
+  "kind": "dialog",
+  "first": 1732,
+  "last": 1732,
+  "speaker": "比良坂",
+  "text": "がんばって…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0675",
+  "kind": "dialog",
+  "first": 1733,
+  "last": 1734,
+  "speaker": "比良坂",
+  "text": "たくさんの人が、あなたの\n《力》を必要としている。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0676",
+  "kind": "dialog",
+  "first": 1735,
+  "last": 1736,
+  "speaker": "比良坂",
+  "text": "{pr24}―――、\nこれを持っていて。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0677",
+  "kind": "dialog",
+  "first": 1739,
+  "last": 1739,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0678",
+  "kind": "dialog",
+  "first": 1740,
+  "last": 1740,
+  "speaker": "比良坂",
+  "text": "わたし、気付いたの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0679",
+  "kind": "dialog",
+  "first": 1741,
+  "last": 1741,
+  "speaker": "比良坂",
+  "text": "わたしにも――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0680",
+  "kind": "dialog",
+  "first": 1743,
+  "last": 1744,
+  "speaker": "比良坂",
+  "text": "あなたのために使える\n《力》があるんだ…って。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0681",
+  "kind": "dialog",
+  "first": 1745,
+  "last": 1746,
+  "speaker": "比良坂",
+  "text": "{pr24}の進む道が、\nつらく苦しい闇の道でも",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0682",
+  "kind": "dialog",
+  "first": 1747,
+  "last": 1747,
+  "speaker": "比良坂",
+  "text": "わたしが、照らしてあげる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0683",
+  "kind": "dialog",
+  "first": 1752,
+  "last": 1753,
+  "speaker": "比良坂",
+  "text": "きっと、照らして\nあげるから…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0684",
+  "kind": "dialog",
+  "first": 1754,
+  "last": 1754,
+  "speaker": "比良坂",
+  "text": "きっと――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0685",
+  "kind": "dialog",
+  "first": 1765,
+  "last": 1765,
+  "speaker": "少女の声",
+  "text": "{pr24}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0686",
+  "kind": "dialog",
+  "first": 1766,
+  "last": 1766,
+  "speaker": "少女の声",
+  "text": "{pr24}―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0687",
+  "kind": "dialog",
+  "first": 1769,
+  "last": 1769,
+  "speaker": "少女の声",
+  "text": "{pr24}ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0688",
+  "kind": "dialog",
+  "first": 1770,
+  "last": 1771,
+  "speaker": "少女の声",
+  "text": "よかった…。\n目が覚めたのね？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0689",
+  "kind": "dialog",
+  "first": 1774,
+  "last": 1774,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0690",
+  "kind": "dialog",
+  "first": 1775,
+  "last": 1776,
+  "speaker": "比良坂",
+  "text": "３日も眠ったままだったから、\nすごく、心配した…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0691",
+  "kind": "dialog",
+  "first": 1777,
+  "last": 1778,
+  "speaker": "比良坂",
+  "text": "六道《りくと゛う》さんは、\nまだ目を覚《さ》まさないわ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0692",
+  "kind": "dialog",
+  "first": 1780,
+  "last": 1781,
+  "speaker": "比良坂",
+  "text": "でも、良かった…。\n{pr24}が無事で。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0693",
+  "kind": "dialog",
+  "first": 1782,
+  "last": 1782,
+  "speaker": "比良坂",
+  "text": "体調はどう？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0694",
+  "kind": "dialog",
+  "first": 1783,
+  "last": 1783,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0695",
+  "kind": "dialog",
+  "first": 1785,
+  "last": 1786,
+  "speaker": "比良坂",
+  "text": "どうしたの？\nヘンな顔して…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0696",
+  "kind": "dialog",
+  "first": 1787,
+  "last": 1788,
+  "speaker": "比良坂",
+  "text": "まるで…幽霊にでも\n会ったみたい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0697",
+  "kind": "dialog",
+  "first": 1790,
+  "last": 1790,
+  "speaker": "比良坂",
+  "text": "ヘンな{pr24}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0698",
+  "kind": "dialog",
+  "first": 1791,
+  "last": 1791,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0699",
+  "kind": "dialog",
+  "first": 1792,
+  "last": 1792,
+  "speaker": "比良坂",
+  "text": "それじゃ、わたし行くね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0700",
+  "kind": "dialog",
+  "first": 1793,
+  "last": 1793,
+  "speaker": "比良坂",
+  "text": "まだ、ゆっくり休んでて。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0701",
+  "kind": "dialog",
+  "first": 1794,
+  "last": 1794,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0702",
+  "kind": "dialog",
+  "first": 1796,
+  "last": 1796,
+  "speaker": "比良坂",
+  "text": "じゃ、またね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0703",
+  "kind": "dialog",
+  "first": 1802,
+  "last": 1802,
+  "speaker": "比良坂",
+  "text": "{pr24}…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0704",
+  "kind": "dialog",
+  "first": 1803,
+  "last": 1803,
+  "speaker": "比良坂",
+  "text": "ありがとう…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0705",
+  "kind": "dialog",
+  "first": 1804,
+  "last": 1804,
+  "speaker": "少女の声",
+  "text": "{pr01}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0706",
+  "kind": "dialog",
+  "first": 1805,
+  "last": 1805,
+  "speaker": "少女の声",
+  "text": "{pr01}―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0707",
+  "kind": "dialog",
+  "first": 1808,
+  "last": 1808,
+  "speaker": "少女の声",
+  "text": "{pr01}ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0708",
+  "kind": "dialog",
+  "first": 1809,
+  "last": 1810,
+  "speaker": "少女の声",
+  "text": "よかった…。\n目が覚めたのね？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0709",
+  "kind": "dialog",
+  "first": 1813,
+  "last": 1814,
+  "speaker": "美里",
+  "text": "あれから３日も\n眠ったままだったのよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0710",
+  "kind": "dialog",
+  "first": 1816,
+  "last": 1817,
+  "speaker": "美里",
+  "text": "あの人…、六道《りくと゛う》さんは\nまだ、眠ったまま。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0711",
+  "kind": "dialog",
+  "first": 1818,
+  "last": 1819,
+  "speaker": "美里",
+  "text": "意識が戻るかどうか、\nわからないらしいの…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0712",
+  "kind": "dialog",
+  "first": 1820,
+  "last": 1820,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0713",
+  "kind": "dialog",
+  "first": 1822,
+  "last": 1823,
+  "speaker": "美里",
+  "text": "でも…{pr01}が無事で\n本当によかった…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0714",
+  "kind": "dialog",
+  "first": 1824,
+  "last": 1825,
+  "speaker": "美里",
+  "text": "今、みんなを\n呼んで来るわね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0715",
+  "kind": "dialog",
+  "first": 1832,
+  "last": 1832,
+  "speaker": "美里",
+  "text": "{pr01}……、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0716",
+  "kind": "dialog",
+  "first": 1833,
+  "last": 1833,
+  "speaker": "美里",
+  "text": "お帰りなさい…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s120-0717",
+  "kind": "caption",
+  "first": 1844,
+  "last": 1844,
+  "speaker": null,
+  "text": "織部神社――渡り廊下",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s120-0718",
+  "kind": "dialog",
+  "first": 1867,
+  "last": 1867,
+  "speaker": "老神主",
+  "text": "――――！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0719",
+  "kind": "dialog",
+  "first": 1872,
+  "last": 1872,
+  "speaker": "老神主",
+  "text": "誰か…おるのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0720",
+  "kind": "dialog",
+  "first": 1889,
+  "last": 1890,
+  "speaker": "老神主",
+  "text": "そこへ近寄ってはならぬぞ。\nそこには…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0721",
+  "kind": "dialog",
+  "first": 1899,
+  "last": 1899,
+  "speaker": "老神主",
+  "text": "な、なにをするのじゃ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0722",
+  "kind": "dialog",
+  "first": 1917,
+  "last": 1917,
+  "speaker": "老神主",
+  "text": "ぐわあああッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0723",
+  "kind": "dialog",
+  "first": 1928,
+  "last": 1928,
+  "speaker": "老神主",
+  "text": "う…ううッ…",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0724",
+  "kind": "dialog",
+  "first": 1935,
+  "last": 1935,
+  "speaker": "老神主",
+  "text": "―――！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0725",
+  "kind": "dialog",
+  "first": 1936,
+  "last": 1936,
+  "speaker": "老神主",
+  "text": "そ、それは―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0726",
+  "kind": "dialog",
+  "first": 1946,
+  "last": 1946,
+  "speaker": "学生服の男",
+  "text": "ふっふっふっ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0727",
+  "kind": "dialog",
+  "first": 1947,
+  "last": 1948,
+  "speaker": "学生服の男",
+  "text": "今こうして、ふたつの鍵が\n我が手に…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0728",
+  "kind": "dialog",
+  "first": 1949,
+  "last": 1949,
+  "speaker": "学生服の男",
+  "text": "時は満ちた――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0729",
+  "kind": "dialog",
+  "first": 1954,
+  "last": 1954,
+  "speaker": "老神主",
+  "text": "うう…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0730",
+  "kind": "dialog",
+  "first": 1955,
+  "last": 1955,
+  "speaker": "老神主",
+  "text": "きッ、貴様…！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0731",
+  "kind": "dialog",
+  "first": 1956,
+  "last": 1956,
+  "speaker": "学生服の男",
+  "text": "ふっふっふっ…",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0732",
+  "kind": "dialog",
+  "first": 1957,
+  "last": 1957,
+  "speaker": "学生服の男",
+  "text": "今宵《こよい》は気分がいい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0733",
+  "kind": "dialog",
+  "first": 1958,
+  "last": 1958,
+  "speaker": "学生服の男",
+  "text": "織部の…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0734",
+  "kind": "dialog",
+  "first": 1959,
+  "last": 1960,
+  "speaker": "学生服の男",
+  "text": "貴様は生きて、この世界の\n終幕《しゅうまく》を見届けるがいい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0735",
+  "kind": "dialog",
+  "first": 1961,
+  "last": 1962,
+  "speaker": "学生服の男",
+  "text": "程なく訪れる\n混沌と戦乱―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0736",
+  "kind": "dialog",
+  "first": 1963,
+  "last": 1964,
+  "speaker": "学生服の男",
+  "text": "この地が真に血の記憶を\n取り戻す様をな―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s120-0737",
+  "kind": "dialog",
+  "first": 1970,
+  "last": 1971,
+  "speaker": "学生服の男",
+  "text": "程なく訪れる\n混沌と戦乱―――、",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s120-0738",
+  "kind": "dialog",
+  "first": 1973,
+  "last": 1974,
+  "speaker": "学生服の男",
+  "text": "この地が真に血の記憶を\n取り戻す様をな―――。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s120-0739",
+  "kind": "dialog",
+  "first": 1995,
+  "last": 1995,
+  "speaker": "美里",
+  "text": "{pr01}……、",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s120-0740",
+  "kind": "dialog",
+  "first": 1997,
+  "last": 1997,
+  "speaker": "美里",
+  "text": "お帰りなさい…。",
+  "end": "wc_",
+  "eol": "\r"
+ }
+]

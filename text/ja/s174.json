@@ -1,0 +1,7812 @@
+[
+ {
+  "id": "s174-0001",
+  "kind": "caption",
+  "first": 2,
+  "last": 2,
+  "speaker": null,
+  "text": "新宿区―――新宿通り",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s174-0002",
+  "kind": "dialog",
+  "first": 6,
+  "last": 6,
+  "speaker": "舞園",
+  "text": "霧島くん―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0003",
+  "kind": "dialog",
+  "first": 7,
+  "last": 8,
+  "speaker": "舞園",
+  "text": "今日は祭日《やすみ》なのに、付き合わせ\nちゃって、ゴメンなさい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0004",
+  "kind": "dialog",
+  "first": 9,
+  "last": 10,
+  "speaker": "舞園",
+  "text": "用事があるって\nいってたのに…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0005",
+  "kind": "dialog",
+  "first": 12,
+  "last": 12,
+  "speaker": "舞園",
+  "text": "荷物、重いでしょ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0006",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "霧島",
+  "text": "ははは。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0007",
+  "kind": "dialog",
+  "first": 14,
+  "last": 15,
+  "speaker": "霧島",
+  "text": "これぐらい平気だよ、\nさやかちゃん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0008",
+  "kind": "dialog",
+  "first": 17,
+  "last": 17,
+  "speaker": "舞園",
+  "text": "少し、休みましょうか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0009",
+  "kind": "dialog",
+  "first": 18,
+  "last": 19,
+  "speaker": "霧島",
+  "text": "やだなァ、さやかちゃん。\n僕なら、本当に平気だよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0010",
+  "kind": "dialog",
+  "first": 21,
+  "last": 22,
+  "speaker": "舞園",
+  "text": "それならいいけど、今日は\n少し顔色が良くないから…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0011",
+  "kind": "dialog",
+  "first": 23,
+  "last": 24,
+  "speaker": "舞園",
+  "text": "カゼでもひいたんじゃないかな\nって、心配になってたの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0012",
+  "kind": "dialog",
+  "first": 25,
+  "last": 26,
+  "speaker": "霧島",
+  "text": "さやかちゃん…、\n心配してくれてありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0013",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "舞園",
+  "text": "ううん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0014",
+  "kind": "dialog",
+  "first": 29,
+  "last": 30,
+  "speaker": "霧島",
+  "text": "確かに、ちょっとカゼ気味だけど\n熱はないし、体調もいいんだッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0015",
+  "kind": "dialog",
+  "first": 31,
+  "last": 32,
+  "speaker": "霧島",
+  "text": "今日は、コスモレンジャー\nさんたちのショーを",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0016",
+  "kind": "dialog",
+  "first": 33,
+  "last": 34,
+  "speaker": "霧島",
+  "text": "手伝う予定があるだけだから、\n心配ないよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0017",
+  "kind": "dialog",
+  "first": 36,
+  "last": 36,
+  "speaker": "舞園",
+  "text": "コスモさんの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0018",
+  "kind": "dialog",
+  "first": 37,
+  "last": 37,
+  "speaker": "霧島",
+  "text": "うん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0019",
+  "kind": "dialog",
+  "first": 38,
+  "last": 39,
+  "speaker": "霧島",
+  "text": "劉《りゅう》さんとアランさんに誘われて。\n人手《ひとて゛》が足りないみたいなんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0020",
+  "kind": "dialog",
+  "first": 41,
+  "last": 42,
+  "speaker": "舞園",
+  "text": "そう…。\nそれなら、いいんだけど…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0021",
+  "kind": "dialog",
+  "first": 43,
+  "last": 44,
+  "speaker": "霧島",
+  "text": "僕の事より、さやかちゃんの\n仕事の方が大変じゃないか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0022",
+  "kind": "dialog",
+  "first": 45,
+  "last": 46,
+  "speaker": "霧島",
+  "text": "新宿のスタジオで、撮影が\nふたつも連続だよね？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0023",
+  "kind": "dialog",
+  "first": 47,
+  "last": 47,
+  "speaker": "霧島",
+  "text": "終わったら、迎えに行くよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0024",
+  "kind": "dialog",
+  "first": 49,
+  "last": 50,
+  "speaker": "舞園",
+  "text": "わかったわ。\nありがとう、霧島くんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0025",
+  "kind": "dialog",
+  "first": 54,
+  "last": 54,
+  "speaker": "少女の声",
+  "text": "霧島く～んッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0026",
+  "kind": "dialog",
+  "first": 55,
+  "last": 55,
+  "speaker": "舞園",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0027",
+  "kind": "dialog",
+  "first": 57,
+  "last": 57,
+  "speaker": "少女の声",
+  "text": "霧島く～んッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0028",
+  "kind": "dialog",
+  "first": 58,
+  "last": 58,
+  "speaker": "霧島",
+  "text": "あの声は…高見沢《たかみさ゛わ》さん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0029",
+  "kind": "dialog",
+  "first": 64,
+  "last": 65,
+  "speaker": "高見沢",
+  "text": "わァい、霧島くんだァ。\n舞子《まいこ》ォ、嬉し～いッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0030",
+  "kind": "dialog",
+  "first": 66,
+  "last": 67,
+  "speaker": "高見沢",
+  "text": "えェいッ。嬉しいから、\n腕を組んじゃお～うッと。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0031",
+  "kind": "dialog",
+  "first": 69,
+  "last": 70,
+  "speaker": "霧島",
+  "text": "…ちょッ、\nちょっと、高見沢さんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0032",
+  "kind": "dialog",
+  "first": 71,
+  "last": 72,
+  "speaker": "高見沢",
+  "text": "だってェ～、霧島君に\n会ったのってェ、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0033",
+  "kind": "dialog",
+  "first": 73,
+  "last": 74,
+  "speaker": "高見沢",
+  "text": "久しぶりだからァ～、\n舞子ォ、嬉しくってェ～ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0034",
+  "kind": "dialog",
+  "first": 75,
+  "last": 75,
+  "speaker": "霧島",
+  "text": "たッ、高見沢さんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0035",
+  "kind": "dialog",
+  "first": 76,
+  "last": 76,
+  "speaker": "舞園",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0036",
+  "kind": "dialog",
+  "first": 78,
+  "last": 79,
+  "speaker": "高見沢",
+  "text": "霧島く～んッ。今日はァ、\nどうして新宿《しんし゛ゅく》にいるのォ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0037",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "霧島",
+  "text": "あッ、さッ、さやかちゃんの\n買い物に付き合って―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0038",
+  "kind": "dialog",
+  "first": 82,
+  "last": 82,
+  "speaker": "高見沢",
+  "text": "ふ～ん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0039",
+  "kind": "dialog",
+  "first": 84,
+  "last": 85,
+  "speaker": "高見沢",
+  "text": "舞子もねェ～、お友達と\nお買い物してたんだァ～。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0040",
+  "kind": "dialog",
+  "first": 86,
+  "last": 87,
+  "speaker": "霧島",
+  "text": "そうなんですか。\n今日は、いい天気ですからね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0041",
+  "kind": "dialog",
+  "first": 89,
+  "last": 89,
+  "speaker": "高見沢",
+  "text": "うんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0042",
+  "kind": "dialog",
+  "first": 90,
+  "last": 90,
+  "speaker": "舞園",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0043",
+  "kind": "dialog",
+  "first": 92,
+  "last": 93,
+  "speaker": "舞園",
+  "text": "…ふーん。\n二人とも、仲いいんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0044",
+  "kind": "dialog",
+  "first": 94,
+  "last": 94,
+  "speaker": "霧島",
+  "text": "え…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0045",
+  "kind": "dialog",
+  "first": 96,
+  "last": 97,
+  "speaker": "舞園",
+  "text": "手伝ってくれて、\nどうもありがとう、霧島くん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0046",
+  "kind": "dialog",
+  "first": 98,
+  "last": 99,
+  "speaker": "霧島",
+  "text": "ちょッ、ちょっと、\nさやかちゃんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0047",
+  "kind": "dialog",
+  "first": 101,
+  "last": 102,
+  "speaker": "舞園",
+  "text": "じゃあ、私は仕事に\n向かうから…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0048",
+  "kind": "dialog",
+  "first": 103,
+  "last": 104,
+  "speaker": "舞園",
+  "text": "さようなら、\nき・り・し・まくんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0049",
+  "kind": "dialog",
+  "first": 107,
+  "last": 107,
+  "speaker": "霧島",
+  "text": "さやかちゃんッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0050",
+  "kind": "dialog",
+  "first": 109,
+  "last": 109,
+  "speaker": "高見沢",
+  "text": "じゃあねェ～。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0051",
+  "kind": "dialog",
+  "first": 110,
+  "last": 110,
+  "speaker": "霧島",
+  "text": "さやかちゃーんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0052",
+  "kind": "dialog",
+  "first": 111,
+  "last": 112,
+  "speaker": "霧島",
+  "text": "仕事が終わったら、\n迎えに行くからッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0053",
+  "kind": "dialog",
+  "first": 114,
+  "last": 115,
+  "speaker": "高見沢",
+  "text": "舞子ォ～、なにかヘンなコト\nしちゃったのかなァ～？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0054",
+  "kind": "dialog",
+  "first": 116,
+  "last": 117,
+  "speaker": "霧島",
+  "text": "あッ、いえ。高見沢さんの\nせいじゃないですよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0055",
+  "kind": "dialog",
+  "first": 119,
+  "last": 119,
+  "speaker": "高見沢",
+  "text": "ほんとォ～？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0056",
+  "kind": "dialog",
+  "first": 120,
+  "last": 120,
+  "speaker": "霧島",
+  "text": "はい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0057",
+  "kind": "dialog",
+  "first": 122,
+  "last": 123,
+  "speaker": "高見沢",
+  "text": "あははッ\n霧島くん、だ～い好きィ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0058",
+  "kind": "dialog",
+  "first": 125,
+  "last": 126,
+  "speaker": "霧島",
+  "text": "あッ、ちょっとッ、高見沢さんッ。\n抱きつかないで下さいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0059",
+  "kind": "dialog",
+  "first": 128,
+  "last": 128,
+  "speaker": "霧島",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0060",
+  "kind": "dialog",
+  "first": 132,
+  "last": 132,
+  "speaker": "少女の声",
+  "text": "見たわよ、見たわよォ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0061",
+  "kind": "dialog",
+  "first": 133,
+  "last": 133,
+  "speaker": "霧島",
+  "text": "え…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0062",
+  "kind": "dialog",
+  "first": 136,
+  "last": 136,
+  "speaker": "杏子",
+  "text": "ふッふッふッふ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0063",
+  "kind": "dialog",
+  "first": 137,
+  "last": 138,
+  "speaker": "高見沢",
+  "text": "あァ～、アン子ちゃ～ん。\nこんにちはァ～。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0064",
+  "kind": "dialog",
+  "first": 139,
+  "last": 139,
+  "speaker": "霧島",
+  "text": "とッ、遠野《とおの》さん―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0065",
+  "kind": "dialog",
+  "first": 141,
+  "last": 141,
+  "speaker": "杏子",
+  "text": "へへへッ。こんちわッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0066",
+  "kind": "dialog",
+  "first": 142,
+  "last": 142,
+  "speaker": "霧島",
+  "text": "何で、こんな所に…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0067",
+  "kind": "dialog",
+  "first": 143,
+  "last": 144,
+  "speaker": "杏子",
+  "text": "何で―――って、新宿は、\nあたしのホームグラウンドよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0068",
+  "kind": "dialog",
+  "first": 146,
+  "last": 147,
+  "speaker": "杏子",
+  "text": "…それより、\n見たわよォ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0069",
+  "kind": "dialog",
+  "first": 148,
+  "last": 148,
+  "speaker": "霧島",
+  "text": "なッ、何ですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0070",
+  "kind": "dialog",
+  "first": 150,
+  "last": 150,
+  "speaker": "杏子",
+  "text": "特ダネ《スクーフ゜》よ、特ダネ《スクーフ゜》ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0071",
+  "kind": "dialog",
+  "first": 151,
+  "last": 151,
+  "speaker": "霧島",
+  "text": "スクープ…ですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0072",
+  "kind": "dialog",
+  "first": 153,
+  "last": 153,
+  "speaker": "杏子",
+  "text": "そッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0073",
+  "kind": "dialog",
+  "first": 154,
+  "last": 155,
+  "speaker": "杏子",
+  "text": "現役女子高生アイドルと\n看護師見習いとの三角関係！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0074",
+  "kind": "dialog",
+  "first": 157,
+  "last": 158,
+  "speaker": "杏子",
+  "text": "Ｋ島を巡って、繰り広げられる\n嫉妬に燃える女心ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0075",
+  "kind": "dialog",
+  "first": 159,
+  "last": 159,
+  "speaker": "霧島",
+  "text": "なッ―――！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0076",
+  "kind": "dialog",
+  "first": 161,
+  "last": 162,
+  "speaker": "杏子",
+  "text": "今度の真神新聞の一面《トッフ゜》は\nこれで、決まりだわッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0077",
+  "kind": "dialog",
+  "first": 164,
+  "last": 165,
+  "speaker": "杏子",
+  "text": "それとも、どこぞの写真週刊誌\nにでも、売りとばそうかしら。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0078",
+  "kind": "dialog",
+  "first": 166,
+  "last": 166,
+  "speaker": "霧島",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0079",
+  "kind": "dialog",
+  "first": 167,
+  "last": 167,
+  "speaker": "杏子",
+  "text": "ふふふふッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0080",
+  "kind": "dialog",
+  "first": 168,
+  "last": 169,
+  "speaker": "霧島",
+  "text": "そッ、そんな事、\n僕がさせませんよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0081",
+  "kind": "dialog",
+  "first": 170,
+  "last": 171,
+  "speaker": "霧島",
+  "text": "遠野さんには、記者としての\nモラルはないんですかッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0082",
+  "kind": "dialog",
+  "first": 172,
+  "last": 173,
+  "speaker": "霧島",
+  "text": "第一、いちばん困るのは、\nさやかちゃんじゃないですかッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0083",
+  "kind": "dialog",
+  "first": 175,
+  "last": 175,
+  "speaker": "杏子",
+  "text": "霧島君―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0084",
+  "kind": "dialog",
+  "first": 176,
+  "last": 176,
+  "speaker": "霧島",
+  "text": "なッ、何です…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0085",
+  "kind": "dialog",
+  "first": 177,
+  "last": 177,
+  "speaker": "杏子",
+  "text": "よくそんな事がいえるわね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0086",
+  "kind": "dialog",
+  "first": 178,
+  "last": 178,
+  "speaker": "霧島",
+  "text": "え…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0087",
+  "kind": "dialog",
+  "first": 179,
+  "last": 180,
+  "speaker": "杏子",
+  "text": "そもそも、霧島君が優柔不断《ゆうし゛ゅうふた゛ん》\nなのが、いけないんでしょッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0088",
+  "kind": "dialog",
+  "first": 181,
+  "last": 182,
+  "speaker": "杏子",
+  "text": "舞園《まいそ゛の》ちゃんと一緒にいながら\n高見沢ちゃんにもデレデレしてッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0089",
+  "kind": "dialog",
+  "first": 183,
+  "last": 183,
+  "speaker": "霧島",
+  "text": "僕は、そんな事―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0090",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "杏子",
+  "text": "ふ～ん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0091",
+  "kind": "dialog",
+  "first": 186,
+  "last": 187,
+  "speaker": "杏子",
+  "text": "じゃ、この撮った写真を、\n舞園ちゃんに見せても、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0092",
+  "kind": "dialog",
+  "first": 188,
+  "last": 188,
+  "speaker": "杏子",
+  "text": "そういってられるのかしらァ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0093",
+  "kind": "dialog",
+  "first": 189,
+  "last": 189,
+  "speaker": "霧島",
+  "text": "う…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0094",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "杏子",
+  "text": "自分の行いを棚に上げて、\nあたしの記者としてのプライドを",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0095",
+  "kind": "dialog",
+  "first": 193,
+  "last": 194,
+  "speaker": "杏子",
+  "text": "傷つけた罪―――\n万死《は゛んし》に値《あたい》するわッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0096",
+  "kind": "dialog",
+  "first": 196,
+  "last": 196,
+  "speaker": "霧島",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0097",
+  "kind": "dialog",
+  "first": 199,
+  "last": 200,
+  "speaker": "杏子",
+  "text": "あたしだって、一流の記者を\n夢見て、頑張っているのに…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0098",
+  "kind": "dialog",
+  "first": 202,
+  "last": 202,
+  "speaker": "杏子",
+  "text": "うううッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0099",
+  "kind": "dialog",
+  "first": 203,
+  "last": 203,
+  "speaker": "霧島",
+  "text": "…とッ、遠野さん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0100",
+  "kind": "dialog",
+  "first": 204,
+  "last": 205,
+  "speaker": "杏子",
+  "text": "酷《ひと゛》いわ…霧島君…。\nよよよッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0101",
+  "kind": "dialog",
+  "first": 206,
+  "last": 206,
+  "speaker": "霧島",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0102",
+  "kind": "dialog",
+  "first": 207,
+  "last": 207,
+  "speaker": "霧島",
+  "text": "…すいません。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0103",
+  "kind": "dialog",
+  "first": 208,
+  "last": 208,
+  "speaker": "杏子",
+  "text": "しくしく…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0104",
+  "kind": "dialog",
+  "first": 209,
+  "last": 209,
+  "speaker": "霧島",
+  "text": "…僕が、浅はかでした。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0105",
+  "kind": "dialog",
+  "first": 210,
+  "last": 211,
+  "speaker": "霧島",
+  "text": "自分の未熟さを省《かえり》みず、\n遠野さんを非難するなんて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0106",
+  "kind": "dialog",
+  "first": 212,
+  "last": 213,
+  "speaker": "霧島",
+  "text": "くッ、僕は、何て\n駄目な奴なんだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0107",
+  "kind": "dialog",
+  "first": 214,
+  "last": 214,
+  "speaker": "杏子",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0108",
+  "kind": "dialog",
+  "first": 215,
+  "last": 216,
+  "speaker": "霧島",
+  "text": "どうしたら、許して\nもらえるでしょうか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0109",
+  "kind": "dialog",
+  "first": 217,
+  "last": 217,
+  "speaker": "杏子",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0110",
+  "kind": "dialog",
+  "first": 218,
+  "last": 219,
+  "speaker": "霧島",
+  "text": "遠野さんッ。どうしたら、\n僕を許してくれますかッ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0111",
+  "kind": "dialog",
+  "first": 221,
+  "last": 221,
+  "speaker": "杏子",
+  "text": "…許して欲しい？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0112",
+  "kind": "dialog",
+  "first": 223,
+  "last": 223,
+  "speaker": "霧島",
+  "text": "はい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0113",
+  "kind": "dialog",
+  "first": 224,
+  "last": 224,
+  "speaker": "杏子",
+  "text": "…何でもする？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0114",
+  "kind": "dialog",
+  "first": 225,
+  "last": 225,
+  "speaker": "霧島",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0115",
+  "kind": "dialog",
+  "first": 226,
+  "last": 226,
+  "speaker": "杏子",
+  "text": "…絶対？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0116",
+  "kind": "dialog",
+  "first": 227,
+  "last": 227,
+  "speaker": "霧島",
+  "text": "僕にできる事ならッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0117",
+  "kind": "dialog",
+  "first": 230,
+  "last": 231,
+  "speaker": "杏子",
+  "text": "じゃ、今日一日、あたしの\n助手になって貰うわッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0118",
+  "kind": "dialog",
+  "first": 232,
+  "last": 232,
+  "speaker": "霧島",
+  "text": "はいッ！！―――え？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0119",
+  "kind": "dialog",
+  "first": 233,
+  "last": 234,
+  "speaker": "杏子",
+  "text": "何でも、いう事聞くんでしょ？\nキリキリ働いて貰うからねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0120",
+  "kind": "dialog",
+  "first": 235,
+  "last": 235,
+  "speaker": "霧島",
+  "text": "えッ、でも…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0121",
+  "kind": "dialog",
+  "first": 237,
+  "last": 237,
+  "speaker": "杏子",
+  "text": "男に二言《にこ゛ん》はなァ―いッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0122",
+  "kind": "dialog",
+  "first": 238,
+  "last": 238,
+  "speaker": "霧島",
+  "text": "はッ、はいッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0123",
+  "kind": "dialog",
+  "first": 241,
+  "last": 241,
+  "speaker": "杏子",
+  "text": "よろしい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0124",
+  "kind": "dialog",
+  "first": 242,
+  "last": 243,
+  "speaker": "杏子",
+  "text": "じゃ、高見沢ちゃんも\n霧島君の隣に並んで。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0125",
+  "kind": "dialog",
+  "first": 245,
+  "last": 245,
+  "speaker": "高見沢",
+  "text": "はァ～い。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0126",
+  "kind": "dialog",
+  "first": 246,
+  "last": 247,
+  "speaker": "杏子",
+  "text": "じゃ、撮るわよ。\n１＋《たす》１は―――？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0127",
+  "kind": "dialog",
+  "first": 248,
+  "last": 248,
+  "speaker": "高見沢",
+  "text": "にィ～。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0128",
+  "kind": "caption",
+  "first": 270,
+  "last": 270,
+  "speaker": null,
+  "text": "新宿区真神学園―――正門",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s174-0129",
+  "kind": "dialog",
+  "first": 272,
+  "last": 273,
+  "speaker": "杏子",
+  "text": "―――さッ、\n着いたわよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0130",
+  "kind": "dialog",
+  "first": 274,
+  "last": 275,
+  "speaker": "霧島",
+  "text": "ここは…真神学園《まか゛みか゛くえん》\nじゃないですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0131",
+  "kind": "dialog",
+  "first": 277,
+  "last": 278,
+  "speaker": "杏子",
+  "text": "ご名答ッ―――。\n校内《なか》に入るわよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0132",
+  "kind": "dialog",
+  "first": 280,
+  "last": 281,
+  "speaker": "霧島",
+  "text": "え…？\nとッ、遠野さんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0133",
+  "kind": "dialog",
+  "first": 282,
+  "last": 283,
+  "speaker": "女の声",
+  "text": "…あれェ？\n霧島クンじゃない？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0134",
+  "kind": "dialog",
+  "first": 284,
+  "last": 284,
+  "speaker": "霧島",
+  "text": "この声は―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0135",
+  "kind": "dialog",
+  "first": 287,
+  "last": 288,
+  "speaker": "小蒔",
+  "text": "オッスッ、久しぶりッ。\n元気にしてた？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0136",
+  "kind": "dialog",
+  "first": 289,
+  "last": 290,
+  "speaker": "霧島",
+  "text": "あッ、ハイッ！\n桜井《さくらい》さんは、お元気でしたか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0137",
+  "kind": "dialog",
+  "first": 291,
+  "last": 292,
+  "speaker": "小蒔",
+  "text": "うんッ。ほら、ボクは\n元気だけが取り柄だからさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0138",
+  "kind": "dialog",
+  "first": 293,
+  "last": 293,
+  "speaker": "霧島",
+  "text": "そんな事ないですよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0139",
+  "kind": "dialog",
+  "first": 296,
+  "last": 297,
+  "speaker": "小蒔",
+  "text": "へへへッ。でも、霧島クン。\nあんまり、顔色が良くないよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0140",
+  "kind": "dialog",
+  "first": 298,
+  "last": 298,
+  "speaker": "霧島",
+  "text": "そうですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0141",
+  "kind": "dialog",
+  "first": 299,
+  "last": 299,
+  "speaker": "小蒔",
+  "text": "うんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0142",
+  "kind": "dialog",
+  "first": 300,
+  "last": 300,
+  "speaker": "霧島",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0143",
+  "kind": "dialog",
+  "first": 302,
+  "last": 302,
+  "speaker": "小蒔",
+  "text": "あッ、そうだッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0144",
+  "kind": "dialog",
+  "first": 303,
+  "last": 304,
+  "speaker": "小蒔",
+  "text": "この前、高見沢サンからもらった\n栄養剤、まだあったかなァ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0145",
+  "kind": "dialog",
+  "first": 306,
+  "last": 306,
+  "speaker": "小蒔",
+  "text": "えェっと―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0146",
+  "kind": "dialog",
+  "first": 307,
+  "last": 307,
+  "speaker": "小蒔",
+  "text": "あった、あった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0147",
+  "kind": "dialog",
+  "first": 309,
+  "last": 310,
+  "speaker": "小蒔",
+  "text": "これ、あげるよ。\nスゴク良く効くらしいから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0148",
+  "kind": "dialog",
+  "first": 312,
+  "last": 312,
+  "speaker": "霧島",
+  "text": "ありがとうございます、桜井さん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0149",
+  "kind": "dialog",
+  "first": 314,
+  "last": 314,
+  "speaker": "小蒔",
+  "text": "ヘヘヘッ、いいよ、お礼なんて。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0150",
+  "kind": "dialog",
+  "first": 315,
+  "last": 316,
+  "speaker": "霧島",
+  "text": "あッ、そうだ。\n京一《きょういち》先輩は、お元気ですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0151",
+  "kind": "dialog",
+  "first": 318,
+  "last": 319,
+  "speaker": "小蒔",
+  "text": "あ―、何とかは風邪ひかないって\nいうしね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0152",
+  "kind": "dialog",
+  "first": 320,
+  "last": 320,
+  "speaker": "霧島",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0153",
+  "kind": "dialog",
+  "first": 321,
+  "last": 322,
+  "speaker": "小蒔",
+  "text": "それよりも、霧島クン。\n真神《ここ》で何やってるの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0154",
+  "kind": "dialog",
+  "first": 323,
+  "last": 323,
+  "speaker": "霧島",
+  "text": "いえ…あの…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0155",
+  "kind": "dialog",
+  "first": 324,
+  "last": 325,
+  "speaker": "小蒔",
+  "text": "しかも、アン子も\n一緒だし…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0156",
+  "kind": "dialog",
+  "first": 326,
+  "last": 326,
+  "speaker": "杏子",
+  "text": "ヘヘヘッ、企業秘密よ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0157",
+  "kind": "dialog",
+  "first": 327,
+  "last": 327,
+  "speaker": "小蒔",
+  "text": "怪しいなァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0158",
+  "kind": "dialog",
+  "first": 329,
+  "last": 329,
+  "speaker": "少女の声",
+  "text": "うふふッ。小蒔ったら。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0159",
+  "kind": "dialog",
+  "first": 331,
+  "last": 331,
+  "speaker": "小蒔",
+  "text": "あッ、葵《あおい》―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0160",
+  "kind": "dialog",
+  "first": 334,
+  "last": 335,
+  "speaker": "美里",
+  "text": "おはよう、小蒔《こまき》。\nアン子ちゃんも、おはよう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0161",
+  "kind": "dialog",
+  "first": 336,
+  "last": 336,
+  "speaker": "杏子",
+  "text": "おはよッ、美里《みさと》ちゃん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0162",
+  "kind": "dialog",
+  "first": 337,
+  "last": 338,
+  "speaker": "霧島",
+  "text": "あッ、美里さん。\nこんにちは―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0163",
+  "kind": "dialog",
+  "first": 339,
+  "last": 339,
+  "speaker": "美里",
+  "text": "こんにちは、霧島くん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0164",
+  "kind": "dialog",
+  "first": 341,
+  "last": 342,
+  "speaker": "杏子",
+  "text": "どしたの、ふたりとも。\n今日は祭日なのに…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0165",
+  "kind": "dialog",
+  "first": 343,
+  "last": 343,
+  "speaker": "美里",
+  "text": "ちょっと、進路相談にね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0166",
+  "kind": "dialog",
+  "first": 344,
+  "last": 344,
+  "speaker": "霧島",
+  "text": "なるほど、進路相談ですか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0167",
+  "kind": "dialog",
+  "first": 345,
+  "last": 346,
+  "speaker": "霧島",
+  "text": "そうですよね、おふたりとも\n三年生ですからね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0168",
+  "kind": "dialog",
+  "first": 347,
+  "last": 347,
+  "speaker": "美里",
+  "text": "えェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0169",
+  "kind": "dialog",
+  "first": 349,
+  "last": 350,
+  "speaker": "杏子",
+  "text": "ちょっとォ、霧島くんッ。\nおふたりとも―――ッて、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0170",
+  "kind": "dialog",
+  "first": 351,
+  "last": 352,
+  "speaker": "杏子",
+  "text": "あたしも三年生だってコト、\n忘れてるんじゃない？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0171",
+  "kind": "dialog",
+  "first": 353,
+  "last": 353,
+  "speaker": "霧島",
+  "text": "あッ、そうですよねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0172",
+  "kind": "dialog",
+  "first": 355,
+  "last": 356,
+  "speaker": "小蒔",
+  "text": "あははッ。アン子は、学生なのに\n学生らしいコトしてないもんね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0173",
+  "kind": "dialog",
+  "first": 357,
+  "last": 358,
+  "speaker": "杏子",
+  "text": "桜井ちゃん…、\nそれ、どういう意味ィ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0174",
+  "kind": "dialog",
+  "first": 360,
+  "last": 360,
+  "speaker": "小蒔",
+  "text": "だって、さァ―――ねェ、葵。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0175",
+  "kind": "dialog",
+  "first": 362,
+  "last": 362,
+  "speaker": "美里",
+  "text": "うふふッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0176",
+  "kind": "dialog",
+  "first": 364,
+  "last": 364,
+  "speaker": "杏子",
+  "text": "いいのよ、あたしは。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0177",
+  "kind": "dialog",
+  "first": 365,
+  "last": 366,
+  "speaker": "杏子",
+  "text": "卒業したら、天野さんに弟子入り\nしようと思ってるんだから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0178",
+  "kind": "dialog",
+  "first": 367,
+  "last": 368,
+  "speaker": "小蒔",
+  "text": "天野サンにィ？\nオッケーしてくれたの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0179",
+  "kind": "dialog",
+  "first": 370,
+  "last": 371,
+  "speaker": "杏子",
+  "text": "うッ…、\nそれは、まだだけど…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0180",
+  "kind": "dialog",
+  "first": 372,
+  "last": 372,
+  "speaker": "小蒔",
+  "text": "じゃ、望み薄だね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0181",
+  "kind": "dialog",
+  "first": 374,
+  "last": 374,
+  "speaker": "杏子",
+  "text": "何でよォ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0182",
+  "kind": "dialog",
+  "first": 375,
+  "last": 375,
+  "speaker": "霧島",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0183",
+  "kind": "dialog",
+  "first": 378,
+  "last": 378,
+  "speaker": "小蒔",
+  "text": "あッ、そろそろ行かないと―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0184",
+  "kind": "dialog",
+  "first": 380,
+  "last": 381,
+  "speaker": "小蒔",
+  "text": "霧島クン、\nそれじゃ、またねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0185",
+  "kind": "dialog",
+  "first": 384,
+  "last": 384,
+  "speaker": "美里",
+  "text": "それじゃ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0186",
+  "kind": "dialog",
+  "first": 387,
+  "last": 387,
+  "speaker": "霧島",
+  "text": "はいッ、さようなら。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0187",
+  "kind": "dialog",
+  "first": 389,
+  "last": 390,
+  "speaker": "杏子",
+  "text": "じゃ、あたしたちも行きましょ。\nこっちよ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0188",
+  "kind": "caption",
+  "first": 396,
+  "last": 396,
+  "speaker": null,
+  "text": "真神学園―――新聞部部室",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s174-0189",
+  "kind": "dialog",
+  "first": 398,
+  "last": 399,
+  "speaker": "杏子",
+  "text": "そこらへんの椅子に\n適当に座って―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0190",
+  "kind": "dialog",
+  "first": 400,
+  "last": 400,
+  "speaker": "霧島",
+  "text": "…はァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0191",
+  "kind": "dialog",
+  "first": 401,
+  "last": 402,
+  "speaker": "杏子",
+  "text": "あははッ。\n何、固まってるのよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0192",
+  "kind": "dialog",
+  "first": 403,
+  "last": 404,
+  "speaker": "杏子",
+  "text": "安心してよッ。別に、\n取って喰やしないんだから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0193",
+  "kind": "dialog",
+  "first": 405,
+  "last": 405,
+  "speaker": "霧島",
+  "text": "ははは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0194",
+  "kind": "dialog",
+  "first": 406,
+  "last": 407,
+  "speaker": "霧島",
+  "text": "あの…それで、僕は、\n何をしたらいいんでしょうか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0195",
+  "kind": "dialog",
+  "first": 409,
+  "last": 409,
+  "speaker": "杏子",
+  "text": "霧島君。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0196",
+  "kind": "dialog",
+  "first": 410,
+  "last": 410,
+  "speaker": "霧島",
+  "text": "はい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0197",
+  "kind": "dialog",
+  "first": 413,
+  "last": 414,
+  "speaker": "杏子",
+  "text": "もう、いくつ寝ると\n卒業式がやってくるわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0198",
+  "kind": "dialog",
+  "first": 415,
+  "last": 415,
+  "speaker": "霧島",
+  "text": "はァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0199",
+  "kind": "dialog",
+  "first": 416,
+  "last": 417,
+  "speaker": "霧島",
+  "text": "でも、まだ、遠野さんたちの\n卒業式まで、何ヶ月も―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0200",
+  "kind": "dialog",
+  "first": 419,
+  "last": 419,
+  "speaker": "杏子",
+  "text": "甘いわッ、霧島くんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0201",
+  "kind": "dialog",
+  "first": 420,
+  "last": 421,
+  "speaker": "杏子",
+  "text": "時間なんて、瞬《またた》く間《ま》に過ぎて\nしまうものなのよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0202",
+  "kind": "dialog",
+  "first": 422,
+  "last": 422,
+  "speaker": "霧島",
+  "text": "は…はァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0203",
+  "kind": "dialog",
+  "first": 424,
+  "last": 425,
+  "speaker": "杏子",
+  "text": "さて、霧島君。\nここからが問題よッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0204",
+  "kind": "dialog",
+  "first": 426,
+  "last": 427,
+  "speaker": "杏子",
+  "text": "卒業式といえば、\n何を連想する？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0205",
+  "kind": "dialog",
+  "first": 430,
+  "last": 430,
+  "speaker": "杏子",
+  "text": "何なのよ、その答えは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0206",
+  "kind": "dialog",
+  "first": 431,
+  "last": 432,
+  "speaker": "霧島",
+  "text": "でもッ、僕は真神の卒業式に\n出席したいくらいなんですッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0207",
+  "kind": "dialog",
+  "first": 433,
+  "last": 433,
+  "speaker": "杏子",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0208",
+  "kind": "dialog",
+  "first": 435,
+  "last": 436,
+  "speaker": "杏子",
+  "text": "でも、もしかしたら京一が卒業\n出来ない可能性もあるでしょ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0209",
+  "kind": "dialog",
+  "first": 437,
+  "last": 437,
+  "speaker": "霧島",
+  "text": "そッ、そんな事ありませんよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0210",
+  "kind": "dialog",
+  "first": 439,
+  "last": 440,
+  "speaker": "杏子",
+  "text": "現実は、時として、\n非情だからねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0211",
+  "kind": "dialog",
+  "first": 441,
+  "last": 442,
+  "speaker": "霧島",
+  "text": "京一先輩に限って、\nそんな事はありませんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0212",
+  "kind": "dialog",
+  "first": 444,
+  "last": 444,
+  "speaker": "杏子",
+  "text": "…まァ、いいわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0213",
+  "kind": "dialog",
+  "first": 446,
+  "last": 447,
+  "speaker": "杏子",
+  "text": "まッ、間違った答え\nじゃないけどね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0214",
+  "kind": "dialog",
+  "first": 448,
+  "last": 448,
+  "speaker": "霧島",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0215",
+  "kind": "dialog",
+  "first": 451,
+  "last": 451,
+  "speaker": "杏子",
+  "text": "そうじゃなくて―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0216",
+  "kind": "dialog",
+  "first": 452,
+  "last": 453,
+  "speaker": "杏子",
+  "text": "ほら、もっと、みんなが\n楽しみにしてて―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0217",
+  "kind": "dialog",
+  "first": 454,
+  "last": 455,
+  "speaker": "杏子",
+  "text": "一生の想い出になるような、\nモノがあるでしょッ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0218",
+  "kind": "dialog",
+  "first": 456,
+  "last": 456,
+  "speaker": "霧島",
+  "text": "うーん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0219",
+  "kind": "dialog",
+  "first": 458,
+  "last": 459,
+  "speaker": "杏子",
+  "text": "それで、あたしが関わる\n重要なアレよ、アレ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0220",
+  "kind": "dialog",
+  "first": 460,
+  "last": 460,
+  "speaker": "霧島",
+  "text": "遠野さんが関わる…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0221",
+  "kind": "dialog",
+  "first": 462,
+  "last": 463,
+  "speaker": "杏子",
+  "text": "あーッ、じれったいわねッ。\n卒業アルバムよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0222",
+  "kind": "dialog",
+  "first": 464,
+  "last": 464,
+  "speaker": "霧島",
+  "text": "あァ、卒業アルバムですか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0223",
+  "kind": "dialog",
+  "first": 466,
+  "last": 467,
+  "speaker": "杏子",
+  "text": "そうそう。ダテに、三年間も\n新聞部やってないわよ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0224",
+  "kind": "dialog",
+  "first": 468,
+  "last": 469,
+  "speaker": "杏子",
+  "text": "三年間の行事という行事は、全部\nフィルムに残してあるんだからッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0225",
+  "kind": "dialog",
+  "first": 470,
+  "last": 471,
+  "speaker": "霧島",
+  "text": "全部ですか？\nすごいですね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0226",
+  "kind": "dialog",
+  "first": 472,
+  "last": 473,
+  "speaker": "杏子",
+  "text": "―――という訳で、\n手伝いよろしくねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0227",
+  "kind": "dialog",
+  "first": 475,
+  "last": 476,
+  "speaker": "霧島",
+  "text": "はい。でも、結局、僕は\n何をしたらいいんでしょうか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0228",
+  "kind": "dialog",
+  "first": 478,
+  "last": 479,
+  "speaker": "杏子",
+  "text": "写真選びよッ。\n写真選びッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0229",
+  "kind": "dialog",
+  "first": 481,
+  "last": 482,
+  "speaker": "杏子",
+  "text": "自分で撮った写真って、どれも\nいい出来で、選別が難しくて。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0230",
+  "kind": "dialog",
+  "first": 483,
+  "last": 484,
+  "speaker": "杏子",
+  "text": "そこで、第三者の客観的な\n意見が欲しいって訳。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0231",
+  "kind": "dialog",
+  "first": 485,
+  "last": 485,
+  "speaker": "杏子",
+  "text": "理解できた？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0232",
+  "kind": "dialog",
+  "first": 486,
+  "last": 487,
+  "speaker": "霧島",
+  "text": "僕でよかったら、いいアルバム\n作りのために、頑張りますッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0233",
+  "kind": "dialog",
+  "first": 488,
+  "last": 488,
+  "speaker": "杏子",
+  "text": "オッケー。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0234",
+  "kind": "dialog",
+  "first": 489,
+  "last": 490,
+  "speaker": "杏子",
+  "text": "ある程度は、ピックアップ\nしてあるから―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0235",
+  "kind": "dialog",
+  "first": 491,
+  "last": 492,
+  "speaker": "杏子",
+  "text": "じゃ、早速、このファイルから\nやってもらおうかしら。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0236",
+  "kind": "dialog",
+  "first": 494,
+  "last": 494,
+  "speaker": "霧島",
+  "text": "はいッ。わかりました。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0237",
+  "kind": "dialog",
+  "first": 495,
+  "last": 495,
+  "speaker": "杏子",
+  "text": "あッ、懐かしいこれ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0238",
+  "kind": "dialog",
+  "first": 499,
+  "last": 500,
+  "speaker": "杏子",
+  "text": "中央公園に、お花見に\n行った時のだわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0239",
+  "kind": "dialog",
+  "first": 504,
+  "last": 505,
+  "speaker": "杏子",
+  "text": "それに、こっちは、\n男子生徒に売るんで、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0240",
+  "kind": "dialog",
+  "first": 506,
+  "last": 507,
+  "speaker": "杏子",
+  "text": "下校する美里ちゃんを\n隠し撮りしたヤツだわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0241",
+  "kind": "dialog",
+  "first": 508,
+  "last": 508,
+  "speaker": "霧島",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0242",
+  "kind": "dialog",
+  "first": 512,
+  "last": 512,
+  "speaker": "杏子",
+  "text": "あら？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0243",
+  "kind": "dialog",
+  "first": 513,
+  "last": 514,
+  "speaker": "杏子",
+  "text": "あッ、これは、\n歌舞伎町で撮った―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0244",
+  "kind": "dialog",
+  "first": 515,
+  "last": 516,
+  "speaker": "杏子",
+  "text": "あははッ、あの時の京一の顔、\n今、想い出しても笑えるわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0245",
+  "kind": "dialog",
+  "first": 517,
+  "last": 518,
+  "speaker": "霧島",
+  "text": "えッ―――、\n京一先輩の写真ですかッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0246",
+  "kind": "dialog",
+  "first": 519,
+  "last": 519,
+  "speaker": "杏子",
+  "text": "そうよ。見たい？霧島君。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0247",
+  "kind": "dialog",
+  "first": 520,
+  "last": 520,
+  "speaker": "霧島",
+  "text": "もちろん、見たいですッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0248",
+  "kind": "dialog",
+  "first": 521,
+  "last": 521,
+  "speaker": "霧島",
+  "text": "勇ましい剣道着姿ですかッ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0249",
+  "kind": "dialog",
+  "first": 522,
+  "last": 523,
+  "speaker": "霧島",
+  "text": "それとも、体育祭で\n活躍してる写真ですかッ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0250",
+  "kind": "dialog",
+  "first": 524,
+  "last": 525,
+  "speaker": "杏子",
+  "text": "…美化《ひ゛か》してるわねェ。\n見たら、後悔するかもよ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0251",
+  "kind": "dialog",
+  "first": 526,
+  "last": 527,
+  "speaker": "霧島",
+  "text": "後悔なんて、するはず\nないじゃないですかッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0252",
+  "kind": "dialog",
+  "first": 528,
+  "last": 529,
+  "speaker": "杏子",
+  "text": "…じゃ、いいわよ。\nほらッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0253",
+  "kind": "dialog",
+  "first": 533,
+  "last": 534,
+  "speaker": "霧島",
+  "text": "こッ、これは…。\nこれが、京一先輩？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0254",
+  "kind": "dialog",
+  "first": 535,
+  "last": 535,
+  "speaker": "杏子",
+  "text": "どう？後悔したでしょ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0255",
+  "kind": "dialog",
+  "first": 536,
+  "last": 536,
+  "speaker": "霧島",
+  "text": "そッ、そんな事ありませんよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0256",
+  "kind": "dialog",
+  "first": 537,
+  "last": 538,
+  "speaker": "霧島",
+  "text": "京一先輩は、いつ見ても\nカッコイイですッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0257",
+  "kind": "dialog",
+  "first": 539,
+  "last": 539,
+  "speaker": "杏子",
+  "text": "…すごいわねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0258",
+  "kind": "dialog",
+  "first": 540,
+  "last": 541,
+  "speaker": "杏子",
+  "text": "これを見て、カッコイイと\nいえるなんて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0259",
+  "kind": "dialog",
+  "first": 545,
+  "last": 546,
+  "speaker": "霧島",
+  "text": "他には、京一先輩の写真、\nないんですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0260",
+  "kind": "dialog",
+  "first": 547,
+  "last": 548,
+  "speaker": "杏子",
+  "text": "あるけど…ちゃんと、\n写真も選んでよねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0261",
+  "kind": "dialog",
+  "first": 549,
+  "last": 549,
+  "speaker": "霧島",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0262",
+  "kind": "dialog",
+  "first": 550,
+  "last": 551,
+  "speaker": "霧島",
+  "text": "あッ。これなんて、卒業アルバムに\nいいんじゃないでしょうか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0263",
+  "kind": "dialog",
+  "first": 552,
+  "last": 553,
+  "speaker": "杏子",
+  "text": "え―っと、どれどれ―――って\nこれ京一のドアップじゃないよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0264",
+  "kind": "dialog",
+  "first": 554,
+  "last": 554,
+  "speaker": "霧島",
+  "text": "ダメでしょうか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0265",
+  "kind": "dialog",
+  "first": 555,
+  "last": 555,
+  "speaker": "杏子",
+  "text": "霧島君…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0266",
+  "kind": "dialog",
+  "first": 556,
+  "last": 557,
+  "speaker": "杏子",
+  "text": "卒業アルバムなんだから、もっと\n高校生らしい写真を選んでくれる？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0267",
+  "kind": "dialog",
+  "first": 558,
+  "last": 559,
+  "speaker": "霧島",
+  "text": "…そうですよね。\nすいませんでした。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0268",
+  "kind": "dialog",
+  "first": 560,
+  "last": 560,
+  "speaker": "杏子",
+  "text": "がんばってよねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0269",
+  "kind": "dialog",
+  "first": 561,
+  "last": 561,
+  "speaker": "霧島",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0270",
+  "kind": "dialog",
+  "first": 562,
+  "last": 562,
+  "speaker": "霧島",
+  "text": "あッ、これはどうですッ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0271",
+  "kind": "dialog",
+  "first": 563,
+  "last": 564,
+  "speaker": "杏子",
+  "text": "どれどれ―――ッて、霧島君。\nこれも、京一のアホ面じゃないの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0272",
+  "kind": "dialog",
+  "first": 565,
+  "last": 566,
+  "speaker": "霧島",
+  "text": "京一先輩は、\nアホ面じゃありませんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0273",
+  "kind": "dialog",
+  "first": 567,
+  "last": 567,
+  "speaker": "杏子",
+  "text": "はいはい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0274",
+  "kind": "dialog",
+  "first": 568,
+  "last": 569,
+  "speaker": "杏子",
+  "text": "なに面でもいいわよッ。\nアイツひとりの写真載せるほど、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0275",
+  "kind": "dialog",
+  "first": 570,
+  "last": 571,
+  "speaker": "杏子",
+  "text": "スペースに余裕がある訳じゃ\nないって、いってるでしょ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0276",
+  "kind": "dialog",
+  "first": 572,
+  "last": 572,
+  "speaker": "霧島",
+  "text": "あッ、遠野さんッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0277",
+  "kind": "dialog",
+  "first": 573,
+  "last": 573,
+  "speaker": "杏子",
+  "text": "何よ―――今度は何？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0278",
+  "kind": "dialog",
+  "first": 574,
+  "last": 575,
+  "speaker": "霧島",
+  "text": "これです。この剣道着姿の\n京一先輩―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0279",
+  "kind": "dialog",
+  "first": 576,
+  "last": 577,
+  "speaker": "杏子",
+  "text": "だーかーらー、京一ひとりの写真は\n載せないっていってるでしょッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0280",
+  "kind": "dialog",
+  "first": 578,
+  "last": 579,
+  "speaker": "霧島",
+  "text": "…じゃなくて、遠野さん。\nこの写真、僕にくださいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0281",
+  "kind": "dialog",
+  "first": 580,
+  "last": 581,
+  "speaker": "杏子",
+  "text": "……。\n…もう、好きにしてよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0282",
+  "kind": "dialog",
+  "first": 582,
+  "last": 582,
+  "speaker": "霧島",
+  "text": "やったァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0283",
+  "kind": "dialog",
+  "first": 584,
+  "last": 584,
+  "speaker": "杏子",
+  "text": "物好きねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0284",
+  "kind": "dialog",
+  "first": 585,
+  "last": 585,
+  "speaker": "霧島",
+  "text": "京一先輩は、僕の憧れですから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0285",
+  "kind": "dialog",
+  "first": 586,
+  "last": 586,
+  "speaker": "杏子",
+  "text": "憧れ…ねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0286",
+  "kind": "dialog",
+  "first": 587,
+  "last": 588,
+  "speaker": "霧島",
+  "text": "京一先輩は、真《しん》の剣士ですッ。\n強くて、勇気があって―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0287",
+  "kind": "dialog",
+  "first": 589,
+  "last": 590,
+  "speaker": "杏子",
+  "text": "まッ、あたしには、真の剣士って\nものが、よくわからないけど。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0288",
+  "kind": "dialog",
+  "first": 591,
+  "last": 592,
+  "speaker": "杏子",
+  "text": "あんなのが、真の剣士なら、\n時代劇なんて観れないわね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0289",
+  "kind": "dialog",
+  "first": 593,
+  "last": 594,
+  "speaker": "霧島",
+  "text": "でッ、でも、京一先輩は\n只者《たた゛もの》じゃないんですッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0290",
+  "kind": "dialog",
+  "first": 596,
+  "last": 597,
+  "speaker": "杏子",
+  "text": "確かに、只者じゃ\nないわよねェ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0291",
+  "kind": "dialog",
+  "first": 598,
+  "last": 598,
+  "speaker": "霧島",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0292",
+  "kind": "dialog",
+  "first": 600,
+  "last": 601,
+  "speaker": "杏子",
+  "text": "何か、霧島君と話してると、\n疲れてくるわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0293",
+  "kind": "dialog",
+  "first": 602,
+  "last": 602,
+  "speaker": "霧島",
+  "text": "すいません…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0294",
+  "kind": "dialog",
+  "first": 604,
+  "last": 604,
+  "speaker": "杏子",
+  "text": "あ―、そうじゃなくってさ―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0295",
+  "kind": "dialog",
+  "first": 606,
+  "last": 607,
+  "speaker": "杏子",
+  "text": "いつも姿勢正しく、キリッと\nしてて、疲れない？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0296",
+  "kind": "dialog",
+  "first": 608,
+  "last": 608,
+  "speaker": "霧島",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0297",
+  "kind": "narration",
+  "first": 609,
+  "last": 609,
+  "speaker": null,
+  "text": "ｗ",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s174-0298",
+  "kind": "dialog",
+  "first": 610,
+  "last": 610,
+  "speaker": "杏子",
+  "text": "顔色も良くないし…大丈夫？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0299",
+  "kind": "dialog",
+  "first": 611,
+  "last": 611,
+  "speaker": "霧島",
+  "text": "はい、大丈夫です。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0300",
+  "kind": "dialog",
+  "first": 612,
+  "last": 612,
+  "speaker": "杏子",
+  "text": "そう―――。ならいいけどね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0301",
+  "kind": "dialog",
+  "first": 614,
+  "last": 615,
+  "speaker": "杏子",
+  "text": "あたしも、最近、\n肩が凝って肩が凝って―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0302",
+  "kind": "dialog",
+  "first": 616,
+  "last": 616,
+  "speaker": "霧島",
+  "text": "あッ、僕、揉《も》みましょうか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0303",
+  "kind": "dialog",
+  "first": 618,
+  "last": 618,
+  "speaker": "杏子",
+  "text": "そう？悪いわね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0304",
+  "kind": "dialog",
+  "first": 620,
+  "last": 620,
+  "speaker": "霧島",
+  "text": "いえ。僕、結構得意なんですよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0305",
+  "kind": "dialog",
+  "first": 621,
+  "last": 622,
+  "speaker": "霧島",
+  "text": "じゃ、ちょっと、\n失礼します―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0306",
+  "kind": "dialog",
+  "first": 623,
+  "last": 623,
+  "speaker": "杏子",
+  "text": "あーッ、もうちょっと右ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0307",
+  "kind": "dialog",
+  "first": 624,
+  "last": 624,
+  "speaker": "霧島",
+  "text": "こっちですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0308",
+  "kind": "dialog",
+  "first": 625,
+  "last": 626,
+  "speaker": "杏子",
+  "text": "もうちょっと右。\nうーん、そこそこ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0309",
+  "kind": "dialog",
+  "first": 629,
+  "last": 629,
+  "speaker": "少年の声",
+  "text": "何やってんだ？諸羽《もろは》。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0310",
+  "kind": "dialog",
+  "first": 630,
+  "last": 631,
+  "speaker": "霧島",
+  "text": "…えッ？\nきょッ、京一先輩ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0311",
+  "kind": "dialog",
+  "first": 636,
+  "last": 637,
+  "speaker": "京一",
+  "text": "どっかで聞き覚えのある声が\nするとおもったら…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0312",
+  "kind": "dialog",
+  "first": 638,
+  "last": 639,
+  "speaker": "京一",
+  "text": "何で、お前が\nこんな所にいんだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0313",
+  "kind": "dialog",
+  "first": 640,
+  "last": 640,
+  "speaker": "霧島",
+  "text": "えッと、その…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0314",
+  "kind": "dialog",
+  "first": 642,
+  "last": 643,
+  "speaker": "京一",
+  "text": "ははァ―ん。さては、\nアン子に捕まったな？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0315",
+  "kind": "dialog",
+  "first": 644,
+  "last": 644,
+  "speaker": "霧島",
+  "text": "あッ、いえ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0316",
+  "kind": "dialog",
+  "first": 645,
+  "last": 646,
+  "speaker": "京一",
+  "text": "アン子に、悪戯《いたす゛ら》されねェ\nように気をつけんだなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0317",
+  "kind": "dialog",
+  "first": 647,
+  "last": 648,
+  "speaker": "杏子",
+  "text": "ちょっとッ、人聞きの悪い事\nいわないでよね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0318",
+  "kind": "dialog",
+  "first": 650,
+  "last": 650,
+  "speaker": "京一",
+  "text": "へッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0319",
+  "kind": "dialog",
+  "first": 652,
+  "last": 653,
+  "speaker": "杏子",
+  "text": "うちの部室がアホ菌で汚染される\nから、早く出てってくれる？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0320",
+  "kind": "dialog",
+  "first": 655,
+  "last": 655,
+  "speaker": "京一",
+  "text": "なんだとォ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0321",
+  "kind": "dialog",
+  "first": 657,
+  "last": 657,
+  "speaker": "杏子",
+  "text": "ふんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0322",
+  "kind": "dialog",
+  "first": 658,
+  "last": 659,
+  "speaker": "霧島",
+  "text": "落ち着いてくださいッ、\n京一先輩も遠野さんも。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0323",
+  "kind": "dialog",
+  "first": 660,
+  "last": 660,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0324",
+  "kind": "dialog",
+  "first": 662,
+  "last": 663,
+  "speaker": "京一",
+  "text": "諸羽。そういや、お前、今日は\nヒーローショーの手伝いじゃ―――",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0325",
+  "kind": "dialog",
+  "first": 664,
+  "last": 664,
+  "speaker": "霧島",
+  "text": "はい、そうです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0326",
+  "kind": "dialog",
+  "first": 665,
+  "last": 665,
+  "speaker": "京一",
+  "text": "醍醐《た゛いこ゛》や紫暮《しく゛れ》は、もう行ったぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0327",
+  "kind": "dialog",
+  "first": 666,
+  "last": 667,
+  "speaker": "京一",
+  "text": "時間いいのか？\n約束は四時からだろ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0328",
+  "kind": "dialog",
+  "first": 668,
+  "last": 668,
+  "speaker": "霧島",
+  "text": "はい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0329",
+  "kind": "dialog",
+  "first": 669,
+  "last": 669,
+  "speaker": "京一",
+  "text": "今は、三時半だぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0330",
+  "kind": "dialog",
+  "first": 670,
+  "last": 670,
+  "speaker": "霧島",
+  "text": "あッ、本当だッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0331",
+  "kind": "dialog",
+  "first": 671,
+  "last": 672,
+  "speaker": "京一",
+  "text": "俺の気のせいかもしれねェけど、\nお前、顔色が悪くねェか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0332",
+  "kind": "dialog",
+  "first": 673,
+  "last": 674,
+  "speaker": "霧島",
+  "text": "え…？\n平気ですけど…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0333",
+  "kind": "dialog",
+  "first": 675,
+  "last": 676,
+  "speaker": "京一",
+  "text": "そっか―――。\nそれなら、いいんだけどよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0334",
+  "kind": "dialog",
+  "first": 677,
+  "last": 677,
+  "speaker": "京一",
+  "text": "あんま、無理すんなよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0335",
+  "kind": "dialog",
+  "first": 678,
+  "last": 679,
+  "speaker": "霧島",
+  "text": "ありがとうございますッ。\n御心配して頂いて。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0336",
+  "kind": "dialog",
+  "first": 681,
+  "last": 681,
+  "speaker": "京一",
+  "text": "まッ、いいって事よ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0337",
+  "kind": "dialog",
+  "first": 682,
+  "last": 682,
+  "speaker": "霧島",
+  "text": "そういえば、京一先輩こそ、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0338",
+  "kind": "dialog",
+  "first": 683,
+  "last": 684,
+  "speaker": "霧島",
+  "text": "こんな休みに登校して、\n何をしていたんですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0339",
+  "kind": "dialog",
+  "first": 685,
+  "last": 685,
+  "speaker": "京一",
+  "text": "うッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0340",
+  "kind": "dialog",
+  "first": 686,
+  "last": 687,
+  "speaker": "霧島",
+  "text": "あッ、もしかして、美里さんたちと\n同じで、進路相談ですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0341",
+  "kind": "dialog",
+  "first": 689,
+  "last": 690,
+  "speaker": "京一",
+  "text": "あッ、まァ、進路相談っていうか、\nヤボ用っていうか―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0342",
+  "kind": "dialog",
+  "first": 691,
+  "last": 691,
+  "speaker": "杏子",
+  "text": "つまり、補習ね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0343",
+  "kind": "dialog",
+  "first": 693,
+  "last": 694,
+  "speaker": "京一",
+  "text": "なッ、なんて事いいやがるんだ、\nアン子。証拠はあんのかよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0344",
+  "kind": "dialog",
+  "first": 695,
+  "last": 695,
+  "speaker": "杏子",
+  "text": "証拠も何も―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0345",
+  "kind": "dialog",
+  "first": 696,
+  "last": 697,
+  "speaker": "霧島",
+  "text": "遠野さんッ。京一先輩は、\n補習なんて受けませんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0346",
+  "kind": "dialog",
+  "first": 699,
+  "last": 700,
+  "speaker": "京一",
+  "text": "くッ…。お前も、\n余計な事いいやがって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0347",
+  "kind": "dialog",
+  "first": 701,
+  "last": 701,
+  "speaker": "霧島",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0348",
+  "kind": "dialog",
+  "first": 702,
+  "last": 702,
+  "speaker": "京一",
+  "text": "いッ、いや…なんでもねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0349",
+  "kind": "dialog",
+  "first": 703,
+  "last": 704,
+  "speaker": "霧島",
+  "text": "京一先輩はヒーローショーに\n手伝いに来ないんですかッ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0350",
+  "kind": "dialog",
+  "first": 706,
+  "last": 707,
+  "speaker": "京一",
+  "text": "俺が…？\nヒーローショーに？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0351",
+  "kind": "dialog",
+  "first": 708,
+  "last": 708,
+  "speaker": "霧島",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0352",
+  "kind": "dialog",
+  "first": 709,
+  "last": 710,
+  "speaker": "霧島",
+  "text": "よかったら、京一先輩も\n一緒に行きませんかッ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0353",
+  "kind": "dialog",
+  "first": 712,
+  "last": 713,
+  "speaker": "京一",
+  "text": "ざッ、残念だなァ。俺は\nまだ用事が残ってんだッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0354",
+  "kind": "dialog",
+  "first": 714,
+  "last": 715,
+  "speaker": "京一",
+  "text": "いやァ、行きたかったなァ。\nすげェ、悔しいなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0355",
+  "kind": "dialog",
+  "first": 716,
+  "last": 717,
+  "speaker": "杏子",
+  "text": "行きたくないのが、\nミエミエね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0356",
+  "kind": "dialog",
+  "first": 718,
+  "last": 718,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0357",
+  "kind": "dialog",
+  "first": 719,
+  "last": 719,
+  "speaker": "霧島",
+  "text": "え…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0358",
+  "kind": "dialog",
+  "first": 721,
+  "last": 721,
+  "speaker": "京一",
+  "text": "いや、なんでもねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0359",
+  "kind": "dialog",
+  "first": 723,
+  "last": 724,
+  "speaker": "京一",
+  "text": "まッ、俺も時間があったら、\n顔出すようにするわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0360",
+  "kind": "dialog",
+  "first": 726,
+  "last": 726,
+  "speaker": "霧島",
+  "text": "はいッ、わかりましたッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0361",
+  "kind": "dialog",
+  "first": 727,
+  "last": 727,
+  "speaker": "霧島",
+  "text": "―――という訳なので、遠野さん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0362",
+  "kind": "dialog",
+  "first": 728,
+  "last": 729,
+  "speaker": "霧島",
+  "text": "すいませんけど、\n僕これで、失礼しますッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0363",
+  "kind": "dialog",
+  "first": 732,
+  "last": 733,
+  "speaker": "杏子",
+  "text": "あッ、ちょッ、ちょっと、\n霧島君ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0364",
+  "kind": "dialog",
+  "first": 734,
+  "last": 735,
+  "speaker": "霧島",
+  "text": "ショーが終わったら\n必ず戻って来ますからッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0365",
+  "kind": "dialog",
+  "first": 736,
+  "last": 736,
+  "speaker": "杏子",
+  "text": "霧島君―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0366",
+  "kind": "caption",
+  "first": 739,
+  "last": 739,
+  "speaker": null,
+  "text": "３階廊下",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s174-0367",
+  "kind": "dialog",
+  "first": 741,
+  "last": 742,
+  "speaker": "霧島",
+  "text": "（もう、こんな時間だ。\n急がないと―――）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0368",
+  "kind": "dialog",
+  "first": 746,
+  "last": 746,
+  "speaker": "霧島",
+  "text": "あれ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0369",
+  "kind": "dialog",
+  "first": 750,
+  "last": 750,
+  "speaker": "霧島",
+  "text": "何か…頭がクラクラする。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0370",
+  "kind": "dialog",
+  "first": 751,
+  "last": 751,
+  "speaker": "霧島",
+  "text": "でも、急がないと…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0371",
+  "kind": "dialog",
+  "first": 752,
+  "last": 753,
+  "speaker": "霧島",
+  "text": "確か、花園《はなそ゛の》神社に\n集合だっていってたな―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0372",
+  "kind": "dialog",
+  "first": 759,
+  "last": 759,
+  "speaker": "霧島",
+  "text": "ハァハァハァ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0373",
+  "kind": "dialog",
+  "first": 760,
+  "last": 760,
+  "speaker": "霧島",
+  "text": "ハァハァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0374",
+  "kind": "dialog",
+  "first": 761,
+  "last": 761,
+  "speaker": "少年の声",
+  "text": "遅いぞ、コスモホワイトッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0375",
+  "kind": "dialog",
+  "first": 765,
+  "last": 765,
+  "speaker": "紅井",
+  "text": "約束は、四時だったはずだッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0376",
+  "kind": "dialog",
+  "first": 766,
+  "last": 766,
+  "speaker": "霧島",
+  "text": "すッ、すいませんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0377",
+  "kind": "dialog",
+  "first": 767,
+  "last": 768,
+  "speaker": "紅井",
+  "text": "悪に襲われた街を救う時、\n正義のヒーローが遅れたら、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0378",
+  "kind": "dialog",
+  "first": 769,
+  "last": 770,
+  "speaker": "紅井",
+  "text": "街を救えないだろッ。\n違うかッ！？コスモホワイトッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0379",
+  "kind": "dialog",
+  "first": 771,
+  "last": 772,
+  "speaker": "霧島",
+  "text": "はいッ。すいません―――。\nでも…あの…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0380",
+  "kind": "dialog",
+  "first": 773,
+  "last": 774,
+  "speaker": "霧島",
+  "text": "コスモホワイトって\n僕の事ですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0381",
+  "kind": "dialog",
+  "first": 777,
+  "last": 778,
+  "speaker": "黒崎",
+  "text": "何をいうんだ、\nコスモホワイトッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0382",
+  "kind": "dialog",
+  "first": 779,
+  "last": 780,
+  "speaker": "黒崎",
+  "text": "我らコスモレンジャーの\n約束と誓いを忘れたのかッ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0383",
+  "kind": "dialog",
+  "first": 781,
+  "last": 781,
+  "speaker": "霧島",
+  "text": "約束と誓いって…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0384",
+  "kind": "dialog",
+  "first": 784,
+  "last": 785,
+  "speaker": "本郷",
+  "text": "あら、ホワイト。\n顔が青褪《あおさ゛》めてるわよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0385",
+  "kind": "dialog",
+  "first": 786,
+  "last": 786,
+  "speaker": "本郷",
+  "text": "貧血《ひんけつ》？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0386",
+  "kind": "dialog",
+  "first": 788,
+  "last": 789,
+  "speaker": "黒崎",
+  "text": "フッ。ヒーローが\n貧血とは、情けない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0387",
+  "kind": "dialog",
+  "first": 791,
+  "last": 792,
+  "speaker": "紅井",
+  "text": "ホワイトッ！！\n具合《く゛あい》が悪いのかッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0388",
+  "kind": "dialog",
+  "first": 793,
+  "last": 794,
+  "speaker": "霧島",
+  "text": "…いえ、\n僕なら平気です。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0389",
+  "kind": "dialog",
+  "first": 796,
+  "last": 797,
+  "speaker": "本郷",
+  "text": "大丈夫、ホワイト？\nショーは、ちゃんと演れるの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0390",
+  "kind": "dialog",
+  "first": 798,
+  "last": 799,
+  "speaker": "霧島",
+  "text": "えッ！？僕もショーに\n出演するんですかッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0391",
+  "kind": "dialog",
+  "first": 800,
+  "last": 800,
+  "speaker": "本郷",
+  "text": "当たり前じゃないッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0392",
+  "kind": "dialog",
+  "first": 801,
+  "last": 802,
+  "speaker": "本郷",
+  "text": "コスモレンジャーが、\n総出演しなくって、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0393",
+  "kind": "dialog",
+  "first": 803,
+  "last": 803,
+  "speaker": "本郷",
+  "text": "悪を倒せるとおもってるのッ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0394",
+  "kind": "dialog",
+  "first": 804,
+  "last": 804,
+  "speaker": "霧島",
+  "text": "…はァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0395",
+  "kind": "dialog",
+  "first": 806,
+  "last": 806,
+  "speaker": "黒崎",
+  "text": "むッ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0396",
+  "kind": "dialog",
+  "first": 807,
+  "last": 808,
+  "speaker": "黒崎",
+  "text": "そういえば、コスモゴールドの姿も\nまだ、見ていないな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0397",
+  "kind": "dialog",
+  "first": 809,
+  "last": 809,
+  "speaker": "霧島",
+  "text": "コスモゴールド…って？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0398",
+  "kind": "dialog",
+  "first": 812,
+  "last": 813,
+  "speaker": "アラン",
+  "text": "ＨＡＨＡＨＡッ！！\nライトなら、休みデース。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0399",
+  "kind": "dialog",
+  "first": 814,
+  "last": 815,
+  "speaker": "霧島",
+  "text": "あッ、アランさん。\nこんにちは。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0400",
+  "kind": "dialog",
+  "first": 817,
+  "last": 817,
+  "speaker": "アラン",
+  "text": "Ｈｉ，モローハッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0401",
+  "kind": "dialog",
+  "first": 818,
+  "last": 819,
+  "speaker": "霧島",
+  "text": "雨紋さんが、ゴールドだったのか。\n金髪だからかな…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0402",
+  "kind": "dialog",
+  "first": 821,
+  "last": 821,
+  "speaker": "紅井",
+  "text": "雨紋の奴…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0403",
+  "kind": "dialog",
+  "first": 822,
+  "last": 823,
+  "speaker": "紅井",
+  "text": "俺っちたちには―――ヒーローには\n休んでいる暇はないんだぞッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0404",
+  "kind": "dialog",
+  "first": 825,
+  "last": 826,
+  "speaker": "アラン",
+  "text": "Ｂｕｔッ！！\nライトは、バイトの練習ネ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0405",
+  "kind": "dialog",
+  "first": 827,
+  "last": 827,
+  "speaker": "紅井",
+  "text": "バイト？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0406",
+  "kind": "dialog",
+  "first": 829,
+  "last": 830,
+  "speaker": "アラン",
+  "text": "ボク、来れないってライト\nから、聞いてきたネ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0407",
+  "kind": "dialog",
+  "first": 833,
+  "last": 834,
+  "speaker": "劉",
+  "text": "…それをいうなら、\nバ《・》ン《・》ド《・》の練習やろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0408",
+  "kind": "dialog",
+  "first": 836,
+  "last": 837,
+  "speaker": "アラン",
+  "text": "そうデース。リュウのいう通り、\nボンドの練習デース。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0409",
+  "kind": "dialog",
+  "first": 839,
+  "last": 839,
+  "speaker": "劉",
+  "text": "そら、接着剤や。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0410",
+  "kind": "dialog",
+  "first": 841,
+  "last": 842,
+  "speaker": "アラン",
+  "text": "ＯＨッ！そうデース。\nトンボの練習デース。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0411",
+  "kind": "dialog",
+  "first": 844,
+  "last": 845,
+  "speaker": "劉",
+  "text": "そうやそうや、目をクルクル\n回して…ッて、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0412",
+  "kind": "dialog",
+  "first": 847,
+  "last": 847,
+  "speaker": "劉",
+  "text": "そら、蜻蛉《トンホ゛》やろッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0413",
+  "kind": "dialog",
+  "first": 850,
+  "last": 851,
+  "speaker": "アラン",
+  "text": "ＨＡＨＡＨＡッ！！\nリュウは、タノシーネッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0414",
+  "kind": "dialog",
+  "first": 853,
+  "last": 853,
+  "speaker": "劉",
+  "text": "くーッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0415",
+  "kind": "dialog",
+  "first": 854,
+  "last": 855,
+  "speaker": "劉",
+  "text": "なんや、あんさんにいわれると、\nごっつ悲しゅーなるわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0416",
+  "kind": "dialog",
+  "first": 857,
+  "last": 858,
+  "speaker": "紅井",
+  "text": "…そうか、\nゴールドは欠席か。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0417",
+  "kind": "dialog",
+  "first": 859,
+  "last": 860,
+  "speaker": "紅井",
+  "text": "なら、もう一度\n配置を考え直さなきゃな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0418",
+  "kind": "dialog",
+  "first": 862,
+  "last": 863,
+  "speaker": "黒崎",
+  "text": "そうだな。人数が変わると、\n立ち位置も変わるしな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0419",
+  "kind": "dialog",
+  "first": 864,
+  "last": 864,
+  "speaker": "紅井",
+  "text": "そうだなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0420",
+  "kind": "dialog",
+  "first": 866,
+  "last": 867,
+  "speaker": "本郷",
+  "text": "ここで考えてても\n仕方ないわッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0421",
+  "kind": "dialog",
+  "first": 868,
+  "last": 869,
+  "speaker": "本郷",
+  "text": "向こうで、ゆっくり\n検討しましょ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0422",
+  "kind": "dialog",
+  "first": 870,
+  "last": 870,
+  "speaker": "紅井",
+  "text": "そうだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0423",
+  "kind": "dialog",
+  "first": 872,
+  "last": 873,
+  "speaker": "紅井",
+  "text": "行こうぜ、\nブラック、ピンクッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0424",
+  "kind": "dialog",
+  "first": 874,
+  "last": 874,
+  "speaker": "黒崎",
+  "text": "よし。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0425",
+  "kind": "dialog",
+  "first": 875,
+  "last": 875,
+  "speaker": "本郷",
+  "text": "そうね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0426",
+  "kind": "dialog",
+  "first": 879,
+  "last": 880,
+  "speaker": "霧島",
+  "text": "あッ…、\n行っちゃった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0427",
+  "kind": "dialog",
+  "first": 881,
+  "last": 882,
+  "speaker": "霧島",
+  "text": "（僕は、どうすれば\nいいんだろう…？）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0428",
+  "kind": "dialog",
+  "first": 885,
+  "last": 885,
+  "speaker": "劉",
+  "text": "なんや、せわしないなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0429",
+  "kind": "dialog",
+  "first": 886,
+  "last": 887,
+  "speaker": "アラン",
+  "text": "Ｂｕｓｙ、Ｂｕｓｙ、\nＢｕｓｙデース。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0430",
+  "kind": "dialog",
+  "first": 888,
+  "last": 888,
+  "speaker": "霧島",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0431",
+  "kind": "dialog",
+  "first": 889,
+  "last": 889,
+  "speaker": "霧島",
+  "text": "あッ、そういえば、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0432",
+  "kind": "dialog",
+  "first": 890,
+  "last": 891,
+  "speaker": "霧島",
+  "text": "アランさんは、ブルーで、\n劉さんがイエローでしたっけ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0433",
+  "kind": "dialog",
+  "first": 893,
+  "last": 893,
+  "speaker": "劉",
+  "text": "そうや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0434",
+  "kind": "dialog",
+  "first": 894,
+  "last": 894,
+  "speaker": "霧島",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0435",
+  "kind": "dialog",
+  "first": 895,
+  "last": 896,
+  "speaker": "霧島",
+  "text": "あの…。どうして、僕が\nコスモホワイトなんですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0436",
+  "kind": "dialog",
+  "first": 898,
+  "last": 899,
+  "speaker": "劉",
+  "text": "わいに聞かれてもなァ…\nわいかて、突然イエローに任命やで？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0437",
+  "kind": "dialog",
+  "first": 901,
+  "last": 902,
+  "speaker": "劉",
+  "text": "わいこそ、聞きたいわ。\nなんで、イエローなんやろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0438",
+  "kind": "dialog",
+  "first": 903,
+  "last": 904,
+  "speaker": "霧島",
+  "text": "そんな…、\n僕に聞かれても…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0439",
+  "kind": "dialog",
+  "first": 906,
+  "last": 907,
+  "speaker": "劉",
+  "text": "そうやろ、そうやろ。\nわからんやろ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0440",
+  "kind": "dialog",
+  "first": 908,
+  "last": 908,
+  "speaker": "劉",
+  "text": "そんなモンなんや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0441",
+  "kind": "dialog",
+  "first": 909,
+  "last": 909,
+  "speaker": "霧島",
+  "text": "はァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0442",
+  "kind": "dialog",
+  "first": 910,
+  "last": 911,
+  "speaker": "霧島",
+  "text": "あッ、それで…\n僕は何をしたらいいんでしょう？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0443",
+  "kind": "dialog",
+  "first": 913,
+  "last": 914,
+  "speaker": "劉",
+  "text": "そうやなァ。\n…う～ん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0444",
+  "kind": "dialog",
+  "first": 916,
+  "last": 917,
+  "speaker": "男の声",
+  "text": "誰だ、こんなトコに\n落書きしたのは？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0445",
+  "kind": "dialog",
+  "first": 918,
+  "last": 918,
+  "speaker": "劉",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0446",
+  "kind": "dialog",
+  "first": 919,
+  "last": 920,
+  "speaker": "男の声",
+  "text": "ん？―――、\nここも壊れてるッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0447",
+  "kind": "dialog",
+  "first": 922,
+  "last": 922,
+  "speaker": "劉",
+  "text": "あちゃー、バレてもうた。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0448",
+  "kind": "dialog",
+  "first": 923,
+  "last": 923,
+  "speaker": "霧島",
+  "text": "え？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0449",
+  "kind": "dialog",
+  "first": 925,
+  "last": 926,
+  "speaker": "劉",
+  "text": "さっき、アランはんと\nふたりで遊んでる時に、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0450",
+  "kind": "dialog",
+  "first": 927,
+  "last": 927,
+  "speaker": "劉",
+  "text": "セット壊してしもうたんや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0451",
+  "kind": "dialog",
+  "first": 928,
+  "last": 929,
+  "speaker": "劉",
+  "text": "ふたりで直そうとおもうとったら、\n余計悪うなってな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0452",
+  "kind": "dialog",
+  "first": 930,
+  "last": 930,
+  "speaker": "男の声",
+  "text": "誰なんだ、一体―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0453",
+  "kind": "dialog",
+  "first": 932,
+  "last": 933,
+  "speaker": "劉",
+  "text": "あッ、あかん。\nこっち来るで。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0454",
+  "kind": "dialog",
+  "first": 934,
+  "last": 934,
+  "speaker": "霧島",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0455",
+  "kind": "dialog",
+  "first": 936,
+  "last": 936,
+  "speaker": "劉",
+  "text": "しゃあない―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0456",
+  "kind": "dialog",
+  "first": 937,
+  "last": 938,
+  "speaker": "劉",
+  "text": "三十六計逃げるが勝ちや。\nいっくで―、アランはん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0457",
+  "kind": "dialog",
+  "first": 940,
+  "last": 941,
+  "speaker": "アラン",
+  "text": "Ｗｈｙ？\n突然どうしたネ、リュウ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0458",
+  "kind": "dialog",
+  "first": 942,
+  "last": 943,
+  "speaker": "劉",
+  "text": "ええから、逃げるんやッ。\n後は頼んだで、霧島はん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0459",
+  "kind": "dialog",
+  "first": 945,
+  "last": 946,
+  "speaker": "霧島",
+  "text": "えッ。\n劉さん―――？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0460",
+  "kind": "dialog",
+  "first": 947,
+  "last": 948,
+  "speaker": "アラン",
+  "text": "ＨＡＨＡＨＡッ！\n新しい遊びデースカ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0461",
+  "kind": "dialog",
+  "first": 949,
+  "last": 950,
+  "speaker": "アラン",
+  "text": "鬼ゴッコにカクレーンボ、\nカタグルマに、竹とんぼデース。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0462",
+  "kind": "dialog",
+  "first": 953,
+  "last": 954,
+  "speaker": "霧島",
+  "text": "……？\n突然、どうしたんだろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0463",
+  "kind": "dialog",
+  "first": 955,
+  "last": 955,
+  "speaker": "男の声",
+  "text": "やれやれ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0464",
+  "kind": "dialog",
+  "first": 956,
+  "last": 957,
+  "speaker": "男の声",
+  "text": "ん―――？\n霧島じゃないか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0465",
+  "kind": "dialog",
+  "first": 961,
+  "last": 961,
+  "speaker": "醍醐",
+  "text": "よォ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0466",
+  "kind": "dialog",
+  "first": 962,
+  "last": 963,
+  "speaker": "霧島",
+  "text": "あッ、醍醐さんッ。\nお久しぶりですッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0467",
+  "kind": "dialog",
+  "first": 965,
+  "last": 966,
+  "speaker": "醍醐",
+  "text": "お前にしては珍しく\n随分と、遅い到着だな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0468",
+  "kind": "dialog",
+  "first": 967,
+  "last": 968,
+  "speaker": "霧島",
+  "text": "えェ、あの…、\nすいません。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0469",
+  "kind": "dialog",
+  "first": 970,
+  "last": 971,
+  "speaker": "醍醐",
+  "text": "はははッ。\n別に謝らんでもいいさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0470",
+  "kind": "dialog",
+  "first": 972,
+  "last": 973,
+  "speaker": "霧島",
+  "text": "醍醐さんは、昼過ぎから、\nずっと、ここにいたんですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0471",
+  "kind": "dialog",
+  "first": 975,
+  "last": 975,
+  "speaker": "醍醐",
+  "text": "まァ、そうだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0472",
+  "kind": "dialog",
+  "first": 976,
+  "last": 977,
+  "speaker": "醍醐",
+  "text": "大道具は、紫暮と二人で\n組み立てたからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0473",
+  "kind": "dialog",
+  "first": 978,
+  "last": 979,
+  "speaker": "霧島",
+  "text": "すッ、すいませんッ。\n僕が遅刻してしまったばかりに。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0474",
+  "kind": "dialog",
+  "first": 981,
+  "last": 981,
+  "speaker": "醍醐",
+  "text": "いや何、そういう訳でもないさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0475",
+  "kind": "dialog",
+  "first": 982,
+  "last": 983,
+  "speaker": "醍醐",
+  "text": "だが―――、\nまだ、終わってなくてな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0476",
+  "kind": "dialog",
+  "first": 985,
+  "last": 986,
+  "speaker": "醍醐",
+  "text": "誰がやったか知らんが、\nセットが壊れてるんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0477",
+  "kind": "dialog",
+  "first": 987,
+  "last": 987,
+  "speaker": "霧島",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0478",
+  "kind": "dialog",
+  "first": 989,
+  "last": 990,
+  "speaker": "醍醐",
+  "text": "おッ、\nそうだ、霧島。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0479",
+  "kind": "dialog",
+  "first": 991,
+  "last": 992,
+  "speaker": "醍醐",
+  "text": "手が空いてるなら、大道具の方を\n手伝ってくれないか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0480",
+  "kind": "dialog",
+  "first": 995,
+  "last": 995,
+  "speaker": "醍醐",
+  "text": "そうか、助かるよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0481",
+  "kind": "dialog",
+  "first": 996,
+  "last": 996,
+  "speaker": "霧島",
+  "text": "いえ、お易い御用です。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0482",
+  "kind": "dialog",
+  "first": 997,
+  "last": 998,
+  "speaker": "霧島",
+  "text": "手伝いに来たはいいけど、\n何をしていいか、わからなくて。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0483",
+  "kind": "dialog",
+  "first": 1001,
+  "last": 1001,
+  "speaker": "醍醐",
+  "text": "嫌か？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0484",
+  "kind": "dialog",
+  "first": 1002,
+  "last": 1002,
+  "speaker": "霧島",
+  "text": "いッ、いえ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0485",
+  "kind": "dialog",
+  "first": 1003,
+  "last": 1003,
+  "speaker": "醍醐",
+  "text": "何か、用事があるのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0486",
+  "kind": "dialog",
+  "first": 1004,
+  "last": 1004,
+  "speaker": "霧島",
+  "text": "いえ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0487",
+  "kind": "dialog",
+  "first": 1006,
+  "last": 1006,
+  "speaker": "醍醐",
+  "text": "なら、問題ないだろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0488",
+  "kind": "dialog",
+  "first": 1008,
+  "last": 1009,
+  "speaker": "霧島",
+  "text": "…それじゃ、\n何からやれば―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0489",
+  "kind": "dialog",
+  "first": 1011,
+  "last": 1012,
+  "speaker": "醍醐",
+  "text": "まず、そこの壊れている所を\n直そう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0490",
+  "kind": "dialog",
+  "first": 1013,
+  "last": 1013,
+  "speaker": "霧島",
+  "text": "あッ、はい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0491",
+  "kind": "dialog",
+  "first": 1014,
+  "last": 1015,
+  "speaker": "醍醐",
+  "text": "なるべく、早くしてくれ。\n時間がないからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0492",
+  "kind": "dialog",
+  "first": 1016,
+  "last": 1016,
+  "speaker": "霧島",
+  "text": "わかりましたッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0493",
+  "kind": "dialog",
+  "first": 1017,
+  "last": 1017,
+  "speaker": "醍醐",
+  "text": "頼んだぞ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0494",
+  "kind": "dialog",
+  "first": 1018,
+  "last": 1018,
+  "speaker": "霧島",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0495",
+  "kind": "dialog",
+  "first": 1020,
+  "last": 1020,
+  "speaker": "醍醐",
+  "text": "―――そういえば、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0496",
+  "kind": "dialog",
+  "first": 1021,
+  "last": 1022,
+  "speaker": "醍醐",
+  "text": "京一とは、一緒に\n来なかったのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0497",
+  "kind": "dialog",
+  "first": 1023,
+  "last": 1024,
+  "speaker": "霧島",
+  "text": "はい。京一先輩は、\n用事があるとかで…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0498",
+  "kind": "dialog",
+  "first": 1026,
+  "last": 1026,
+  "speaker": "醍醐",
+  "text": "あいつ…また補習か。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0499",
+  "kind": "dialog",
+  "first": 1027,
+  "last": 1027,
+  "speaker": "霧島",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0500",
+  "kind": "dialog",
+  "first": 1029,
+  "last": 1030,
+  "speaker": "醍醐",
+  "text": "残念だったな、霧島。\n京一がいなくて、淋しいだろう？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0501",
+  "kind": "dialog",
+  "first": 1033,
+  "last": 1034,
+  "speaker": "醍醐",
+  "text": "はははッ。相変わらず、\n正直な奴だな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0502",
+  "kind": "dialog",
+  "first": 1035,
+  "last": 1036,
+  "speaker": "霧島",
+  "text": "でも、京一先輩がいたら、\nもっと楽しいですよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0503",
+  "kind": "dialog",
+  "first": 1038,
+  "last": 1039,
+  "speaker": "醍醐",
+  "text": "まあ、確かに、あいつは\nお祭り好きだからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0504",
+  "kind": "dialog",
+  "first": 1040,
+  "last": 1041,
+  "speaker": "醍醐",
+  "text": "こういうイベントは\n大好きなはずだがな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0505",
+  "kind": "dialog",
+  "first": 1044,
+  "last": 1045,
+  "speaker": "醍醐",
+  "text": "はははッ。\n無理をするな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0506",
+  "kind": "dialog",
+  "first": 1047,
+  "last": 1048,
+  "speaker": "醍醐",
+  "text": "お前が京一に憧れているのは\n周知の事実だからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0507",
+  "kind": "dialog",
+  "first": 1049,
+  "last": 1049,
+  "speaker": "霧島",
+  "text": "あははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0508",
+  "kind": "dialog",
+  "first": 1051,
+  "last": 1052,
+  "speaker": "霧島",
+  "text": "時間が空けば、来てくれる\nっていってましたけど。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0509",
+  "kind": "dialog",
+  "first": 1053,
+  "last": 1053,
+  "speaker": "醍醐",
+  "text": "そうか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0510",
+  "kind": "dialog",
+  "first": 1054,
+  "last": 1054,
+  "speaker": "男の声",
+  "text": "霧島じゃないか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0511",
+  "kind": "dialog",
+  "first": 1055,
+  "last": 1055,
+  "speaker": "霧島",
+  "text": "あッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0512",
+  "kind": "dialog",
+  "first": 1058,
+  "last": 1058,
+  "speaker": "紫暮",
+  "text": "押忍ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0513",
+  "kind": "dialog",
+  "first": 1059,
+  "last": 1059,
+  "speaker": "霧島",
+  "text": "こんにちはッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0514",
+  "kind": "dialog",
+  "first": 1060,
+  "last": 1060,
+  "speaker": "紫暮",
+  "text": "どうだ？精進してるか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0515",
+  "kind": "dialog",
+  "first": 1061,
+  "last": 1061,
+  "speaker": "霧島",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0516",
+  "kind": "dialog",
+  "first": 1062,
+  "last": 1063,
+  "speaker": "霧島",
+  "text": "京一先輩に追いつくように\n頑張っていますッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0517",
+  "kind": "dialog",
+  "first": 1065,
+  "last": 1066,
+  "speaker": "紫暮",
+  "text": "わははははッ。\nお前も大変だな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0518",
+  "kind": "dialog",
+  "first": 1067,
+  "last": 1068,
+  "speaker": "紫暮",
+  "text": "蓬莱寺みたいになるのは\nかなり難しいぞ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0519",
+  "kind": "dialog",
+  "first": 1069,
+  "last": 1070,
+  "speaker": "霧島",
+  "text": "そうですね。\nもっと、頑張らないと。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0520",
+  "kind": "dialog",
+  "first": 1072,
+  "last": 1073,
+  "speaker": "紫暮",
+  "text": "いや、そういう意味では、\nなくてな―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0521",
+  "kind": "dialog",
+  "first": 1075,
+  "last": 1075,
+  "speaker": "醍醐",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0522",
+  "kind": "dialog",
+  "first": 1077,
+  "last": 1078,
+  "speaker": "醍醐",
+  "text": "紫暮のいいたいのは、良くも悪くも\n京一《あいつ》は特殊だ…って事さ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0523",
+  "kind": "dialog",
+  "first": 1080,
+  "last": 1080,
+  "speaker": "紫暮",
+  "text": "霧島《おまえ》は、真面目で純粋だからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0524",
+  "kind": "dialog",
+  "first": 1081,
+  "last": 1081,
+  "speaker": "霧島",
+  "text": "はァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0525",
+  "kind": "dialog",
+  "first": 1083,
+  "last": 1084,
+  "speaker": "紫暮",
+  "text": "まァ、目標があるのはいい事だ。\n頑張れよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0526",
+  "kind": "dialog",
+  "first": 1086,
+  "last": 1086,
+  "speaker": "霧島",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0527",
+  "kind": "dialog",
+  "first": 1087,
+  "last": 1087,
+  "speaker": "霧島",
+  "text": "（あれ―――？）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0528",
+  "kind": "dialog",
+  "first": 1088,
+  "last": 1088,
+  "speaker": "醍醐",
+  "text": "どうした、霧島。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0529",
+  "kind": "dialog",
+  "first": 1089,
+  "last": 1090,
+  "speaker": "醍醐",
+  "text": "顔が赤いぞ。熱でも\nあるんじゃないか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0530",
+  "kind": "dialog",
+  "first": 1091,
+  "last": 1092,
+  "speaker": "霧島",
+  "text": "えッ？\nいッ、いえ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0531",
+  "kind": "dialog",
+  "first": 1093,
+  "last": 1093,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0532",
+  "kind": "dialog",
+  "first": 1094,
+  "last": 1094,
+  "speaker": "本郷の声",
+  "text": "霧島く―ん―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0533",
+  "kind": "dialog",
+  "first": 1095,
+  "last": 1096,
+  "speaker": "本郷の声",
+  "text": "悪いけど、これ\n運んでくれる―――？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0534",
+  "kind": "dialog",
+  "first": 1097,
+  "last": 1098,
+  "speaker": "霧島",
+  "text": "あッ、僕、ちょっと\n行ってきます。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0535",
+  "kind": "dialog",
+  "first": 1099,
+  "last": 1099,
+  "speaker": "霧島",
+  "text": "すぐ、戻って来ますから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0536",
+  "kind": "dialog",
+  "first": 1101,
+  "last": 1101,
+  "speaker": "醍醐",
+  "text": "あッ、あァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0537",
+  "kind": "dialog",
+  "first": 1102,
+  "last": 1103,
+  "speaker": "醍醐",
+  "text": "具合が悪かったら、\nあまり、無理するなよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0538",
+  "kind": "dialog",
+  "first": 1104,
+  "last": 1104,
+  "speaker": "霧島",
+  "text": "はいッ。ありがとうございますッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0539",
+  "kind": "dialog",
+  "first": 1111,
+  "last": 1111,
+  "speaker": "霧島",
+  "text": "―――っと、これでいいですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0540",
+  "kind": "dialog",
+  "first": 1113,
+  "last": 1114,
+  "speaker": "本郷",
+  "text": "えェ。助かったわ。\nありがと。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0541",
+  "kind": "dialog",
+  "first": 1115,
+  "last": 1115,
+  "speaker": "霧島",
+  "text": "いえ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0542",
+  "kind": "dialog",
+  "first": 1116,
+  "last": 1117,
+  "speaker": "霧島",
+  "text": "それじゃ、僕、醍醐さんたちの\n所へ戻らなきゃならないので。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0543",
+  "kind": "dialog",
+  "first": 1118,
+  "last": 1118,
+  "speaker": "本郷",
+  "text": "…具合は、大丈夫？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0544",
+  "kind": "dialog",
+  "first": 1119,
+  "last": 1119,
+  "speaker": "霧島",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0545",
+  "kind": "dialog",
+  "first": 1120,
+  "last": 1121,
+  "speaker": "本郷",
+  "text": "…さっきより、顔色が\n悪い気がするけど…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0546",
+  "kind": "dialog",
+  "first": 1122,
+  "last": 1122,
+  "speaker": "霧島",
+  "text": "そうですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0547",
+  "kind": "dialog",
+  "first": 1123,
+  "last": 1123,
+  "speaker": "本郷",
+  "text": "はい、これ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0548",
+  "kind": "dialog",
+  "first": 1125,
+  "last": 1125,
+  "speaker": "霧島",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0549",
+  "kind": "dialog",
+  "first": 1126,
+  "last": 1126,
+  "speaker": "本郷",
+  "text": "あげるわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0550",
+  "kind": "dialog",
+  "first": 1127,
+  "last": 1128,
+  "speaker": "本郷",
+  "text": "飲めば、少し楽になると\n思うから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0551",
+  "kind": "dialog",
+  "first": 1129,
+  "last": 1129,
+  "speaker": "霧島",
+  "text": "ありがとうございますッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0552",
+  "kind": "dialog",
+  "first": 1130,
+  "last": 1130,
+  "speaker": "本郷",
+  "text": "あははッ。それじゃ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0553",
+  "kind": "dialog",
+  "first": 1133,
+  "last": 1134,
+  "speaker": "霧島",
+  "text": "はいッ、本郷さんも\n頑張って下さい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0554",
+  "kind": "dialog",
+  "first": 1135,
+  "last": 1135,
+  "speaker": "霧島",
+  "text": "それじゃ、僕も戻ろ―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0555",
+  "kind": "dialog",
+  "first": 1136,
+  "last": 1136,
+  "speaker": "少年の声",
+  "text": "おいッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0556",
+  "kind": "dialog",
+  "first": 1137,
+  "last": 1137,
+  "speaker": "霧島",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0557",
+  "kind": "dialog",
+  "first": 1138,
+  "last": 1138,
+  "speaker": "少年の声",
+  "text": "おいッ、諸羽―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0558",
+  "kind": "dialog",
+  "first": 1139,
+  "last": 1139,
+  "speaker": "霧島",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0559",
+  "kind": "dialog",
+  "first": 1140,
+  "last": 1140,
+  "speaker": "少年の声",
+  "text": "こっちだよ、こっちッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0560",
+  "kind": "dialog",
+  "first": 1141,
+  "last": 1141,
+  "speaker": "霧島",
+  "text": "…あッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0561",
+  "kind": "dialog",
+  "first": 1145,
+  "last": 1145,
+  "speaker": "京一",
+  "text": "よォ、やってるな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0562",
+  "kind": "dialog",
+  "first": 1146,
+  "last": 1147,
+  "speaker": "霧島",
+  "text": "京一先輩ッ！！\n来てくれたんですねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0563",
+  "kind": "dialog",
+  "first": 1149,
+  "last": 1149,
+  "speaker": "京一",
+  "text": "しッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0564",
+  "kind": "dialog",
+  "first": 1150,
+  "last": 1151,
+  "speaker": "京一",
+  "text": "（バカ野郎ッ―――、\n声がでけェよッ）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0565",
+  "kind": "dialog",
+  "first": 1152,
+  "last": 1152,
+  "speaker": "霧島",
+  "text": "（すッ、すいません）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0566",
+  "kind": "dialog",
+  "first": 1153,
+  "last": 1153,
+  "speaker": "霧島",
+  "text": "（でも、何で小声なんですか？）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0567",
+  "kind": "dialog",
+  "first": 1154,
+  "last": 1155,
+  "speaker": "京一",
+  "text": "（そりゃ、コスモ《あいつら》に見つから\nねェように―――）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0568",
+  "kind": "dialog",
+  "first": 1156,
+  "last": 1156,
+  "speaker": "京一",
+  "text": "（いや、別に何でもねェ）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0569",
+  "kind": "dialog",
+  "first": 1157,
+  "last": 1157,
+  "speaker": "霧島",
+  "text": "（……？）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0570",
+  "kind": "dialog",
+  "first": 1159,
+  "last": 1160,
+  "speaker": "京一",
+  "text": "それよりも、具合は\nどうなんだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0571",
+  "kind": "dialog",
+  "first": 1161,
+  "last": 1162,
+  "speaker": "霧島",
+  "text": "あッ、はい。順調です。\nあと少しで―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0572",
+  "kind": "dialog",
+  "first": 1164,
+  "last": 1165,
+  "speaker": "京一",
+  "text": "じゃなくて、お前の具合だよ、\nお前のッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0573",
+  "kind": "dialog",
+  "first": 1166,
+  "last": 1167,
+  "speaker": "霧島",
+  "text": "僕の…ですか？\n僕は、平気ですが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0574",
+  "kind": "dialog",
+  "first": 1169,
+  "last": 1170,
+  "speaker": "京一",
+  "text": "お前…俺の瞳《め》を\n誤魔化せると思ってるのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0575",
+  "kind": "dialog",
+  "first": 1171,
+  "last": 1171,
+  "speaker": "京一",
+  "text": "体調が、良くねェんだろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0576",
+  "kind": "dialog",
+  "first": 1172,
+  "last": 1173,
+  "speaker": "京一",
+  "text": "今日、アン子んトコで会った時から\n氣が弱まってたからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0577",
+  "kind": "dialog",
+  "first": 1174,
+  "last": 1175,
+  "speaker": "京一",
+  "text": "張り切るのもいいが、\n無理はしねェこった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0578",
+  "kind": "dialog",
+  "first": 1176,
+  "last": 1176,
+  "speaker": "京一",
+  "text": "ほら、こいつでも飲め。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0579",
+  "kind": "dialog",
+  "first": 1178,
+  "last": 1178,
+  "speaker": "霧島",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0580",
+  "kind": "dialog",
+  "first": 1179,
+  "last": 1179,
+  "speaker": "霧島",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0581",
+  "kind": "dialog",
+  "first": 1180,
+  "last": 1180,
+  "speaker": "京一",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0582",
+  "kind": "dialog",
+  "first": 1181,
+  "last": 1181,
+  "speaker": "霧島",
+  "text": "京一先輩…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0583",
+  "kind": "dialog",
+  "first": 1182,
+  "last": 1182,
+  "speaker": "京一",
+  "text": "ん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0584",
+  "kind": "dialog",
+  "first": 1183,
+  "last": 1183,
+  "speaker": "霧島",
+  "text": "先輩は、やっぱり凄いですッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0585",
+  "kind": "dialog",
+  "first": 1185,
+  "last": 1185,
+  "speaker": "京一",
+  "text": "しッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0586",
+  "kind": "dialog",
+  "first": 1186,
+  "last": 1186,
+  "speaker": "京一",
+  "text": "（声がでけェッ）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0587",
+  "kind": "dialog",
+  "first": 1187,
+  "last": 1187,
+  "speaker": "霧島",
+  "text": "先輩ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0588",
+  "kind": "dialog",
+  "first": 1189,
+  "last": 1189,
+  "speaker": "京一",
+  "text": "おッ、おわッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0589",
+  "kind": "dialog",
+  "first": 1190,
+  "last": 1191,
+  "speaker": "京一",
+  "text": "ばッ、バカ野郎ッ！！\n抱きつくなッ、諸羽―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0590",
+  "kind": "dialog",
+  "first": 1192,
+  "last": 1193,
+  "speaker": "霧島",
+  "text": "さすが、僕が\n尊敬する先輩ですッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0591",
+  "kind": "dialog",
+  "first": 1194,
+  "last": 1194,
+  "speaker": "京一",
+  "text": "はッ、離れろッ、諸羽ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0592",
+  "kind": "dialog",
+  "first": 1198,
+  "last": 1198,
+  "speaker": "劉",
+  "text": "何やってんや？ふたりとも。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0593",
+  "kind": "dialog",
+  "first": 1199,
+  "last": 1199,
+  "speaker": "京一",
+  "text": "げッ、劉ッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0594",
+  "kind": "dialog",
+  "first": 1203,
+  "last": 1204,
+  "speaker": "アラン",
+  "text": "ＨＡＨＡＨＡＨＡッ！！\nいつ来たネ、キョーチッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0595",
+  "kind": "dialog",
+  "first": 1205,
+  "last": 1205,
+  "speaker": "京一",
+  "text": "アッ、アランッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0596",
+  "kind": "dialog",
+  "first": 1207,
+  "last": 1208,
+  "speaker": "劉",
+  "text": "手伝いに来てくれたんか？\n助かったわ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0597",
+  "kind": "dialog",
+  "first": 1209,
+  "last": 1209,
+  "speaker": "京一",
+  "text": "いッ、いや、俺は―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0598",
+  "kind": "dialog",
+  "first": 1211,
+  "last": 1212,
+  "speaker": "アラン",
+  "text": "ＯＨッ！！\nサンクス、キョーチッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0599",
+  "kind": "dialog",
+  "first": 1214,
+  "last": 1215,
+  "speaker": "京一",
+  "text": "だから、違うって\nいってんだろッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0600",
+  "kind": "dialog",
+  "first": 1216,
+  "last": 1217,
+  "speaker": "京一",
+  "text": "それに、俺はキョーチ\nじゃねェッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0601",
+  "kind": "dialog",
+  "first": 1218,
+  "last": 1218,
+  "speaker": "京一",
+  "text": "キョ・ウ・イ・チだッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0602",
+  "kind": "dialog",
+  "first": 1219,
+  "last": 1219,
+  "speaker": "京一",
+  "text": "キョ・ウ・イ・チ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0603",
+  "kind": "dialog",
+  "first": 1221,
+  "last": 1222,
+  "speaker": "アラン",
+  "text": "ＯＨッ、ソンナに怒ると身体に\n良くないネ、キョーチ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0604",
+  "kind": "dialog",
+  "first": 1223,
+  "last": 1223,
+  "speaker": "京一",
+  "text": "てめェ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0605",
+  "kind": "dialog",
+  "first": 1224,
+  "last": 1224,
+  "speaker": "男の声",
+  "text": "おッ？蓬莱寺じゃないか―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0606",
+  "kind": "dialog",
+  "first": 1225,
+  "last": 1225,
+  "speaker": "京一",
+  "text": "うッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0607",
+  "kind": "dialog",
+  "first": 1228,
+  "last": 1229,
+  "speaker": "紫暮",
+  "text": "押忍ッ！！\n遅いぞ、蓬莱寺ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0608",
+  "kind": "dialog",
+  "first": 1230,
+  "last": 1231,
+  "speaker": "紫暮",
+  "text": "手伝いに来るなら、\nもっと早く来んかッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0609",
+  "kind": "dialog",
+  "first": 1232,
+  "last": 1233,
+  "speaker": "京一",
+  "text": "別に、俺は手伝いに\n来た訳じゃ―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0610",
+  "kind": "dialog",
+  "first": 1234,
+  "last": 1234,
+  "speaker": "男の声",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0611",
+  "kind": "dialog",
+  "first": 1237,
+  "last": 1237,
+  "speaker": "醍醐",
+  "text": "見つかってしまったな、京一。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0612",
+  "kind": "dialog",
+  "first": 1238,
+  "last": 1238,
+  "speaker": "京一",
+  "text": "醍醐―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0613",
+  "kind": "dialog",
+  "first": 1239,
+  "last": 1240,
+  "speaker": "醍醐",
+  "text": "あきらめろ。\nもう、逃げられんぞ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0614",
+  "kind": "dialog",
+  "first": 1242,
+  "last": 1242,
+  "speaker": "京一",
+  "text": "くそォ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0615",
+  "kind": "dialog",
+  "first": 1245,
+  "last": 1245,
+  "speaker": "本郷の声",
+  "text": "ホワイト―――ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0616",
+  "kind": "dialog",
+  "first": 1246,
+  "last": 1246,
+  "speaker": "本郷の声",
+  "text": "ホワイトッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0617",
+  "kind": "dialog",
+  "first": 1247,
+  "last": 1248,
+  "speaker": "霧島",
+  "text": "あッ、本郷さん―――、\nどうしたんですか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0618",
+  "kind": "dialog",
+  "first": 1250,
+  "last": 1250,
+  "speaker": "本郷",
+  "text": "ここにいたのね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0619",
+  "kind": "dialog",
+  "first": 1251,
+  "last": 1252,
+  "speaker": "本郷",
+  "text": "そこの社務所《しゃむしょ》に\n電話が来てるわよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0620",
+  "kind": "dialog",
+  "first": 1253,
+  "last": 1253,
+  "speaker": "霧島",
+  "text": "僕に？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0621",
+  "kind": "dialog",
+  "first": 1254,
+  "last": 1255,
+  "speaker": "本郷",
+  "text": "うふふふッ。\n出れば、わかるわよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0622",
+  "kind": "dialog",
+  "first": 1256,
+  "last": 1256,
+  "speaker": "霧島",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0623",
+  "kind": "dialog",
+  "first": 1257,
+  "last": 1258,
+  "speaker": "本郷",
+  "text": "さやかちゃんよ、\nさ・や・かちゃんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0624",
+  "kind": "dialog",
+  "first": 1259,
+  "last": 1259,
+  "speaker": "京一・紫暮",
+  "text": "さやかちゃんだとォ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0625",
+  "kind": "dialog",
+  "first": 1260,
+  "last": 1261,
+  "speaker": "霧島",
+  "text": "あれ、どうしたんだろう。\nもう、撮影が終わったのかな？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0626",
+  "kind": "dialog",
+  "first": 1262,
+  "last": 1263,
+  "speaker": "本郷",
+  "text": "ほら、ホワイト。\n急いで急いで。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0627",
+  "kind": "dialog",
+  "first": 1264,
+  "last": 1264,
+  "speaker": "霧島",
+  "text": "はッ、はいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0628",
+  "kind": "caption",
+  "first": 1271,
+  "last": 1271,
+  "speaker": null,
+  "text": "花園神社―――社務所内",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s174-0629",
+  "kind": "dialog",
+  "first": 1272,
+  "last": 1272,
+  "speaker": "霧島",
+  "text": "もしもし？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0630",
+  "kind": "dialog",
+  "first": 1273,
+  "last": 1273,
+  "speaker": "霧島",
+  "text": "もしもし、さやかちゃん？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0631",
+  "kind": "dialog",
+  "first": 1274,
+  "last": 1274,
+  "speaker": "電話の声",
+  "text": "「…もしもし」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0632",
+  "kind": "dialog",
+  "first": 1276,
+  "last": 1277,
+  "speaker": "霧島",
+  "text": "あれ、撮影は？\n今、どこにいるの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0633",
+  "kind": "dialog",
+  "first": 1278,
+  "last": 1279,
+  "speaker": "舞園の声",
+  "text": "「……。\n撮影は終わったわ」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0634",
+  "kind": "dialog",
+  "first": 1280,
+  "last": 1280,
+  "speaker": "舞園の声",
+  "text": "「…今は、新宿」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0635",
+  "kind": "dialog",
+  "first": 1281,
+  "last": 1281,
+  "speaker": "舞園の声",
+  "text": "「新宿中央公園にいるの」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0636",
+  "kind": "dialog",
+  "first": 1282,
+  "last": 1282,
+  "speaker": "舞園の声",
+  "text": "「どう、そっちは…」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0637",
+  "kind": "dialog",
+  "first": 1283,
+  "last": 1284,
+  "speaker": "霧島",
+  "text": "うッ、うん。\n順調だけど―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0638",
+  "kind": "dialog",
+  "first": 1285,
+  "last": 1286,
+  "speaker": "霧島",
+  "text": "どうしたの、さやかちゃん。\nなんだか、声が暗いよ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0639",
+  "kind": "dialog",
+  "first": 1287,
+  "last": 1287,
+  "speaker": "舞園の声",
+  "text": "「…そう？」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0640",
+  "kind": "dialog",
+  "first": 1288,
+  "last": 1288,
+  "speaker": "霧島",
+  "text": "うん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0641",
+  "kind": "dialog",
+  "first": 1289,
+  "last": 1290,
+  "speaker": "霧島",
+  "text": "仕事でイヤな事でも\n…あったの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0642",
+  "kind": "dialog",
+  "first": 1291,
+  "last": 1292,
+  "speaker": "舞園の声",
+  "text": "「イヤな事…？\nううん、別に…」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0643",
+  "kind": "dialog",
+  "first": 1293,
+  "last": 1293,
+  "speaker": "舞園の声",
+  "text": "「……」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0644",
+  "kind": "dialog",
+  "first": 1294,
+  "last": 1294,
+  "speaker": "霧島",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0645",
+  "kind": "dialog",
+  "first": 1295,
+  "last": 1296,
+  "speaker": "舞園の声",
+  "text": "「…ホントは、撮影が\nうまくいかなかったの」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0646",
+  "kind": "dialog",
+  "first": 1297,
+  "last": 1298,
+  "speaker": "霧島",
+  "text": "…え？\nそうなんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0647",
+  "kind": "dialog",
+  "first": 1299,
+  "last": 1300,
+  "speaker": "霧島",
+  "text": "（さやかちゃんが不調なんて、\n珍しいなァ…）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0648",
+  "kind": "dialog",
+  "first": 1301,
+  "last": 1302,
+  "speaker": "舞園の声",
+  "text": "「霧島くん…、\nあのね―――」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0649",
+  "kind": "dialog",
+  "first": 1303,
+  "last": 1303,
+  "speaker": "霧島",
+  "text": "えッ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0650",
+  "kind": "dialog",
+  "first": 1304,
+  "last": 1305,
+  "speaker": "舞園の声",
+  "text": "「…ううん、\nなんでもない」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0651",
+  "kind": "dialog",
+  "first": 1306,
+  "last": 1306,
+  "speaker": "霧島",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0652",
+  "kind": "dialog",
+  "first": 1307,
+  "last": 1307,
+  "speaker": "霧島",
+  "text": "そっちに迎えに行こうか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0653",
+  "kind": "dialog",
+  "first": 1308,
+  "last": 1308,
+  "speaker": "舞園の声",
+  "text": "「……」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0654",
+  "kind": "dialog",
+  "first": 1309,
+  "last": 1310,
+  "speaker": "霧島",
+  "text": "（様子がおかしいなァ。\nさやかちゃんらしくない）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0655",
+  "kind": "dialog",
+  "first": 1311,
+  "last": 1311,
+  "speaker": "霧島",
+  "text": "（どうしたんだろう…）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0656",
+  "kind": "dialog",
+  "first": 1312,
+  "last": 1312,
+  "speaker": "舞園の声",
+  "text": "「……」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0657",
+  "kind": "dialog",
+  "first": 1313,
+  "last": 1314,
+  "speaker": "霧島",
+  "text": "…さやかちゃん、\n僕、今からそっちに行くよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0658",
+  "kind": "dialog",
+  "first": 1315,
+  "last": 1316,
+  "speaker": "舞園の声",
+  "text": "「…うん。\n待ってる」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0659",
+  "kind": "dialog",
+  "first": 1317,
+  "last": 1317,
+  "speaker": "霧島",
+  "text": "（逢って、話を聞こう）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0660",
+  "kind": "dialog",
+  "first": 1318,
+  "last": 1319,
+  "speaker": "霧島",
+  "text": "（落ち込んでるなら、\n放っておけない…）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0661",
+  "kind": "dialog",
+  "first": 1320,
+  "last": 1321,
+  "speaker": "霧島",
+  "text": "今、新宿中央公園だね？\nすぐに行くから…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0662",
+  "kind": "dialog",
+  "first": 1322,
+  "last": 1323,
+  "speaker": "舞園の声",
+  "text": "「うん。\nありがとう…」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0663",
+  "kind": "dialog",
+  "first": 1324,
+  "last": 1324,
+  "speaker": "霧島",
+  "text": "中央公園のどの辺にいるの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0664",
+  "kind": "dialog",
+  "first": 1325,
+  "last": 1326,
+  "speaker": "舞園の声",
+  "text": "「前に一緒に来た時に通った\n桜の―――ッ！？」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0665",
+  "kind": "dialog",
+  "first": 1329,
+  "last": 1329,
+  "speaker": "舞園の声",
+  "text": "「いやッ…なにッ！？」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0666",
+  "kind": "dialog",
+  "first": 1331,
+  "last": 1331,
+  "speaker": "霧島",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0667",
+  "kind": "dialog",
+  "first": 1332,
+  "last": 1332,
+  "speaker": "舞園の声",
+  "text": "「やッ、やめてッ！！」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0668",
+  "kind": "dialog",
+  "first": 1333,
+  "last": 1333,
+  "speaker": "霧島",
+  "text": "どうしたの、さやかちゃんッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0669",
+  "kind": "dialog",
+  "first": 1335,
+  "last": 1335,
+  "speaker": "舞園の声",
+  "text": "「きッ、きゃあァァッッ！！」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0670",
+  "kind": "dialog",
+  "first": 1336,
+  "last": 1337,
+  "speaker": "霧島",
+  "text": "さやかちゃんッ！！\nさやかちゃん―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0671",
+  "kind": "dialog",
+  "first": 1338,
+  "last": 1338,
+  "speaker": "舞園の声",
+  "text": "「――――――」",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0672",
+  "kind": "dialog",
+  "first": 1339,
+  "last": 1339,
+  "speaker": "霧島",
+  "text": "さやかちゃん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0673",
+  "kind": "dialog",
+  "first": 1349,
+  "last": 1349,
+  "speaker": "京一",
+  "text": "どうした、諸羽。血相変えて。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0674",
+  "kind": "dialog",
+  "first": 1350,
+  "last": 1350,
+  "speaker": "霧島",
+  "text": "あッ、さやかちゃんがッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0675",
+  "kind": "dialog",
+  "first": 1352,
+  "last": 1353,
+  "speaker": "京一",
+  "text": "さやかちゃんに、\nなんかあったのかッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0676",
+  "kind": "dialog",
+  "first": 1354,
+  "last": 1355,
+  "speaker": "霧島",
+  "text": "突然、電話が切れて…、\n悲鳴が―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0677",
+  "kind": "dialog",
+  "first": 1357,
+  "last": 1358,
+  "speaker": "紫暮",
+  "text": "悲鳴だとッ！？\n場所は聞いたのかッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0678",
+  "kind": "dialog",
+  "first": 1359,
+  "last": 1360,
+  "speaker": "霧島",
+  "text": "中央公園ですッ。\n僕、ちょっと行ってみますッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0679",
+  "kind": "dialog",
+  "first": 1362,
+  "last": 1362,
+  "speaker": "紫暮",
+  "text": "待て、霧島ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0680",
+  "kind": "dialog",
+  "first": 1363,
+  "last": 1363,
+  "speaker": "霧島",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0681",
+  "kind": "dialog",
+  "first": 1365,
+  "last": 1366,
+  "speaker": "紫暮",
+  "text": "その…ひとりじゃ危険だッ。\n俺も行こうッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0682",
+  "kind": "dialog",
+  "first": 1367,
+  "last": 1368,
+  "speaker": "霧島",
+  "text": "あッ、すいません。\n心配して頂いて。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0683",
+  "kind": "dialog",
+  "first": 1369,
+  "last": 1369,
+  "speaker": "紫暮",
+  "text": "うッ、うむ…いや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0684",
+  "kind": "dialog",
+  "first": 1370,
+  "last": 1371,
+  "speaker": "霧島",
+  "text": "それじゃ行きましょう、\n紫暮さんッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0685",
+  "kind": "dialog",
+  "first": 1374,
+  "last": 1374,
+  "speaker": "紫暮",
+  "text": "おうッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0686",
+  "kind": "dialog",
+  "first": 1376,
+  "last": 1376,
+  "speaker": "京一",
+  "text": "ちょっと待てェェェェッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0687",
+  "kind": "dialog",
+  "first": 1377,
+  "last": 1377,
+  "speaker": "霧島",
+  "text": "京一先輩？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0688",
+  "kind": "dialog",
+  "first": 1379,
+  "last": 1379,
+  "speaker": "京一",
+  "text": "俺も行くぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0689",
+  "kind": "dialog",
+  "first": 1380,
+  "last": 1380,
+  "speaker": "霧島",
+  "text": "え…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0690",
+  "kind": "dialog",
+  "first": 1381,
+  "last": 1382,
+  "speaker": "京一",
+  "text": "諸羽…。\n俺は、お前の何だ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0691",
+  "kind": "dialog",
+  "first": 1383,
+  "last": 1383,
+  "speaker": "霧島",
+  "text": "はいッ、尊敬する先輩です。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0692",
+  "kind": "dialog",
+  "first": 1384,
+  "last": 1384,
+  "speaker": "京一",
+  "text": "そうだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0693",
+  "kind": "dialog",
+  "first": 1386,
+  "last": 1387,
+  "speaker": "京一",
+  "text": "その俺が、かわいい後輩を\nひとりで行かせるような真似を",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0694",
+  "kind": "dialog",
+  "first": 1388,
+  "last": 1388,
+  "speaker": "京一",
+  "text": "するとでも思ってるのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0695",
+  "kind": "dialog",
+  "first": 1389,
+  "last": 1390,
+  "speaker": "京一",
+  "text": "困っているお前を\n見捨てておける訳ねェだろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0696",
+  "kind": "dialog",
+  "first": 1391,
+  "last": 1391,
+  "speaker": "霧島",
+  "text": "京一…先輩。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0697",
+  "kind": "dialog",
+  "first": 1392,
+  "last": 1392,
+  "speaker": "霧島",
+  "text": "僕…僕…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0698",
+  "kind": "dialog",
+  "first": 1394,
+  "last": 1394,
+  "speaker": "京一",
+  "text": "いいって事よ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0699",
+  "kind": "dialog",
+  "first": 1396,
+  "last": 1397,
+  "speaker": "京一",
+  "text": "よしッ、それじゃ、\nさやかちゃんを救けに行くぜッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0700",
+  "kind": "dialog",
+  "first": 1398,
+  "last": 1398,
+  "speaker": "霧島",
+  "text": "はいッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0701",
+  "kind": "caption",
+  "first": 1406,
+  "last": 1406,
+  "speaker": null,
+  "text": "新宿区―――中央公園",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s174-0702",
+  "kind": "dialog",
+  "first": 1407,
+  "last": 1408,
+  "speaker": "舞園",
+  "text": "いい加減に、\n離してくださいッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0703",
+  "kind": "dialog",
+  "first": 1409,
+  "last": 1410,
+  "speaker": "男Ａ",
+  "text": "うへへへ、\n怒った声も可愛いねえ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0704",
+  "kind": "dialog",
+  "first": 1412,
+  "last": 1413,
+  "speaker": "舞園",
+  "text": "―――いやッ！！どうして、\nこんなコトするんですかッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0705",
+  "kind": "dialog",
+  "first": 1414,
+  "last": 1415,
+  "speaker": "男Ｂ",
+  "text": "それは…、\n君を護るためだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0706",
+  "kind": "dialog",
+  "first": 1423,
+  "last": 1423,
+  "speaker": "舞園",
+  "text": "きゃあァァァッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0707",
+  "kind": "dialog",
+  "first": 1425,
+  "last": 1426,
+  "speaker": "男Ｂ",
+  "text": "あァ～、いい声だね、\nさやかちゃん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0708",
+  "kind": "dialog",
+  "first": 1427,
+  "last": 1428,
+  "speaker": "中年の男",
+  "text": "これこれ、あまり手荒な真似を\nするものではありませんよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0709",
+  "kind": "dialog",
+  "first": 1429,
+  "last": 1429,
+  "speaker": "男Ｂ",
+  "text": "はい、教祖様。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0710",
+  "kind": "dialog",
+  "first": 1430,
+  "last": 1430,
+  "speaker": "教祖",
+  "text": "ほっほっほっ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0711",
+  "kind": "dialog",
+  "first": 1431,
+  "last": 1431,
+  "speaker": "舞園",
+  "text": "あなたたち、いったい―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0712",
+  "kind": "dialog",
+  "first": 1432,
+  "last": 1433,
+  "speaker": "教祖",
+  "text": "我々は、貴女《あなた》の唄声を\n保護するための団体です。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0713",
+  "kind": "dialog",
+  "first": 1434,
+  "last": 1434,
+  "speaker": "舞園",
+  "text": "え…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0714",
+  "kind": "dialog",
+  "first": 1435,
+  "last": 1435,
+  "speaker": "教祖",
+  "text": "貴女の唄声は美しい―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0715",
+  "kind": "dialog",
+  "first": 1436,
+  "last": 1436,
+  "speaker": "教祖",
+  "text": "鳥のさえずりよりも。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0716",
+  "kind": "dialog",
+  "first": 1437,
+  "last": 1437,
+  "speaker": "教祖",
+  "text": "樹々のざわめきよりも。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0717",
+  "kind": "dialog",
+  "first": 1438,
+  "last": 1438,
+  "speaker": "舞園",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0718",
+  "kind": "dialog",
+  "first": 1439,
+  "last": 1440,
+  "speaker": "教祖",
+  "text": "貴女の唄声は、\n永遠であるべきなのです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0719",
+  "kind": "dialog",
+  "first": 1441,
+  "last": 1441,
+  "speaker": "舞園",
+  "text": "永遠…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0720",
+  "kind": "dialog",
+  "first": 1442,
+  "last": 1442,
+  "speaker": "教祖",
+  "text": "そうです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0721",
+  "kind": "dialog",
+  "first": 1443,
+  "last": 1444,
+  "speaker": "教祖",
+  "text": "俗人どもに汚されず、\n天上の唄声として―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0722",
+  "kind": "dialog",
+  "first": 1445,
+  "last": 1445,
+  "speaker": "舞園",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0723",
+  "kind": "dialog",
+  "first": 1446,
+  "last": 1446,
+  "speaker": "教祖",
+  "text": "貴女は召されるのです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0724",
+  "kind": "dialog",
+  "first": 1447,
+  "last": 1448,
+  "speaker": "教祖",
+  "text": "そうすれば、貴女の唄は\n永遠に美しいまま残る。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0725",
+  "kind": "dialog",
+  "first": 1449,
+  "last": 1450,
+  "speaker": "舞園",
+  "text": "やッ、やめてッ、\n離して下さいッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0726",
+  "kind": "dialog",
+  "first": 1451,
+  "last": 1452,
+  "speaker": "教祖",
+  "text": "安心して下さい。\n我らも共に逝きますから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0727",
+  "kind": "dialog",
+  "first": 1453,
+  "last": 1454,
+  "speaker": "教祖",
+  "text": "さァ―――最期の唄を\n奏でてください。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0728",
+  "kind": "dialog",
+  "first": 1455,
+  "last": 1456,
+  "speaker": "教祖",
+  "text": "若く清らかな―――\n純真な姿をしている内に。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0729",
+  "kind": "dialog",
+  "first": 1457,
+  "last": 1458,
+  "speaker": "教祖",
+  "text": "我らを魅了した、\n天使のように澄んだ声で。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0730",
+  "kind": "dialog",
+  "first": 1461,
+  "last": 1462,
+  "speaker": "舞園",
+  "text": "いやァァァッ！！\n誰か、助けて―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0731",
+  "kind": "dialog",
+  "first": 1463,
+  "last": 1463,
+  "speaker": "教祖",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0732",
+  "kind": "dialog",
+  "first": 1464,
+  "last": 1465,
+  "speaker": "舞園",
+  "text": "助けてッ！！\n霧島く――んッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0733",
+  "kind": "dialog",
+  "first": 1466,
+  "last": 1466,
+  "speaker": "少年の声",
+  "text": "そこまでだッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0734",
+  "kind": "dialog",
+  "first": 1468,
+  "last": 1468,
+  "speaker": "教祖",
+  "text": "ん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0735",
+  "kind": "dialog",
+  "first": 1469,
+  "last": 1469,
+  "speaker": "少年の声",
+  "text": "今すぐ、その手を放せッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0736",
+  "kind": "dialog",
+  "first": 1470,
+  "last": 1470,
+  "speaker": "舞園",
+  "text": "霧島く―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0737",
+  "kind": "dialog",
+  "first": 1472,
+  "last": 1473,
+  "speaker": "京一",
+  "text": "野郎ッ！！きたねェ手で\nさやかちゃんに触りやがってッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0738",
+  "kind": "dialog",
+  "first": 1474,
+  "last": 1474,
+  "speaker": "舞園",
+  "text": "ほッ、蓬莱寺さん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0739",
+  "kind": "dialog",
+  "first": 1477,
+  "last": 1477,
+  "speaker": "京一",
+  "text": "蓬莱寺京一ッ、見・参ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0740",
+  "kind": "dialog",
+  "first": 1480,
+  "last": 1481,
+  "speaker": "紫暮",
+  "text": "さやかちゃん、少しの辛抱だッ！！\nすぐに助けるッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0741",
+  "kind": "dialog",
+  "first": 1482,
+  "last": 1482,
+  "speaker": "舞園",
+  "text": "紫暮さんも…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0742",
+  "kind": "dialog",
+  "first": 1484,
+  "last": 1484,
+  "speaker": "霧島",
+  "text": "さやかちゃんッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0743",
+  "kind": "dialog",
+  "first": 1485,
+  "last": 1486,
+  "speaker": "舞園",
+  "text": "霧島くんッ！！\n来てくれたのね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0744",
+  "kind": "dialog",
+  "first": 1487,
+  "last": 1487,
+  "speaker": "霧島",
+  "text": "うんッ、当たり前じゃないかッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0745",
+  "kind": "dialog",
+  "first": 1488,
+  "last": 1488,
+  "speaker": "舞園",
+  "text": "霧島くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0746",
+  "kind": "dialog",
+  "first": 1490,
+  "last": 1491,
+  "speaker": "京一",
+  "text": "よしッ、紫暮ッ。\nお前は、あいつらを頼むッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0747",
+  "kind": "dialog",
+  "first": 1492,
+  "last": 1493,
+  "speaker": "京一",
+  "text": "その隙に、俺はさやかちゃんを\n救け出すッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0748",
+  "kind": "dialog",
+  "first": 1495,
+  "last": 1495,
+  "speaker": "紫暮",
+  "text": "ちょっと待てッ、蓬莱寺ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0749",
+  "kind": "dialog",
+  "first": 1496,
+  "last": 1496,
+  "speaker": "京一",
+  "text": "ん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0750",
+  "kind": "dialog",
+  "first": 1498,
+  "last": 1499,
+  "speaker": "紫暮",
+  "text": "お前の方が、木刀をもっている分、\n闘いには有利だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0751",
+  "kind": "dialog",
+  "first": 1500,
+  "last": 1501,
+  "speaker": "紫暮",
+  "text": "お前が闘っている間に、俺の\n《二重存在《ト゛ッヘ゜ルケ゛ンカ゛ー》》で―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0752",
+  "kind": "dialog",
+  "first": 1503,
+  "last": 1503,
+  "speaker": "京一",
+  "text": "お前の方が、力《ハ゜ワー》あんだろがッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0753",
+  "kind": "dialog",
+  "first": 1505,
+  "last": 1505,
+  "speaker": "紫暮",
+  "text": "お前の方が、素早いだろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0754",
+  "kind": "dialog",
+  "first": 1507,
+  "last": 1507,
+  "speaker": "京一",
+  "text": "お前の方が―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0755",
+  "kind": "dialog",
+  "first": 1508,
+  "last": 1508,
+  "speaker": "紫暮",
+  "text": "いや、お前の方が―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0756",
+  "kind": "dialog",
+  "first": 1509,
+  "last": 1510,
+  "speaker": "少年の声",
+  "text": "やれやれ…心配して\n来てみたら、案の定や。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0757",
+  "kind": "dialog",
+  "first": 1511,
+  "last": 1511,
+  "speaker": "霧島",
+  "text": "あッ、劉さん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0758",
+  "kind": "dialog",
+  "first": 1514,
+  "last": 1514,
+  "speaker": "劉",
+  "text": "あのふたりは、放っとこ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0759",
+  "kind": "dialog",
+  "first": 1516,
+  "last": 1516,
+  "speaker": "劉",
+  "text": "はよ、舞園はんを救けんと。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0760",
+  "kind": "dialog",
+  "first": 1517,
+  "last": 1517,
+  "speaker": "霧島",
+  "text": "はいッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0761",
+  "kind": "dialog",
+  "first": 1520,
+  "last": 1521,
+  "speaker": "劉",
+  "text": "よっしゃッ、ええ返事や。\nほな、いくで―ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s174-0762",
+  "kind": "dialog",
+  "first": 1541,
+  "last": 1541,
+  "speaker": "舞園",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0763",
+  "kind": "dialog",
+  "first": 1543,
+  "last": 1543,
+  "speaker": "教祖",
+  "text": "貴女は召されるのです。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0764",
+  "kind": "dialog",
+  "first": 1545,
+  "last": 1546,
+  "speaker": "教祖",
+  "text": "そうすれば、貴女の唄は\n永遠に美しいまま残る。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0765",
+  "kind": "dialog",
+  "first": 1548,
+  "last": 1549,
+  "speaker": "舞園",
+  "text": "やッ、やめてッ、\n離して下さいッ！！",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0766",
+  "kind": "dialog",
+  "first": 1551,
+  "last": 1552,
+  "speaker": "教祖",
+  "text": "安心して下さい。\n我らも共に逝きますから。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0767",
+  "kind": "dialog",
+  "first": 1554,
+  "last": 1555,
+  "speaker": "教祖",
+  "text": "さァ―――最期の唄を\n奏でてください。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0768",
+  "kind": "dialog",
+  "first": 1557,
+  "last": 1558,
+  "speaker": "教祖",
+  "text": "若く清らかな―――\n純真な姿をしている内に。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0769",
+  "kind": "dialog",
+  "first": 1560,
+  "last": 1561,
+  "speaker": "教祖",
+  "text": "我らを魅了した、\n天使のように澄んだ声で。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0770",
+  "kind": "dialog",
+  "first": 1567,
+  "last": 1568,
+  "speaker": "舞園",
+  "text": "いやァァァッ！！\n誰か、助けて―――ッ！！",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0771",
+  "kind": "dialog",
+  "first": 1570,
+  "last": 1570,
+  "speaker": "教祖",
+  "text": "……。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0772",
+  "kind": "dialog",
+  "first": 1572,
+  "last": 1573,
+  "speaker": "舞園",
+  "text": "助けてッ！！\n霧島く――んッ！！",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0773",
+  "kind": "dialog",
+  "first": 1575,
+  "last": 1575,
+  "speaker": "少年の声",
+  "text": "そこまでだッ！！",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0774",
+  "kind": "dialog",
+  "first": 1579,
+  "last": 1579,
+  "speaker": "教祖",
+  "text": "ん…？",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0775",
+  "kind": "dialog",
+  "first": 1581,
+  "last": 1581,
+  "speaker": "少年の声",
+  "text": "今すぐ、その手を放せッ！！",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0776",
+  "kind": "dialog",
+  "first": 1583,
+  "last": 1583,
+  "speaker": "舞園",
+  "text": "霧島く―――、",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0777",
+  "kind": "dialog",
+  "first": 1586,
+  "last": 1587,
+  "speaker": "京一",
+  "text": "野郎ッ！！きたねェ手で\nさやかちゃんに触りやがってッ！！",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0778",
+  "kind": "dialog",
+  "first": 1589,
+  "last": 1589,
+  "speaker": "舞園",
+  "text": "ほッ、蓬莱寺さん…？",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0779",
+  "kind": "dialog",
+  "first": 1594,
+  "last": 1594,
+  "speaker": "京一",
+  "text": "蓬莱寺京一ッ、見・参ッ！！",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0780",
+  "kind": "dialog",
+  "first": 1600,
+  "last": 1601,
+  "speaker": "紫暮",
+  "text": "さやかちゃん、少しの辛抱だッ！！\nすぐに助けるッ！！",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s174-0781",
+  "kind": "dialog",
+  "first": 1603,
+  "last": 1603,
+  "speaker": "舞園",
+  "text": "紫暮さんも…。",
+  "end": "wc",
+  "eol": "\r"
+ }
+]

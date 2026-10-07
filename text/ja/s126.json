@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "s126-0001",
+  "kind": "caption",
+  "first": 2,
+  "last": 2,
+  "speaker": null,
+  "text": "渋谷区―――某所",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s126-0002",
+  "kind": "dialog",
+  "first": 5,
+  "last": 5,
+  "speaker": "唐栖",
+  "text": "クックックッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0003",
+  "kind": "dialog",
+  "first": 7,
+  "last": 8,
+  "speaker": "唐栖",
+  "text": "見るがいい…。\nついに、裁《さは゛》きの刻《とき》が来たんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0004",
+  "kind": "dialog",
+  "first": 11,
+  "last": 11,
+  "speaker": "唐栖",
+  "text": "これで、わかる…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0005",
+  "kind": "dialog",
+  "first": 12,
+  "last": 13,
+  "speaker": "唐栖",
+  "text": "僕たち―――人間の犯した\n罪の重さが。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0006",
+  "kind": "dialog",
+  "first": 14,
+  "last": 14,
+  "speaker": "唐栖",
+  "text": "見せてもらうよ、{pm}くん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0007",
+  "kind": "dialog",
+  "first": 15,
+  "last": 16,
+  "speaker": "唐栖",
+  "text": "君たちが信じるこの東京《ま　ち》が\nどうなるのかを―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0008",
+  "kind": "dialog",
+  "first": 21,
+  "last": 21,
+  "speaker": "少年の声",
+  "text": "亜里沙《あ　り　さ》…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0009",
+  "kind": "dialog",
+  "first": 23,
+  "last": 23,
+  "speaker": "少年の声",
+  "text": "亜里沙―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0010",
+  "kind": "caption",
+  "first": 25,
+  "last": 25,
+  "speaker": null,
+  "text": "新宿区桜ヶ丘中央病院",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s126-0011",
+  "kind": "dialog",
+  "first": 27,
+  "last": 27,
+  "speaker": "藤咲",
+  "text": "うゥ…ん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0012",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "少年の声",
+  "text": "亜里沙―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0013",
+  "kind": "dialog",
+  "first": 31,
+  "last": 31,
+  "speaker": "藤咲",
+  "text": "う…んん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0014",
+  "kind": "dialog",
+  "first": 33,
+  "last": 33,
+  "speaker": "嵯峨野",
+  "text": "目が覚めたかい、亜里沙。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0015",
+  "kind": "dialog",
+  "first": 34,
+  "last": 34,
+  "speaker": "藤咲",
+  "text": "麗《れい》…司《し゛》？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0016",
+  "kind": "dialog",
+  "first": 35,
+  "last": 35,
+  "speaker": "嵯峨野",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0017",
+  "kind": "dialog",
+  "first": 36,
+  "last": 37,
+  "speaker": "藤咲",
+  "text": "麗司ッ！！\n意識が戻ったのねッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0018",
+  "kind": "dialog",
+  "first": 38,
+  "last": 38,
+  "speaker": "嵯峨野",
+  "text": "うん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0019",
+  "kind": "dialog",
+  "first": 39,
+  "last": 39,
+  "speaker": "藤咲",
+  "text": "すぐ、先生を呼んで来るよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0020",
+  "kind": "dialog",
+  "first": 40,
+  "last": 40,
+  "speaker": "嵯峨野",
+  "text": "待って、亜里沙―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0021",
+  "kind": "dialog",
+  "first": 41,
+  "last": 41,
+  "speaker": "藤咲",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0022",
+  "kind": "dialog",
+  "first": 43,
+  "last": 44,
+  "speaker": "嵯峨野",
+  "text": "もうすぐ、闘いが始まる。\nつらく、苦しい闘いが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0023",
+  "kind": "dialog",
+  "first": 45,
+  "last": 46,
+  "speaker": "嵯峨野",
+  "text": "{pm}くん…。\n君は、勝つ事ができるのかい？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0024",
+  "kind": "dialog",
+  "first": 47,
+  "last": 47,
+  "speaker": "嵯峨野",
+  "text": "自分の心に負けずに―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0025",
+  "kind": "dialog",
+  "first": 51,
+  "last": 51,
+  "speaker": "道心",
+  "text": "おっとっと…。ひっく。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0026",
+  "kind": "dialog",
+  "first": 55,
+  "last": 56,
+  "speaker": "道心",
+  "text": "ちッ、おちおち酒も飲めやしねェ。\n危《あや》うく酒が溢《こほ゛》れる所だったわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0027",
+  "kind": "dialog",
+  "first": 58,
+  "last": 58,
+  "speaker": "道心",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0028",
+  "kind": "dialog",
+  "first": 60,
+  "last": 60,
+  "speaker": "道心",
+  "text": "柳生よ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0029",
+  "kind": "dialog",
+  "first": 61,
+  "last": 62,
+  "speaker": "道心",
+  "text": "人が、龍脈の力を得ようなどとは\nおこがましいとはおもわねェか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0030",
+  "kind": "dialog",
+  "first": 63,
+  "last": 64,
+  "speaker": "道心",
+  "text": "大地の力は、人の手に入らぬ\nからこそ価値がある。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0031",
+  "kind": "dialog",
+  "first": 65,
+  "last": 66,
+  "speaker": "道心",
+  "text": "おめェが、今まで求めてきたものの\n答えを、しかと見届けるがいい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0032",
+  "kind": "dialog",
+  "first": 67,
+  "last": 68,
+  "speaker": "道心",
+  "text": "長き刻《とき》の中を生きて来た\nおめェが正しいのかを…な。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0033",
+  "kind": "caption",
+  "first": 75,
+  "last": 75,
+  "speaker": null,
+  "text": "桜ヶ丘中央病院ロビ―",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s126-0034",
+  "kind": "dialog",
+  "first": 77,
+  "last": 77,
+  "speaker": "岩山",
+  "text": "この振動は…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0035",
+  "kind": "dialog",
+  "first": 78,
+  "last": 78,
+  "speaker": "岩山",
+  "text": "それに、この氣の乱れ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0036",
+  "kind": "dialog",
+  "first": 79,
+  "last": 79,
+  "speaker": "岩山",
+  "text": "あの時と同じだね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0037",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "岩山",
+  "text": "{pr35}―――。\n死ぬんじゃないよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0038",
+  "kind": "caption",
+  "first": 88,
+  "last": 88,
+  "speaker": null,
+  "text": "龍山邸",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s126-0039",
+  "kind": "dialog",
+  "first": 89,
+  "last": 89,
+  "speaker": "龍山",
+  "text": "む…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0040",
+  "kind": "dialog",
+  "first": 97,
+  "last": 97,
+  "speaker": "龍山",
+  "text": "いよいよ、始まりおったか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0041",
+  "kind": "dialog",
+  "first": 98,
+  "last": 98,
+  "speaker": "龍山",
+  "text": "柳生め…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0042",
+  "kind": "dialog",
+  "first": 108,
+  "last": 108,
+  "speaker": "龍山",
+  "text": "弦麻《け゛んま》よ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0043",
+  "kind": "dialog",
+  "first": 109,
+  "last": 110,
+  "speaker": "龍山",
+  "text": "あの若者たちの行く手を\n照らしてやってくれ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0044",
+  "kind": "dialog",
+  "first": 111,
+  "last": 112,
+  "speaker": "龍山",
+  "text": "お主《ぬし》の子どもが、\n闇に迷わぬ様に―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0045",
+  "kind": "dialog",
+  "first": 116,
+  "last": 117,
+  "speaker": "龍山",
+  "text": "この東京の全てが、あの若者たちの\n肩にかかっておるのじゃ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0046",
+  "kind": "caption",
+  "first": 135,
+  "last": 135,
+  "speaker": null,
+  "text": "上野寛永寺",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s126-0047",
+  "kind": "dialog",
+  "first": 136,
+  "last": 137,
+  "speaker": "醍醐",
+  "text": "くそッ、まるで、地の底から\n何かが這い上がって来るようだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0048",
+  "kind": "dialog",
+  "first": 139,
+  "last": 140,
+  "speaker": "京一",
+  "text": "あァ、こいつは\n急がねェとやばいぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0049",
+  "kind": "caption",
+  "first": 144,
+  "last": 144,
+  "speaker": null,
+  "text": "上野寛永寺―――境内",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s126-0050",
+  "kind": "dialog",
+  "first": 151,
+  "last": 151,
+  "speaker": "醍醐",
+  "text": "う…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0051",
+  "kind": "dialog",
+  "first": 152,
+  "last": 152,
+  "speaker": "京一",
+  "text": "なんだ、この感じは。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0052",
+  "kind": "dialog",
+  "first": 156,
+  "last": 156,
+  "speaker": "小蒔",
+  "text": "醍醐クン…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0053",
+  "kind": "dialog",
+  "first": 157,
+  "last": 157,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0054",
+  "kind": "dialog",
+  "first": 162,
+  "last": 162,
+  "speaker": "美里",
+  "text": "あァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0055",
+  "kind": "dialog",
+  "first": 163,
+  "last": 163,
+  "speaker": "美里",
+  "text": "感情が流れ込んで来る。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0056",
+  "kind": "dialog",
+  "first": 164,
+  "last": 164,
+  "speaker": "美里",
+  "text": "これは、憎悪―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0057",
+  "kind": "dialog",
+  "first": 165,
+  "last": 165,
+  "speaker": "美里",
+  "text": "哀しみ―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0058",
+  "kind": "dialog",
+  "first": 166,
+  "last": 166,
+  "speaker": "美里",
+  "text": "怒り―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0059",
+  "kind": "dialog",
+  "first": 167,
+  "last": 167,
+  "speaker": "美里",
+  "text": "やめて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0060",
+  "kind": "dialog",
+  "first": 168,
+  "last": 168,
+  "speaker": "美里",
+  "text": "お願い、そんな事―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0061",
+  "kind": "dialog",
+  "first": 174,
+  "last": 174,
+  "speaker": "小蒔",
+  "text": "葵ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0062",
+  "kind": "dialog",
+  "first": 181,
+  "last": 181,
+  "speaker": "男の声",
+  "text": "ふっふっふっ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0063",
+  "kind": "dialog",
+  "first": 182,
+  "last": 183,
+  "speaker": "男の声",
+  "text": "ようやく、俺の元《もと》へ\n辿《たと゛》り着いたな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0064",
+  "kind": "dialog",
+  "first": 184,
+  "last": 184,
+  "speaker": "醍醐",
+  "text": "誰だッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0065",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "男の声",
+  "text": "ふっふっふっ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0066",
+  "kind": "dialog",
+  "first": 194,
+  "last": 195,
+  "speaker": "柳生",
+  "text": "よく来たな。\n{pm}　{pn}―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0067",
+  "kind": "dialog",
+  "first": 196,
+  "last": 197,
+  "speaker": "柳生",
+  "text": "そして、菩薩眼《ほ゛さつか゛ん》の娘と\n《力》持つ者共よ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0068",
+  "kind": "dialog",
+  "first": 198,
+  "last": 199,
+  "speaker": "柳生",
+  "text": "すべては宿星《しゅくせい》によって定められた\n因果《いんか゛》の輪の内というわけか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0069",
+  "kind": "dialog",
+  "first": 200,
+  "last": 200,
+  "speaker": "京一",
+  "text": "てめェ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0070",
+  "kind": "dialog",
+  "first": 207,
+  "last": 207,
+  "speaker": "柳生",
+  "text": "ふっふっふっ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0071",
+  "kind": "dialog",
+  "first": 208,
+  "last": 208,
+  "speaker": "柳生",
+  "text": "俺の名は、柳生《やき゛ゅう》　宗祟《むねたか》。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0072",
+  "kind": "dialog",
+  "first": 209,
+  "last": 209,
+  "speaker": "醍醐",
+  "text": "貴様が、柳生…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0073",
+  "kind": "dialog",
+  "first": 210,
+  "last": 210,
+  "speaker": "柳生",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0074",
+  "kind": "dialog",
+  "first": 211,
+  "last": 212,
+  "speaker": "柳生",
+  "text": "貴様らは、実に\nよく働いてくれた。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0075",
+  "kind": "dialog",
+  "first": 213,
+  "last": 214,
+  "speaker": "柳生",
+  "text": "龍脈《りゅうみゃく》の《力》を\n活性化《かっせいか》させるために…な。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0076",
+  "kind": "dialog",
+  "first": 215,
+  "last": 215,
+  "speaker": "醍醐",
+  "text": "何だと…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0077",
+  "kind": "dialog",
+  "first": 217,
+  "last": 217,
+  "speaker": "柳生",
+  "text": "見ろ、この氣の奔流《ほんりゅう》を―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0078",
+  "kind": "dialog",
+  "first": 221,
+  "last": 221,
+  "speaker": "柳生",
+  "text": "聞くがいい、大地の鳴動《めいと゛う》を―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0079",
+  "kind": "dialog",
+  "first": 226,
+  "last": 226,
+  "speaker": "柳生",
+  "text": "ふっふっふっ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0080",
+  "kind": "dialog",
+  "first": 227,
+  "last": 227,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0081",
+  "kind": "dialog",
+  "first": 229,
+  "last": 230,
+  "speaker": "柳生",
+  "text": "そこで、見ているがいい。\nヒトの滅びる様《さま》を―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0082",
+  "kind": "dialog",
+  "first": 231,
+  "last": 231,
+  "speaker": "京一",
+  "text": "ふざけんじゃねェッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0083",
+  "kind": "dialog",
+  "first": 232,
+  "last": 233,
+  "speaker": "京一",
+  "text": "俺たちが、この場で\n引導《いんと゛う》を渡してやるぜッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0084",
+  "kind": "dialog",
+  "first": 236,
+  "last": 236,
+  "speaker": "柳生",
+  "text": "愚かな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0085",
+  "kind": "dialog",
+  "first": 237,
+  "last": 238,
+  "speaker": "柳生",
+  "text": "この俺を、斃《たお》せる\nつもりでいるのか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0086",
+  "kind": "dialog",
+  "first": 239,
+  "last": 240,
+  "speaker": "柳生",
+  "text": "俺を斃《たお》す事は、誰にもできぬ。\nたとえそれが、神であろうともな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0087",
+  "kind": "dialog",
+  "first": 242,
+  "last": 243,
+  "speaker": "柳生",
+  "text": "この無限《むけ゛ん》の刻《とき》の中を生きる俺を、\nたかがヒトが、斃《たお》せると思うか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0088",
+  "kind": "dialog",
+  "first": 244,
+  "last": 244,
+  "speaker": "醍醐",
+  "text": "無限の刻？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0089",
+  "kind": "dialog",
+  "first": 245,
+  "last": 245,
+  "speaker": "柳生",
+  "text": "そうだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0090",
+  "kind": "dialog",
+  "first": 246,
+  "last": 247,
+  "speaker": "柳生",
+  "text": "俺は、徳川治世の江戸時代に\n生《せい》を受け―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0091",
+  "kind": "dialog",
+  "first": 248,
+  "last": 249,
+  "speaker": "柳生",
+  "text": "以来、三百余年《よねん》の長き刻を\n生き続けて来た。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0092",
+  "kind": "dialog",
+  "first": 250,
+  "last": 251,
+  "speaker": "柳生",
+  "text": "この龍脈の《力》を\n手に入れるためにな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0093",
+  "kind": "dialog",
+  "first": 252,
+  "last": 253,
+  "speaker": "小蒔",
+  "text": "いッ、生き続けて\n来た―――って…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0094",
+  "kind": "dialog",
+  "first": 254,
+  "last": 255,
+  "speaker": "柳生",
+  "text": "ふっふっふっ…。\n貴様らには、理解できんだろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0095",
+  "kind": "dialog",
+  "first": 256,
+  "last": 257,
+  "speaker": "柳生",
+  "text": "平凡なヒトの生《せい》を受けた\n貴様らには。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0096",
+  "kind": "dialog",
+  "first": 261,
+  "last": 261,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0097",
+  "kind": "dialog",
+  "first": 265,
+  "last": 266,
+  "speaker": "柳生",
+  "text": "もうすぐ、新たな\n覇王《はおう》が誕生する。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0098",
+  "kind": "dialog",
+  "first": 267,
+  "last": 268,
+  "speaker": "柳生",
+  "text": "《器たる者》に、この地下に集まる\n龍脈の力が流れ込めば、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0099",
+  "kind": "dialog",
+  "first": 269,
+  "last": 270,
+  "speaker": "柳生",
+  "text": "偉大なる黄龍《こうりゅう》の力を\n手中に収める事ができる―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0100",
+  "kind": "dialog",
+  "first": 271,
+  "last": 271,
+  "speaker": "醍醐",
+  "text": "黄龍の力を…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0101",
+  "kind": "dialog",
+  "first": 273,
+  "last": 273,
+  "speaker": "柳生",
+  "text": "ふっふっふっ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0102",
+  "kind": "dialog",
+  "first": 274,
+  "last": 275,
+  "speaker": "柳生",
+  "text": "そうなれば、俺は黄龍の《力》を\nもった《器》を操り、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0103",
+  "kind": "dialog",
+  "first": 276,
+  "last": 277,
+  "speaker": "柳生",
+  "text": "この現世《うつしよ》を混沌《こんとん》の陰《かけ゛》に\n覆われた世界へ変えてみせる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0104",
+  "kind": "dialog",
+  "first": 280,
+  "last": 280,
+  "speaker": "小蒔",
+  "text": "そんなコトさせるもんかッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0105",
+  "kind": "dialog",
+  "first": 282,
+  "last": 283,
+  "speaker": "小蒔",
+  "text": "この東京を、キミの自由になんか\nさせてたまるかッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0106",
+  "kind": "dialog",
+  "first": 284,
+  "last": 284,
+  "speaker": "柳生",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0107",
+  "kind": "dialog",
+  "first": 287,
+  "last": 287,
+  "speaker": "醍醐",
+  "text": "柳生とかいったな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0108",
+  "kind": "dialog",
+  "first": 288,
+  "last": 289,
+  "speaker": "醍醐",
+  "text": "貴様が、その永《なか゛》い刻の中で何を見、\n何を聞いてきたかは知らないが、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0109",
+  "kind": "dialog",
+  "first": 290,
+  "last": 291,
+  "speaker": "醍醐",
+  "text": "人の歴史から見たら、たかが三百年\nの年月《としつき》を生きて来たに過ぎない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0110",
+  "kind": "dialog",
+  "first": 292,
+  "last": 293,
+  "speaker": "醍醐",
+  "text": "そんな奴に、この東京を\n滅ぼさせる訳にはいかん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0111",
+  "kind": "dialog",
+  "first": 295,
+  "last": 295,
+  "speaker": "柳生",
+  "text": "た《・》か《・》が《・》…だと？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0112",
+  "kind": "dialog",
+  "first": 298,
+  "last": 299,
+  "speaker": "柳生",
+  "text": "俺は、今まで、ずっと\nこの国の歴史を観《み》てきた。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0113",
+  "kind": "dialog",
+  "first": 300,
+  "last": 301,
+  "speaker": "柳生",
+  "text": "ヒトの無力さと\nヒトの愚かさを―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0114",
+  "kind": "dialog",
+  "first": 302,
+  "last": 303,
+  "speaker": "柳生",
+  "text": "そして、天命《てんめい》という、\nもって産まれた宿星《しゅくせい》の力を―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0115",
+  "kind": "dialog",
+  "first": 304,
+  "last": 305,
+  "speaker": "柳生",
+  "text": "因果《いんか゛》の流れは、全ての者に\n平等ではない…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0116",
+  "kind": "dialog",
+  "first": 306,
+  "last": 307,
+  "speaker": "柳生",
+  "text": "現世《うつしよ》に於《お》いて、その流れに逆《さか》らう\n事ができる《力》を得られるのは、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0117",
+  "kind": "dialog",
+  "first": 308,
+  "last": 308,
+  "speaker": "柳生",
+  "text": "天に選ばれた者だけなのだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0118",
+  "kind": "dialog",
+  "first": 309,
+  "last": 309,
+  "speaker": "京一",
+  "text": "ちッ、狂ってやがるぜ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0119",
+  "kind": "dialog",
+  "first": 311,
+  "last": 311,
+  "speaker": "柳生",
+  "text": "ふっふっふっ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0120",
+  "kind": "dialog",
+  "first": 312,
+  "last": 313,
+  "speaker": "柳生",
+  "text": "貴様ら―――ヒトに\n何がわかる…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0121",
+  "kind": "dialog",
+  "first": 314,
+  "last": 314,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0122",
+  "kind": "dialog",
+  "first": 317,
+  "last": 318,
+  "speaker": "美里",
+  "text": "人の歴史が愚かなもの\nだというなら、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0123",
+  "kind": "dialog",
+  "first": 319,
+  "last": 320,
+  "speaker": "美里",
+  "text": "その愚かな刻《とき》を生きてきた\nあなたは、何なの…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0124",
+  "kind": "dialog",
+  "first": 321,
+  "last": 322,
+  "speaker": "美里",
+  "text": "あなたは、その歴史の中で、\n泣いていた赤子と同じじゃない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0125",
+  "kind": "dialog",
+  "first": 323,
+  "last": 324,
+  "speaker": "美里",
+  "text": "何もできず、誰にも認められず、\nただ、泣いていただけの…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0126",
+  "kind": "dialog",
+  "first": 325,
+  "last": 325,
+  "speaker": "美里",
+  "text": "あなたは――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0127",
+  "kind": "dialog",
+  "first": 329,
+  "last": 329,
+  "speaker": "柳生",
+  "text": "ふっふっふっ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0128",
+  "kind": "dialog",
+  "first": 330,
+  "last": 330,
+  "speaker": "柳生",
+  "text": "よく口の廻《まわ》る女よ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0129",
+  "kind": "dialog",
+  "first": 331,
+  "last": 332,
+  "speaker": "柳生",
+  "text": "貴様らの《力》が\nいかに無力か―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0130",
+  "kind": "dialog",
+  "first": 333,
+  "last": 334,
+  "speaker": "柳生",
+  "text": "その考えが、いかに愚かか、\n教えなければわからぬか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0131",
+  "kind": "dialog",
+  "first": 335,
+  "last": 335,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0132",
+  "kind": "dialog",
+  "first": 337,
+  "last": 337,
+  "speaker": "柳生",
+  "text": "まあ良い…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0133",
+  "kind": "dialog",
+  "first": 339,
+  "last": 340,
+  "speaker": "柳生",
+  "text": "見せてやろう、\n俺の《力》を―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0134",
+  "kind": "dialog",
+  "first": 341,
+  "last": 342,
+  "speaker": "柳生",
+  "text": "俺が、刻の中で、\n何を観てきたか―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s126-0135",
+  "kind": "dialog",
+  "first": 352,
+  "last": 352,
+  "speaker": "柳生",
+  "text": "ふっふっふっ…。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s126-0136",
+  "kind": "dialog",
+  "first": 354,
+  "last": 354,
+  "speaker": "柳生",
+  "text": "よく口の廻《まわ》る女よ。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s126-0137",
+  "kind": "dialog",
+  "first": 356,
+  "last": 357,
+  "speaker": "柳生",
+  "text": "貴様らの《力》が\nいかに無力か―――、",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s126-0138",
+  "kind": "dialog",
+  "first": 359,
+  "last": 360,
+  "speaker": "柳生",
+  "text": "その考えが、いかに愚かか、\n教えなければわからぬか…。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s126-0139",
+  "kind": "dialog",
+  "first": 362,
+  "last": 362,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s126-0140",
+  "kind": "dialog",
+  "first": 366,
+  "last": 366,
+  "speaker": "柳生",
+  "text": "まあ良い…。",
+  "end": "wc",
+  "eol": "\r"
+ }
+]

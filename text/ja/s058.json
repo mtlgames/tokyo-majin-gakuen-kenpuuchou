@@ -1,0 +1,1092 @@
+[
+ {
+  "id": "s058-0001",
+  "kind": "dialog",
+  "first": 2,
+  "last": 2,
+  "speaker": "京一",
+  "text": "やったかッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0002",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "岩角",
+  "text": "ぐおおぉぉぉッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0003",
+  "kind": "dialog",
+  "first": 34,
+  "last": 35,
+  "speaker": "小蒔",
+  "text": "やったッ！！\n斃《たお》したよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0004",
+  "kind": "dialog",
+  "first": 36,
+  "last": 36,
+  "speaker": "美里",
+  "text": "ええ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0005",
+  "kind": "dialog",
+  "first": 41,
+  "last": 41,
+  "speaker": "京一",
+  "text": "へッ、ざまあみやがれッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0006",
+  "kind": "dialog",
+  "first": 43,
+  "last": 44,
+  "speaker": "京一",
+  "text": "俺たちにケンカ売ろうなんざ、\n百億年、早《はえ》ェぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0007",
+  "kind": "dialog",
+  "first": 45,
+  "last": 45,
+  "speaker": "美里",
+  "text": "うふふ、京一くんったら。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0008",
+  "kind": "dialog",
+  "first": 46,
+  "last": 46,
+  "speaker": "京一",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0009",
+  "kind": "dialog",
+  "first": 47,
+  "last": 47,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0010",
+  "kind": "dialog",
+  "first": 50,
+  "last": 50,
+  "speaker": "小蒔",
+  "text": "でも、みんな無事でよかった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0011",
+  "kind": "dialog",
+  "first": 52,
+  "last": 52,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0012",
+  "kind": "dialog",
+  "first": 55,
+  "last": 55,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0013",
+  "kind": "dialog",
+  "first": 56,
+  "last": 57,
+  "speaker": "醍醐",
+  "text": "みんな、すまん。\nいろいろ迷惑かけて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0014",
+  "kind": "dialog",
+  "first": 60,
+  "last": 60,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0015",
+  "kind": "dialog",
+  "first": 61,
+  "last": 61,
+  "speaker": "小蒔",
+  "text": "京一ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0016",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "京一",
+  "text": "今さら、どの面《ツラ》下げて、\n戻って来たんだよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0017",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0018",
+  "kind": "dialog",
+  "first": 65,
+  "last": 66,
+  "speaker": "京一",
+  "text": "いきなり姿くらましたかとおもえば\n今度は、いきなり現れやがって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0019",
+  "kind": "dialog",
+  "first": 67,
+  "last": 67,
+  "speaker": "小蒔",
+  "text": "京一ッ、そんないい方―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0020",
+  "kind": "dialog",
+  "first": 69,
+  "last": 69,
+  "speaker": "京一",
+  "text": "いいや。いわせてもらうぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0021",
+  "kind": "dialog",
+  "first": 70,
+  "last": 71,
+  "speaker": "京一",
+  "text": "こいつは、前から、\nてめェ勝手なトコがあんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0022",
+  "kind": "dialog",
+  "first": 72,
+  "last": 73,
+  "speaker": "京一",
+  "text": "なんでも、自分独《ひと》りで解決できる\nような面《ツラ》しやがって…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0023",
+  "kind": "dialog",
+  "first": 75,
+  "last": 76,
+  "speaker": "京一",
+  "text": "こんなヤツとこれからも一緒に\n闘わなきゃならねェなんてよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0024",
+  "kind": "dialog",
+  "first": 77,
+  "last": 77,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0025",
+  "kind": "dialog",
+  "first": 78,
+  "last": 78,
+  "speaker": "小蒔",
+  "text": "醍醐クン…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0026",
+  "kind": "dialog",
+  "first": 81,
+  "last": 82,
+  "speaker": "醍醐",
+  "text": "そうだな…、\n京一のいう通りかもしれん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0027",
+  "kind": "dialog",
+  "first": 83,
+  "last": 83,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0028",
+  "kind": "dialog",
+  "first": 84,
+  "last": 85,
+  "speaker": "醍醐",
+  "text": "俺がいれば、これからみんなにも\n迷惑がかかる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0029",
+  "kind": "dialog",
+  "first": 86,
+  "last": 86,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s058-0030",
+  "kind": "dialog",
+  "first": 88,
+  "last": 89,
+  "speaker": "醍醐",
+  "text": "{pr02}に美里…、\n今までありがとう。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s058-0031",
+  "kind": "dialog",
+  "first": 91,
+  "last": 91,
+  "speaker": "醍醐",
+  "text": "{pr02}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0032",
+  "kind": "dialog",
+  "first": 92,
+  "last": 93,
+  "speaker": "醍醐",
+  "text": "お前にも、随分と心配を\nかけたみたいだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0033",
+  "kind": "dialog",
+  "first": 94,
+  "last": 94,
+  "speaker": "醍醐",
+  "text": "すまなかった…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s058-0034",
+  "kind": "dialog",
+  "first": 96,
+  "last": 96,
+  "speaker": "醍醐",
+  "text": "{pr02}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0035",
+  "kind": "dialog",
+  "first": 97,
+  "last": 97,
+  "speaker": "醍醐",
+  "text": "すまなかった…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s058-0036",
+  "kind": "dialog",
+  "first": 99,
+  "last": 99,
+  "speaker": "醍醐",
+  "text": "{pr02}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0037",
+  "kind": "dialog",
+  "first": 100,
+  "last": 101,
+  "speaker": "醍醐",
+  "text": "お前にも、随分と心配を\nかけたみたいだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0038",
+  "kind": "dialog",
+  "first": 102,
+  "last": 102,
+  "speaker": "醍醐",
+  "text": "すまなかった…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s058-0039",
+  "kind": "dialog",
+  "first": 104,
+  "last": 104,
+  "speaker": "醍醐",
+  "text": "{pr02}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0040",
+  "kind": "dialog",
+  "first": 105,
+  "last": 105,
+  "speaker": "醍醐",
+  "text": "すまなかった…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s058-0041",
+  "kind": "dialog",
+  "first": 108,
+  "last": 108,
+  "speaker": "醍醐",
+  "text": "{pr02}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0042",
+  "kind": "dialog",
+  "first": 109,
+  "last": 110,
+  "speaker": "醍醐",
+  "text": "すべては俺の心の弱さが、\n招いた事だ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0043",
+  "kind": "dialog",
+  "first": 111,
+  "last": 111,
+  "speaker": "醍醐",
+  "text": "すまなかった…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s058-0044",
+  "kind": "dialog",
+  "first": 114,
+  "last": 114,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0045",
+  "kind": "dialog",
+  "first": 115,
+  "last": 115,
+  "speaker": "醍醐",
+  "text": "すまなかった…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s058-0046",
+  "kind": "dialog",
+  "first": 118,
+  "last": 118,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0047",
+  "kind": "dialog",
+  "first": 119,
+  "last": 119,
+  "speaker": "醍醐",
+  "text": "{pr02}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0048",
+  "kind": "dialog",
+  "first": 120,
+  "last": 121,
+  "speaker": "醍醐",
+  "text": "お前にも、随分と心配を\nかけたみたいだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0049",
+  "kind": "dialog",
+  "first": 122,
+  "last": 122,
+  "speaker": "醍醐",
+  "text": "すまなかった…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s058-0050",
+  "kind": "dialog",
+  "first": 123,
+  "last": 123,
+  "speaker": "美里",
+  "text": "醍醐くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0051",
+  "kind": "dialog",
+  "first": 125,
+  "last": 125,
+  "speaker": "醍醐",
+  "text": "桜井も…、ありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0052",
+  "kind": "dialog",
+  "first": 126,
+  "last": 126,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0053",
+  "kind": "dialog",
+  "first": 127,
+  "last": 128,
+  "speaker": "醍醐",
+  "text": "京一…、お前は、俺にとって\nかけがえのない友だった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0054",
+  "kind": "dialog",
+  "first": 129,
+  "last": 130,
+  "speaker": "醍醐",
+  "text": "お前に何とおもわれようと、俺は\nお前の事を忘れない…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0055",
+  "kind": "dialog",
+  "first": 131,
+  "last": 131,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0056",
+  "kind": "dialog",
+  "first": 132,
+  "last": 132,
+  "speaker": "醍醐",
+  "text": "もう会う事もないだろうが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0057",
+  "kind": "dialog",
+  "first": 133,
+  "last": 133,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0058",
+  "kind": "dialog",
+  "first": 136,
+  "last": 136,
+  "speaker": "京一",
+  "text": "いいたいコトはそれだけか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0059",
+  "kind": "dialog",
+  "first": 137,
+  "last": 137,
+  "speaker": "醍醐",
+  "text": "ん…、あ、ああ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0060",
+  "kind": "dialog",
+  "first": 138,
+  "last": 138,
+  "speaker": "京一",
+  "text": "そうか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0061",
+  "kind": "dialog",
+  "first": 139,
+  "last": 139,
+  "speaker": "京一",
+  "text": "ならいい――――――ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0062",
+  "kind": "dialog",
+  "first": 149,
+  "last": 149,
+  "speaker": "醍醐",
+  "text": "うッ―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0063",
+  "kind": "dialog",
+  "first": 152,
+  "last": 152,
+  "speaker": "美里",
+  "text": "あッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0064",
+  "kind": "dialog",
+  "first": 153,
+  "last": 153,
+  "speaker": "小蒔",
+  "text": "ちょ、ちょっと、京一ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0065",
+  "kind": "dialog",
+  "first": 155,
+  "last": 155,
+  "speaker": "京一",
+  "text": "醍醐―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0066",
+  "kind": "dialog",
+  "first": 156,
+  "last": 157,
+  "speaker": "京一",
+  "text": "前もいったとおもうが、\n俺たちはお前のなんだ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0067",
+  "kind": "dialog",
+  "first": 158,
+  "last": 158,
+  "speaker": "醍醐",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0068",
+  "kind": "dialog",
+  "first": 160,
+  "last": 161,
+  "speaker": "京一",
+  "text": "俺たちは、一緒に闘っている\n仲間じゃねェのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0069",
+  "kind": "dialog",
+  "first": 163,
+  "last": 164,
+  "speaker": "京一",
+  "text": "その仲間を信頼できねェで、\nこれから、鬼道衆のヤツらと",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0070",
+  "kind": "dialog",
+  "first": 165,
+  "last": 166,
+  "speaker": "京一",
+  "text": "闘っていけると\nおもってんのかよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0071",
+  "kind": "dialog",
+  "first": 167,
+  "last": 167,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0072",
+  "kind": "dialog",
+  "first": 169,
+  "last": 170,
+  "speaker": "京一",
+  "text": "これから、お前の大《・》切《・》な《・》も《・》の《・》を\n護っていけるとおもってんのかッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0073",
+  "kind": "dialog",
+  "first": 171,
+  "last": 171,
+  "speaker": "醍醐",
+  "text": "大切なもの…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0074",
+  "kind": "dialog",
+  "first": 172,
+  "last": 173,
+  "speaker": "京一",
+  "text": "俺たちは、お前の力に\nなれねェほど、無力か？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0075",
+  "kind": "dialog",
+  "first": 174,
+  "last": 174,
+  "speaker": "醍醐",
+  "text": "そんな事は…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0076",
+  "kind": "dialog",
+  "first": 175,
+  "last": 175,
+  "speaker": "京一",
+  "text": "じゃあ、もっと俺たちを信用しろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0077",
+  "kind": "dialog",
+  "first": 176,
+  "last": 176,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0078",
+  "kind": "dialog",
+  "first": 178,
+  "last": 179,
+  "speaker": "京一",
+  "text": "お前は俺の―――いや、俺たちの\nかけがえのねェ仲間だからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0079",
+  "kind": "dialog",
+  "first": 180,
+  "last": 180,
+  "speaker": "醍醐",
+  "text": "京一…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0080",
+  "kind": "dialog",
+  "first": 181,
+  "last": 181,
+  "speaker": "京一",
+  "text": "ふんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0081",
+  "kind": "dialog",
+  "first": 182,
+  "last": 182,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0082",
+  "kind": "dialog",
+  "first": 183,
+  "last": 183,
+  "speaker": "京一",
+  "text": "なんだよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0083",
+  "kind": "dialog",
+  "first": 184,
+  "last": 184,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0084",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "醍醐",
+  "text": "くくく…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0085",
+  "kind": "dialog",
+  "first": 186,
+  "last": 187,
+  "speaker": "醍醐",
+  "text": "俺も、京一に説教されるようじゃ、\nまだまだ、修行が足らんな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0086",
+  "kind": "dialog",
+  "first": 189,
+  "last": 189,
+  "speaker": "京一",
+  "text": "あッたりめェだッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0087",
+  "kind": "dialog",
+  "first": 190,
+  "last": 191,
+  "speaker": "京一",
+  "text": "こうみえても、\n俺は苦労人《くろうにん》だからなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0088",
+  "kind": "dialog",
+  "first": 192,
+  "last": 192,
+  "speaker": "醍醐",
+  "text": "ああ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0089",
+  "kind": "dialog",
+  "first": 194,
+  "last": 194,
+  "speaker": "京一",
+  "text": "けッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0090",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "醍醐",
+  "text": "ははは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0091",
+  "kind": "dialog",
+  "first": 198,
+  "last": 198,
+  "speaker": "小蒔",
+  "text": "醍醐クン…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0092",
+  "kind": "dialog",
+  "first": 200,
+  "last": 200,
+  "speaker": "醍醐",
+  "text": "京一、ありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0093",
+  "kind": "dialog",
+  "first": 201,
+  "last": 201,
+  "speaker": "醍醐",
+  "text": "俺は…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0094",
+  "kind": "dialog",
+  "first": 202,
+  "last": 203,
+  "speaker": "醍醐",
+  "text": "俺は、お前たちに\n会えて良かった…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0095",
+  "kind": "dialog",
+  "first": 206,
+  "last": 207,
+  "speaker": "京一",
+  "text": "ばッ、ばかやろーッ。\n恥ずかしいコトいうんじゃねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0096",
+  "kind": "dialog",
+  "first": 209,
+  "last": 209,
+  "speaker": "京一",
+  "text": "気色わりィヤツだなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0097",
+  "kind": "dialog",
+  "first": 210,
+  "last": 210,
+  "speaker": "醍醐",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0098",
+  "kind": "dialog",
+  "first": 211,
+  "last": 211,
+  "speaker": "美里",
+  "text": "うふふ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0099",
+  "kind": "dialog",
+  "first": 212,
+  "last": 212,
+  "speaker": "小蒔",
+  "text": "えへへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0100",
+  "kind": "dialog",
+  "first": 215,
+  "last": 216,
+  "speaker": "京一",
+  "text": "あー、腹減ったッ。\nさっさと、なんか食って帰ろうぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0101",
+  "kind": "dialog",
+  "first": 217,
+  "last": 218,
+  "speaker": "小蒔",
+  "text": "うんッ、そうだねッ。\nそうしよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0102",
+  "kind": "dialog",
+  "first": 219,
+  "last": 219,
+  "speaker": "京一",
+  "text": "よっしゃ、行こうぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0103",
+  "kind": "dialog",
+  "first": 220,
+  "last": 220,
+  "speaker": "美里",
+  "text": "ええ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0104",
+  "kind": "dialog",
+  "first": 222,
+  "last": 222,
+  "speaker": "小蒔",
+  "text": "あッ、そうだ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0105",
+  "kind": "dialog",
+  "first": 224,
+  "last": 224,
+  "speaker": "小蒔",
+  "text": "醍醐クン…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0106",
+  "kind": "dialog",
+  "first": 225,
+  "last": 225,
+  "speaker": "醍醐",
+  "text": "ん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0107",
+  "kind": "dialog",
+  "first": 226,
+  "last": 226,
+  "speaker": "小蒔",
+  "text": "えへへッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0108",
+  "kind": "dialog",
+  "first": 227,
+  "last": 227,
+  "speaker": "小蒔",
+  "text": "あのね…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s058-0109",
+  "kind": "dialog",
+  "first": 231,
+  "last": 231,
+  "speaker": "小蒔",
+  "text": "おかえりなさい―――。",
+  "end": "wc",
+  "eol": ""
+ }
+]

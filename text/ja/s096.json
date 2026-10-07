@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "s096-0001",
+  "kind": "caption",
+  "first": 4,
+  "last": 4,
+  "speaker": null,
+  "text": "サンシャイン通り",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s096-0002",
+  "kind": "dialog",
+  "first": 6,
+  "last": 7,
+  "speaker": "醍醐",
+  "text": "これで、\nようやくカタがついたな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0003",
+  "kind": "dialog",
+  "first": 8,
+  "last": 9,
+  "speaker": "京一",
+  "text": "あァ。まったく\nろくでもねェ事件だったぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0004",
+  "kind": "dialog",
+  "first": 13,
+  "last": 14,
+  "speaker": "美里",
+  "text": "でも、あの人が倒れた後、\nあの人の背後や、人々の中から、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0005",
+  "kind": "dialog",
+  "first": 15,
+  "last": 16,
+  "speaker": "美里",
+  "text": "解放されて飛び去る\n動物たちが見えたわ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0006",
+  "kind": "dialog",
+  "first": 17,
+  "last": 17,
+  "speaker": "美里",
+  "text": "本当はみんな…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0007",
+  "kind": "dialog",
+  "first": 18,
+  "last": 19,
+  "speaker": "美里",
+  "text": "ただ、寂《さひ゛》しかった\nだけなのかもしれない…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0008",
+  "kind": "dialog",
+  "first": 20,
+  "last": 20,
+  "speaker": "小蒔",
+  "text": "うん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0009",
+  "kind": "dialog",
+  "first": 21,
+  "last": 22,
+  "speaker": "小蒔",
+  "text": "ついさっき、目と鼻の先で\nあんなことがあったってのに、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0010",
+  "kind": "dialog",
+  "first": 23,
+  "last": 24,
+  "speaker": "小蒔",
+  "text": "この街を歩く人は、\n誰ひとり気付かないんだよね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0011",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "劉",
+  "text": "そうやな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0012",
+  "kind": "dialog",
+  "first": 28,
+  "last": 29,
+  "speaker": "劉",
+  "text": "ここは、\nわいが生まれ育った村なんかより、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0013",
+  "kind": "dialog",
+  "first": 30,
+  "last": 31,
+  "speaker": "劉",
+  "text": "ずっとおっきくて、便利で、キレイで\n人もぎょうさんおって……、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0014",
+  "kind": "dialog",
+  "first": 32,
+  "last": 33,
+  "speaker": "劉",
+  "text": "せやけど、なんや足《た》らんもんが\nあるような気ィするんや。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s096-0015",
+  "kind": "dialog",
+  "first": 35,
+  "last": 36,
+  "speaker": "劉",
+  "text": "なんや、無性に寂しい気分に\nなったりせェへんか？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s096-0016",
+  "kind": "dialog",
+  "first": 39,
+  "last": 40,
+  "speaker": "劉",
+  "text": "{pr19}…。\nお前、ほんまにええやっちゃな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0017",
+  "kind": "dialog",
+  "first": 41,
+  "last": 41,
+  "speaker": "劉",
+  "text": "お前なら……、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0018",
+  "kind": "dialog",
+  "first": 42,
+  "last": 42,
+  "speaker": "劉",
+  "text": "きっと、大丈夫や。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s096-0019",
+  "kind": "dialog",
+  "first": 44,
+  "last": 44,
+  "speaker": "劉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0020",
+  "kind": "dialog",
+  "first": 45,
+  "last": 46,
+  "speaker": "劉",
+  "text": "わいな、この事件の中で\nひとつおもったことがあるんや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0021",
+  "kind": "dialog",
+  "first": 47,
+  "last": 48,
+  "speaker": "劉",
+  "text": "あの火怒呂《ほと゛ろ》っちゅう奴が使役《しえき》しとった\n霊はみな、強い意志を持っとった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0022",
+  "kind": "dialog",
+  "first": 49,
+  "last": 50,
+  "speaker": "劉",
+  "text": "生きたい、喰いたい、\n恨みを晴らしたい―――ちゅうてな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0023",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "劉",
+  "text": "せやのに、こうしてちゃんと\n生きとる人間の方が、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0024",
+  "kind": "dialog",
+  "first": 53,
+  "last": 54,
+  "speaker": "劉",
+  "text": "なんや、\n魂のない抜け殻《か゛ら》っちゅうか…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0025",
+  "kind": "dialog",
+  "first": 56,
+  "last": 57,
+  "speaker": "劉",
+  "text": "ハハハッ、まァ、なんや、\n理不尽な感じがしてな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s096-0026",
+  "kind": "dialog",
+  "first": 59,
+  "last": 59,
+  "speaker": "劉",
+  "text": "そうやな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0027",
+  "kind": "dialog",
+  "first": 60,
+  "last": 61,
+  "speaker": "劉",
+  "text": "あんたには、ええ仲間が\nこんなにおるんや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0028",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "劉",
+  "text": "寂しいなんてこと、\nあらへんわなッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s096-0029",
+  "kind": "dialog",
+  "first": 66,
+  "last": 67,
+  "speaker": "劉",
+  "text": "なッ、なんやッ！！\nわいは別に……、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0030",
+  "kind": "dialog",
+  "first": 68,
+  "last": 69,
+  "speaker": "劉",
+  "text": "もうなんも、\n寂しいことなんてないんや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0031",
+  "kind": "dialog",
+  "first": 71,
+  "last": 71,
+  "speaker": "劉",
+  "text": "わいは…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0032",
+  "kind": "dialog",
+  "first": 72,
+  "last": 73,
+  "speaker": "劉",
+  "text": "わいは…もうとうの昔に、\n天涯孤独《てんか゛いこと゛く》の身の上なんやからな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s096-0033",
+  "kind": "dialog",
+  "first": 77,
+  "last": 78,
+  "speaker": "劉",
+  "text": "さってと、\n一件落着したことやし、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s096-0034",
+  "kind": "dialog",
+  "first": 80,
+  "last": 80,
+  "speaker": "劉",
+  "text": "わい、そろそろ帰るわッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s096-0035",
+  "kind": "dialog",
+  "first": 84,
+  "last": 85,
+  "speaker": "美里",
+  "text": "劉くん…、\n行ってしまうの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0036",
+  "kind": "dialog",
+  "first": 86,
+  "last": 87,
+  "speaker": "小蒔",
+  "text": "まさか、\nもう、会えないとか…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s096-0037",
+  "kind": "dialog",
+  "first": 91,
+  "last": 91,
+  "speaker": "霧島",
+  "text": "そんな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0038",
+  "kind": "dialog",
+  "first": 92,
+  "last": 92,
+  "speaker": "霧島",
+  "text": "もう、会えないんですか？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s096-0039",
+  "kind": "dialog",
+  "first": 94,
+  "last": 94,
+  "speaker": "劉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0040",
+  "kind": "dialog",
+  "first": 97,
+  "last": 98,
+  "speaker": "劉",
+  "text": "あんたらには、これからまだ\nやらなあかんコトがあるはずや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0041",
+  "kind": "dialog",
+  "first": 99,
+  "last": 99,
+  "speaker": "劉",
+  "text": "そして、それはわいも同じや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0042",
+  "kind": "dialog",
+  "first": 100,
+  "last": 101,
+  "speaker": "劉",
+  "text": "わいは…そのために\nこの日本に来たんやからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0043",
+  "kind": "dialog",
+  "first": 102,
+  "last": 102,
+  "speaker": "美里",
+  "text": "劉くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0044",
+  "kind": "dialog",
+  "first": 104,
+  "last": 105,
+  "speaker": "劉",
+  "text": "はははッ、わいのコトなんて\n気にせんでえェで。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0045",
+  "kind": "dialog",
+  "first": 106,
+  "last": 107,
+  "speaker": "劉",
+  "text": "まァ、そういうこっちゃから、\nあんたらもがんばりやッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0046",
+  "kind": "dialog",
+  "first": 108,
+  "last": 108,
+  "speaker": "劉",
+  "text": "ほな…元気でなッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0047",
+  "kind": "dialog",
+  "first": 111,
+  "last": 111,
+  "speaker": "京一",
+  "text": "ちょっと待て！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0048",
+  "kind": "dialog",
+  "first": 113,
+  "last": 114,
+  "speaker": "京一",
+  "text": "お前さっき、\n妙なこといってたよな？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0049",
+  "kind": "dialog",
+  "first": 115,
+  "last": 115,
+  "speaker": "美里",
+  "text": "そういえば…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0050",
+  "kind": "dialog",
+  "first": 116,
+  "last": 117,
+  "speaker": "美里",
+  "text": "さっき、\nあの火怒呂って人に――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0051",
+  "kind": "dialog",
+  "first": 120,
+  "last": 121,
+  "speaker": "劉",
+  "text": "あァ？\nわい、何やいうたかいな？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0052",
+  "kind": "dialog",
+  "first": 122,
+  "last": 123,
+  "speaker": "劉",
+  "text": "ううッ、\n全ッ然おもいだせへん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0053",
+  "kind": "dialog",
+  "first": 125,
+  "last": 126,
+  "speaker": "劉",
+  "text": "ひょっとして、わいにもなんや、\nおかしなもんが憑いとったのかもな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0054",
+  "kind": "dialog",
+  "first": 127,
+  "last": 128,
+  "speaker": "劉",
+  "text": "ちゅうわけで、\nほな、さいならッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0055",
+  "kind": "dialog",
+  "first": 130,
+  "last": 130,
+  "speaker": "京一",
+  "text": "あッ、てめェ―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0056",
+  "kind": "dialog",
+  "first": 132,
+  "last": 132,
+  "speaker": "醍醐",
+  "text": "あいつ…何か知っているな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0057",
+  "kind": "dialog",
+  "first": 133,
+  "last": 133,
+  "speaker": "醍醐",
+  "text": "一体、何者なんだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0058",
+  "kind": "dialog",
+  "first": 136,
+  "last": 136,
+  "speaker": "小蒔",
+  "text": "うん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0059",
+  "kind": "dialog",
+  "first": 137,
+  "last": 138,
+  "speaker": "小蒔",
+  "text": "劉クンの、やらなきゃいけないコト\nって、何なんだろう…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0060",
+  "kind": "dialog",
+  "first": 139,
+  "last": 139,
+  "speaker": "京一",
+  "text": "さァな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0061",
+  "kind": "dialog",
+  "first": 140,
+  "last": 141,
+  "speaker": "京一",
+  "text": "けど、本人に話す気がねェんだ。\n詮索《せんさく》したってしょうがねェだろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0062",
+  "kind": "dialog",
+  "first": 144,
+  "last": 144,
+  "speaker": "美里",
+  "text": "そうね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0063",
+  "kind": "dialog",
+  "first": 145,
+  "last": 146,
+  "speaker": "美里",
+  "text": "それじゃあ、私たちも\nそろそろ帰りましょう。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s096-0064",
+  "kind": "dialog",
+  "first": 148,
+  "last": 148,
+  "speaker": "劉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0065",
+  "kind": "dialog",
+  "first": 150,
+  "last": 150,
+  "speaker": "劉",
+  "text": "なんや、腹が減ってもうたなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0066",
+  "kind": "dialog",
+  "first": 151,
+  "last": 152,
+  "speaker": "小蒔",
+  "text": "あッ、\nボクもボクもッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0067",
+  "kind": "dialog",
+  "first": 153,
+  "last": 154,
+  "speaker": "小蒔",
+  "text": "もう、さっきから、\nお腹が鳴りっぱなしッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0068",
+  "kind": "dialog",
+  "first": 156,
+  "last": 157,
+  "speaker": "劉",
+  "text": "おッ、なんや\n小蒔はんとは気があうなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0069",
+  "kind": "dialog",
+  "first": 158,
+  "last": 159,
+  "speaker": "劉",
+  "text": "それやったら、これからみんなで\nラーメンでも食いに行こか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0070",
+  "kind": "dialog",
+  "first": 160,
+  "last": 161,
+  "speaker": "劉",
+  "text": "わい、池袋やったら、\nええとこ知ってんねん！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0071",
+  "kind": "dialog",
+  "first": 164,
+  "last": 164,
+  "speaker": "醍醐",
+  "text": "結局こうなるんだな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s096-0072",
+  "kind": "dialog",
+  "first": 166,
+  "last": 167,
+  "speaker": "醍醐",
+  "text": "まァ、たまには違う所で\n食うのも悪くないがな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s096-0073",
+  "kind": "dialog",
+  "first": 171,
+  "last": 171,
+  "speaker": "霧島",
+  "text": "僕も賛成ですッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0074",
+  "kind": "dialog",
+  "first": 172,
+  "last": 173,
+  "speaker": "霧島",
+  "text": "やっぱりラーメンは、大勢で\n食べるのが最高ですよねッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s096-0075",
+  "kind": "dialog",
+  "first": 177,
+  "last": 178,
+  "speaker": "美里",
+  "text": "うふふ。\nそれもそうね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0076",
+  "kind": "dialog",
+  "first": 179,
+  "last": 180,
+  "speaker": "美里",
+  "text": "それじゃあ、劉くんに\n案内してもらおうかしら。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0077",
+  "kind": "dialog",
+  "first": 183,
+  "last": 184,
+  "speaker": "京一",
+  "text": "その前に、劉。\nききたいことがあんだけどよ、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0078",
+  "kind": "dialog",
+  "first": 185,
+  "last": 186,
+  "speaker": "京一",
+  "text": "お前さっき、\n妙なコトいってたよな？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0079",
+  "kind": "dialog",
+  "first": 189,
+  "last": 189,
+  "speaker": "小蒔",
+  "text": "そういえば…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0080",
+  "kind": "dialog",
+  "first": 190,
+  "last": 191,
+  "speaker": "小蒔",
+  "text": "火怒呂ってヤツに\n会った時――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0081",
+  "kind": "dialog",
+  "first": 192,
+  "last": 193,
+  "speaker": "小蒔",
+  "text": "劉クン…なんかすごく\nコワイ顔してたよね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0082",
+  "kind": "dialog",
+  "first": 194,
+  "last": 195,
+  "speaker": "劉",
+  "text": "あァ？\nわいの顔が怖いやてッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0083",
+  "kind": "dialog",
+  "first": 198,
+  "last": 199,
+  "speaker": "劉",
+  "text": "ううッ、小蒔はん、\nそらヒドイわァ～。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0084",
+  "kind": "dialog",
+  "first": 200,
+  "last": 201,
+  "speaker": "劉",
+  "text": "わいかて、好きでこないな細目に\n生まれてきたわけやないで？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0085",
+  "kind": "dialog",
+  "first": 202,
+  "last": 203,
+  "speaker": "劉",
+  "text": "この傷かて、なんも好きこのんで\nつけてるわけやあらへんのにィ～。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0086",
+  "kind": "dialog",
+  "first": 204,
+  "last": 205,
+  "speaker": "劉",
+  "text": "こんなお茶目なわいを、\n恐いやなんてェ～ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0087",
+  "kind": "dialog",
+  "first": 206,
+  "last": 207,
+  "speaker": "小蒔",
+  "text": "えッ！？\nゴメン、ボク…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0088",
+  "kind": "dialog",
+  "first": 208,
+  "last": 208,
+  "speaker": "小蒔",
+  "text": "そんなつもりじゃ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0089",
+  "kind": "dialog",
+  "first": 211,
+  "last": 212,
+  "speaker": "劉",
+  "text": "ちゅうわけで、\nまッ、気のせいやで気のせいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0090",
+  "kind": "dialog",
+  "first": 213,
+  "last": 213,
+  "speaker": "劉",
+  "text": "ほな、行こ行こッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0091",
+  "kind": "dialog",
+  "first": 214,
+  "last": 215,
+  "speaker": "劉",
+  "text": "はようせんと、\n店閉まってまうでーッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0092",
+  "kind": "dialog",
+  "first": 217,
+  "last": 217,
+  "speaker": "小蒔",
+  "text": "あッ、ウソ泣きしたなッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0093",
+  "kind": "dialog",
+  "first": 218,
+  "last": 219,
+  "speaker": "京一",
+  "text": "この―――、\n待ちやがれ、劉ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0094",
+  "kind": "dialog",
+  "first": 221,
+  "last": 221,
+  "speaker": "醍醐",
+  "text": "あいつ…何か知っているな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0095",
+  "kind": "dialog",
+  "first": 222,
+  "last": 222,
+  "speaker": "醍醐",
+  "text": "一体、何者なんだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0096",
+  "kind": "dialog",
+  "first": 225,
+  "last": 226,
+  "speaker": "美里",
+  "text": "えェ…でも、\n今はもう、私たちの仲間だもの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0097",
+  "kind": "dialog",
+  "first": 227,
+  "last": 227,
+  "speaker": "美里",
+  "text": "いつかきっと…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0098",
+  "kind": "dialog",
+  "first": 228,
+  "last": 228,
+  "speaker": "美里",
+  "text": "話してくれるわ…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s096-0099",
+  "kind": "dialog",
+  "first": 236,
+  "last": 237,
+  "speaker": "火怒呂",
+  "text": "ううッ…。\nあいつら…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0100",
+  "kind": "dialog",
+  "first": 238,
+  "last": 239,
+  "speaker": "火怒呂",
+  "text": "うぐッ…。\n許さねェ……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0101",
+  "kind": "dialog",
+  "first": 241,
+  "last": 241,
+  "speaker": "火怒呂",
+  "text": "―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0102",
+  "kind": "dialog",
+  "first": 244,
+  "last": 244,
+  "speaker": "火怒呂",
+  "text": "あんたは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0103",
+  "kind": "dialog",
+  "first": 245,
+  "last": 246,
+  "speaker": "火怒呂",
+  "text": "あんたが…あんたが、\nやれっていうから、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0104",
+  "kind": "dialog",
+  "first": 247,
+  "last": 247,
+  "speaker": "火怒呂",
+  "text": "俺は……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0105",
+  "kind": "dialog",
+  "first": 250,
+  "last": 250,
+  "speaker": "火怒呂",
+  "text": "―――！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0106",
+  "kind": "dialog",
+  "first": 251,
+  "last": 252,
+  "speaker": "火怒呂",
+  "text": "なッ…何すんだよ…。\n待て…待ってくれ…！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0107",
+  "kind": "dialog",
+  "first": 255,
+  "last": 255,
+  "speaker": "火怒呂",
+  "text": "助けて――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s096-0108",
+  "kind": "dialog",
+  "first": 262,
+  "last": 262,
+  "speaker": "火怒呂",
+  "text": "ぎゃああああああああああッ！！",
+  "end": "wc",
+  "eol": ""
+ }
+]

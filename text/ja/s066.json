@@ -1,0 +1,3632 @@
+[
+ {
+  "id": "s066-0001",
+  "kind": "caption",
+  "first": 20,
+  "last": 20,
+  "speaker": null,
+  "text": "文京区―――目赤不動",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s066-0002",
+  "kind": "dialog",
+  "first": 22,
+  "last": 23,
+  "speaker": "小蒔",
+  "text": "あったあったッ。\nこれが祠《ほこら》だね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0003",
+  "kind": "dialog",
+  "first": 24,
+  "last": 24,
+  "speaker": "醍醐",
+  "text": "これが、目赤不動《めあかふと゛う》の祠か。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0004",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "醍醐",
+  "text": "よし―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0005",
+  "kind": "dialog",
+  "first": 26,
+  "last": 26,
+  "speaker": "醍醐",
+  "text": "宝珠《ほうし゛ゅ》を納《おさ》めるぞ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0006",
+  "kind": "dialog",
+  "first": 44,
+  "last": 44,
+  "speaker": "小蒔",
+  "text": "へェ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0007",
+  "kind": "dialog",
+  "first": 45,
+  "last": 45,
+  "speaker": "醍醐",
+  "text": "封印できたらしいな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0008",
+  "kind": "dialog",
+  "first": 47,
+  "last": 48,
+  "speaker": "京一",
+  "text": "これで、残りは、\nあと、ひとつだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0009",
+  "kind": "dialog",
+  "first": 49,
+  "last": 49,
+  "speaker": "醍醐",
+  "text": "ああ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0010",
+  "kind": "dialog",
+  "first": 55,
+  "last": 55,
+  "speaker": "水角",
+  "text": "うぎゃァァァァッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0011",
+  "kind": "dialog",
+  "first": 57,
+  "last": 58,
+  "speaker": "水角",
+  "text": "こ…このような処《ところ》で、\nこのような処《ところ》でェェェッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0012",
+  "kind": "dialog",
+  "first": 60,
+  "last": 60,
+  "speaker": "水角",
+  "text": "こ…、九角《こつ゛ぬ》さまァ―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0013",
+  "kind": "dialog",
+  "first": 77,
+  "last": 77,
+  "speaker": "風角",
+  "text": "う…、ぐおぉぉぉッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0014",
+  "kind": "dialog",
+  "first": 78,
+  "last": 78,
+  "speaker": "アラン",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0015",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "風角",
+  "text": "九角様ぁぁぁぁぁッ、\n御許しをぉぉぉぉぉッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0016",
+  "kind": "dialog",
+  "first": 97,
+  "last": 97,
+  "speaker": "炎角",
+  "text": "うぉぉぉぉッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0017",
+  "kind": "dialog",
+  "first": 99,
+  "last": 100,
+  "speaker": "炎角",
+  "text": "そんな馬鹿な…、\n人間ごときが俺様を―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0018",
+  "kind": "dialog",
+  "first": 101,
+  "last": 101,
+  "speaker": "炎角",
+  "text": "たかが、人間が…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0019",
+  "kind": "dialog",
+  "first": 102,
+  "last": 102,
+  "speaker": "炎角",
+  "text": "うぉぉぉぉ―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0020",
+  "kind": "dialog",
+  "first": 118,
+  "last": 118,
+  "speaker": "京一",
+  "text": "やったかッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0021",
+  "kind": "dialog",
+  "first": 120,
+  "last": 120,
+  "speaker": "岩角",
+  "text": "ぐおおぉぉぉッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0022",
+  "kind": "dialog",
+  "first": 137,
+  "last": 138,
+  "speaker": "雷角",
+  "text": "そ…うか、\nお前が…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0023",
+  "kind": "dialog",
+  "first": 139,
+  "last": 139,
+  "speaker": "雷角",
+  "text": "そうだったか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0024",
+  "kind": "dialog",
+  "first": 140,
+  "last": 140,
+  "speaker": "美里",
+  "text": "え…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0025",
+  "kind": "dialog",
+  "first": 141,
+  "last": 142,
+  "speaker": "雷角",
+  "text": "クククッ…。\nお前はもう逃げられぬ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0026",
+  "kind": "dialog",
+  "first": 143,
+  "last": 143,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0027",
+  "kind": "dialog",
+  "first": 144,
+  "last": 144,
+  "speaker": "雷角",
+  "text": "我々の手からはな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0028",
+  "kind": "dialog",
+  "first": 145,
+  "last": 146,
+  "speaker": "雷角",
+  "text": "九角様が…、\nお前を待っておるぞ――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0029",
+  "kind": "dialog",
+  "first": 147,
+  "last": 147,
+  "speaker": "美里",
+  "text": "こづぬ…さま？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0030",
+  "kind": "dialog",
+  "first": 148,
+  "last": 148,
+  "speaker": "雷角",
+  "text": "あーははははッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0031",
+  "kind": "dialog",
+  "first": 166,
+  "last": 166,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0032",
+  "kind": "dialog",
+  "first": 167,
+  "last": 167,
+  "speaker": "京一",
+  "text": "なんだよ、浮かねェ顔して。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0033",
+  "kind": "dialog",
+  "first": 169,
+  "last": 170,
+  "speaker": "京一",
+  "text": "雷角《らいかく》の野郎から手に入れた\nこの黄色の宝珠《た　ま》を、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0034",
+  "kind": "dialog",
+  "first": 171,
+  "last": 172,
+  "speaker": "京一",
+  "text": "目黄不動《めきふと゛う》に納《おさ》めりゃ、\n全て解決ッてわけだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0035",
+  "kind": "dialog",
+  "first": 173,
+  "last": 174,
+  "speaker": "醍醐",
+  "text": "全て解決…か。\nだといいんだがな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0036",
+  "kind": "dialog",
+  "first": 176,
+  "last": 177,
+  "speaker": "京一",
+  "text": "ちッ。相変《あいか》わらず\n心配性なヤツだなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0037",
+  "kind": "dialog",
+  "first": 179,
+  "last": 179,
+  "speaker": "京一",
+  "text": "龍山《シ゛シ゛イ》がいってたじゃねェか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0038",
+  "kind": "dialog",
+  "first": 180,
+  "last": 181,
+  "speaker": "京一",
+  "text": "鬼道衆を斃《たお》して、五つの珠を\n不動に封印すりゃいいってよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0039",
+  "kind": "dialog",
+  "first": 182,
+  "last": 182,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0040",
+  "kind": "dialog",
+  "first": 183,
+  "last": 184,
+  "speaker": "小蒔",
+  "text": "まったく…、お気楽も\nここまで来れば立派だよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0041",
+  "kind": "dialog",
+  "first": 186,
+  "last": 186,
+  "speaker": "京一",
+  "text": "なんだとォ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0042",
+  "kind": "dialog",
+  "first": 189,
+  "last": 190,
+  "speaker": "小蒔",
+  "text": "鬼道衆だって、まだ全滅した\nわけじゃないだろッ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0043",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "小蒔",
+  "text": "それに、九角って人のコトだって\nまだ、わかってないじゃないかッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0044",
+  "kind": "dialog",
+  "first": 193,
+  "last": 193,
+  "speaker": "京一",
+  "text": "うッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0045",
+  "kind": "dialog",
+  "first": 194,
+  "last": 194,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0046",
+  "kind": "dialog",
+  "first": 199,
+  "last": 200,
+  "speaker": "醍醐",
+  "text": "今は、とにかく俺たちにできる事を\nやっていこう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0047",
+  "kind": "dialog",
+  "first": 201,
+  "last": 202,
+  "speaker": "醍醐",
+  "text": "みんなも、あまり余計な事は\n考えるな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0048",
+  "kind": "dialog",
+  "first": 205,
+  "last": 205,
+  "speaker": "小蒔",
+  "text": "そうだねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0049",
+  "kind": "dialog",
+  "first": 206,
+  "last": 206,
+  "speaker": "京一",
+  "text": "お前ら―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0050",
+  "kind": "dialog",
+  "first": 209,
+  "last": 210,
+  "speaker": "京一",
+  "text": "もう、用事は済んだんだから\nさっさと帰ろうぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0051",
+  "kind": "dialog",
+  "first": 211,
+  "last": 211,
+  "speaker": "醍醐",
+  "text": "そうだな…。そうするか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0052",
+  "kind": "dialog",
+  "first": 213,
+  "last": 213,
+  "speaker": "京一",
+  "text": "じゃ、行こうぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0053",
+  "kind": "caption",
+  "first": 219,
+  "last": 219,
+  "speaker": null,
+  "text": "新宿―――表通り",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s066-0054",
+  "kind": "dialog",
+  "first": 221,
+  "last": 221,
+  "speaker": "小蒔",
+  "text": "すっかり、暗くなっちゃったね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0055",
+  "kind": "dialog",
+  "first": 224,
+  "last": 225,
+  "speaker": "小蒔",
+  "text": "明日は、江戸川区《えと゛か゛わく》の\n目黄不動《めきふと゛う》か…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0056",
+  "kind": "dialog",
+  "first": 228,
+  "last": 229,
+  "speaker": "京一",
+  "text": "かーッ、\n江戸川まで行くのかよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0057",
+  "kind": "dialog",
+  "first": 230,
+  "last": 230,
+  "speaker": "京一",
+  "text": "俺の青春が…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0058",
+  "kind": "dialog",
+  "first": 233,
+  "last": 233,
+  "speaker": "醍醐",
+  "text": "まあ、そういうな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0059",
+  "kind": "dialog",
+  "first": 234,
+  "last": 234,
+  "speaker": "醍醐",
+  "text": "それより、飯でも食っていくか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0060",
+  "kind": "dialog",
+  "first": 235,
+  "last": 235,
+  "speaker": "小蒔",
+  "text": "そうだね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0061",
+  "kind": "dialog",
+  "first": 237,
+  "last": 237,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0062",
+  "kind": "dialog",
+  "first": 241,
+  "last": 241,
+  "speaker": "美里",
+  "text": "あの、私…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0063",
+  "kind": "dialog",
+  "first": 242,
+  "last": 243,
+  "speaker": "美里",
+  "text": "今日は、マリィと一緒に\n家族で外食の約束があるの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0064",
+  "kind": "dialog",
+  "first": 244,
+  "last": 244,
+  "speaker": "小蒔",
+  "text": "そうなんだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0065",
+  "kind": "dialog",
+  "first": 245,
+  "last": 245,
+  "speaker": "美里",
+  "text": "ごめんね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0066",
+  "kind": "dialog",
+  "first": 246,
+  "last": 246,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0067",
+  "kind": "dialog",
+  "first": 249,
+  "last": 249,
+  "speaker": "小蒔",
+  "text": "葵…なにかあったの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0068",
+  "kind": "dialog",
+  "first": 250,
+  "last": 251,
+  "speaker": "小蒔",
+  "text": "なんだか…\n元気ないよ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0069",
+  "kind": "dialog",
+  "first": 252,
+  "last": 252,
+  "speaker": "美里",
+  "text": "え…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0070",
+  "kind": "dialog",
+  "first": 255,
+  "last": 255,
+  "speaker": "美里",
+  "text": "ううん。そんなことないわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0071",
+  "kind": "dialog",
+  "first": 256,
+  "last": 256,
+  "speaker": "美里",
+  "text": "大丈夫…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0072",
+  "kind": "dialog",
+  "first": 257,
+  "last": 258,
+  "speaker": "小蒔",
+  "text": "そう…。\nならいいんだけど。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0073",
+  "kind": "dialog",
+  "first": 260,
+  "last": 261,
+  "speaker": "美里",
+  "text": "それじゃあ、私、\nもう行かなくちゃ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0074",
+  "kind": "dialog",
+  "first": 262,
+  "last": 262,
+  "speaker": "小蒔",
+  "text": "うんッ、気をつけてね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0075",
+  "kind": "dialog",
+  "first": 265,
+  "last": 266,
+  "speaker": "小蒔",
+  "text": "そうだッ、{pr03}、\n葵を送ってあげなよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0076",
+  "kind": "dialog",
+  "first": 267,
+  "last": 267,
+  "speaker": "小蒔",
+  "text": "ねッ、そうしなよ、葵。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0077",
+  "kind": "dialog",
+  "first": 270,
+  "last": 270,
+  "speaker": "美里",
+  "text": "でも…、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0078",
+  "kind": "dialog",
+  "first": 272,
+  "last": 272,
+  "speaker": "美里",
+  "text": "いいの？{pr01}。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0079",
+  "kind": "dialog",
+  "first": 275,
+  "last": 275,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0080",
+  "kind": "dialog",
+  "first": 276,
+  "last": 276,
+  "speaker": "美里",
+  "text": "…ありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0081",
+  "kind": "dialog",
+  "first": 277,
+  "last": 278,
+  "speaker": "美里",
+  "text": "そういってもらえると、\n嬉しいわ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0082",
+  "kind": "dialog",
+  "first": 281,
+  "last": 281,
+  "speaker": "美里",
+  "text": "…ありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0083",
+  "kind": "dialog",
+  "first": 282,
+  "last": 283,
+  "speaker": "美里",
+  "text": "それじゃあ遠慮なく、\nお願いするわ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0084",
+  "kind": "dialog",
+  "first": 285,
+  "last": 285,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0085",
+  "kind": "dialog",
+  "first": 286,
+  "last": 286,
+  "speaker": "美里",
+  "text": "いいのよ、気を使わなくて。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0086",
+  "kind": "dialog",
+  "first": 288,
+  "last": 288,
+  "speaker": "美里",
+  "text": "…そう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0087",
+  "kind": "dialog",
+  "first": 289,
+  "last": 289,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0088",
+  "kind": "dialog",
+  "first": 291,
+  "last": 292,
+  "speaker": "小蒔",
+  "text": "へへへッ。それじゃ、\nボクたちも帰ろうかッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0089",
+  "kind": "dialog",
+  "first": 295,
+  "last": 295,
+  "speaker": "醍醐",
+  "text": "ああ、そうだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0090",
+  "kind": "dialog",
+  "first": 296,
+  "last": 297,
+  "speaker": "醍醐",
+  "text": "また明日な、\n美里、{pr02}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0091",
+  "kind": "dialog",
+  "first": 301,
+  "last": 301,
+  "speaker": "京一",
+  "text": "じゃあな、{pr00}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0092",
+  "kind": "dialog",
+  "first": 303,
+  "last": 303,
+  "speaker": "京一",
+  "text": "送り狼になるんじゃねェぞッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0093",
+  "kind": "dialog",
+  "first": 310,
+  "last": 310,
+  "speaker": "京一",
+  "text": "いてッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0094",
+  "kind": "dialog",
+  "first": 311,
+  "last": 312,
+  "speaker": "小蒔",
+  "text": "コラッ！！\n余計なコトいうなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0095",
+  "kind": "dialog",
+  "first": 314,
+  "last": 315,
+  "speaker": "小蒔",
+  "text": "えへへッ。\nそれじゃね、おふたりさん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0096",
+  "kind": "dialog",
+  "first": 316,
+  "last": 316,
+  "speaker": "醍醐",
+  "text": "また明日、学校でな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0097",
+  "kind": "dialog",
+  "first": 317,
+  "last": 317,
+  "speaker": "小蒔",
+  "text": "じゃあねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0098",
+  "kind": "dialog",
+  "first": 320,
+  "last": 320,
+  "speaker": "美里",
+  "text": "うん。それじゃ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0099",
+  "kind": "dialog",
+  "first": 321,
+  "last": 321,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0100",
+  "kind": "dialog",
+  "first": 323,
+  "last": 324,
+  "speaker": "美里",
+  "text": "行きましょうか…、\n{pr01}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0101",
+  "kind": "caption",
+  "first": 330,
+  "last": 330,
+  "speaker": null,
+  "text": "新宿―――裏通り",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s066-0102",
+  "kind": "dialog",
+  "first": 333,
+  "last": 333,
+  "speaker": "美里",
+  "text": "{pr01}―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0103",
+  "kind": "dialog",
+  "first": 334,
+  "last": 335,
+  "speaker": "美里",
+  "text": "付き合わせちゃって\nごめんね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0104",
+  "kind": "dialog",
+  "first": 337,
+  "last": 337,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0105",
+  "kind": "dialog",
+  "first": 340,
+  "last": 340,
+  "speaker": "美里",
+  "text": "私って、だめね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0106",
+  "kind": "dialog",
+  "first": 343,
+  "last": 344,
+  "speaker": "美里",
+  "text": "みんなに迷惑かけて\nばかりで…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0107",
+  "kind": "dialog",
+  "first": 345,
+  "last": 346,
+  "speaker": "美里",
+  "text": "いつも、みんなに\n護られて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0108",
+  "kind": "dialog",
+  "first": 347,
+  "last": 347,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0109",
+  "kind": "dialog",
+  "first": 348,
+  "last": 349,
+  "speaker": "美里",
+  "text": "{pr01}…。\nごめんね…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0110",
+  "kind": "dialog",
+  "first": 351,
+  "last": 352,
+  "speaker": "美里",
+  "text": "私…{pr01}に\n迷惑ばかりかけている…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0111",
+  "kind": "dialog",
+  "first": 354,
+  "last": 354,
+  "speaker": "美里",
+  "text": "{pr01}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0112",
+  "kind": "dialog",
+  "first": 355,
+  "last": 355,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0113",
+  "kind": "dialog",
+  "first": 356,
+  "last": 357,
+  "speaker": "美里",
+  "text": "あなたは、いつも、そうやって\n私を、励ましてくれるのね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0114",
+  "kind": "dialog",
+  "first": 358,
+  "last": 358,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0115",
+  "kind": "dialog",
+  "first": 359,
+  "last": 360,
+  "speaker": "美里",
+  "text": "あなたには、誰かを救う\n《力》がある―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0116",
+  "kind": "dialog",
+  "first": 361,
+  "last": 361,
+  "speaker": "美里",
+  "text": "私にはわかる…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0117",
+  "kind": "dialog",
+  "first": 362,
+  "last": 363,
+  "speaker": "美里",
+  "text": "あなたは、きっとこの東京《ま　ち》が\n呼んだのね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0118",
+  "kind": "dialog",
+  "first": 364,
+  "last": 365,
+  "speaker": "美里",
+  "text": "この東京の意志ともいうべき\n何《・》か《・》が―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0119",
+  "kind": "dialog",
+  "first": 366,
+  "last": 366,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0120",
+  "kind": "dialog",
+  "first": 368,
+  "last": 368,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0121",
+  "kind": "dialog",
+  "first": 369,
+  "last": 369,
+  "speaker": "美里",
+  "text": "ごめんね…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0122",
+  "kind": "dialog",
+  "first": 371,
+  "last": 371,
+  "speaker": "美里",
+  "text": "{pr01}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0123",
+  "kind": "dialog",
+  "first": 372,
+  "last": 372,
+  "speaker": "美里",
+  "text": "…ありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0124",
+  "kind": "dialog",
+  "first": 373,
+  "last": 373,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0125",
+  "kind": "dialog",
+  "first": 374,
+  "last": 375,
+  "speaker": "美里",
+  "text": "あなたは、いつも、そうやって\n私を、励ましてくれるのね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0126",
+  "kind": "dialog",
+  "first": 376,
+  "last": 376,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0127",
+  "kind": "dialog",
+  "first": 377,
+  "last": 378,
+  "speaker": "美里",
+  "text": "あなたには、誰かを救う\n《力》がある―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0128",
+  "kind": "dialog",
+  "first": 379,
+  "last": 379,
+  "speaker": "美里",
+  "text": "私にはわかる…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0129",
+  "kind": "dialog",
+  "first": 380,
+  "last": 381,
+  "speaker": "美里",
+  "text": "あなたは、きっとこの東京《ま　ち》が\n呼んだのね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0130",
+  "kind": "dialog",
+  "first": 382,
+  "last": 383,
+  "speaker": "美里",
+  "text": "この東京の意志ともいうべき\n何《・》か《・》が―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0131",
+  "kind": "dialog",
+  "first": 384,
+  "last": 384,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0132",
+  "kind": "dialog",
+  "first": 386,
+  "last": 386,
+  "speaker": "美里",
+  "text": "{pr01}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0133",
+  "kind": "dialog",
+  "first": 387,
+  "last": 388,
+  "speaker": "美里",
+  "text": "でも、私…、\n自信がないの…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0134",
+  "kind": "dialog",
+  "first": 389,
+  "last": 389,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0135",
+  "kind": "dialog",
+  "first": 391,
+  "last": 392,
+  "speaker": "美里",
+  "text": "私―――、\nもっと強くなりたい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0136",
+  "kind": "dialog",
+  "first": 393,
+  "last": 393,
+  "speaker": "美里",
+  "text": "心も、身体も…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0137",
+  "kind": "dialog",
+  "first": 394,
+  "last": 394,
+  "speaker": "美里",
+  "text": "そうすれば、きっと…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0138",
+  "kind": "dialog",
+  "first": 398,
+  "last": 398,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0139",
+  "kind": "dialog",
+  "first": 399,
+  "last": 400,
+  "speaker": "美里",
+  "text": "{pr01}…。\n私、あなたの事―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0140",
+  "kind": "dialog",
+  "first": 404,
+  "last": 404,
+  "speaker": "美里",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0141",
+  "kind": "dialog",
+  "first": 407,
+  "last": 407,
+  "speaker": "美里",
+  "text": "あなたたちは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0142",
+  "kind": "dialog",
+  "first": 408,
+  "last": 408,
+  "speaker": "下忍",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0143",
+  "kind": "dialog",
+  "first": 409,
+  "last": 410,
+  "speaker": "下忍",
+  "text": "{pm}　{pn}と\n美里　葵に相違《そうい》ないな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0144",
+  "kind": "dialog",
+  "first": 411,
+  "last": 411,
+  "speaker": "美里",
+  "text": "{pr01}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0145",
+  "kind": "dialog",
+  "first": 412,
+  "last": 412,
+  "speaker": "下忍",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0146",
+  "kind": "dialog",
+  "first": 413,
+  "last": 413,
+  "speaker": "下忍",
+  "text": "その命《いのち》…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0147",
+  "kind": "dialog",
+  "first": 414,
+  "last": 415,
+  "speaker": "下忍",
+  "text": "我らが鬼道衆が\n貰《もら》い受ける―――ッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0148",
+  "kind": "dialog",
+  "first": 419,
+  "last": 419,
+  "speaker": "小蒔",
+  "text": "ちょっと、{pr03}ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0149",
+  "kind": "dialog",
+  "first": 420,
+  "last": 421,
+  "speaker": "小蒔",
+  "text": "なにも、そんな態度、\nとることないだろッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0150",
+  "kind": "dialog",
+  "first": 424,
+  "last": 424,
+  "speaker": "美里",
+  "text": "いいのよ、小蒔。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0151",
+  "kind": "dialog",
+  "first": 425,
+  "last": 426,
+  "speaker": "美里",
+  "text": "待ち合わせの場所まで、\nそんなに遠いわけじゃないから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0152",
+  "kind": "dialog",
+  "first": 427,
+  "last": 427,
+  "speaker": "小蒔",
+  "text": "葵…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0153",
+  "kind": "dialog",
+  "first": 428,
+  "last": 429,
+  "speaker": "美里",
+  "text": "もう時間だから、\n私…行くわね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0154",
+  "kind": "dialog",
+  "first": 431,
+  "last": 432,
+  "speaker": "醍醐",
+  "text": "そうか…。\n気をつけてな、美里。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0155",
+  "kind": "dialog",
+  "first": 433,
+  "last": 434,
+  "speaker": "美里",
+  "text": "ええ…。\nそれじゃあね、みんな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0156",
+  "kind": "dialog",
+  "first": 435,
+  "last": 436,
+  "speaker": "美里",
+  "text": "{pr01}…、\nまた、明日―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0157",
+  "kind": "dialog",
+  "first": 441,
+  "last": 441,
+  "speaker": "京一",
+  "text": "これから、どうするよ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0158",
+  "kind": "dialog",
+  "first": 444,
+  "last": 445,
+  "speaker": "醍醐",
+  "text": "そうだな…。\n桜井は、どうするんだ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0159",
+  "kind": "dialog",
+  "first": 446,
+  "last": 447,
+  "speaker": "小蒔",
+  "text": "あッ…、ボクも帰るよ。\nもう、遅いしさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0160",
+  "kind": "dialog",
+  "first": 448,
+  "last": 448,
+  "speaker": "醍醐",
+  "text": "そうか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0161",
+  "kind": "dialog",
+  "first": 450,
+  "last": 450,
+  "speaker": "醍醐",
+  "text": "京一、お前はどうするんだ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0162",
+  "kind": "dialog",
+  "first": 453,
+  "last": 453,
+  "speaker": "京一",
+  "text": "そうだなァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0163",
+  "kind": "dialog",
+  "first": 454,
+  "last": 455,
+  "speaker": "京一",
+  "text": "この時間に帰っても、\nどうせ家には、飯《めし》はねェしな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0164",
+  "kind": "dialog",
+  "first": 457,
+  "last": 458,
+  "speaker": "京一",
+  "text": "適当に、おねェちゃんでも\n引っ掛けて時間を潰《つふ゛》すかな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0165",
+  "kind": "dialog",
+  "first": 459,
+  "last": 459,
+  "speaker": "醍醐",
+  "text": "補導《ほと゛う》されないようにしろよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0166",
+  "kind": "dialog",
+  "first": 461,
+  "last": 461,
+  "speaker": "京一",
+  "text": "ふんッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0167",
+  "kind": "dialog",
+  "first": 465,
+  "last": 466,
+  "speaker": "醍醐",
+  "text": "{pr02}―――。\nお前はどうするんだ？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0168",
+  "kind": "dialog",
+  "first": 469,
+  "last": 470,
+  "speaker": "醍醐",
+  "text": "そうか。\nお前も物好きだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0169",
+  "kind": "dialog",
+  "first": 473,
+  "last": 474,
+  "speaker": "京一",
+  "text": "まァ、ひとりより\nふたりの方が成功率高いしなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0170",
+  "kind": "dialog",
+  "first": 476,
+  "last": 477,
+  "speaker": "京一",
+  "text": "そのかわり、\n抜け駆けすんなよ、{pr00}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0171",
+  "kind": "dialog",
+  "first": 480,
+  "last": 480,
+  "speaker": "小蒔",
+  "text": "それじゃ、ボクは帰るよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0172",
+  "kind": "dialog",
+  "first": 481,
+  "last": 482,
+  "speaker": "小蒔",
+  "text": "醍醐クンッ。途中まで、\n一緒に行こうよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0173",
+  "kind": "dialog",
+  "first": 483,
+  "last": 483,
+  "speaker": "醍醐",
+  "text": "う…うむ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0174",
+  "kind": "dialog",
+  "first": 484,
+  "last": 484,
+  "speaker": "小蒔",
+  "text": "じゃあねッ、ふたりとも。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0175",
+  "kind": "dialog",
+  "first": 487,
+  "last": 488,
+  "speaker": "醍醐",
+  "text": "あんまりみっともない真似、\nするんじゃないぞ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0176",
+  "kind": "dialog",
+  "first": 489,
+  "last": 490,
+  "speaker": "京一",
+  "text": "うるせェッ！！\nさっさと帰れッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0177",
+  "kind": "dialog",
+  "first": 491,
+  "last": 491,
+  "speaker": "醍醐",
+  "text": "はははッ。じゃあなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0178",
+  "kind": "dialog",
+  "first": 495,
+  "last": 495,
+  "speaker": "京一",
+  "text": "―――ッたく。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0179",
+  "kind": "dialog",
+  "first": 497,
+  "last": 498,
+  "speaker": "京一",
+  "text": "{pr00}。とりあえず、\n駅前の方へ行こうぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0180",
+  "kind": "dialog",
+  "first": 504,
+  "last": 504,
+  "speaker": "京一",
+  "text": "もう、すっかり秋だな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0181",
+  "kind": "dialog",
+  "first": 506,
+  "last": 506,
+  "speaker": "京一",
+  "text": "ちェッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0182",
+  "kind": "dialog",
+  "first": 507,
+  "last": 508,
+  "speaker": "京一",
+  "text": "街ゆくおねェちゃんたちも、\n薄着じゃなくなっちまったなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0183",
+  "kind": "dialog",
+  "first": 509,
+  "last": 509,
+  "speaker": "京一",
+  "text": "また、来年の夏を楽しみに待つか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0184",
+  "kind": "dialog",
+  "first": 510,
+  "last": 510,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0185",
+  "kind": "dialog",
+  "first": 511,
+  "last": 512,
+  "speaker": "京一",
+  "text": "鬼道衆のヤツら、俺のささやかな\n楽しみを奪おうとしやがってッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0186",
+  "kind": "dialog",
+  "first": 514,
+  "last": 514,
+  "speaker": "京一",
+  "text": "{pr00}―――。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0187",
+  "kind": "dialog",
+  "first": 516,
+  "last": 517,
+  "speaker": "京一",
+  "text": "必ず、鬼道衆《や　つ　ら》を斃《たお》して、来年も\nおねェちゃんの肢体《したい》を拝もうぜッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0188",
+  "kind": "dialog",
+  "first": 519,
+  "last": 520,
+  "speaker": "京一",
+  "text": "やっぱ、お前と俺は、なんか固い絆\nで結ばれてるのかもしれねェなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0189",
+  "kind": "dialog",
+  "first": 521,
+  "last": 521,
+  "speaker": "京一",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0190",
+  "kind": "dialog",
+  "first": 522,
+  "last": 523,
+  "speaker": "京一",
+  "text": "あーッ、早く来年の夏に\nならねェかなッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0191",
+  "kind": "dialog",
+  "first": 525,
+  "last": 526,
+  "speaker": "京一",
+  "text": "うんうんッ。\nそーだろう、そーだろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0192",
+  "kind": "dialog",
+  "first": 527,
+  "last": 528,
+  "speaker": "京一",
+  "text": "へへへッ。\n来年の夏が楽しみだぜ…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0193",
+  "kind": "dialog",
+  "first": 530,
+  "last": 531,
+  "speaker": "京一",
+  "text": "あァ―――。\n約束だぜッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0194",
+  "kind": "dialog",
+  "first": 534,
+  "last": 534,
+  "speaker": "京一",
+  "text": "素直じゃねェなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0195",
+  "kind": "dialog",
+  "first": 535,
+  "last": 536,
+  "speaker": "京一",
+  "text": "そんなんじゃ、\n女にもてねェぞッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0196",
+  "kind": "dialog",
+  "first": 539,
+  "last": 540,
+  "speaker": "京一",
+  "text": "なッ、なんだよッ。そんな顔\nしないでもいいじゃねェかッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0197",
+  "kind": "dialog",
+  "first": 542,
+  "last": 542,
+  "speaker": "京一",
+  "text": "素直じゃねェなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0198",
+  "kind": "dialog",
+  "first": 543,
+  "last": 544,
+  "speaker": "京一",
+  "text": "そんなんじゃ、\n女にもてねェぞッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0199",
+  "kind": "dialog",
+  "first": 547,
+  "last": 547,
+  "speaker": "京一",
+  "text": "まッ、いいさッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0200",
+  "kind": "dialog",
+  "first": 548,
+  "last": 549,
+  "speaker": "京一",
+  "text": "それより、ちょっと向こうに\n行ってみようぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0201",
+  "kind": "caption",
+  "first": 554,
+  "last": 554,
+  "speaker": null,
+  "text": "新宿―――裏通り",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s066-0202",
+  "kind": "dialog",
+  "first": 556,
+  "last": 557,
+  "speaker": "京一",
+  "text": "なんだ―――、\n誰もいねェな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0203",
+  "kind": "dialog",
+  "first": 559,
+  "last": 559,
+  "speaker": "京一",
+  "text": "ちッ、今日は不作だぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0204",
+  "kind": "dialog",
+  "first": 560,
+  "last": 561,
+  "speaker": "京一",
+  "text": "こんなことなら、醍醐とラーメン\nでも食ってけばよかったぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0205",
+  "kind": "dialog",
+  "first": 563,
+  "last": 563,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0206",
+  "kind": "dialog",
+  "first": 565,
+  "last": 565,
+  "speaker": "京一",
+  "text": "隠れてねェで、出てこいよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0207",
+  "kind": "dialog",
+  "first": 566,
+  "last": 567,
+  "speaker": "京一",
+  "text": "さっきから、後を\nつけてきやがって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0208",
+  "kind": "dialog",
+  "first": 568,
+  "last": 568,
+  "speaker": "京一",
+  "text": "気に入らねェな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0209",
+  "kind": "dialog",
+  "first": 574,
+  "last": 574,
+  "speaker": "下忍",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0210",
+  "kind": "dialog",
+  "first": 575,
+  "last": 576,
+  "speaker": "京一",
+  "text": "おォおォ、ぞろぞろと\n出てきやがったぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0211",
+  "kind": "dialog",
+  "first": 577,
+  "last": 577,
+  "speaker": "下忍",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0212",
+  "kind": "dialog",
+  "first": 578,
+  "last": 579,
+  "speaker": "下忍",
+  "text": "{pm}　{pn}と\n蓬莱寺　京一に相違《そうい》ないな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0213",
+  "kind": "dialog",
+  "first": 580,
+  "last": 580,
+  "speaker": "京一",
+  "text": "相違ねェよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0214",
+  "kind": "dialog",
+  "first": 581,
+  "last": 581,
+  "speaker": "下忍",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0215",
+  "kind": "dialog",
+  "first": 582,
+  "last": 582,
+  "speaker": "下忍",
+  "text": "その命《いのち》…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0216",
+  "kind": "dialog",
+  "first": 583,
+  "last": 584,
+  "speaker": "下忍",
+  "text": "我らが鬼道衆が\n貰《もら》い受ける―――ッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0217",
+  "kind": "dialog",
+  "first": 587,
+  "last": 588,
+  "speaker": "醍醐",
+  "text": "そうか。\nお前も腹が減ってたか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0218",
+  "kind": "dialog",
+  "first": 589,
+  "last": 590,
+  "speaker": "醍醐",
+  "text": "たまには、男ふたりで\n飯も悪くはないだろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0219",
+  "kind": "dialog",
+  "first": 591,
+  "last": 591,
+  "speaker": "京一",
+  "text": "それじゃ、ここで、解散だな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0220",
+  "kind": "dialog",
+  "first": 594,
+  "last": 594,
+  "speaker": "小蒔",
+  "text": "じゃあねッ、ふたりとも。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0221",
+  "kind": "dialog",
+  "first": 596,
+  "last": 597,
+  "speaker": "京一",
+  "text": "じゃーなッ。\n{pr00}、醍醐。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0222",
+  "kind": "dialog",
+  "first": 600,
+  "last": 600,
+  "speaker": "醍醐",
+  "text": "ああ。気をつけてな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0223",
+  "kind": "dialog",
+  "first": 602,
+  "last": 602,
+  "speaker": "醍醐",
+  "text": "さて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0224",
+  "kind": "dialog",
+  "first": 603,
+  "last": 604,
+  "speaker": "醍醐",
+  "text": "俺たちも、ぼちぼち\n行くとするか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0225",
+  "kind": "caption",
+  "first": 609,
+  "last": 609,
+  "speaker": null,
+  "text": "新宿―――裏通り",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s066-0226",
+  "kind": "dialog",
+  "first": 610,
+  "last": 610,
+  "speaker": "醍醐",
+  "text": "もう、すっかり秋だな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0227",
+  "kind": "dialog",
+  "first": 612,
+  "last": 613,
+  "speaker": "醍醐",
+  "text": "何だか、お前が転校してきてから\n時間の流れが速く感じるよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0228",
+  "kind": "dialog",
+  "first": 614,
+  "last": 614,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0229",
+  "kind": "dialog",
+  "first": 615,
+  "last": 616,
+  "speaker": "醍醐",
+  "text": "鬼道衆との闘いに決着《ケ　リ》が\nつくまで、あと少しだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0230",
+  "kind": "dialog",
+  "first": 617,
+  "last": 618,
+  "speaker": "醍醐",
+  "text": "九角とかいう奴を斃《たお》せば、\nきっと、俺たちの闘いも終わる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0231",
+  "kind": "dialog",
+  "first": 620,
+  "last": 620,
+  "speaker": "醍醐",
+  "text": "{pr02}。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0232",
+  "kind": "dialog",
+  "first": 622,
+  "last": 622,
+  "speaker": "醍醐",
+  "text": "お前…、怖くはないか？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0233",
+  "kind": "dialog",
+  "first": 624,
+  "last": 624,
+  "speaker": "醍醐",
+  "text": "頼もしいな、お前は…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0234",
+  "kind": "dialog",
+  "first": 625,
+  "last": 625,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0235",
+  "kind": "dialog",
+  "first": 627,
+  "last": 627,
+  "speaker": "醍醐",
+  "text": "俺は怖いよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0236",
+  "kind": "dialog",
+  "first": 628,
+  "last": 629,
+  "speaker": "醍醐",
+  "text": "果たして、俺たちは\n勝つ事ができるのだろうか―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0237",
+  "kind": "dialog",
+  "first": 630,
+  "last": 631,
+  "speaker": "醍醐",
+  "text": "俺たちの《力》で、この東京《ま　ち》を\n護る事ができるのだろうか―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0238",
+  "kind": "dialog",
+  "first": 632,
+  "last": 632,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0239",
+  "kind": "dialog",
+  "first": 633,
+  "last": 633,
+  "speaker": "醍醐",
+  "text": "俺は怖い…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0240",
+  "kind": "dialog",
+  "first": 634,
+  "last": 635,
+  "speaker": "醍醐",
+  "text": "お前たちを、\n失《うしな》いやしないかと…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0241",
+  "kind": "dialog",
+  "first": 636,
+  "last": 636,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0242",
+  "kind": "dialog",
+  "first": 637,
+  "last": 637,
+  "speaker": "醍醐",
+  "text": "…すまん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0243",
+  "kind": "dialog",
+  "first": 638,
+  "last": 638,
+  "speaker": "醍醐",
+  "text": "こんな話をして。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0244",
+  "kind": "dialog",
+  "first": 639,
+  "last": 640,
+  "speaker": "醍醐",
+  "text": "こんな事を話せるのは\nお前ぐらいしかいなくてな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0245",
+  "kind": "dialog",
+  "first": 642,
+  "last": 642,
+  "speaker": "醍醐",
+  "text": "そうか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0246",
+  "kind": "dialog",
+  "first": 643,
+  "last": 644,
+  "speaker": "醍醐",
+  "text": "落ち着いてるな、\nお前は…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0247",
+  "kind": "dialog",
+  "first": 645,
+  "last": 645,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0248",
+  "kind": "dialog",
+  "first": 647,
+  "last": 647,
+  "speaker": "醍醐",
+  "text": "俺は怖いよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0249",
+  "kind": "dialog",
+  "first": 648,
+  "last": 649,
+  "speaker": "醍醐",
+  "text": "果たして、俺たちは\n勝つ事ができるのだろうか―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0250",
+  "kind": "dialog",
+  "first": 650,
+  "last": 651,
+  "speaker": "醍醐",
+  "text": "俺たちの《力》で、この東京《ま　ち》を\n護る事ができるのだろうか―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0251",
+  "kind": "dialog",
+  "first": 652,
+  "last": 652,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0252",
+  "kind": "dialog",
+  "first": 653,
+  "last": 653,
+  "speaker": "醍醐",
+  "text": "俺は怖い…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0253",
+  "kind": "dialog",
+  "first": 654,
+  "last": 655,
+  "speaker": "醍醐",
+  "text": "お前たちを、\n失《うしな》いやしないかと…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0254",
+  "kind": "dialog",
+  "first": 656,
+  "last": 656,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0255",
+  "kind": "dialog",
+  "first": 657,
+  "last": 657,
+  "speaker": "醍醐",
+  "text": "…すまん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0256",
+  "kind": "dialog",
+  "first": 658,
+  "last": 658,
+  "speaker": "醍醐",
+  "text": "こんな話をして。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0257",
+  "kind": "dialog",
+  "first": 659,
+  "last": 660,
+  "speaker": "醍醐",
+  "text": "こんな事を話せるのは\nお前ぐらいしかいなくてな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0258",
+  "kind": "dialog",
+  "first": 662,
+  "last": 662,
+  "speaker": "醍醐",
+  "text": "そうか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0259",
+  "kind": "dialog",
+  "first": 663,
+  "last": 663,
+  "speaker": "醍醐",
+  "text": "それを聞いて、安心したよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0260",
+  "kind": "dialog",
+  "first": 664,
+  "last": 664,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0261",
+  "kind": "dialog",
+  "first": 666,
+  "last": 666,
+  "speaker": "醍醐",
+  "text": "俺は怖いよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0262",
+  "kind": "dialog",
+  "first": 667,
+  "last": 668,
+  "speaker": "醍醐",
+  "text": "果たして、俺たちは\n勝つ事ができるのだろうか―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0263",
+  "kind": "dialog",
+  "first": 669,
+  "last": 670,
+  "speaker": "醍醐",
+  "text": "俺たちの《力》で、この東京《ま　ち》を\n護る事ができるのだろうか―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0264",
+  "kind": "dialog",
+  "first": 671,
+  "last": 671,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0265",
+  "kind": "dialog",
+  "first": 672,
+  "last": 672,
+  "speaker": "醍醐",
+  "text": "俺は怖い…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0266",
+  "kind": "dialog",
+  "first": 673,
+  "last": 674,
+  "speaker": "醍醐",
+  "text": "お前たちを、\n失《うしな》いやしないかと…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0267",
+  "kind": "dialog",
+  "first": 675,
+  "last": 675,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0268",
+  "kind": "dialog",
+  "first": 676,
+  "last": 676,
+  "speaker": "醍醐",
+  "text": "…すまん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0269",
+  "kind": "dialog",
+  "first": 677,
+  "last": 677,
+  "speaker": "醍醐",
+  "text": "こんな話をして。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0270",
+  "kind": "dialog",
+  "first": 678,
+  "last": 679,
+  "speaker": "醍醐",
+  "text": "こんな事を話せるのは\nお前ぐらいしかいなくてな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0271",
+  "kind": "dialog",
+  "first": 681,
+  "last": 681,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0272",
+  "kind": "dialog",
+  "first": 683,
+  "last": 683,
+  "speaker": "醍醐",
+  "text": "…すまん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0273",
+  "kind": "dialog",
+  "first": 684,
+  "last": 684,
+  "speaker": "醍醐",
+  "text": "こんな話をして。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0274",
+  "kind": "dialog",
+  "first": 687,
+  "last": 687,
+  "speaker": "醍醐",
+  "text": "やはり、そうか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0275",
+  "kind": "dialog",
+  "first": 688,
+  "last": 688,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0276",
+  "kind": "dialog",
+  "first": 689,
+  "last": 689,
+  "speaker": "醍醐",
+  "text": "…すまん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0277",
+  "kind": "dialog",
+  "first": 690,
+  "last": 690,
+  "speaker": "醍醐",
+  "text": "こんな話をして。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0278",
+  "kind": "dialog",
+  "first": 694,
+  "last": 695,
+  "speaker": "醍醐",
+  "text": "こんな気持ちのままじゃ、鬼道衆《や　つ　ら》と\n闘う前から負けているな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0279",
+  "kind": "dialog",
+  "first": 697,
+  "last": 697,
+  "speaker": "醍醐",
+  "text": "すまん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0280",
+  "kind": "dialog",
+  "first": 698,
+  "last": 698,
+  "speaker": "醍醐",
+  "text": "俺も、もう少し―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0281",
+  "kind": "dialog",
+  "first": 704,
+  "last": 704,
+  "speaker": "下忍",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0282",
+  "kind": "dialog",
+  "first": 705,
+  "last": 705,
+  "speaker": "醍醐",
+  "text": "貴様ら…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0283",
+  "kind": "dialog",
+  "first": 706,
+  "last": 706,
+  "speaker": "下忍",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0284",
+  "kind": "dialog",
+  "first": 707,
+  "last": 708,
+  "speaker": "下忍",
+  "text": "{pm}　{pn}と\n醍醐　雄矢に相違《そうい》ないな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0285",
+  "kind": "dialog",
+  "first": 709,
+  "last": 709,
+  "speaker": "醍醐",
+  "text": "だったらどうした？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0286",
+  "kind": "dialog",
+  "first": 710,
+  "last": 710,
+  "speaker": "下忍",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0287",
+  "kind": "dialog",
+  "first": 711,
+  "last": 711,
+  "speaker": "下忍",
+  "text": "その命《いのち》…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0288",
+  "kind": "dialog",
+  "first": 712,
+  "last": 713,
+  "speaker": "下忍",
+  "text": "我らが鬼道衆が\n貰《もら》い受ける―――ッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0289",
+  "kind": "dialog",
+  "first": 716,
+  "last": 716,
+  "speaker": "醍醐",
+  "text": "そうか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0290",
+  "kind": "dialog",
+  "first": 718,
+  "last": 718,
+  "speaker": "醍醐",
+  "text": "それじゃあ、気をつけて帰れよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0291",
+  "kind": "dialog",
+  "first": 721,
+  "last": 722,
+  "speaker": "京一",
+  "text": "{pr00}ッ。小蒔に\n襲われねェように気をつけろよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0292",
+  "kind": "dialog",
+  "first": 756,
+  "last": 756,
+  "speaker": "京一",
+  "text": "ぐはッ！！c",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s066-0293",
+  "kind": "dialog",
+  "first": 762,
+  "last": 762,
+  "speaker": "小蒔",
+  "text": "ふんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0294",
+  "kind": "dialog",
+  "first": 764,
+  "last": 765,
+  "speaker": "小蒔",
+  "text": "さッ、{pr03}。\nバカは、放っといて帰ろッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0295",
+  "kind": "dialog",
+  "first": 768,
+  "last": 768,
+  "speaker": "小蒔",
+  "text": "じゃあねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0296",
+  "kind": "dialog",
+  "first": 769,
+  "last": 769,
+  "speaker": "醍醐",
+  "text": "ああ…。また、明日な。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0297",
+  "kind": "caption",
+  "first": 774,
+  "last": 774,
+  "speaker": null,
+  "text": "新宿―――裏通り",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s066-0298",
+  "kind": "dialog",
+  "first": 776,
+  "last": 776,
+  "speaker": "小蒔",
+  "text": "まったく、失礼しちゃうよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0299",
+  "kind": "dialog",
+  "first": 778,
+  "last": 779,
+  "speaker": "小蒔",
+  "text": "ボクだって、一《・》応《・》、\n女の子なのに。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0300",
+  "kind": "dialog",
+  "first": 781,
+  "last": 782,
+  "speaker": "小蒔",
+  "text": "あーあッ。\n髪、伸ばそうかなァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0301",
+  "kind": "dialog",
+  "first": 783,
+  "last": 783,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0302",
+  "kind": "dialog",
+  "first": 784,
+  "last": 784,
+  "speaker": "小蒔",
+  "text": "そういえば、{pr03}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0303",
+  "kind": "dialog",
+  "first": 785,
+  "last": 786,
+  "speaker": "小蒔",
+  "text": "ホントは、葵と一緒に\n帰りたかったんじゃないの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0304",
+  "kind": "dialog",
+  "first": 787,
+  "last": 787,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0305",
+  "kind": "dialog",
+  "first": 789,
+  "last": 790,
+  "speaker": "小蒔",
+  "text": "ボクと一緒で\n良かったの？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0306",
+  "kind": "dialog",
+  "first": 792,
+  "last": 792,
+  "speaker": "小蒔",
+  "text": "そういわれてもさ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0307",
+  "kind": "dialog",
+  "first": 794,
+  "last": 794,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0308",
+  "kind": "dialog",
+  "first": 795,
+  "last": 795,
+  "speaker": "小蒔",
+  "text": "ボク…困るよ…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0309",
+  "kind": "dialog",
+  "first": 797,
+  "last": 797,
+  "speaker": "小蒔",
+  "text": "…{pr03}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0310",
+  "kind": "dialog",
+  "first": 798,
+  "last": 798,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0311",
+  "kind": "dialog",
+  "first": 799,
+  "last": 799,
+  "speaker": "小蒔",
+  "text": "あッ、あのさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0312",
+  "kind": "dialog",
+  "first": 801,
+  "last": 801,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0313",
+  "kind": "dialog",
+  "first": 802,
+  "last": 802,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0314",
+  "kind": "dialog",
+  "first": 803,
+  "last": 803,
+  "speaker": "小蒔",
+  "text": "きッ、きれいな月だね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0315",
+  "kind": "dialog",
+  "first": 804,
+  "last": 804,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0316",
+  "kind": "dialog",
+  "first": 807,
+  "last": 807,
+  "speaker": "小蒔",
+  "text": "よかったッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0317",
+  "kind": "dialog",
+  "first": 808,
+  "last": 809,
+  "speaker": "小蒔",
+  "text": "{pr03}が、そうおもってる\nなら、ボクも嬉しいよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0318",
+  "kind": "dialog",
+  "first": 811,
+  "last": 811,
+  "speaker": "小蒔",
+  "text": "えへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0319",
+  "kind": "dialog",
+  "first": 812,
+  "last": 813,
+  "speaker": "小蒔",
+  "text": "これからも、一緒に\nがんばっていこうねッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0320",
+  "kind": "dialog",
+  "first": 816,
+  "last": 816,
+  "speaker": "小蒔",
+  "text": "よかったッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0321",
+  "kind": "dialog",
+  "first": 817,
+  "last": 818,
+  "speaker": "小蒔",
+  "text": "{pr03}が、そうおもってる\nなら、ボクも嬉しいよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0322",
+  "kind": "dialog",
+  "first": 820,
+  "last": 820,
+  "speaker": "小蒔",
+  "text": "えへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0323",
+  "kind": "dialog",
+  "first": 821,
+  "last": 822,
+  "speaker": "小蒔",
+  "text": "これからも、一緒に\nがんばっていこうねッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0324",
+  "kind": "dialog",
+  "first": 824,
+  "last": 824,
+  "speaker": "小蒔",
+  "text": "そんなに考えるコトかなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0325",
+  "kind": "dialog",
+  "first": 825,
+  "last": 825,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0326",
+  "kind": "dialog",
+  "first": 826,
+  "last": 826,
+  "speaker": "小蒔",
+  "text": "まッ、いいや。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0327",
+  "kind": "dialog",
+  "first": 828,
+  "last": 828,
+  "speaker": "小蒔",
+  "text": "……",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0328",
+  "kind": "dialog",
+  "first": 830,
+  "last": 830,
+  "speaker": "小蒔",
+  "text": "…ゴメン。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0329",
+  "kind": "dialog",
+  "first": 833,
+  "last": 833,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0330",
+  "kind": "dialog",
+  "first": 834,
+  "last": 835,
+  "speaker": "小蒔",
+  "text": "ゴメン…。\nヘンなコトいって…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0331",
+  "kind": "dialog",
+  "first": 839,
+  "last": 839,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0332",
+  "kind": "dialog",
+  "first": 840,
+  "last": 840,
+  "speaker": "小蒔",
+  "text": "そういえば…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0333",
+  "kind": "dialog",
+  "first": 842,
+  "last": 843,
+  "speaker": "小蒔",
+  "text": "{pr03}とこんな風に\nふたりで歩くのって初めてだね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0334",
+  "kind": "dialog",
+  "first": 844,
+  "last": 844,
+  "speaker": "小蒔",
+  "text": "なんか――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0335",
+  "kind": "dialog",
+  "first": 850,
+  "last": 850,
+  "speaker": "下忍",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0336",
+  "kind": "dialog",
+  "first": 851,
+  "last": 851,
+  "speaker": "小蒔",
+  "text": "なッ、なんだ、キミたちッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0337",
+  "kind": "dialog",
+  "first": 852,
+  "last": 852,
+  "speaker": "下忍",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0338",
+  "kind": "dialog",
+  "first": 853,
+  "last": 854,
+  "speaker": "下忍",
+  "text": "{pm}　{pn}と\n桜井　小蒔に相違《そうい》ないな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0339",
+  "kind": "dialog",
+  "first": 855,
+  "last": 855,
+  "speaker": "小蒔",
+  "text": "{pr03}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0340",
+  "kind": "dialog",
+  "first": 856,
+  "last": 856,
+  "speaker": "下忍",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0341",
+  "kind": "dialog",
+  "first": 857,
+  "last": 857,
+  "speaker": "下忍",
+  "text": "その命《いのち》…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s066-0342",
+  "kind": "dialog",
+  "first": 858,
+  "last": 859,
+  "speaker": "下忍",
+  "text": "我らが鬼道衆が\n貰《もら》い受ける―――ッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s066-0343",
+  "kind": "dialog",
+  "first": 864,
+  "last": 864,
+  "speaker": "小蒔",
+  "text": "えへへッ。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0344",
+  "kind": "dialog",
+  "first": 866,
+  "last": 867,
+  "speaker": "小蒔",
+  "text": "これからも、一緒に\nがんばっていこうねッ。",
+  "end": "wc_",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0345",
+  "kind": "dialog",
+  "first": 873,
+  "last": 873,
+  "speaker": "小蒔",
+  "text": "よかったッ。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0346",
+  "kind": "dialog",
+  "first": 875,
+  "last": 876,
+  "speaker": "小蒔",
+  "text": "{pr03}が、そうおもってる\nなら、ボクも嬉しいよッ。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0347",
+  "kind": "dialog",
+  "first": 880,
+  "last": 880,
+  "speaker": "小蒔",
+  "text": "えへへッ。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0348",
+  "kind": "dialog",
+  "first": 882,
+  "last": 883,
+  "speaker": "小蒔",
+  "text": "これからも、一緒に\nがんばっていこうねッ。",
+  "end": "wc_",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0349",
+  "kind": "dialog",
+  "first": 887,
+  "last": 887,
+  "speaker": "小蒔",
+  "text": "そんなに考えるコトかなァ。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0350",
+  "kind": "dialog",
+  "first": 889,
+  "last": 889,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0351",
+  "kind": "dialog",
+  "first": 891,
+  "last": 891,
+  "speaker": "小蒔",
+  "text": "まッ、いいや。",
+  "end": "wc_",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0352",
+  "kind": "dialog",
+  "first": 895,
+  "last": 895,
+  "speaker": "小蒔",
+  "text": "……",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0353",
+  "kind": "dialog",
+  "first": 899,
+  "last": 899,
+  "speaker": "小蒔",
+  "text": "…ゴメン。",
+  "end": "wc_",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0354",
+  "kind": "dialog",
+  "first": 905,
+  "last": 905,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0355",
+  "kind": "dialog",
+  "first": 907,
+  "last": 908,
+  "speaker": "小蒔",
+  "text": "ゴメン…。\nヘンなコトいって…。",
+  "end": "wc_",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0356",
+  "kind": "dialog",
+  "first": 916,
+  "last": 916,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0357",
+  "kind": "dialog",
+  "first": 918,
+  "last": 918,
+  "speaker": "小蒔",
+  "text": "そういえば…、",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0358",
+  "kind": "dialog",
+  "first": 922,
+  "last": 923,
+  "speaker": "小蒔",
+  "text": "{pr03}とこんな風に\nふたりで歩くのって初めてだね。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0359",
+  "kind": "dialog",
+  "first": 925,
+  "last": 925,
+  "speaker": "小蒔",
+  "text": "なんか――――――ッ！！",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0360",
+  "kind": "dialog",
+  "first": 935,
+  "last": 935,
+  "speaker": "下忍",
+  "text": "……。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0361",
+  "kind": "dialog",
+  "first": 937,
+  "last": 937,
+  "speaker": "小蒔",
+  "text": "なッ、なんだ、キミたちッ！！",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0362",
+  "kind": "dialog",
+  "first": 939,
+  "last": 939,
+  "speaker": "下忍",
+  "text": "……。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s066-0363",
+  "kind": "dialog",
+  "first": 941,
+  "last": 942,
+  "speaker": "下忍",
+  "text": "{pm}　{pn}と\n",
+  "end": "",
+  "eol": ""
+ }
+]

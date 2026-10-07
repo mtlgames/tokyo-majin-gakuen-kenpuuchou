@@ -1,0 +1,151 @@
+r"""Scenario scripts: PAK (1,10) leaves without NUL bytes (106 files). Shift-JIS, CRLF lines.
+
+Dialogue:  '[ speaker ]row1r' CRLF '<full-width-space indent>row2wc'
+  a row ending in 'r' continues on the next line; the message ends with wc / wc_ / wNc.
+Narration: a line starting with a non-ASCII char and no tag.  Caption: 'fi<text>foc'.
+Inline codes: l<base>(<reading>) ruby; pm / pn / pa / prNN name variables.
+Some lines end in '\r\r\n'; that extra '\r' is kept as Message.eol.
+"""
+import json
+import math
+import re
+import sys
+from dataclasses import asdict, dataclass
+from pathlib import Path
+
+import glyphs
+import pak
+
+SCRIPTS = (1, 10)
+ROW_PX = 21 * glyphs.FW_PX     # widest Japanese row is 21 full-width columns, tag included
+MAX_ROWS = 2
+TAG_EXTRA_PX = 24              # '[ ' and ' ]' as half-width ASCII; confirmed in the Task 7 spike
+FW_SPACE = '　'
+TAG = re.compile(r'\[ (.*?) \]')
+END = re.compile(r'(wc_?|w\d+c)$')
+RUBY = re.compile(r'l([^(]+)\(([^)]*)\)')
+VAR = re.compile(r'pr\d+|pm|pn|pa')
+
+
+@dataclass
+class Message:
+    id: str
+    kind: str           # dialog | narration | caption
+    first: int          # line range [first, last]
+    last: int
+    speaker: str | None
+    text: str
+    end: str            # terminator code of the last row
+    eol: str            # '\r' if the last line ended in '\r\r\n'
+
+
+def _display(s):
+    return VAR.sub(lambda m: '{%s}' % m.group(0), RUBY.sub(r'\1《\2》', s))
+
+
+def _lines(data):
+    out = []
+    for b in data.split(b'\r\n'):
+        eol = '\r' if b.endswith(b'\r') else ''
+        try:
+            out.append((b[:len(b) - len(eol)].decode('cp932'), eol))
+        except UnicodeDecodeError:
+            out.append((None, eol))
+    return out
+
+
+def parse(data: bytes, sid: str) -> list:
+    lines = _lines(data)
+    msgs = []
+    i = 0
+    while i < len(lines):
+        s, eol = lines[i]
+        mid = f'{sid}-{len(msgs) + 1:04d}'
+        if s and s.startswith('fi') and s.endswith('foc') and not s.isascii():
+            msgs.append(Message(mid, 'caption', i, i, None, _display(s[2:-3]), '', eol))
+        elif s and (s.startswith('[ ') or s[0] > '\x7f'):
+            tag = TAG.match(s)
+            rows = [s[tag.end():] if tag else s]
+            first = i
+            while rows[-1].endswith('r') and i + 1 < len(lines) and lines[i + 1][0] is not None:
+                rows[-1] = rows[-1][:-1]
+                i += 1
+                rows.append(lines[i][0].lstrip(FW_SPACE))
+            e = END.search(rows[-1])
+            end = e.group(0) if e else ''
+            rows[-1] = rows[-1][:len(rows[-1]) - len(end)]
+            msgs.append(Message(mid, 'dialog' if tag else 'narration', first, i,
+                                tag.group(1) if tag else None, '\n'.join(map(_display, rows)),
+                                end, lines[i][1]))
+        i += 1
+    return msgs
+
+
+def encode(m: Message, en: str, speakers: dict) -> list:
+    if m.kind == 'caption':
+        return [b'fi' + glyphs.encode(en) + b'foc' + m.eol.encode()]
+    tag, indent = b'', 0
+    if m.kind == 'dialog':
+        name = speakers[m.speaker]
+        tag = b'[ ' + glyphs.encode(name) + b' ]'
+        indent = math.ceil((glyphs.width(name) + TAG_EXTRA_PX) / glyphs.FW_PX)
+    try:
+        rows = glyphs.wrap(en, ROW_PX - indent * glyphs.FW_PX)
+    except ValueError as e:
+        raise ValueError(f'{m.id}: {e}') from None
+    if len(rows) > MAX_ROWS:
+        raise ValueError(f'{m.id}: needs {len(rows)} rows, box holds {MAX_ROWS}')
+    out = []
+    for k, row in enumerate(rows):
+        head = tag if k == 0 else (FW_SPACE * indent).encode('cp932')
+        tail = b'r' if k < len(rows) - 1 else (m.end + m.eol).encode()
+        out.append(head + glyphs.encode(row) + tail)
+    return out
+
+
+def insert(data: bytes, sid: str, en: dict, speakers: dict) -> bytes:
+    lines = data.split(b'\r\n')
+    for m in reversed(parse(data, sid)):
+        if m.id in en:
+            lines[m.first:m.last + 1] = encode(m, en[m.id], speakers)
+    return b'\r\n'.join(lines)
+
+
+def scripts(p):
+    for path, _ in pak.leaves(p):
+        if path[:2] == SCRIPTS and len(path) == 3:
+            data = pak.read(p, path)
+            if b'\0' not in data:                 # odd leaves are NUL-heavy flow bytecode
+                yield path, f's{path[2]:03d}', data
+
+
+def insert_all(p, text_dir: Path, speakers: dict):
+    for path, sid, data in scripts(p):
+        f = text_dir / 'en' / f'{sid}.json'
+        if f.exists():
+            pak.write(p, path, insert(data, sid, json.loads(f.read_text('utf-8')), speakers))
+
+
+def _cli():
+    import build
+    _, p = build.load()
+    if sys.argv[1] == 'extract':
+        out = build.ROOT / 'text' / 'ja'
+        out.mkdir(parents=True, exist_ok=True)
+        for _, sid, data in scripts(p):
+            msgs = [asdict(m) for m in parse(data, sid)]
+            (out / f'{sid}.json').write_text(json.dumps(msgs, ensure_ascii=False, indent=1), 'utf-8')
+        print('wrote', out)
+    elif sys.argv[1] == 'speakers':
+        sid = sys.argv[2]
+        data = next(d for _, s, d in scripts(p) if s == sid)
+        names = {}
+        for m in parse(data, sid):
+            if m.speaker:
+                names[m.speaker] = names.get(m.speaker, 0) + 1
+        for n, c in sorted(names.items(), key=lambda kv: -kv[1]):
+            print(c, n)
+
+
+if __name__ == '__main__':
+    _cli()

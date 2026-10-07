@@ -1,0 +1,2032 @@
+[
+ {
+  "id": "s082-0001",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "醍醐",
+  "text": "全員、無事か―――？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0002",
+  "kind": "dialog",
+  "first": 5,
+  "last": 6,
+  "speaker": "京一",
+  "text": "あァ、\n俺たちは…、な。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0003",
+  "kind": "dialog",
+  "first": 7,
+  "last": 7,
+  "speaker": "小蒔",
+  "text": "３人とも、大丈夫？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0004",
+  "kind": "dialog",
+  "first": 8,
+  "last": 8,
+  "speaker": "紅井",
+  "text": "あ…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0005",
+  "kind": "dialog",
+  "first": 9,
+  "last": 9,
+  "speaker": "黒崎",
+  "text": "あ、あァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0006",
+  "kind": "dialog",
+  "first": 10,
+  "last": 11,
+  "speaker": "本郷",
+  "text": "ねェ…、\nあれ、一体何なの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0007",
+  "kind": "dialog",
+  "first": 14,
+  "last": 15,
+  "speaker": "美里",
+  "text": "私たちにも\nよくはわからないけれど、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0008",
+  "kind": "dialog",
+  "first": 16,
+  "last": 17,
+  "speaker": "美里",
+  "text": "恐らく、誰かがあの人たちを\n鬼に変えてしまった…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0009",
+  "kind": "dialog",
+  "first": 18,
+  "last": 19,
+  "speaker": "京一",
+  "text": "間違いなく、ヤツらの狙いは\n俺たちだろうな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0010",
+  "kind": "dialog",
+  "first": 20,
+  "last": 21,
+  "speaker": "京一",
+  "text": "くそッ、\nふざけた真似しやがって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0011",
+  "kind": "dialog",
+  "first": 24,
+  "last": 24,
+  "speaker": "紅井",
+  "text": "アンタたち…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0012",
+  "kind": "dialog",
+  "first": 25,
+  "last": 26,
+  "speaker": "紅井",
+  "text": "ただもんじゃないような\n気はしてたけど、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0013",
+  "kind": "dialog",
+  "first": 27,
+  "last": 28,
+  "speaker": "紅井",
+  "text": "まさか、いつもあんなのを\n相手に闘ってんのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0014",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "醍醐",
+  "text": "今回は、まだマシな方だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0015",
+  "kind": "dialog",
+  "first": 30,
+  "last": 31,
+  "speaker": "小蒔",
+  "text": "うん。鬼にはなっちゃったけど、\nもとは普通の人間だもんね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0016",
+  "kind": "dialog",
+  "first": 34,
+  "last": 34,
+  "speaker": "黒崎",
+  "text": "普通の人間って…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0017",
+  "kind": "dialog",
+  "first": 35,
+  "last": 35,
+  "speaker": "黒崎",
+  "text": "何なんだよ、それ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0018",
+  "kind": "dialog",
+  "first": 38,
+  "last": 39,
+  "speaker": "京一",
+  "text": "だから、人を鬼に変えちまうことが\nできるヤツがいるってことで、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0019",
+  "kind": "dialog",
+  "first": 40,
+  "last": 41,
+  "speaker": "京一",
+  "text": "まァ、お前らが３人揃《そろ》った時に\n使える《力》と同じようなもんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0020",
+  "kind": "dialog",
+  "first": 42,
+  "last": 43,
+  "speaker": "京一",
+  "text": "本当なら、個人個人にも\nありそうなもんだけどな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0021",
+  "kind": "dialog",
+  "first": 46,
+  "last": 47,
+  "speaker": "醍醐",
+  "text": "それより、いくら裏道でも\nこれだけ騒ぎを起こせば、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0022",
+  "kind": "dialog",
+  "first": 48,
+  "last": 48,
+  "speaker": "醍醐",
+  "text": "そろそろ人が来るぞ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0023",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "小蒔",
+  "text": "うん、通報でもされてたら\nメンドくさいことになっちゃう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0024",
+  "kind": "dialog",
+  "first": 53,
+  "last": 54,
+  "speaker": "小蒔",
+  "text": "３人も、\n早く行った方がいいよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0025",
+  "kind": "dialog",
+  "first": 55,
+  "last": 55,
+  "speaker": "本郷",
+  "text": "え、えェ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0026",
+  "kind": "dialog",
+  "first": 58,
+  "last": 59,
+  "speaker": "本郷",
+  "text": "ねェ、もしかして\nあなたたちも、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0027",
+  "kind": "dialog",
+  "first": 61,
+  "last": 61,
+  "speaker": "本郷",
+  "text": "正義の味方…なの？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0028",
+  "kind": "dialog",
+  "first": 64,
+  "last": 65,
+  "speaker": "本郷",
+  "text": "ホント！？\nふふッ、やっぱりねェ～。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0029",
+  "kind": "dialog",
+  "first": 66,
+  "last": 67,
+  "speaker": "黒崎",
+  "text": "オレも、５人組ってのが\n初めから気になってたんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0030",
+  "kind": "dialog",
+  "first": 70,
+  "last": 71,
+  "speaker": "紅井",
+  "text": "それでッ！？\n名前はなんていうんだ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0031",
+  "kind": "dialog",
+  "first": 72,
+  "last": 73,
+  "speaker": "紅井",
+  "text": "もしかして、\n真神戦隊――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0032",
+  "kind": "dialog",
+  "first": 76,
+  "last": 76,
+  "speaker": "京一",
+  "text": "そんなんじゃねェッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0033",
+  "kind": "dialog",
+  "first": 79,
+  "last": 80,
+  "speaker": "本郷",
+  "text": "え―――ッ！！\nやっぱりそうなのッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0034",
+  "kind": "dialog",
+  "first": 81,
+  "last": 82,
+  "speaker": "黒崎",
+  "text": "そうか。\n新宿にも同士がいたとはな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0035",
+  "kind": "dialog",
+  "first": 83,
+  "last": 84,
+  "speaker": "紅井",
+  "text": "う～ん。\nやっぱ、時代は５人組かもなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0036",
+  "kind": "dialog",
+  "first": 87,
+  "last": 88,
+  "speaker": "京一",
+  "text": "お前らと一緒にすんな、\nお前らとッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0037",
+  "kind": "dialog",
+  "first": 90,
+  "last": 91,
+  "speaker": "京一",
+  "text": "{pr00}！！お前も、\n適当なこというんじゃねェよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0038",
+  "kind": "dialog",
+  "first": 93,
+  "last": 94,
+  "speaker": "京一",
+  "text": "俺たちが闘ってんのは\n正義のためなんかじゃねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0039",
+  "kind": "dialog",
+  "first": 95,
+  "last": 95,
+  "speaker": "京一",
+  "text": "ただ―――、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0040",
+  "kind": "dialog",
+  "first": 98,
+  "last": 99,
+  "speaker": "本郷",
+  "text": "えッ？\nでも…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0041",
+  "kind": "dialog",
+  "first": 102,
+  "last": 103,
+  "speaker": "京一",
+  "text": "俺たちは\nそんなんじゃねェよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0042",
+  "kind": "dialog",
+  "first": 104,
+  "last": 105,
+  "speaker": "京一",
+  "text": "俺たちが闘ってんのは、\n正義のためなんかじゃねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0043",
+  "kind": "dialog",
+  "first": 107,
+  "last": 107,
+  "speaker": "京一",
+  "text": "ただ―――、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0044",
+  "kind": "dialog",
+  "first": 111,
+  "last": 112,
+  "speaker": "美里",
+  "text": "そうね、\nきっと―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0045",
+  "kind": "dialog",
+  "first": 113,
+  "last": 114,
+  "speaker": "美里",
+  "text": "自分たちの大切なものを\n護るため…、だとおもうの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0046",
+  "kind": "dialog",
+  "first": 117,
+  "last": 117,
+  "speaker": "本郷",
+  "text": "カッコいい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0047",
+  "kind": "dialog",
+  "first": 119,
+  "last": 119,
+  "speaker": "美里",
+  "text": "えッ？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0048",
+  "kind": "dialog",
+  "first": 123,
+  "last": 124,
+  "speaker": "黒崎",
+  "text": "あァ。なんかこう、\nジ～ンとしたぜ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0049",
+  "kind": "dialog",
+  "first": 126,
+  "last": 127,
+  "speaker": "紅井",
+  "text": "俺ッちたちも、\nまだまだ修行が足りないな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0050",
+  "kind": "dialog",
+  "first": 130,
+  "last": 130,
+  "speaker": "紅井",
+  "text": "よしッ、みんなッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0051",
+  "kind": "dialog",
+  "first": 131,
+  "last": 132,
+  "speaker": "紅井",
+  "text": "さっそく練馬へ帰って、\n猛特訓だッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0052",
+  "kind": "dialog",
+  "first": 133,
+  "last": 133,
+  "speaker": "黒崎・本郷",
+  "text": "おうッ―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0053",
+  "kind": "dialog",
+  "first": 134,
+  "last": 135,
+  "speaker": "紅井",
+  "text": "少なくとも、練馬の平和は俺ッち\nたちが護るから、安心してくれ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0054",
+  "kind": "dialog",
+  "first": 136,
+  "last": 136,
+  "speaker": "紅井",
+  "text": "じゃあなッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0055",
+  "kind": "dialog",
+  "first": 140,
+  "last": 141,
+  "speaker": "黒崎",
+  "text": "今日は楽しかったぜ。\nアンタたちもがんばれよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0056",
+  "kind": "dialog",
+  "first": 145,
+  "last": 146,
+  "speaker": "本郷",
+  "text": "それじゃ、\nバイバイ、{pr16}！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0057",
+  "kind": "dialog",
+  "first": 152,
+  "last": 152,
+  "speaker": "醍醐",
+  "text": "行ったか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0058",
+  "kind": "dialog",
+  "first": 153,
+  "last": 154,
+  "speaker": "醍醐",
+  "text": "やっていることは\n悪くないんだがな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0059",
+  "kind": "dialog",
+  "first": 155,
+  "last": 155,
+  "speaker": "小蒔",
+  "text": "うん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0060",
+  "kind": "dialog",
+  "first": 156,
+  "last": 157,
+  "speaker": "小蒔",
+  "text": "ホント、\nおもしろい人たちだったね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0061",
+  "kind": "dialog",
+  "first": 160,
+  "last": 161,
+  "speaker": "京一",
+  "text": "まァ、\nいろんな意味でな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0062",
+  "kind": "dialog",
+  "first": 162,
+  "last": 163,
+  "speaker": "京一",
+  "text": "それより、俺たちも早く\nここを離れようぜ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0063",
+  "kind": "dialog",
+  "first": 167,
+  "last": 167,
+  "speaker": "紅井",
+  "text": "よしッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0064",
+  "kind": "dialog",
+  "first": 168,
+  "last": 169,
+  "speaker": "紅井",
+  "text": "今日からコスモレンジャーは\nアンタたちの味方だッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0065",
+  "kind": "dialog",
+  "first": 172,
+  "last": 172,
+  "speaker": "黒崎",
+  "text": "あァッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0066",
+  "kind": "dialog",
+  "first": 173,
+  "last": 174,
+  "speaker": "黒崎",
+  "text": "アンタたちがピンチの時には\n必ず駆《か》けつけるぜッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0067",
+  "kind": "dialog",
+  "first": 177,
+  "last": 178,
+  "speaker": "本郷",
+  "text": "よーしッ、さっそく\n練馬に帰って、猛特訓よッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0068",
+  "kind": "dialog",
+  "first": 179,
+  "last": 180,
+  "speaker": "本郷",
+  "text": "次に会う時には、\nさらにパワーアップした、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0069",
+  "kind": "dialog",
+  "first": 181,
+  "last": 182,
+  "speaker": "本郷",
+  "text": "コスモレンジャーを、\n見せてあげるわッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0070",
+  "kind": "dialog",
+  "first": 183,
+  "last": 184,
+  "speaker": "小蒔",
+  "text": "見せてあげるわッて、\nいわれても…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0071",
+  "kind": "dialog",
+  "first": 185,
+  "last": 186,
+  "speaker": "醍醐",
+  "text": "……。\n何をいっても無駄だろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0072",
+  "kind": "dialog",
+  "first": 189,
+  "last": 190,
+  "speaker": "紅井",
+  "text": "はははッ、\n遠慮することないぜッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0073",
+  "kind": "dialog",
+  "first": 192,
+  "last": 192,
+  "speaker": "紅井",
+  "text": "俺ッちたちは正義の味方！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0074",
+  "kind": "dialog",
+  "first": 193,
+  "last": 194,
+  "speaker": "紅井",
+  "text": "困ったことがあったら、\nいつでも呼んでくれッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0075",
+  "kind": "dialog",
+  "first": 195,
+  "last": 195,
+  "speaker": "紅井",
+  "text": "じゃあなッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0076",
+  "kind": "dialog",
+  "first": 199,
+  "last": 200,
+  "speaker": "黒崎",
+  "text": "今日は楽しかったぜ。\nまたなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0077",
+  "kind": "dialog",
+  "first": 204,
+  "last": 205,
+  "speaker": "本郷",
+  "text": "それじゃ、\nバイバイ、{pr16}！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0078",
+  "kind": "dialog",
+  "first": 211,
+  "last": 211,
+  "speaker": "醍醐",
+  "text": "行ったか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0079",
+  "kind": "dialog",
+  "first": 212,
+  "last": 213,
+  "speaker": "醍醐",
+  "text": "やっていることは\n悪くないんだがな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0080",
+  "kind": "dialog",
+  "first": 214,
+  "last": 214,
+  "speaker": "小蒔",
+  "text": "うん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0081",
+  "kind": "dialog",
+  "first": 215,
+  "last": 216,
+  "speaker": "小蒔",
+  "text": "ホント、\nおもしろい人たちだったね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0082",
+  "kind": "dialog",
+  "first": 219,
+  "last": 220,
+  "speaker": "京一",
+  "text": "まァ、\nいろんな意味でな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0083",
+  "kind": "dialog",
+  "first": 221,
+  "last": 222,
+  "speaker": "京一",
+  "text": "それより、俺たちも早く\nここを離れようぜ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0084",
+  "kind": "dialog",
+  "first": 224,
+  "last": 224,
+  "speaker": "本郷",
+  "text": "なァんだ、違うんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0085",
+  "kind": "dialog",
+  "first": 227,
+  "last": 228,
+  "speaker": "紅井",
+  "text": "アンタたち、それだけの《力》を\n持ってるってのに…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0086",
+  "kind": "dialog",
+  "first": 229,
+  "last": 230,
+  "speaker": "紅井",
+  "text": "世のため人のために役立てよう\nとはおもわねえのかッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0087",
+  "kind": "dialog",
+  "first": 233,
+  "last": 233,
+  "speaker": "京一",
+  "text": "あのなァ、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0088",
+  "kind": "dialog",
+  "first": 234,
+  "last": 235,
+  "speaker": "京一",
+  "text": "俺たちゃ、自分のコトだけで\n手一杯なんだよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0089",
+  "kind": "dialog",
+  "first": 237,
+  "last": 238,
+  "speaker": "京一",
+  "text": "それ以外のモンは、\nてめェらに任すッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0090",
+  "kind": "dialog",
+  "first": 239,
+  "last": 240,
+  "speaker": "小蒔",
+  "text": "もうッ、\n適当なこといってるなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0091",
+  "kind": "dialog",
+  "first": 241,
+  "last": 242,
+  "speaker": "小蒔",
+  "text": "でも、確かにボクたちは正義の\nために闘ってるわけじゃないよね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0092",
+  "kind": "dialog",
+  "first": 245,
+  "last": 246,
+  "speaker": "美里",
+  "text": "そうね、\nきっと―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0093",
+  "kind": "dialog",
+  "first": 247,
+  "last": 248,
+  "speaker": "美里",
+  "text": "自分たちの大切なものを\n護るため…、だとおもうわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0094",
+  "kind": "dialog",
+  "first": 250,
+  "last": 250,
+  "speaker": "本郷",
+  "text": "カッコいい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0095",
+  "kind": "dialog",
+  "first": 252,
+  "last": 252,
+  "speaker": "美里",
+  "text": "えッ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0096",
+  "kind": "dialog",
+  "first": 253,
+  "last": 254,
+  "speaker": "黒崎",
+  "text": "あァ。なんかこう、\nジ～ンとしたぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0097",
+  "kind": "dialog",
+  "first": 255,
+  "last": 256,
+  "speaker": "紅井",
+  "text": "俺ッちたちも、\nまだまだ修行が足りないな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0098",
+  "kind": "dialog",
+  "first": 259,
+  "last": 259,
+  "speaker": "紅井",
+  "text": "よしッ、みんなッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0099",
+  "kind": "dialog",
+  "first": 260,
+  "last": 261,
+  "speaker": "紅井",
+  "text": "さっそく練馬へ帰って、\n猛特訓だッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0100",
+  "kind": "dialog",
+  "first": 262,
+  "last": 262,
+  "speaker": "黒崎・本郷",
+  "text": "おうッ―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0101",
+  "kind": "dialog",
+  "first": 264,
+  "last": 265,
+  "speaker": "紅井",
+  "text": "少なくとも、練馬の平和は俺ッち\nたちが護るから、安心してくれ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0102",
+  "kind": "dialog",
+  "first": 266,
+  "last": 266,
+  "speaker": "紅井",
+  "text": "じゃあなッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0103",
+  "kind": "dialog",
+  "first": 270,
+  "last": 271,
+  "speaker": "黒崎",
+  "text": "今日は楽しかったぜ。\nアンタたちもがんばれよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0104",
+  "kind": "dialog",
+  "first": 275,
+  "last": 276,
+  "speaker": "本郷",
+  "text": "それじゃ、\nバイバイ、{pr16}！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0105",
+  "kind": "dialog",
+  "first": 282,
+  "last": 282,
+  "speaker": "醍醐",
+  "text": "行ったか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0106",
+  "kind": "dialog",
+  "first": 283,
+  "last": 284,
+  "speaker": "醍醐",
+  "text": "やっていることは\n悪くないんだがな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0107",
+  "kind": "dialog",
+  "first": 285,
+  "last": 285,
+  "speaker": "小蒔",
+  "text": "うん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0108",
+  "kind": "dialog",
+  "first": 286,
+  "last": 287,
+  "speaker": "小蒔",
+  "text": "ホント、\nおもしろい人たちだったね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0109",
+  "kind": "dialog",
+  "first": 290,
+  "last": 291,
+  "speaker": "京一",
+  "text": "まァ、\nいろんな意味でな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0110",
+  "kind": "dialog",
+  "first": 292,
+  "last": 293,
+  "speaker": "京一",
+  "text": "それより、俺たちも早く\nここを離れようぜ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0111",
+  "kind": "dialog",
+  "first": 295,
+  "last": 296,
+  "speaker": "京一",
+  "text": "あァ…。\n大したことはなかったな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0112",
+  "kind": "dialog",
+  "first": 299,
+  "last": 300,
+  "speaker": "美里",
+  "text": "でも、\n人を鬼に変えるなんて…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0113",
+  "kind": "dialog",
+  "first": 301,
+  "last": 301,
+  "speaker": "美里",
+  "text": "鬼道衆…、なの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0114",
+  "kind": "dialog",
+  "first": 304,
+  "last": 304,
+  "speaker": "醍醐",
+  "text": "わからん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0115",
+  "kind": "dialog",
+  "first": 305,
+  "last": 306,
+  "speaker": "醍醐",
+  "text": "だが、俺たちを狙ったのに\n間違いはなさそうだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0116",
+  "kind": "dialog",
+  "first": 309,
+  "last": 309,
+  "speaker": "小蒔",
+  "text": "こんなことになるなんて、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0117",
+  "kind": "dialog",
+  "first": 311,
+  "last": 312,
+  "speaker": "小蒔",
+  "text": "これじゃあ、せっかくの縁日の\n想い出がだいなしだね…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0118",
+  "kind": "dialog",
+  "first": 315,
+  "last": 315,
+  "speaker": "小蒔",
+  "text": "えへへ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0119",
+  "kind": "dialog",
+  "first": 316,
+  "last": 317,
+  "speaker": "小蒔",
+  "text": "そうだね。\nもしかしたら、この方が、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0120",
+  "kind": "dialog",
+  "first": 318,
+  "last": 318,
+  "speaker": "小蒔",
+  "text": "ボクたちらしいのかもねッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0121",
+  "kind": "dialog",
+  "first": 321,
+  "last": 322,
+  "speaker": "小蒔",
+  "text": "そうだね。\nそんなことないかッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0122",
+  "kind": "dialog",
+  "first": 323,
+  "last": 324,
+  "speaker": "小蒔",
+  "text": "結局こうなるのが、ボクらの\n宿命、ッてヤツなのかもね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0123",
+  "kind": "dialog",
+  "first": 326,
+  "last": 326,
+  "speaker": "小蒔",
+  "text": "もしかしたら、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0124",
+  "kind": "dialog",
+  "first": 327,
+  "last": 328,
+  "speaker": "小蒔",
+  "text": "まだ、何も終わっては\nいないのかも…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0125",
+  "kind": "dialog",
+  "first": 332,
+  "last": 333,
+  "speaker": "醍醐",
+  "text": "それより、いくら裏道でも\nこれだけ騒ぎを起こせば、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0126",
+  "kind": "dialog",
+  "first": 334,
+  "last": 334,
+  "speaker": "醍醐",
+  "text": "そろそろ人が来るぞ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0127",
+  "kind": "dialog",
+  "first": 335,
+  "last": 336,
+  "speaker": "小蒔",
+  "text": "うん、通報でもされてたら\nメンドくさいことになっちゃう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0128",
+  "kind": "dialog",
+  "first": 337,
+  "last": 338,
+  "speaker": "小蒔",
+  "text": "とにかく、\n早くここを離れようッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s082-0129",
+  "kind": "dialog",
+  "first": 342,
+  "last": 342,
+  "speaker": "美里",
+  "text": "えェ―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0130",
+  "kind": "dialog",
+  "first": 344,
+  "last": 344,
+  "speaker": "美里",
+  "text": "あッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0131",
+  "kind": "dialog",
+  "first": 345,
+  "last": 345,
+  "speaker": "醍醐",
+  "text": "どうした、美里…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0132",
+  "kind": "dialog",
+  "first": 349,
+  "last": 349,
+  "speaker": "チンピラ",
+  "text": "うッ…、うう…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0133",
+  "kind": "dialog",
+  "first": 350,
+  "last": 351,
+  "speaker": "醍醐",
+  "text": "む…、まだ\n起き上がれる奴がいたのか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0134",
+  "kind": "dialog",
+  "first": 352,
+  "last": 352,
+  "speaker": "京一",
+  "text": "てめェ、まだやる気かよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0135",
+  "kind": "dialog",
+  "first": 353,
+  "last": 353,
+  "speaker": "チンピラ",
+  "text": "竹林に――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0136",
+  "kind": "dialog",
+  "first": 354,
+  "last": 355,
+  "speaker": "チンピラ",
+  "text": "底深き\n怨念《おんねん》の花ぞ咲く――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0137",
+  "kind": "dialog",
+  "first": 356,
+  "last": 356,
+  "speaker": "京一",
+  "text": "何だ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0138",
+  "kind": "dialog",
+  "first": 359,
+  "last": 360,
+  "speaker": "醍醐",
+  "text": "わからん…。\n一体――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0139",
+  "kind": "dialog",
+  "first": 362,
+  "last": 363,
+  "speaker": "チンピラ",
+  "text": "我―――、\n竹林に――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0140",
+  "kind": "dialog",
+  "first": 364,
+  "last": 365,
+  "speaker": "チンピラ",
+  "text": "龍を\n捕らえて待つ――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0141",
+  "kind": "dialog",
+  "first": 366,
+  "last": 366,
+  "speaker": "醍醐",
+  "text": "竹林……、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0142",
+  "kind": "dialog",
+  "first": 368,
+  "last": 368,
+  "speaker": "醍醐",
+  "text": "龍……！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0143",
+  "kind": "dialog",
+  "first": 369,
+  "last": 369,
+  "speaker": "美里",
+  "text": "まさか―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0144",
+  "kind": "dialog",
+  "first": 370,
+  "last": 370,
+  "speaker": "小蒔",
+  "text": "龍山のおじいちゃん！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0145",
+  "kind": "dialog",
+  "first": 372,
+  "last": 373,
+  "speaker": "醍醐",
+  "text": "貴様ら…、\n先生に何をしたッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0146",
+  "kind": "dialog",
+  "first": 374,
+  "last": 374,
+  "speaker": "チンピラ",
+  "text": "う…、ううう…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0147",
+  "kind": "dialog",
+  "first": 377,
+  "last": 377,
+  "speaker": "醍醐",
+  "text": "くそッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0148",
+  "kind": "dialog",
+  "first": 379,
+  "last": 379,
+  "speaker": "美里",
+  "text": "あッ、醍醐くん！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0149",
+  "kind": "dialog",
+  "first": 381,
+  "last": 382,
+  "speaker": "美里",
+  "text": "私たちも、\n龍山さんの所へ急ぎましょう！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0150",
+  "kind": "dialog",
+  "first": 385,
+  "last": 386,
+  "speaker": "京一",
+  "text": "あァ、誰の仕業か知らねェが、\n行くしかねェなッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0151",
+  "kind": "caption",
+  "first": 393,
+  "last": 393,
+  "speaker": null,
+  "text": "龍山邸―――竹林",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s082-0152",
+  "kind": "dialog",
+  "first": 394,
+  "last": 395,
+  "speaker": "醍醐",
+  "text": "先生…、\n龍山先生―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0153",
+  "kind": "dialog",
+  "first": 396,
+  "last": 397,
+  "speaker": "小蒔",
+  "text": "おじいちゃん！！\nどこにいるのッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0154",
+  "kind": "dialog",
+  "first": 398,
+  "last": 399,
+  "speaker": "京一",
+  "text": "ジジイッ！！\n無事なら返事しろッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0155",
+  "kind": "dialog",
+  "first": 401,
+  "last": 402,
+  "speaker": "龍山",
+  "text": "そう大声を出さずとも、\nわしはここにおる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0156",
+  "kind": "dialog",
+  "first": 403,
+  "last": 403,
+  "speaker": "醍醐",
+  "text": "先生―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0157",
+  "kind": "dialog",
+  "first": 406,
+  "last": 407,
+  "speaker": "龍山",
+  "text": "しばらく見んうちに、どの顔も\n逞《たくま》しくなりおったな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0158",
+  "kind": "dialog",
+  "first": 408,
+  "last": 409,
+  "speaker": "美里",
+  "text": "龍山さん…。\nお怪我はありませんか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0159",
+  "kind": "dialog",
+  "first": 410,
+  "last": 411,
+  "speaker": "龍山",
+  "text": "わしは大丈夫じゃ。\nそれよりも、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0160",
+  "kind": "dialog",
+  "first": 412,
+  "last": 413,
+  "speaker": "龍山",
+  "text": "こんな形でまた会うことに\nなろうとはの…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0161",
+  "kind": "dialog",
+  "first": 414,
+  "last": 415,
+  "speaker": "京一",
+  "text": "なんだよ、ジジイ。\nピンピンしてんじゃねェか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0162",
+  "kind": "dialog",
+  "first": 418,
+  "last": 419,
+  "speaker": "醍醐",
+  "text": "先生、\nこれは一体――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0163",
+  "kind": "dialog",
+  "first": 427,
+  "last": 427,
+  "speaker": "醍醐",
+  "text": "な、何だッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0164",
+  "kind": "dialog",
+  "first": 433,
+  "last": 433,
+  "speaker": "美里",
+  "text": "何か…来るわ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0165",
+  "kind": "dialog",
+  "first": 444,
+  "last": 444,
+  "speaker": "京一",
+  "text": "―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0166",
+  "kind": "dialog",
+  "first": 456,
+  "last": 456,
+  "speaker": "巨大な影",
+  "text": "ククク…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0167",
+  "kind": "dialog",
+  "first": 457,
+  "last": 458,
+  "speaker": "巨大な影",
+  "text": "この時を、\n待ちわびたぞ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0168",
+  "kind": "dialog",
+  "first": 459,
+  "last": 459,
+  "speaker": "京一",
+  "text": "てめェは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0169",
+  "kind": "dialog",
+  "first": 460,
+  "last": 460,
+  "speaker": "醍醐",
+  "text": "九角―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0170",
+  "kind": "dialog",
+  "first": 461,
+  "last": 461,
+  "speaker": "小蒔",
+  "text": "そんなッ…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0171",
+  "kind": "dialog",
+  "first": 462,
+  "last": 463,
+  "speaker": "小蒔",
+  "text": "あの時、確かに\n斃《たお》したはずなのに…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0172",
+  "kind": "dialog",
+  "first": 465,
+  "last": 466,
+  "speaker": "九角",
+  "text": "ククク…、\nそうだなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0173",
+  "kind": "dialog",
+  "first": 468,
+  "last": 469,
+  "speaker": "九角",
+  "text": "あの時、\n死んだものがあるとすれば―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0174",
+  "kind": "dialog",
+  "first": 470,
+  "last": 471,
+  "speaker": "九角",
+  "text": "それは、俺の中で\n醜《みにく》く垂れ下がっていた、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0175",
+  "kind": "dialog",
+  "first": 472,
+  "last": 472,
+  "speaker": "九角",
+  "text": "人間の部《・》分《・》って奴だろうぜ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0176",
+  "kind": "dialog",
+  "first": 473,
+  "last": 474,
+  "speaker": "京一",
+  "text": "なるほど。\nそれじゃあ、今のてめェは、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0177",
+  "kind": "dialog",
+  "first": 475,
+  "last": 475,
+  "speaker": "京一",
+  "text": "名実共に、化け物ってことかよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0178",
+  "kind": "dialog",
+  "first": 476,
+  "last": 477,
+  "speaker": "九角",
+  "text": "ククク…。\nこの俺にはもう、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0179",
+  "kind": "dialog",
+  "first": 478,
+  "last": 479,
+  "speaker": "九角",
+  "text": "何も\n残されてはいない…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0180",
+  "kind": "dialog",
+  "first": 480,
+  "last": 480,
+  "speaker": "九角",
+  "text": "あるのはただ、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0181",
+  "kind": "dialog",
+  "first": 481,
+  "last": 482,
+  "speaker": "九角",
+  "text": "この全身を支配する、\n底深き怨念のみ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0182",
+  "kind": "dialog",
+  "first": 483,
+  "last": 484,
+  "speaker": "九角",
+  "text": "百余年に渡る、九角の怨念だけが\n今の俺を動かしている。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0183",
+  "kind": "dialog",
+  "first": 488,
+  "last": 488,
+  "speaker": "美里",
+  "text": "そんな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0184",
+  "kind": "dialog",
+  "first": 489,
+  "last": 489,
+  "speaker": "美里",
+  "text": "九角…さん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0185",
+  "kind": "dialog",
+  "first": 490,
+  "last": 490,
+  "speaker": "九角",
+  "text": "みさとあおい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0186",
+  "kind": "dialog",
+  "first": 491,
+  "last": 491,
+  "speaker": "九角",
+  "text": "ク…ククククク…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0187",
+  "kind": "dialog",
+  "first": 492,
+  "last": 493,
+  "speaker": "九角",
+  "text": "お前の肉は\n柔らかくて旨そうだなァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0188",
+  "kind": "dialog",
+  "first": 495,
+  "last": 495,
+  "speaker": "美里",
+  "text": "――――――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0189",
+  "kind": "dialog",
+  "first": 496,
+  "last": 496,
+  "speaker": "京一",
+  "text": "てめェッ―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0190",
+  "kind": "dialog",
+  "first": 500,
+  "last": 501,
+  "speaker": "九角",
+  "text": "ククククク…。\nさァ、来い。人間ども。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0191",
+  "kind": "dialog",
+  "first": 509,
+  "last": 510,
+  "speaker": "九角",
+  "text": "貴様ら、ひとり残らず、\nこの俺が喰い尽くしてくれるッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0192",
+  "kind": "dialog",
+  "first": 525,
+  "last": 526,
+  "speaker": "京一",
+  "text": "くッ…、\nなんてェ氣《・》だッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0193",
+  "kind": "dialog",
+  "first": 531,
+  "last": 532,
+  "speaker": "醍醐",
+  "text": "以前闘ったときより、\n格段に強くなっている…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0194",
+  "kind": "dialog",
+  "first": 533,
+  "last": 534,
+  "speaker": "醍醐",
+  "text": "皆、油断するなよ！！\n――――――行くぞッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0195",
+  "kind": "dialog",
+  "first": 543,
+  "last": 543,
+  "speaker": "紅井",
+  "text": "ちょっと待ったあァッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0196",
+  "kind": "dialog",
+  "first": 544,
+  "last": 545,
+  "speaker": "京一",
+  "text": "なんだ、\nまだいたのかよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0197",
+  "kind": "dialog",
+  "first": 547,
+  "last": 548,
+  "speaker": "紅井",
+  "text": "へへへッ、{pr14}。\nアンタに、これやるよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0198",
+  "kind": "dialog",
+  "first": 550,
+  "last": 551,
+  "speaker": "紅井",
+  "text": "俺ッちとアンタの友情の証だッ。\n大事にしてくれよなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0199",
+  "kind": "dialog",
+  "first": 552,
+  "last": 552,
+  "speaker": "紅井",
+  "text": "じゃ、またなッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0200",
+  "kind": "dialog",
+  "first": 558,
+  "last": 558,
+  "speaker": "醍醐",
+  "text": "やれやれ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0201",
+  "kind": "dialog",
+  "first": 559,
+  "last": 560,
+  "speaker": "醍醐",
+  "text": "{pr02}は、あいつに\n随分と気に入られたようだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0202",
+  "kind": "dialog",
+  "first": 563,
+  "last": 564,
+  "speaker": "京一",
+  "text": "まァ、あんなのにつきまとわれても\nうざってェだけだろうけどな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s082-0203",
+  "kind": "dialog",
+  "first": 565,
+  "last": 566,
+  "speaker": "京一",
+  "text": "それより、本気《マシ゛》で\nそろそろ動いた方がいいな。",
+  "end": "wc_",
+  "eol": ""
+ }
+]

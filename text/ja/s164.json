@@ -1,0 +1,232 @@
+[
+ {
+  "id": "s164-0001",
+  "kind": "dialog",
+  "first": 8,
+  "last": 9,
+  "speaker": "如月",
+  "text": "…いいかげん、\n出てきたらどうだ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0002",
+  "kind": "dialog",
+  "first": 11,
+  "last": 11,
+  "speaker": "如月",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0003",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "下忍",
+  "text": "クックックッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0004",
+  "kind": "caption",
+  "first": 22,
+  "last": 22,
+  "speaker": null,
+  "text": "北区―――某所",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s164-0005",
+  "kind": "dialog",
+  "first": 24,
+  "last": 24,
+  "speaker": "下忍",
+  "text": "如月《きさらき゛》　翡翠《ひすい》だな…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0006",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "如月",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0007",
+  "kind": "dialog",
+  "first": 26,
+  "last": 26,
+  "speaker": "如月",
+  "text": "…鬼道衆《きと゛うしゅう》の下《した》っ端《は゜》か。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0008",
+  "kind": "dialog",
+  "first": 31,
+  "last": 31,
+  "speaker": "下忍",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0009",
+  "kind": "dialog",
+  "first": 33,
+  "last": 34,
+  "speaker": "如月",
+  "text": "先日、{pr09}たちも襲われた\nと聞いていたが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0010",
+  "kind": "dialog",
+  "first": 35,
+  "last": 36,
+  "speaker": "如月",
+  "text": "それしきの人数で、僕が斃《たお》せると\nでも思っているのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0011",
+  "kind": "dialog",
+  "first": 46,
+  "last": 46,
+  "speaker": "下忍",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0012",
+  "kind": "dialog",
+  "first": 47,
+  "last": 48,
+  "speaker": "下忍",
+  "text": "我ら鬼道衆は、\n徳川《とくか゛わ》の時代より、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0013",
+  "kind": "dialog",
+  "first": 49,
+  "last": 50,
+  "speaker": "下忍",
+  "text": "貴様ら飛水《ひすい》の手のものに、\n辛酸《しんさん》を舐《な》めさせられてきた。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0014",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "下忍",
+  "text": "この恨み…、\n忘れたとはいわせぬぞ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0015",
+  "kind": "dialog",
+  "first": 53,
+  "last": 53,
+  "speaker": "如月",
+  "text": "ふッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0016",
+  "kind": "dialog",
+  "first": 54,
+  "last": 55,
+  "speaker": "如月",
+  "text": "それは、この東京《まち》を混沌の陰《かけ゛》に陥《おとしい》れ\nようとしたお前たちの―――罪《とか゛》だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0017",
+  "kind": "dialog",
+  "first": 56,
+  "last": 57,
+  "speaker": "如月",
+  "text": "我ら飛水家を恨むより、\n己の非心《ひしん》を省《かえり》みるんだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0018",
+  "kind": "dialog",
+  "first": 58,
+  "last": 58,
+  "speaker": "下忍",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0019",
+  "kind": "dialog",
+  "first": 63,
+  "last": 64,
+  "speaker": "下忍",
+  "text": "…今ひと度《たひ゛》、現世《うつしよ》に甦った\n我らの悲願、成し遂げようぞ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0020",
+  "kind": "dialog",
+  "first": 66,
+  "last": 66,
+  "speaker": "如月",
+  "text": "愚かな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0021",
+  "kind": "dialog",
+  "first": 69,
+  "last": 70,
+  "speaker": "如月",
+  "text": "暗き黄泉路《よみし゛》の果てで、\n悔いるがいい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0022",
+  "kind": "dialog",
+  "first": 71,
+  "last": 71,
+  "speaker": "下忍",
+  "text": "かかれッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s164-0023",
+  "kind": "dialog",
+  "first": 72,
+  "last": 72,
+  "speaker": "如月",
+  "text": "飛水流の技―――とくと見よッ！！",
+  "end": "wc",
+  "eol": ""
+ }
+]

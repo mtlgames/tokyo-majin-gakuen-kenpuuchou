@@ -1,0 +1,1102 @@
+[
+ {
+  "id": "s204-0001",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "小蒔",
+  "text": "第壱問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0002",
+  "kind": "dialog",
+  "first": 5,
+  "last": 5,
+  "speaker": "小蒔",
+  "text": "みんなで花見をした時、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0003",
+  "kind": "dialog",
+  "first": 6,
+  "last": 7,
+  "speaker": "小蒔",
+  "text": "あの京一《ア　ホ》がどんな\n服装をしてたか、覚えてる？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s204-0004",
+  "kind": "dialog",
+  "first": 21,
+  "last": 22,
+  "speaker": "小蒔",
+  "text": "あははははッ、\nそんな簡単に忘れられないよね！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0005",
+  "kind": "dialog",
+  "first": 39,
+  "last": 39,
+  "speaker": "小蒔",
+  "text": "第弐問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0006",
+  "kind": "dialog",
+  "first": 40,
+  "last": 41,
+  "speaker": "小蒔",
+  "text": "雨紋クンのガクランのマーク、\nどんなのだったか、覚えてる？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0007",
+  "kind": "dialog",
+  "first": 50,
+  "last": 51,
+  "speaker": "小蒔",
+  "text": "雨紋クンの\nシンボルマークだよねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0008",
+  "kind": "dialog",
+  "first": 68,
+  "last": 68,
+  "speaker": "小蒔",
+  "text": "第参問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0009",
+  "kind": "dialog",
+  "first": 69,
+  "last": 70,
+  "speaker": "小蒔",
+  "text": "天野さんとラーメン屋に行った時、\n誰が食事代を持った？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s204-0010",
+  "kind": "dialog",
+  "first": 90,
+  "last": 91,
+  "speaker": "小蒔",
+  "text": "ボクも、\n一緒に行きたかったなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0011",
+  "kind": "dialog",
+  "first": 92,
+  "last": 93,
+  "speaker": "小蒔",
+  "text": "今度、天野さんも誘って\nみんなで行こうねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0012",
+  "kind": "dialog",
+  "first": 110,
+  "last": 110,
+  "speaker": "小蒔",
+  "text": "第四問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0013",
+  "kind": "dialog",
+  "first": 111,
+  "last": 111,
+  "speaker": "小蒔",
+  "text": "アランクンと初めて会った時、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0014",
+  "kind": "dialog",
+  "first": 112,
+  "last": 113,
+  "speaker": "小蒔",
+  "text": "アランクン、ボクの名前の事を\nなんて誉めたか、覚えてる？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s204-0015",
+  "kind": "dialog",
+  "first": 134,
+  "last": 135,
+  "speaker": "アラン",
+  "text": "ＯＨッ、コマ－キ。\nＣｕｔｅ《キュート》な名前デース。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0016",
+  "kind": "dialog",
+  "first": 139,
+  "last": 140,
+  "speaker": "小蒔",
+  "text": "なんか、ボク…\n頭痛くなってきた…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0017",
+  "kind": "dialog",
+  "first": 144,
+  "last": 144,
+  "speaker": "小蒔",
+  "text": "第伍問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0018",
+  "kind": "dialog",
+  "first": 145,
+  "last": 146,
+  "speaker": "小蒔",
+  "text": "雨紋クンの、\nバンドの名前を知ってる？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0019",
+  "kind": "dialog",
+  "first": 152,
+  "last": 152,
+  "speaker": "小蒔",
+  "text": "ちなみにバンド名のＣＲＯＷは、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0020",
+  "kind": "dialog",
+  "first": 153,
+  "last": 154,
+  "speaker": "小蒔",
+  "text": "「歓声をあげる」って\n意味があるんだって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0021",
+  "kind": "dialog",
+  "first": 182,
+  "last": 182,
+  "speaker": "小蒔",
+  "text": "第六問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0022",
+  "kind": "dialog",
+  "first": 183,
+  "last": 184,
+  "speaker": "小蒔",
+  "text": "「五色の摩尼《こ゛しきのまに》」を封印するため、\n五つの不動にお参りにいったよね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0023",
+  "kind": "dialog",
+  "first": 185,
+  "last": 186,
+  "speaker": "小蒔",
+  "text": "どの順にお参りしたのか、\n覚えてる？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s204-0024",
+  "kind": "dialog",
+  "first": 198,
+  "last": 199,
+  "speaker": "小蒔",
+  "text": "さすがッ、\n記憶力バツグンだね！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0025",
+  "kind": "dialog",
+  "first": 221,
+  "last": 221,
+  "speaker": "小蒔",
+  "text": "第七問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0026",
+  "kind": "dialog",
+  "first": 222,
+  "last": 223,
+  "speaker": "小蒔",
+  "text": "藤咲サンが飼ってるエルって、\nなんて種類の犬か、知ってる？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0027",
+  "kind": "dialog",
+  "first": 232,
+  "last": 233,
+  "speaker": "小蒔",
+  "text": "エルは、\n弘司クンの理解者だった先生が、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0028",
+  "kind": "dialog",
+  "first": 234,
+  "last": 234,
+  "speaker": "小蒔",
+  "text": "プレゼントしてくれたんだって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0029",
+  "kind": "dialog",
+  "first": 263,
+  "last": 263,
+  "speaker": "小蒔",
+  "text": "第八問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0030",
+  "kind": "dialog",
+  "first": 264,
+  "last": 265,
+  "speaker": "小蒔",
+  "text": "「ローゼンクロイツ学院」\n何区にあったか、覚えてる？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s204-0031",
+  "kind": "dialog",
+  "first": 297,
+  "last": 298,
+  "speaker": "小蒔",
+  "text": "ジルは、孤児の育成と教育を、\n名目にして、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0032",
+  "kind": "dialog",
+  "first": 299,
+  "last": 300,
+  "speaker": "小蒔",
+  "text": "大田区にローゼンクロイツ学院を\n設立したんだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0033",
+  "kind": "dialog",
+  "first": 305,
+  "last": 305,
+  "speaker": "小蒔",
+  "text": "第九問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0034",
+  "kind": "dialog",
+  "first": 306,
+  "last": 306,
+  "speaker": "小蒔",
+  "text": "これは、誰の声か覚えてる？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0035",
+  "kind": "dialog",
+  "first": 330,
+  "last": 330,
+  "speaker": "凶津",
+  "text": "クックックッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0036",
+  "kind": "dialog",
+  "first": 348,
+  "last": 348,
+  "speaker": "小蒔",
+  "text": "第拾問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0037",
+  "kind": "dialog",
+  "first": 349,
+  "last": 350,
+  "speaker": "小蒔",
+  "text": "真神新聞第伍号、アン子は、\nいくらまで値引きしてくれる？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s204-0038",
+  "kind": "dialog",
+  "first": 362,
+  "last": 362,
+  "speaker": "小蒔",
+  "text": "あははははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0039",
+  "kind": "dialog",
+  "first": 363,
+  "last": 363,
+  "speaker": "小蒔",
+  "text": "さすがのアン子も、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0040",
+  "kind": "dialog",
+  "first": 364,
+  "last": 365,
+  "speaker": "小蒔",
+  "text": "キミには、\n勝てないみたいだね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0041",
+  "kind": "dialog",
+  "first": 387,
+  "last": 387,
+  "speaker": "小蒔",
+  "text": "第拾壱問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0042",
+  "kind": "dialog",
+  "first": 388,
+  "last": 389,
+  "speaker": "小蒔",
+  "text": "杉並区の工事現場で転ぶと\n拾えるアイテムは何だと思う？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s204-0043",
+  "kind": "dialog",
+  "first": 421,
+  "last": 421,
+  "speaker": "小蒔",
+  "text": "第拾弐問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0044",
+  "kind": "dialog",
+  "first": 422,
+  "last": 423,
+  "speaker": "小蒔",
+  "text": "ミサちゃんがくれるアイテム、\n「パレンケの仮面」。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0045",
+  "kind": "dialog",
+  "first": 424,
+  "last": 425,
+  "speaker": "小蒔",
+  "text": "ミサちゃんは、どの本の通販で\n買ったか、知ってる？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s204-0046",
+  "kind": "dialog",
+  "first": 452,
+  "last": 453,
+  "speaker": "裏密",
+  "text": "これ、「月刊黒ミサ通信」の\n通販で買ったんだけど～、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0047",
+  "kind": "dialog",
+  "first": 457,
+  "last": 457,
+  "speaker": "小蒔",
+  "text": "うーん、すっごく怪しい本…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0048",
+  "kind": "dialog",
+  "first": 458,
+  "last": 459,
+  "speaker": "小蒔",
+  "text": "ミサちゃん、\nどこから買ってくるんだろ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0049",
+  "kind": "dialog",
+  "first": 469,
+  "last": 469,
+  "speaker": "小蒔",
+  "text": "第拾参問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0050",
+  "kind": "dialog",
+  "first": 470,
+  "last": 471,
+  "speaker": "小蒔",
+  "text": "マリア先生に「服を脱いで」と、\n言われたのはいつ？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s204-0051",
+  "kind": "dialog",
+  "first": 498,
+  "last": 499,
+  "speaker": "マリア",
+  "text": "ちょっと、ここで\n服を脱いでくれる？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0052",
+  "kind": "dialog",
+  "first": 500,
+  "last": 500,
+  "speaker": "マリア",
+  "text": "アナタの体を見たいの…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0053",
+  "kind": "dialog",
+  "first": 503,
+  "last": 503,
+  "speaker": "小蒔",
+  "text": "鼻の下、伸びてる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0054",
+  "kind": "dialog",
+  "first": 504,
+  "last": 505,
+  "speaker": "小蒔",
+  "text": "なんかエッチなこと\n考えてんじゃないのッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0055",
+  "kind": "dialog",
+  "first": 515,
+  "last": 515,
+  "speaker": "小蒔",
+  "text": "第拾四問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0056",
+  "kind": "dialog",
+  "first": 516,
+  "last": 516,
+  "speaker": "小蒔",
+  "text": "この声は何の方陣技？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0057",
+  "kind": "dialog",
+  "first": 563,
+  "last": 563,
+  "speaker": "小蒔",
+  "text": "第拾伍問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0058",
+  "kind": "dialog",
+  "first": 564,
+  "last": 565,
+  "speaker": "小蒔",
+  "text": "ボク達が「盲目の者」と闘った場所\nはどこだったか、覚えてる？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s204-0059",
+  "kind": "dialog",
+  "first": 576,
+  "last": 577,
+  "speaker": "小蒔",
+  "text": "影向《ようこ゛う》の松の真下に、\nあの地下神殿があったんだよね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0060",
+  "kind": "dialog",
+  "first": 599,
+  "last": 599,
+  "speaker": "小蒔",
+  "text": "第拾六問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0061",
+  "kind": "dialog",
+  "first": 600,
+  "last": 600,
+  "speaker": "小蒔",
+  "text": "これは、誰の声か覚えてる？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0062",
+  "kind": "dialog",
+  "first": 624,
+  "last": 624,
+  "speaker": "如月",
+  "text": "やァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0063",
+  "kind": "dialog",
+  "first": 636,
+  "last": 636,
+  "speaker": "小蒔",
+  "text": "第拾七問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0064",
+  "kind": "dialog",
+  "first": 637,
+  "last": 638,
+  "speaker": "小蒔",
+  "text": "この声が一番早く聞けるのは、\n第何話？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0065",
+  "kind": "dialog",
+  "first": 648,
+  "last": 648,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0066",
+  "kind": "dialog",
+  "first": 650,
+  "last": 651,
+  "speaker": "小蒔",
+  "text": "ゴメン…、\nヘンなコトいって…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0067",
+  "kind": "dialog",
+  "first": 656,
+  "last": 657,
+  "speaker": "小蒔",
+  "text": "色々あったけど、また今度、\nお花見にいこうね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0068",
+  "kind": "dialog",
+  "first": 679,
+  "last": 679,
+  "speaker": "小蒔",
+  "text": "第拾八問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0069",
+  "kind": "dialog",
+  "first": 680,
+  "last": 680,
+  "speaker": "小蒔",
+  "text": "これは、誰の声か分かる？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0070",
+  "kind": "dialog",
+  "first": 692,
+  "last": 692,
+  "speaker": "イワン",
+  "text": "Ｓｈｕｔ　ｕｐ《た゛　　ま　　れ》…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0071",
+  "kind": "dialog",
+  "first": 722,
+  "last": 722,
+  "speaker": "小蒔",
+  "text": "第拾九問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0072",
+  "kind": "dialog",
+  "first": 723,
+  "last": 724,
+  "speaker": "小蒔",
+  "text": "嵯峨野《さか゛や》クンが、\n落とすアイテムはどれだと思う？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0073",
+  "kind": "dialog",
+  "first": 745,
+  "last": 745,
+  "speaker": "小蒔",
+  "text": "第弐拾問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0074",
+  "kind": "dialog",
+  "first": 746,
+  "last": 747,
+  "speaker": "小蒔",
+  "text": "佐久間は、どこの生徒と喧嘩《けんか》して\n入院したか、覚えてる？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s204-0075",
+  "kind": "dialog",
+  "first": 768,
+  "last": 769,
+  "speaker": "雨紋",
+  "text": "そういや、この前も真神《おたく》の\nヤツがウチの高校のヤツと、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0076",
+  "kind": "dialog",
+  "first": 770,
+  "last": 770,
+  "speaker": "雨紋",
+  "text": "揉めてたって話を聞いたが。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0077",
+  "kind": "dialog",
+  "first": 771,
+  "last": 771,
+  "speaker": "雨紋",
+  "text": "あンたたちの知り合いかい？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0078",
+  "kind": "dialog",
+  "first": 775,
+  "last": 775,
+  "speaker": "小蒔",
+  "text": "この喧嘩で、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0079",
+  "kind": "dialog",
+  "first": 776,
+  "last": 777,
+  "speaker": "小蒔",
+  "text": "佐久間と神代の生徒３人が、\n入院したんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0080",
+  "kind": "dialog",
+  "first": 793,
+  "last": 793,
+  "speaker": "小蒔",
+  "text": "第弐拾壱問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0081",
+  "kind": "dialog",
+  "first": 794,
+  "last": 794,
+  "speaker": "小蒔",
+  "text": "場所当てクイズ、いくよ！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0082",
+  "kind": "dialog",
+  "first": 798,
+  "last": 798,
+  "speaker": "小蒔",
+  "text": "この場所は、どこか覚えてる？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0083",
+  "kind": "dialog",
+  "first": 822,
+  "last": 822,
+  "speaker": "小蒔",
+  "text": "第弐拾弐問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0084",
+  "kind": "dialog",
+  "first": 823,
+  "last": 824,
+  "speaker": "小蒔",
+  "text": "ミサちゃんのこの声は、\nどの技で聞ける？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0085",
+  "kind": "dialog",
+  "first": 852,
+  "last": 852,
+  "speaker": "小蒔",
+  "text": "第弐拾参問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0086",
+  "kind": "dialog",
+  "first": 853,
+  "last": 853,
+  "speaker": "小蒔",
+  "text": "これは、誰の声？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0087",
+  "kind": "dialog",
+  "first": 887,
+  "last": 887,
+  "speaker": "小蒔",
+  "text": "第弐拾四問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0088",
+  "kind": "dialog",
+  "first": 888,
+  "last": 888,
+  "speaker": "小蒔",
+  "text": "この声は何の方陣技？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0089",
+  "kind": "dialog",
+  "first": 938,
+  "last": 938,
+  "speaker": "小蒔",
+  "text": "第弐拾伍問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0090",
+  "kind": "dialog",
+  "first": 939,
+  "last": 940,
+  "speaker": "小蒔",
+  "text": "ジル・ローゼス（鬼）の技なのは、\nどれだと思う？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0091",
+  "kind": "dialog",
+  "first": 961,
+  "last": 961,
+  "speaker": "小蒔",
+  "text": "第弐拾六問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0092",
+  "kind": "dialog",
+  "first": 962,
+  "last": 962,
+  "speaker": "小蒔",
+  "text": "これは、誰の声？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0093",
+  "kind": "dialog",
+  "first": 990,
+  "last": 990,
+  "speaker": "小蒔",
+  "text": "第弐拾七問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0094",
+  "kind": "dialog",
+  "first": 991,
+  "last": 992,
+  "speaker": "小蒔",
+  "text": "夏休みに補習を受けていないのは、\n誰だと思う？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s204-0095",
+  "kind": "dialog",
+  "first": 1016,
+  "last": 1016,
+  "speaker": "小蒔",
+  "text": "京一《ア　ホ》は当然だけど、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0096",
+  "kind": "dialog",
+  "first": 1017,
+  "last": 1018,
+  "speaker": "小蒔",
+  "text": "このときは、醍醐クンや雨紋クンも\n補習を受けてたんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0097",
+  "kind": "dialog",
+  "first": 1022,
+  "last": 1022,
+  "speaker": "小蒔",
+  "text": "第弐拾八問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0098",
+  "kind": "dialog",
+  "first": 1023,
+  "last": 1024,
+  "speaker": "小蒔",
+  "text": "戦闘の時、１００のダメージを\n受けて吹き飛んだユニットが、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0099",
+  "kind": "dialog",
+  "first": 1025,
+  "last": 1026,
+  "speaker": "小蒔",
+  "text": "壁にぶつかるとダメージの合計は、\nいくつになると思う？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s204-0100",
+  "kind": "dialog",
+  "first": 1058,
+  "last": 1058,
+  "speaker": "小蒔",
+  "text": "第弐拾九問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0101",
+  "kind": "dialog",
+  "first": 1059,
+  "last": 1060,
+  "speaker": "小蒔",
+  "text": "アランクンに\n自己紹介していないのは誰？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s204-0102",
+  "kind": "dialog",
+  "first": 1075,
+  "last": 1076,
+  "speaker": "醍醐",
+  "text": "一応、いっておくが、\n俺の名は――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0103",
+  "kind": "dialog",
+  "first": 1079,
+  "last": 1080,
+  "speaker": "アラン",
+  "text": "オーッ、\nユーのコト、知ってマースッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0104",
+  "kind": "dialog",
+  "first": 1081,
+  "last": 1082,
+  "speaker": "アラン",
+  "text": "ＴＶで見マシータ。\nユーはスモウ・レスラーッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0105",
+  "kind": "dialog",
+  "first": 1083,
+  "last": 1083,
+  "speaker": "醍醐",
+  "text": "はッ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0106",
+  "kind": "dialog",
+  "first": 1085,
+  "last": 1086,
+  "speaker": "アラン",
+  "text": "ジャパニーズ芸術は、\nＦａｎｔａｓｔｉｃ《ファンタスティック》ネ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0107",
+  "kind": "dialog",
+  "first": 1090,
+  "last": 1091,
+  "speaker": "小蒔",
+  "text": "結局、醍醐クン、名前を\n言いそびれちゃったんだよね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0108",
+  "kind": "dialog",
+  "first": 1113,
+  "last": 1113,
+  "speaker": "小蒔",
+  "text": "第参拾問！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0109",
+  "kind": "dialog",
+  "first": 1114,
+  "last": 1115,
+  "speaker": "小蒔",
+  "text": "京一の好きなラーメンは、\nどれだと思う？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s204-0110",
+  "kind": "dialog",
+  "first": 1150,
+  "last": 1151,
+  "speaker": "小蒔",
+  "text": "結局、醍醐クン、名前を\n言いそびれちゃったんだよね。",
+  "end": "wc",
+  "eol": "\r"
+ }
+]

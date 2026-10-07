@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "s088-0001",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "帯脇",
+  "text": "クッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0002",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "舞園",
+  "text": "帯脇くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0003",
+  "kind": "dialog",
+  "first": 6,
+  "last": 6,
+  "speaker": "京一",
+  "text": "ちッ、口ほどにもねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0004",
+  "kind": "dialog",
+  "first": 7,
+  "last": 7,
+  "speaker": "醍醐",
+  "text": "所詮《しょせん》、ただのチンピラさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0005",
+  "kind": "dialog",
+  "first": 8,
+  "last": 8,
+  "speaker": "京一",
+  "text": "あァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0006",
+  "kind": "dialog",
+  "first": 10,
+  "last": 11,
+  "speaker": "京一",
+  "text": "霧島が受けた傷は\nこんなもんじゃねェが―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0007",
+  "kind": "dialog",
+  "first": 12,
+  "last": 13,
+  "speaker": "京一",
+  "text": "てめェをどうこうして、霧島《あいつ》の\n怪我が治るわけでもねェしな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0008",
+  "kind": "dialog",
+  "first": 14,
+  "last": 14,
+  "speaker": "帯脇",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0009",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "京一",
+  "text": "さっさと失《う》せなッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0010",
+  "kind": "dialog",
+  "first": 16,
+  "last": 17,
+  "speaker": "京一",
+  "text": "二度と、俺たちの前に\n現れるんじゃねェ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0011",
+  "kind": "dialog",
+  "first": 19,
+  "last": 19,
+  "speaker": "帯脇",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0012",
+  "kind": "dialog",
+  "first": 20,
+  "last": 20,
+  "speaker": "帯脇",
+  "text": "ケケケッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0013",
+  "kind": "dialog",
+  "first": 22,
+  "last": 22,
+  "speaker": "京一",
+  "text": "―――ッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0014",
+  "kind": "dialog",
+  "first": 23,
+  "last": 24,
+  "speaker": "帯脇",
+  "text": "俺様に\n情けをかけようってのか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0015",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0016",
+  "kind": "dialog",
+  "first": 27,
+  "last": 28,
+  "speaker": "帯脇",
+  "text": "揃《そろ》いも揃って、\nめでてェ奴らだぜ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0017",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "京一",
+  "text": "てめェ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0018",
+  "kind": "dialog",
+  "first": 32,
+  "last": 32,
+  "speaker": "帯脇",
+  "text": "ケケケッ…、さやかァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0019",
+  "kind": "dialog",
+  "first": 33,
+  "last": 34,
+  "speaker": "帯脇",
+  "text": "お前は俺様のモンだって、\n何度いやァ、わかんだよォ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0020",
+  "kind": "dialog",
+  "first": 35,
+  "last": 35,
+  "speaker": "舞園",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0021",
+  "kind": "dialog",
+  "first": 37,
+  "last": 38,
+  "speaker": "帯脇",
+  "text": "霧島みてェな腰抜けに\n何ができるってんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0022",
+  "kind": "dialog",
+  "first": 39,
+  "last": 39,
+  "speaker": "帯脇",
+  "text": "俺様が、お前を護ってやるよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0023",
+  "kind": "dialog",
+  "first": 40,
+  "last": 41,
+  "speaker": "帯脇",
+  "text": "俺様の《力》は、\nこんなもんじゃねェんだぜェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0024",
+  "kind": "dialog",
+  "first": 43,
+  "last": 43,
+  "speaker": "帯脇",
+  "text": "ケケケッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0025",
+  "kind": "dialog",
+  "first": 51,
+  "last": 51,
+  "speaker": "小蒔",
+  "text": "なッ、なにこれッ―――！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0026",
+  "kind": "dialog",
+  "first": 66,
+  "last": 66,
+  "speaker": "醍醐",
+  "text": "なんだ、この氣はッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0027",
+  "kind": "dialog",
+  "first": 67,
+  "last": 67,
+  "speaker": "帯脇",
+  "text": "ヒャーハハハハッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0028",
+  "kind": "dialog",
+  "first": 75,
+  "last": 75,
+  "speaker": "美里",
+  "text": "体が熱い…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0029",
+  "kind": "dialog",
+  "first": 76,
+  "last": 76,
+  "speaker": "小蒔",
+  "text": "葵ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0030",
+  "kind": "dialog",
+  "first": 77,
+  "last": 78,
+  "speaker": "美里",
+  "text": "蛇が見える…。\n大きな蛇が…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0031",
+  "kind": "dialog",
+  "first": 87,
+  "last": 87,
+  "speaker": "帯脇",
+  "text": "クククッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0032",
+  "kind": "dialog",
+  "first": 88,
+  "last": 88,
+  "speaker": "醍醐",
+  "text": "帯脇の声が―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0033",
+  "kind": "dialog",
+  "first": 89,
+  "last": 89,
+  "speaker": "帯脇",
+  "text": "クククッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0034",
+  "kind": "dialog",
+  "first": 97,
+  "last": 97,
+  "speaker": "帯脇",
+  "text": "我こそは―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0035",
+  "kind": "dialog",
+  "first": 98,
+  "last": 99,
+  "speaker": "帯脇",
+  "text": "我こそは、\n偉大なる山神―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0036",
+  "kind": "dialog",
+  "first": 100,
+  "last": 100,
+  "speaker": "帯脇",
+  "text": "我が名は―――ヤマタノオロチ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0037",
+  "kind": "dialog",
+  "first": 101,
+  "last": 101,
+  "speaker": "舞園",
+  "text": "ヤマタノ…オロチ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0038",
+  "kind": "dialog",
+  "first": 102,
+  "last": 102,
+  "speaker": "醍醐",
+  "text": "なんだと…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0039",
+  "kind": "dialog",
+  "first": 103,
+  "last": 103,
+  "speaker": "小蒔",
+  "text": "それじゃ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0040",
+  "kind": "dialog",
+  "first": 104,
+  "last": 105,
+  "speaker": "帯脇",
+  "text": "おお、そこにおったか、\nクシナダ…我が巫女よ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0041",
+  "kind": "dialog",
+  "first": 106,
+  "last": 107,
+  "speaker": "舞園",
+  "text": "クシナダ…？\n……巫女？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0042",
+  "kind": "dialog",
+  "first": 108,
+  "last": 109,
+  "speaker": "帯脇",
+  "text": "お前は我より派生した、\n我が《力》の珠玉…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0043",
+  "kind": "dialog",
+  "first": 110,
+  "last": 111,
+  "speaker": "帯脇",
+  "text": "嘗《かつ》てスサノオによって奪われし、\n我が《力》の源――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0044",
+  "kind": "dialog",
+  "first": 112,
+  "last": 113,
+  "speaker": "帯脇",
+  "text": "もう二度と、\nお前を手放しはせぬ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0045",
+  "kind": "dialog",
+  "first": 114,
+  "last": 115,
+  "speaker": "舞園",
+  "text": "帯脇くん…、\n何を…いっているの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0046",
+  "kind": "dialog",
+  "first": 116,
+  "last": 116,
+  "speaker": "舞園",
+  "text": "帯脇くん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0047",
+  "kind": "dialog",
+  "first": 117,
+  "last": 117,
+  "speaker": "帯脇",
+  "text": "我が名は―――オロチ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0048",
+  "kind": "dialog",
+  "first": 118,
+  "last": 118,
+  "speaker": "醍醐",
+  "text": "やはり、こいつはッ―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0049",
+  "kind": "dialog",
+  "first": 119,
+  "last": 119,
+  "speaker": "小蒔",
+  "text": "あッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0050",
+  "kind": "dialog",
+  "first": 136,
+  "last": 136,
+  "speaker": "醍醐",
+  "text": "―――ッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s088-0051",
+  "kind": "dialog",
+  "first": 138,
+  "last": 139,
+  "speaker": "帯脇",
+  "text": "クシナダァ！！\n今、そなたの元へ―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0052",
+  "kind": "dialog",
+  "first": 145,
+  "last": 145,
+  "speaker": "京一",
+  "text": "おっと。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0053",
+  "kind": "dialog",
+  "first": 146,
+  "last": 146,
+  "speaker": "京一",
+  "text": "てめェの相手は俺たちぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0054",
+  "kind": "dialog",
+  "first": 150,
+  "last": 150,
+  "speaker": "帯脇",
+  "text": "邪魔だッ、人間よッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0055",
+  "kind": "dialog",
+  "first": 158,
+  "last": 159,
+  "speaker": "帯脇",
+  "text": "貴様らごときの《力》で、我《われ》が\n斃《たお》せるとおもうか―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0056",
+  "kind": "dialog",
+  "first": 163,
+  "last": 163,
+  "speaker": "醍醐",
+  "text": "試してみるか―――？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0057",
+  "kind": "dialog",
+  "first": 164,
+  "last": 164,
+  "speaker": "醍醐",
+  "text": "遠慮する必要はない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0058",
+  "kind": "dialog",
+  "first": 165,
+  "last": 165,
+  "speaker": "帯脇",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0059",
+  "kind": "dialog",
+  "first": 169,
+  "last": 169,
+  "speaker": "帯脇",
+  "text": "愚かな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0060",
+  "kind": "dialog",
+  "first": 177,
+  "last": 178,
+  "speaker": "帯脇",
+  "text": "我に喰われて、\n己の愚かさを知るが良い―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0061",
+  "kind": "dialog",
+  "first": 182,
+  "last": 182,
+  "speaker": "京一",
+  "text": "へッ、やかましいッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s088-0062",
+  "kind": "dialog",
+  "first": 183,
+  "last": 184,
+  "speaker": "京一",
+  "text": "行くぜッ、\n{pr00}ッ―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0063",
+  "kind": "dialog",
+  "first": 188,
+  "last": 189,
+  "speaker": "京一",
+  "text": "行くぜッ、\n{pr00}ッ―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0064",
+  "kind": "dialog",
+  "first": 195,
+  "last": 195,
+  "speaker": "小蒔",
+  "text": "さやかチャン、危ないッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0065",
+  "kind": "dialog",
+  "first": 196,
+  "last": 196,
+  "speaker": "少年の声",
+  "text": "待てッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0066",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "小蒔",
+  "text": "―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0067",
+  "kind": "dialog",
+  "first": 198,
+  "last": 198,
+  "speaker": "京一",
+  "text": "お前…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0068",
+  "kind": "dialog",
+  "first": 201,
+  "last": 202,
+  "speaker": "霧島",
+  "text": "さやかちゃんには…、\n指一本、触れさせはしないッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0069",
+  "kind": "dialog",
+  "first": 203,
+  "last": 203,
+  "speaker": "舞園",
+  "text": "霧島くんッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0070",
+  "kind": "dialog",
+  "first": 205,
+  "last": 206,
+  "speaker": "霧島",
+  "text": "ごめん…。\n遅くなって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0071",
+  "kind": "dialog",
+  "first": 207,
+  "last": 207,
+  "speaker": "舞園",
+  "text": "霧島くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0072",
+  "kind": "dialog",
+  "first": 208,
+  "last": 209,
+  "speaker": "霧島",
+  "text": "京一先輩、\nみなさん…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0073",
+  "kind": "dialog",
+  "first": 210,
+  "last": 211,
+  "speaker": "霧島",
+  "text": "さやかちゃんを護ってくれて\nありがとうございます。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0074",
+  "kind": "dialog",
+  "first": 212,
+  "last": 212,
+  "speaker": "舞園",
+  "text": "霧島くん、怪我は…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0075",
+  "kind": "dialog",
+  "first": 214,
+  "last": 214,
+  "speaker": "霧島",
+  "text": "大丈夫。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0076",
+  "kind": "dialog",
+  "first": 215,
+  "last": 216,
+  "speaker": "霧島",
+  "text": "さやかちゃんの顔を見たら、\n痛みなんて、消えちゃったよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0077",
+  "kind": "dialog",
+  "first": 219,
+  "last": 219,
+  "speaker": "舞園",
+  "text": "霧島くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0078",
+  "kind": "dialog",
+  "first": 221,
+  "last": 222,
+  "speaker": "舞園",
+  "text": "ごめんなさいッ。\n私のために…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0079",
+  "kind": "dialog",
+  "first": 225,
+  "last": 225,
+  "speaker": "霧島",
+  "text": "約束したろ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0080",
+  "kind": "dialog",
+  "first": 226,
+  "last": 227,
+  "speaker": "霧島",
+  "text": "どんな時でも、\n君を護る―――って。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0081",
+  "kind": "dialog",
+  "first": 228,
+  "last": 228,
+  "speaker": "舞園",
+  "text": "霧島くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0082",
+  "kind": "dialog",
+  "first": 229,
+  "last": 229,
+  "speaker": "帯脇",
+  "text": "貴様…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0083",
+  "kind": "dialog",
+  "first": 241,
+  "last": 242,
+  "speaker": "帯脇",
+  "text": "貴様…またしても\n我から巫女を奪う気かァッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0084",
+  "kind": "dialog",
+  "first": 243,
+  "last": 243,
+  "speaker": "帯脇",
+  "text": "ス《・》サ《・》ノ《・》オ《・》よ―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0085",
+  "kind": "dialog",
+  "first": 251,
+  "last": 251,
+  "speaker": "醍醐",
+  "text": "スサノオ？霧島が…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0086",
+  "kind": "dialog",
+  "first": 255,
+  "last": 256,
+  "speaker": "霧島",
+  "text": "さやかちゃんは…、\nお前には渡さないッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0087",
+  "kind": "dialog",
+  "first": 258,
+  "last": 258,
+  "speaker": "霧島",
+  "text": "僕の剣《けん》で―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0088",
+  "kind": "dialog",
+  "first": 259,
+  "last": 260,
+  "speaker": "霧島",
+  "text": "僕のこの《力》で、\nお前を斃《たお》すッ―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0089",
+  "kind": "dialog",
+  "first": 261,
+  "last": 262,
+  "speaker": "美里",
+  "text": "霧島くん、\nその光は…！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0090",
+  "kind": "dialog",
+  "first": 263,
+  "last": 264,
+  "speaker": "醍醐",
+  "text": "大切なものを護るために\n生まれた《力》か。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0091",
+  "kind": "dialog",
+  "first": 265,
+  "last": 265,
+  "speaker": "醍醐",
+  "text": "まったく、霧島らしいな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0092",
+  "kind": "dialog",
+  "first": 269,
+  "last": 269,
+  "speaker": "京一",
+  "text": "やれやれ、見せつけてくれるぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0093",
+  "kind": "dialog",
+  "first": 270,
+  "last": 271,
+  "speaker": "京一",
+  "text": "こりゃ、俺が入る\n余地はねェなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0094",
+  "kind": "dialog",
+  "first": 274,
+  "last": 275,
+  "speaker": "小蒔",
+  "text": "初めから、そんなもん\nないだろッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0095",
+  "kind": "dialog",
+  "first": 276,
+  "last": 276,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0096",
+  "kind": "dialog",
+  "first": 279,
+  "last": 279,
+  "speaker": "京一",
+  "text": "よっしゃァッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s088-0097",
+  "kind": "dialog",
+  "first": 281,
+  "last": 281,
+  "speaker": "京一",
+  "text": "行くぜ…、諸《・》羽《・》ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0098",
+  "kind": "dialog",
+  "first": 285,
+  "last": 285,
+  "speaker": "霧島",
+  "text": "はいッ、京一先輩ッ―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0099",
+  "kind": "dialog",
+  "first": 288,
+  "last": 288,
+  "speaker": "京一",
+  "text": "行くぜ、諸《・》羽《・》ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s088-0100",
+  "kind": "dialog",
+  "first": 292,
+  "last": 292,
+  "speaker": "霧島",
+  "text": "はいッ、京一先輩ッ―――！！",
+  "end": "wc",
+  "eol": ""
+ }
+]

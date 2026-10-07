@@ -1,0 +1,2322 @@
+[
+ {
+  "id": "s070-0001",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "水角",
+  "text": "こ…九角さ…ま…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0002",
+  "kind": "dialog",
+  "first": 11,
+  "last": 12,
+  "speaker": "風角",
+  "text": "うおぉぉぉ…、\n嫌だ…嫌だ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0003",
+  "kind": "dialog",
+  "first": 19,
+  "last": 19,
+  "speaker": "岩角",
+  "text": "お…おでの身体が…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0004",
+  "kind": "dialog",
+  "first": 30,
+  "last": 30,
+  "speaker": "炎角",
+  "text": "溶ける…身体が溶ける…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0005",
+  "kind": "dialog",
+  "first": 37,
+  "last": 37,
+  "speaker": "雷角",
+  "text": "た…助けてくれェ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0006",
+  "kind": "dialog",
+  "first": 46,
+  "last": 46,
+  "speaker": "小蒔",
+  "text": "やった…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0007",
+  "kind": "dialog",
+  "first": 47,
+  "last": 47,
+  "speaker": "小蒔",
+  "text": "やったよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0008",
+  "kind": "dialog",
+  "first": 48,
+  "last": 48,
+  "speaker": "醍醐",
+  "text": "ああ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0009",
+  "kind": "dialog",
+  "first": 50,
+  "last": 50,
+  "speaker": "京一",
+  "text": "九角の野郎は？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0010",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "醍醐",
+  "text": "向こうで、倒れている。\nしばらくは、動けないだろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0011",
+  "kind": "dialog",
+  "first": 55,
+  "last": 56,
+  "speaker": "小蒔",
+  "text": "ボクたち…、\n勝ったんだね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0012",
+  "kind": "dialog",
+  "first": 59,
+  "last": 59,
+  "speaker": "醍醐",
+  "text": "ああ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0013",
+  "kind": "dialog",
+  "first": 60,
+  "last": 60,
+  "speaker": "醍醐",
+  "text": "後は、美里を助けるだけだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0014",
+  "kind": "dialog",
+  "first": 63,
+  "last": 63,
+  "speaker": "京一",
+  "text": "よし、行こうぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0015",
+  "kind": "caption",
+  "first": 70,
+  "last": 70,
+  "speaker": null,
+  "text": "等々力不動御堂内",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s070-0016",
+  "kind": "dialog",
+  "first": 72,
+  "last": 72,
+  "speaker": "小蒔",
+  "text": "葵―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0017",
+  "kind": "dialog",
+  "first": 78,
+  "last": 78,
+  "speaker": "醍醐",
+  "text": "美里…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0018",
+  "kind": "dialog",
+  "first": 79,
+  "last": 79,
+  "speaker": "醍醐",
+  "text": "どうやら、無事だったようだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0019",
+  "kind": "dialog",
+  "first": 80,
+  "last": 80,
+  "speaker": "小蒔",
+  "text": "葵ッ、しっかりしてッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0020",
+  "kind": "dialog",
+  "first": 81,
+  "last": 81,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0021",
+  "kind": "dialog",
+  "first": 82,
+  "last": 83,
+  "speaker": "京一",
+  "text": "こんなとこに連れ込みやがって\n悪趣味な野郎だぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0022",
+  "kind": "dialog",
+  "first": 89,
+  "last": 89,
+  "speaker": "小蒔",
+  "text": "葵ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0023",
+  "kind": "dialog",
+  "first": 90,
+  "last": 90,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0024",
+  "kind": "dialog",
+  "first": 91,
+  "last": 91,
+  "speaker": "小蒔",
+  "text": "葵ッ―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0025",
+  "kind": "dialog",
+  "first": 92,
+  "last": 92,
+  "speaker": "美里",
+  "text": "うッ……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0026",
+  "kind": "dialog",
+  "first": 94,
+  "last": 94,
+  "speaker": "小蒔",
+  "text": "あ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0027",
+  "kind": "dialog",
+  "first": 96,
+  "last": 96,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0028",
+  "kind": "dialog",
+  "first": 98,
+  "last": 98,
+  "speaker": "美里",
+  "text": "わた…し…、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0029",
+  "kind": "dialog",
+  "first": 101,
+  "last": 101,
+  "speaker": "小蒔",
+  "text": "良かった、葵…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0030",
+  "kind": "dialog",
+  "first": 102,
+  "last": 102,
+  "speaker": "美里",
+  "text": "小蒔…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0031",
+  "kind": "dialog",
+  "first": 103,
+  "last": 103,
+  "speaker": "醍醐",
+  "text": "大丈夫か？美里。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0032",
+  "kind": "dialog",
+  "first": 104,
+  "last": 104,
+  "speaker": "美里",
+  "text": "みんな…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0033",
+  "kind": "dialog",
+  "first": 105,
+  "last": 106,
+  "speaker": "小蒔",
+  "text": "バカッ、なんでひとりで\n行っちゃうんだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0034",
+  "kind": "dialog",
+  "first": 107,
+  "last": 107,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0035",
+  "kind": "dialog",
+  "first": 108,
+  "last": 108,
+  "speaker": "小蒔",
+  "text": "ホントに心配したんだからねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0036",
+  "kind": "dialog",
+  "first": 109,
+  "last": 109,
+  "speaker": "美里",
+  "text": "小蒔…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0037",
+  "kind": "dialog",
+  "first": 110,
+  "last": 111,
+  "speaker": "京一",
+  "text": "まッ、なんにせよ、\n無事で良かったぜ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0038",
+  "kind": "dialog",
+  "first": 113,
+  "last": 113,
+  "speaker": "美里",
+  "text": "ごめんね…、みんな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0039",
+  "kind": "dialog",
+  "first": 115,
+  "last": 115,
+  "speaker": "美里",
+  "text": "{pr01}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0040",
+  "kind": "dialog",
+  "first": 116,
+  "last": 116,
+  "speaker": "美里",
+  "text": "勝手なことをして…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0041",
+  "kind": "dialog",
+  "first": 117,
+  "last": 118,
+  "speaker": "美里",
+  "text": "本当に…、\nごめんなさい…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0042",
+  "kind": "dialog",
+  "first": 120,
+  "last": 120,
+  "speaker": "美里",
+  "text": "{pr01}…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0043",
+  "kind": "dialog",
+  "first": 121,
+  "last": 122,
+  "speaker": "美里",
+  "text": "心配かけて…、\nごめんなさい…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0044",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "美里",
+  "text": "{pr01}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0045",
+  "kind": "dialog",
+  "first": 125,
+  "last": 126,
+  "speaker": "美里",
+  "text": "心配かけて…、\nごめんなさい…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0046",
+  "kind": "dialog",
+  "first": 128,
+  "last": 129,
+  "speaker": "美里",
+  "text": "…本当に、\nごめんなさい、{pr01}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0047",
+  "kind": "dialog",
+  "first": 130,
+  "last": 131,
+  "speaker": "美里",
+  "text": "私が、勝手なことを\nしたせいで…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0048",
+  "kind": "dialog",
+  "first": 133,
+  "last": 133,
+  "speaker": "美里",
+  "text": "{pr01}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0049",
+  "kind": "dialog",
+  "first": 134,
+  "last": 134,
+  "speaker": "美里",
+  "text": "本当にごめんなさい…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0050",
+  "kind": "dialog",
+  "first": 136,
+  "last": 136,
+  "speaker": "小蒔",
+  "text": "もういいよ、葵。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0051",
+  "kind": "dialog",
+  "first": 137,
+  "last": 138,
+  "speaker": "小蒔",
+  "text": "こうして\nみんな無事だったんだし、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0052",
+  "kind": "dialog",
+  "first": 139,
+  "last": 139,
+  "speaker": "小蒔",
+  "text": "もう、終わったんだから…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0053",
+  "kind": "dialog",
+  "first": 140,
+  "last": 140,
+  "speaker": "美里",
+  "text": "え…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0054",
+  "kind": "dialog",
+  "first": 142,
+  "last": 142,
+  "speaker": "小蒔",
+  "text": "九角は、ボクたちが斃《たお》したよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0055",
+  "kind": "dialog",
+  "first": 143,
+  "last": 143,
+  "speaker": "醍醐",
+  "text": "これで、鬼道衆も最後だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0056",
+  "kind": "dialog",
+  "first": 144,
+  "last": 144,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0057",
+  "kind": "dialog",
+  "first": 145,
+  "last": 145,
+  "speaker": "小蒔",
+  "text": "どしたの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0058",
+  "kind": "dialog",
+  "first": 148,
+  "last": 148,
+  "speaker": "美里",
+  "text": "あの人と話をさせて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0059",
+  "kind": "dialog",
+  "first": 149,
+  "last": 149,
+  "speaker": "小蒔",
+  "text": "えッ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0060",
+  "kind": "dialog",
+  "first": 150,
+  "last": 150,
+  "speaker": "美里",
+  "text": "あの人は…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0061",
+  "kind": "dialog",
+  "first": 151,
+  "last": 151,
+  "speaker": "醍醐",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0062",
+  "kind": "dialog",
+  "first": 153,
+  "last": 153,
+  "speaker": "九角の声",
+  "text": "くくくッ…、甘いな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0063",
+  "kind": "dialog",
+  "first": 155,
+  "last": 155,
+  "speaker": "京一",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0064",
+  "kind": "dialog",
+  "first": 156,
+  "last": 157,
+  "speaker": "九角の声",
+  "text": "これぐらいで、俺が\n斃《たお》せるとおもったか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0065",
+  "kind": "dialog",
+  "first": 159,
+  "last": 159,
+  "speaker": "醍醐",
+  "text": "九角―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0066",
+  "kind": "dialog",
+  "first": 160,
+  "last": 160,
+  "speaker": "九角の声",
+  "text": "表へ出てこいよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0067",
+  "kind": "dialog",
+  "first": 161,
+  "last": 161,
+  "speaker": "九角の声",
+  "text": "まだ、決着は着いてねェぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0068",
+  "kind": "dialog",
+  "first": 169,
+  "last": 169,
+  "speaker": "美里",
+  "text": "いや…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0069",
+  "kind": "dialog",
+  "first": 170,
+  "last": 170,
+  "speaker": "美里",
+  "text": "止めて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0070",
+  "kind": "dialog",
+  "first": 171,
+  "last": 171,
+  "speaker": "小蒔",
+  "text": "葵…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0071",
+  "kind": "dialog",
+  "first": 172,
+  "last": 173,
+  "speaker": "美里",
+  "text": "止めて…、\nもう争うのは止めて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0072",
+  "kind": "dialog",
+  "first": 174,
+  "last": 175,
+  "speaker": "醍醐",
+  "text": "どうした、美里ッ。\nしっかりしろッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0073",
+  "kind": "dialog",
+  "first": 176,
+  "last": 176,
+  "speaker": "美里",
+  "text": "いや…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0074",
+  "kind": "dialog",
+  "first": 177,
+  "last": 177,
+  "speaker": "美里",
+  "text": "私のせいで―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0075",
+  "kind": "dialog",
+  "first": 178,
+  "last": 179,
+  "speaker": "美里",
+  "text": "私のせいで、たくさんの\n人が死んでいく…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0076",
+  "kind": "dialog",
+  "first": 180,
+  "last": 181,
+  "speaker": "美里",
+  "text": "私のこの呪われた《力》の\nせいで―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0077",
+  "kind": "dialog",
+  "first": 184,
+  "last": 184,
+  "speaker": "醍醐",
+  "text": "美里の《力》？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0078",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "九角",
+  "text": "俺は、この東京《ま　ち》が\n欲しいだけだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0079",
+  "kind": "dialog",
+  "first": 193,
+  "last": 193,
+  "speaker": "九角",
+  "text": "この東京《ま　ち》の全てがな―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0080",
+  "kind": "dialog",
+  "first": 194,
+  "last": 194,
+  "speaker": "美里",
+  "text": "いや…、止めてッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0081",
+  "kind": "dialog",
+  "first": 195,
+  "last": 195,
+  "speaker": "美里",
+  "text": "近寄らないでッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0082",
+  "kind": "dialog",
+  "first": 196,
+  "last": 196,
+  "speaker": "九角",
+  "text": "くくくッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0083",
+  "kind": "dialog",
+  "first": 198,
+  "last": 199,
+  "speaker": "美里",
+  "text": "助けて…、\n{pr01}――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0084",
+  "kind": "dialog",
+  "first": 200,
+  "last": 200,
+  "speaker": "美里",
+  "text": "いや―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0085",
+  "kind": "dialog",
+  "first": 201,
+  "last": 201,
+  "speaker": "九角",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0086",
+  "kind": "dialog",
+  "first": 202,
+  "last": 202,
+  "speaker": "九角",
+  "text": "くッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0087",
+  "kind": "dialog",
+  "first": 203,
+  "last": 203,
+  "speaker": "美里",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0088",
+  "kind": "dialog",
+  "first": 204,
+  "last": 204,
+  "speaker": "九角",
+  "text": "くくくッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0089",
+  "kind": "dialog",
+  "first": 205,
+  "last": 205,
+  "speaker": "九角",
+  "text": "あーははははッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0090",
+  "kind": "dialog",
+  "first": 206,
+  "last": 206,
+  "speaker": "九角",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0091",
+  "kind": "dialog",
+  "first": 207,
+  "last": 208,
+  "speaker": "九角",
+  "text": "…楽しみは、\n後にとっておくか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0092",
+  "kind": "dialog",
+  "first": 209,
+  "last": 210,
+  "speaker": "九角",
+  "text": "お前の愛する者を、俺の前に\nひざまづかせてからでも、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0093",
+  "kind": "dialog",
+  "first": 211,
+  "last": 211,
+  "speaker": "九角",
+  "text": "遅くはない…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0094",
+  "kind": "dialog",
+  "first": 212,
+  "last": 212,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0095",
+  "kind": "dialog",
+  "first": 213,
+  "last": 213,
+  "speaker": "九角",
+  "text": "美里　葵―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0096",
+  "kind": "dialog",
+  "first": 217,
+  "last": 218,
+  "speaker": "九角",
+  "text": "お前は、菩薩眼の持つ\n真の意味を知っているか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0097",
+  "kind": "dialog",
+  "first": 219,
+  "last": 219,
+  "speaker": "美里",
+  "text": "意味…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0098",
+  "kind": "dialog",
+  "first": 220,
+  "last": 220,
+  "speaker": "九角",
+  "text": "そうだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0099",
+  "kind": "dialog",
+  "first": 221,
+  "last": 221,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0100",
+  "kind": "dialog",
+  "first": 223,
+  "last": 224,
+  "speaker": "九角",
+  "text": "菩薩とは、仏教の開祖である\n仏陀釈尊《ふ゛った゛しゃくそん》の滅後、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0101",
+  "kind": "dialog",
+  "first": 225,
+  "last": 226,
+  "speaker": "九角",
+  "text": "広く衆生を救済するために\n遣わされた仏神の事…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0102",
+  "kind": "dialog",
+  "first": 228,
+  "last": 229,
+  "speaker": "九角",
+  "text": "菩薩眼とは、その菩薩の御心《みこころ》と\n霊験《れいけ゛ん》を有するものの証―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0103",
+  "kind": "dialog",
+  "first": 230,
+  "last": 230,
+  "speaker": "九角",
+  "text": "菩薩眼を持つ者は、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0104",
+  "kind": "dialog",
+  "first": 231,
+  "last": 232,
+  "speaker": "九角",
+  "text": "大地が変革を求め乱れる\n時代の変わり目に顕現《けんけ゛ん》し、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0105",
+  "kind": "dialog",
+  "first": 233,
+  "last": 234,
+  "speaker": "九角",
+  "text": "その時代の棟梁《とうりょう》と成るべき者の\n傍《かたわ》らにて、衆生に救済を与える。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0106",
+  "kind": "dialog",
+  "first": 235,
+  "last": 235,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0107",
+  "kind": "dialog",
+  "first": 236,
+  "last": 236,
+  "speaker": "九角",
+  "text": "そのため…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0108",
+  "kind": "dialog",
+  "first": 238,
+  "last": 239,
+  "speaker": "九角",
+  "text": "江戸の昔から、菩薩眼を巡って\n幾多の悲劇が繰り返されてきた。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0109",
+  "kind": "dialog",
+  "first": 240,
+  "last": 240,
+  "speaker": "九角",
+  "text": "菩薩眼の歴史は、戦乱の歴史。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0110",
+  "kind": "dialog",
+  "first": 245,
+  "last": 246,
+  "speaker": "九角",
+  "text": "江戸時代、我が先祖もそのために\n徳川幕府と闘い、そして滅んだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0111",
+  "kind": "dialog",
+  "first": 247,
+  "last": 248,
+  "speaker": "九角",
+  "text": "実の娘である菩薩眼の女を\n護るために…な。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0112",
+  "kind": "dialog",
+  "first": 250,
+  "last": 250,
+  "speaker": "美里",
+  "text": "え…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0113",
+  "kind": "dialog",
+  "first": 254,
+  "last": 255,
+  "speaker": "九角",
+  "text": "徳川は、九角家の長女である\n菩薩眼の娘を手中に収めるため、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0114",
+  "kind": "dialog",
+  "first": 256,
+  "last": 257,
+  "speaker": "九角",
+  "text": "九角の人間を皆殺しにし、屋敷を\n焼き討ちにしたという…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0115",
+  "kind": "dialog",
+  "first": 259,
+  "last": 259,
+  "speaker": "九角",
+  "text": "そして、徳川は―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0116",
+  "kind": "dialog",
+  "first": 260,
+  "last": 261,
+  "speaker": "九角",
+  "text": "その謂《いわ》れが真であることを示すかの\nように、長き繁栄と発展を遂げた。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0117",
+  "kind": "dialog",
+  "first": 262,
+  "last": 262,
+  "speaker": "美里",
+  "text": "そんな、それじゃ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0118",
+  "kind": "dialog",
+  "first": 264,
+  "last": 265,
+  "speaker": "九角",
+  "text": "俺とお前は、遠い祖先で\n繋がってる―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0119",
+  "kind": "dialog",
+  "first": 266,
+  "last": 267,
+  "speaker": "九角",
+  "text": "共に生きる縁《えにし》をもって\n産まれたのさ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0120",
+  "kind": "dialog",
+  "first": 268,
+  "last": 268,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0121",
+  "kind": "dialog",
+  "first": 269,
+  "last": 270,
+  "speaker": "九角",
+  "text": "俺はずっと\nお前を捜していた。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0122",
+  "kind": "dialog",
+  "first": 271,
+  "last": 272,
+  "speaker": "九角",
+  "text": "嘗《かつ》て我が血筋より、徳川の手に\n奪われた菩薩眼の娘―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0123",
+  "kind": "dialog",
+  "first": 273,
+  "last": 274,
+  "speaker": "九角",
+  "text": "美里　葵―――お前を\nこの手に取り戻すためにな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0124",
+  "kind": "dialog",
+  "first": 275,
+  "last": 276,
+  "speaker": "九角",
+  "text": "だから、俺は祖先の意に従い、\n鬼道という陰の呪法を蘇らせ、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0125",
+  "kind": "dialog",
+  "first": 278,
+  "last": 279,
+  "speaker": "九角",
+  "text": "その全てを以《もっ》て、\nお前を捜していたのさ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0126",
+  "kind": "dialog",
+  "first": 282,
+  "last": 282,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0127",
+  "kind": "dialog",
+  "first": 285,
+  "last": 286,
+  "speaker": "美里",
+  "text": "私も…きっと今に、\nみんなを傷つけてしまう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0128",
+  "kind": "dialog",
+  "first": 287,
+  "last": 287,
+  "speaker": "美里",
+  "text": "この《力》で…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0129",
+  "kind": "dialog",
+  "first": 288,
+  "last": 288,
+  "speaker": "美里",
+  "text": "みんなを傷つけてしまう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0130",
+  "kind": "dialog",
+  "first": 289,
+  "last": 290,
+  "speaker": "美里",
+  "text": "小蒔も、醍醐くんも、\n京一くんも……、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0131",
+  "kind": "dialog",
+  "first": 291,
+  "last": 291,
+  "speaker": "美里",
+  "text": "{pr01}も…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0132",
+  "kind": "dialog",
+  "first": 292,
+  "last": 293,
+  "speaker": "美里",
+  "text": "だから、もう…、\n私のことは忘れて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0133",
+  "kind": "dialog",
+  "first": 294,
+  "last": 295,
+  "speaker": "美里",
+  "text": "もう、私、みんなとは一緒に\n生きていけない…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0134",
+  "kind": "dialog",
+  "first": 296,
+  "last": 296,
+  "speaker": "小蒔",
+  "text": "葵、まさか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0135",
+  "kind": "dialog",
+  "first": 297,
+  "last": 297,
+  "speaker": "美里",
+  "text": "…お願い。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0136",
+  "kind": "dialog",
+  "first": 298,
+  "last": 298,
+  "speaker": "美里",
+  "text": "{pr01}、お願いよ―――。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0137",
+  "kind": "dialog",
+  "first": 299,
+  "last": 299,
+  "speaker": "美里",
+  "text": "私は――――――ッ、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0138",
+  "kind": "dialog",
+  "first": 302,
+  "last": 302,
+  "speaker": "美里",
+  "text": "あッ…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0139",
+  "kind": "dialog",
+  "first": 304,
+  "last": 304,
+  "speaker": "美里",
+  "text": "{pr01}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0140",
+  "kind": "dialog",
+  "first": 305,
+  "last": 305,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0141",
+  "kind": "dialog",
+  "first": 306,
+  "last": 306,
+  "speaker": "美里",
+  "text": "わた…し…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0142",
+  "kind": "dialog",
+  "first": 307,
+  "last": 307,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0143",
+  "kind": "dialog",
+  "first": 308,
+  "last": 308,
+  "speaker": "美里",
+  "text": "私、みんなと離れたくない―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0144",
+  "kind": "dialog",
+  "first": 309,
+  "last": 310,
+  "speaker": "美里",
+  "text": "{pr01}とも、\n離れるのはいや…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0145",
+  "kind": "dialog",
+  "first": 311,
+  "last": 311,
+  "speaker": "美里",
+  "text": "でも…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0146",
+  "kind": "dialog",
+  "first": 312,
+  "last": 312,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0147",
+  "kind": "dialog",
+  "first": 313,
+  "last": 313,
+  "speaker": "美里",
+  "text": "{pr01}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0148",
+  "kind": "dialog",
+  "first": 314,
+  "last": 315,
+  "speaker": "美里",
+  "text": "初めて会った時から、\n感じていた…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0149",
+  "kind": "dialog",
+  "first": 316,
+  "last": 317,
+  "speaker": "美里",
+  "text": "あなたとは、遠い昔に、\n会ったことがあるみたいに…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0150",
+  "kind": "dialog",
+  "first": 318,
+  "last": 318,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0151",
+  "kind": "dialog",
+  "first": 321,
+  "last": 321,
+  "speaker": "小蒔",
+  "text": "葵…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0152",
+  "kind": "dialog",
+  "first": 323,
+  "last": 324,
+  "speaker": "小蒔",
+  "text": "心配しなくていいよ。\n葵はひとりじゃないんだから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0153",
+  "kind": "dialog",
+  "first": 325,
+  "last": 325,
+  "speaker": "美里",
+  "text": "小蒔…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0154",
+  "kind": "dialog",
+  "first": 327,
+  "last": 328,
+  "speaker": "小蒔",
+  "text": "葵ひとりに\n辛い想いなんてさせない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0155",
+  "kind": "dialog",
+  "first": 329,
+  "last": 330,
+  "speaker": "小蒔",
+  "text": "これからも、ボクたちが、\nずっと一緒にいるよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0156",
+  "kind": "dialog",
+  "first": 331,
+  "last": 332,
+  "speaker": "小蒔",
+  "text": "だって、ボクも\n感じるんだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0157",
+  "kind": "dialog",
+  "first": 333,
+  "last": 334,
+  "speaker": "小蒔",
+  "text": "ボクたちは、遠い昔から固い\n絆で結ばれている…って。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0158",
+  "kind": "dialog",
+  "first": 335,
+  "last": 335,
+  "speaker": "美里",
+  "text": "{pr01}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0159",
+  "kind": "dialog",
+  "first": 339,
+  "last": 340,
+  "speaker": "小蒔",
+  "text": "{pr03}のいう\n通りだよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0160",
+  "kind": "dialog",
+  "first": 342,
+  "last": 343,
+  "speaker": "小蒔",
+  "text": "心配しなくていい。\n葵はひとりじゃないんだから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0161",
+  "kind": "dialog",
+  "first": 344,
+  "last": 344,
+  "speaker": "美里",
+  "text": "小蒔…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0162",
+  "kind": "dialog",
+  "first": 346,
+  "last": 347,
+  "speaker": "小蒔",
+  "text": "葵ひとりに\n辛い想いなんてさせない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0163",
+  "kind": "dialog",
+  "first": 348,
+  "last": 349,
+  "speaker": "小蒔",
+  "text": "これからも、ボクたちが、\nずっと一緒にいるよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0164",
+  "kind": "dialog",
+  "first": 350,
+  "last": 351,
+  "speaker": "小蒔",
+  "text": "だって、ボクは\n感じるんだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0165",
+  "kind": "dialog",
+  "first": 352,
+  "last": 353,
+  "speaker": "小蒔",
+  "text": "ボクたちは、遠い昔から固い\n絆で結ばれている…って。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0166",
+  "kind": "dialog",
+  "first": 357,
+  "last": 358,
+  "speaker": "小蒔",
+  "text": "{pr03}…。\nキミは、可哀相な人だね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0167",
+  "kind": "dialog",
+  "first": 360,
+  "last": 361,
+  "speaker": "小蒔",
+  "text": "そんな態度しか\n取れないなんて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0168",
+  "kind": "dialog",
+  "first": 362,
+  "last": 362,
+  "speaker": "小蒔",
+  "text": "こんなに傷ついて―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0169",
+  "kind": "dialog",
+  "first": 363,
+  "last": 364,
+  "speaker": "小蒔",
+  "text": "それでもまだ、自分よりも\n他人のコトばかり考えてる葵に、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0170",
+  "kind": "dialog",
+  "first": 365,
+  "last": 366,
+  "speaker": "小蒔",
+  "text": "そんな言葉しか\nかけられないなんて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0171",
+  "kind": "dialog",
+  "first": 367,
+  "last": 367,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0172",
+  "kind": "dialog",
+  "first": 369,
+  "last": 369,
+  "speaker": "小蒔",
+  "text": "葵…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0173",
+  "kind": "dialog",
+  "first": 370,
+  "last": 371,
+  "speaker": "小蒔",
+  "text": "心配しなくていいよ。\n葵はひとりじゃないんだから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0174",
+  "kind": "dialog",
+  "first": 372,
+  "last": 372,
+  "speaker": "美里",
+  "text": "小蒔…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0175",
+  "kind": "dialog",
+  "first": 373,
+  "last": 374,
+  "speaker": "小蒔",
+  "text": "葵ひとりに\n辛い想いなんてさせない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0176",
+  "kind": "dialog",
+  "first": 375,
+  "last": 376,
+  "speaker": "小蒔",
+  "text": "これからも、ボクたちが、\nずっと一緒にいるよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0177",
+  "kind": "dialog",
+  "first": 377,
+  "last": 378,
+  "speaker": "小蒔",
+  "text": "だって、ボクは\n感じるんだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0178",
+  "kind": "dialog",
+  "first": 379,
+  "last": 380,
+  "speaker": "小蒔",
+  "text": "ボクたちは、遠い昔から固い\n絆で結ばれている…って。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0179",
+  "kind": "dialog",
+  "first": 381,
+  "last": 381,
+  "speaker": "美里",
+  "text": "小蒔…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0180",
+  "kind": "dialog",
+  "first": 383,
+  "last": 383,
+  "speaker": "小蒔",
+  "text": "うんッ、大丈夫。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0181",
+  "kind": "dialog",
+  "first": 384,
+  "last": 385,
+  "speaker": "小蒔",
+  "text": "きっと、なにもかも\nうまく行くよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0182",
+  "kind": "dialog",
+  "first": 386,
+  "last": 386,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0183",
+  "kind": "dialog",
+  "first": 387,
+  "last": 387,
+  "speaker": "美里",
+  "text": "…ありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0184",
+  "kind": "dialog",
+  "first": 388,
+  "last": 388,
+  "speaker": "美里",
+  "text": "みんな…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0185",
+  "kind": "dialog",
+  "first": 390,
+  "last": 391,
+  "speaker": "美里",
+  "text": "…本当に、\nごめんなさい、{pr01}。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0186",
+  "kind": "dialog",
+  "first": 394,
+  "last": 394,
+  "speaker": "美里",
+  "text": "{pr01}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0187",
+  "kind": "dialog",
+  "first": 395,
+  "last": 395,
+  "speaker": "美里",
+  "text": "本当はね……、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0188",
+  "kind": "dialog",
+  "first": 396,
+  "last": 397,
+  "speaker": "美里",
+  "text": "きっと…{pr01}が\n来てくれるっておもってたの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0189",
+  "kind": "dialog",
+  "first": 399,
+  "last": 400,
+  "speaker": "美里",
+  "text": "私…、\nずるいわよね……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0190",
+  "kind": "dialog",
+  "first": 401,
+  "last": 401,
+  "speaker": "美里",
+  "text": "…本当に、ありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0191",
+  "kind": "dialog",
+  "first": 402,
+  "last": 403,
+  "speaker": "美里",
+  "text": "それから…、\n本当に、ごめんなさい…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0192",
+  "kind": "dialog",
+  "first": 406,
+  "last": 406,
+  "speaker": "美里",
+  "text": "…ありがとう、{pr01}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0193",
+  "kind": "dialog",
+  "first": 407,
+  "last": 407,
+  "speaker": "美里",
+  "text": "本当に、ごめんね…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0194",
+  "kind": "dialog",
+  "first": 410,
+  "last": 410,
+  "speaker": "美里",
+  "text": "{pr01}……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0195",
+  "kind": "dialog",
+  "first": 411,
+  "last": 411,
+  "speaker": "美里",
+  "text": "本当に…優しいのね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0196",
+  "kind": "dialog",
+  "first": 412,
+  "last": 413,
+  "speaker": "美里",
+  "text": "迷惑かけて、\n本当に、ごめんね…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0197",
+  "kind": "dialog",
+  "first": 415,
+  "last": 415,
+  "speaker": "美里",
+  "text": "{pr01}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0198",
+  "kind": "dialog",
+  "first": 416,
+  "last": 417,
+  "speaker": "美里",
+  "text": "心配かけて、\n本当に、ごめんね…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0199",
+  "kind": "dialog",
+  "first": 419,
+  "last": 420,
+  "speaker": "美里",
+  "text": "…勝手なことをして、\n本当に、ごめんね…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s070-0200",
+  "kind": "dialog",
+  "first": 423,
+  "last": 423,
+  "speaker": "小蒔",
+  "text": "えへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0201",
+  "kind": "dialog",
+  "first": 425,
+  "last": 425,
+  "speaker": "小蒔",
+  "text": "さッ、帰ろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0202",
+  "kind": "dialog",
+  "first": 427,
+  "last": 427,
+  "speaker": "美里",
+  "text": "…うん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0203",
+  "kind": "dialog",
+  "first": 429,
+  "last": 429,
+  "speaker": "九角の声",
+  "text": "くくくッ…、甘いな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0204",
+  "kind": "dialog",
+  "first": 431,
+  "last": 431,
+  "speaker": "京一",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0205",
+  "kind": "dialog",
+  "first": 432,
+  "last": 433,
+  "speaker": "九角の声",
+  "text": "これぐらいで、俺が\n斃《たお》せるとおもったか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0206",
+  "kind": "dialog",
+  "first": 435,
+  "last": 435,
+  "speaker": "醍醐",
+  "text": "九角―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0207",
+  "kind": "dialog",
+  "first": 436,
+  "last": 436,
+  "speaker": "九角の声",
+  "text": "表へ出てこいよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0208",
+  "kind": "dialog",
+  "first": 437,
+  "last": 437,
+  "speaker": "九角の声",
+  "text": "まだ、決着は着いてねェぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0209",
+  "kind": "dialog",
+  "first": 445,
+  "last": 445,
+  "speaker": "醍醐",
+  "text": "むッ――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0210",
+  "kind": "dialog",
+  "first": 446,
+  "last": 446,
+  "speaker": "醍醐",
+  "text": "この霧は…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0211",
+  "kind": "dialog",
+  "first": 447,
+  "last": 447,
+  "speaker": "京一",
+  "text": "すげェ瘴気《しょうき》だぜ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0212",
+  "kind": "dialog",
+  "first": 449,
+  "last": 449,
+  "speaker": "九角",
+  "text": "くッ…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0213",
+  "kind": "dialog",
+  "first": 450,
+  "last": 450,
+  "speaker": "九角",
+  "text": "くくくッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0214",
+  "kind": "dialog",
+  "first": 451,
+  "last": 451,
+  "speaker": "醍醐",
+  "text": "九角―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0215",
+  "kind": "dialog",
+  "first": 455,
+  "last": 455,
+  "speaker": "九角",
+  "text": "まだ、終わっちゃいねェぜ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0216",
+  "kind": "dialog",
+  "first": 456,
+  "last": 456,
+  "speaker": "京一",
+  "text": "てめェ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0217",
+  "kind": "dialog",
+  "first": 457,
+  "last": 457,
+  "speaker": "九角",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0218",
+  "kind": "dialog",
+  "first": 458,
+  "last": 459,
+  "speaker": "美里",
+  "text": "もう止めてッ、\nこんな闘いは―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0219",
+  "kind": "dialog",
+  "first": 460,
+  "last": 460,
+  "speaker": "美里",
+  "text": "復讐なんて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0220",
+  "kind": "dialog",
+  "first": 461,
+  "last": 461,
+  "speaker": "九角",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0221",
+  "kind": "dialog",
+  "first": 462,
+  "last": 463,
+  "speaker": "九角",
+  "text": "さあ来いッ！！\nこの地に漂いし、怨念たちよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0222",
+  "kind": "dialog",
+  "first": 464,
+  "last": 464,
+  "speaker": "美里",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0223",
+  "kind": "dialog",
+  "first": 465,
+  "last": 466,
+  "speaker": "九角",
+  "text": "この俺の中に巣くう\nおぞましき欲望よ―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0224",
+  "kind": "dialog",
+  "first": 467,
+  "last": 468,
+  "speaker": "九角",
+  "text": "この俺を……\n喰らい尽くせ――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0225",
+  "kind": "dialog",
+  "first": 488,
+  "last": 488,
+  "speaker": "醍醐",
+  "text": "奴が、鬼に―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0226",
+  "kind": "dialog",
+  "first": 490,
+  "last": 490,
+  "speaker": "九角",
+  "text": "いと憎き、徳川の地よ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0227",
+  "kind": "dialog",
+  "first": 491,
+  "last": 492,
+  "speaker": "九角",
+  "text": "いと恨《うら》めしき、\n我が運命《さた゛め》よ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0228",
+  "kind": "dialog",
+  "first": 493,
+  "last": 494,
+  "speaker": "九角",
+  "text": "我が悲願《ひか゛ん》、叶《かな》わぬなら、\nこの現世《うつしよ》を我に相応《ふさわ》しき、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0229",
+  "kind": "dialog",
+  "first": 495,
+  "last": 495,
+  "speaker": "九角",
+  "text": "鬼共の這《は》う地獄へと変えるまで。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0230",
+  "kind": "dialog",
+  "first": 496,
+  "last": 497,
+  "speaker": "九角",
+  "text": "見るがいいッ！！\n我が真の《力》を―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s070-0231",
+  "kind": "dialog",
+  "first": 507,
+  "last": 507,
+  "speaker": "九角",
+  "text": "鬼共の這《は》う地獄へと変えるまで。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s070-0232",
+  "kind": "dialog",
+  "first": 509,
+  "last": 510,
+  "speaker": "九角",
+  "text": "見るがいいッ！！\n我が真の《力》を―――ッ！！",
+  "end": "wc",
+  "eol": "\r"
+ }
+]

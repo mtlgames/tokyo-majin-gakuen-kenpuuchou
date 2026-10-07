@@ -1,0 +1,1572 @@
+[
+ {
+  "id": "s030-0001",
+  "kind": "dialog",
+  "first": 2,
+  "last": 2,
+  "speaker": "醍醐",
+  "text": "桜井…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0002",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "美里",
+  "text": "小蒔ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0003",
+  "kind": "dialog",
+  "first": 5,
+  "last": 5,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0004",
+  "kind": "dialog",
+  "first": 6,
+  "last": 6,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0005",
+  "kind": "dialog",
+  "first": 7,
+  "last": 7,
+  "speaker": "美里",
+  "text": "小蒔…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0006",
+  "kind": "dialog",
+  "first": 8,
+  "last": 8,
+  "speaker": "醍醐",
+  "text": "くそッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0007",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0008",
+  "kind": "dialog",
+  "first": 18,
+  "last": 18,
+  "speaker": "美里",
+  "text": "あッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0009",
+  "kind": "dialog",
+  "first": 23,
+  "last": 23,
+  "speaker": "小蒔",
+  "text": "う…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0010",
+  "kind": "dialog",
+  "first": 24,
+  "last": 24,
+  "speaker": "小蒔",
+  "text": "うッ、う～ん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0011",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "醍醐",
+  "text": "桜井ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0012",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "小蒔",
+  "text": "ここ…どこ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0013",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "美里",
+  "text": "小蒔…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0014",
+  "kind": "dialog",
+  "first": 30,
+  "last": 30,
+  "speaker": "小蒔",
+  "text": "葵…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0015",
+  "kind": "dialog",
+  "first": 31,
+  "last": 31,
+  "speaker": "醍醐",
+  "text": "桜井…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0016",
+  "kind": "dialog",
+  "first": 32,
+  "last": 32,
+  "speaker": "醍醐",
+  "text": "良かった…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0017",
+  "kind": "dialog",
+  "first": 33,
+  "last": 33,
+  "speaker": "小蒔",
+  "text": "醍醐クン…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0018",
+  "kind": "dialog",
+  "first": 34,
+  "last": 35,
+  "speaker": "京一",
+  "text": "ちッ…。\n心配かけやがって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0019",
+  "kind": "dialog",
+  "first": 36,
+  "last": 36,
+  "speaker": "美里",
+  "text": "うふふッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0020",
+  "kind": "dialog",
+  "first": 38,
+  "last": 38,
+  "speaker": "京一",
+  "text": "見ろよ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0021",
+  "kind": "dialog",
+  "first": 39,
+  "last": 40,
+  "speaker": "京一",
+  "text": "他のおネェちゃんたちも、\nみんな元に戻ってるぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0022",
+  "kind": "dialog",
+  "first": 41,
+  "last": 42,
+  "speaker": "京一",
+  "text": "なんとか、\nセーフだったみてェだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0023",
+  "kind": "dialog",
+  "first": 43,
+  "last": 43,
+  "speaker": "美里",
+  "text": "えェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0024",
+  "kind": "dialog",
+  "first": 44,
+  "last": 44,
+  "speaker": "小蒔",
+  "text": "そっか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0025",
+  "kind": "dialog",
+  "first": 47,
+  "last": 48,
+  "speaker": "小蒔",
+  "text": "みんな、ボクを助けに来て\nくれたんだね…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s030-0026",
+  "kind": "dialog",
+  "first": 51,
+  "last": 51,
+  "speaker": "小蒔",
+  "text": "ありがと…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s030-0027",
+  "kind": "dialog",
+  "first": 53,
+  "last": 53,
+  "speaker": "小蒔",
+  "text": "うん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0028",
+  "kind": "dialog",
+  "first": 54,
+  "last": 54,
+  "speaker": "小蒔",
+  "text": "ボクは大丈夫だよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0029",
+  "kind": "dialog",
+  "first": 55,
+  "last": 56,
+  "speaker": "小蒔",
+  "text": "えへへ…。\nありがと、{pr03}。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s030-0030",
+  "kind": "dialog",
+  "first": 58,
+  "last": 59,
+  "speaker": "小蒔",
+  "text": "うん。\nボクならもう大丈夫。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0031",
+  "kind": "dialog",
+  "first": 60,
+  "last": 61,
+  "speaker": "小蒔",
+  "text": "えへへ…。\nちょっとお腹が空いたけど。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s030-0032",
+  "kind": "dialog",
+  "first": 63,
+  "last": 63,
+  "speaker": "小蒔",
+  "text": "うん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0033",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "小蒔",
+  "text": "ありがと、{pr03}。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s030-0034",
+  "kind": "dialog",
+  "first": 67,
+  "last": 67,
+  "speaker": "小蒔",
+  "text": "ゴメン…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0035",
+  "kind": "dialog",
+  "first": 68,
+  "last": 69,
+  "speaker": "小蒔",
+  "text": "いっぱい、\n心配かけちゃったよね…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s030-0036",
+  "kind": "dialog",
+  "first": 72,
+  "last": 72,
+  "speaker": "小蒔",
+  "text": "ゴメン…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0037",
+  "kind": "dialog",
+  "first": 73,
+  "last": 74,
+  "speaker": "小蒔",
+  "text": "心配かけて、\nゴメンね、{pr03}…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s030-0038",
+  "kind": "dialog",
+  "first": 76,
+  "last": 76,
+  "speaker": "小蒔",
+  "text": "もうッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0039",
+  "kind": "dialog",
+  "first": 77,
+  "last": 77,
+  "speaker": "小蒔",
+  "text": "素直にいってるのに…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s030-0040",
+  "kind": "dialog",
+  "first": 79,
+  "last": 79,
+  "speaker": "小蒔",
+  "text": "へへへッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s030-0041",
+  "kind": "dialog",
+  "first": 82,
+  "last": 82,
+  "speaker": "小蒔",
+  "text": "でも―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0042",
+  "kind": "dialog",
+  "first": 83,
+  "last": 84,
+  "speaker": "小蒔",
+  "text": "ホントはね…。\nちょっと、怖かったんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0043",
+  "kind": "dialog",
+  "first": 85,
+  "last": 85,
+  "speaker": "小蒔",
+  "text": "きっと、{pr03}が…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0044",
+  "kind": "dialog",
+  "first": 86,
+  "last": 87,
+  "speaker": "小蒔",
+  "text": "…きっと、みんなが来てくれる\nって、信じてたから…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0045",
+  "kind": "dialog",
+  "first": 89,
+  "last": 89,
+  "speaker": "小蒔",
+  "text": "ありがと…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s030-0046",
+  "kind": "dialog",
+  "first": 93,
+  "last": 94,
+  "speaker": "美里",
+  "text": "でも…、\n本当によかった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0047",
+  "kind": "dialog",
+  "first": 95,
+  "last": 95,
+  "speaker": "美里",
+  "text": "小蒔が無事で…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0048",
+  "kind": "dialog",
+  "first": 98,
+  "last": 99,
+  "speaker": "京一",
+  "text": "こっちはこれで、\n一件落着《いっけんらくちゃく》か…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0049",
+  "kind": "dialog",
+  "first": 101,
+  "last": 101,
+  "speaker": "凶津",
+  "text": "クックック…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0050",
+  "kind": "dialog",
+  "first": 103,
+  "last": 104,
+  "speaker": "凶津",
+  "text": "あの日とまるっきり\n同じじゃねえか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0051",
+  "kind": "dialog",
+  "first": 105,
+  "last": 105,
+  "speaker": "凶津",
+  "text": "２年前の、あの日とよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0052",
+  "kind": "dialog",
+  "first": 106,
+  "last": 106,
+  "speaker": "醍醐",
+  "text": "凶津…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0053",
+  "kind": "dialog",
+  "first": 107,
+  "last": 107,
+  "speaker": "醍醐",
+  "text": "俺は―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0054",
+  "kind": "dialog",
+  "first": 108,
+  "last": 108,
+  "speaker": "凶津",
+  "text": "近寄るんじゃねェ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0055",
+  "kind": "dialog",
+  "first": 109,
+  "last": 109,
+  "speaker": "醍醐",
+  "text": "凶津―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0056",
+  "kind": "dialog",
+  "first": 110,
+  "last": 110,
+  "speaker": "凶津",
+  "text": "そんな目で…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0057",
+  "kind": "dialog",
+  "first": 111,
+  "last": 111,
+  "speaker": "凶津",
+  "text": "俺を見るんじゃねェッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0058",
+  "kind": "dialog",
+  "first": 112,
+  "last": 112,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0059",
+  "kind": "dialog",
+  "first": 113,
+  "last": 114,
+  "speaker": "凶津",
+  "text": "俺は―――、\n鬼になれるはずだった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0060",
+  "kind": "dialog",
+  "first": 116,
+  "last": 117,
+  "speaker": "凶津",
+  "text": "お前を怨み、憎む事で、鬼の力を\n手に入れられるはずだった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0061",
+  "kind": "dialog",
+  "first": 118,
+  "last": 118,
+  "speaker": "醍醐",
+  "text": "鬼の力？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0062",
+  "kind": "dialog",
+  "first": 119,
+  "last": 119,
+  "speaker": "凶津",
+  "text": "そうさ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0063",
+  "kind": "dialog",
+  "first": 120,
+  "last": 121,
+  "speaker": "凶津",
+  "text": "俺のこの邪手《イヒ゛ルハント゛》の力と奴らの\nもつ鬼の力―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0064",
+  "kind": "dialog",
+  "first": 122,
+  "last": 123,
+  "speaker": "凶津",
+  "text": "そのふたつがあれば、もう\n恐いものはねェとおもっていた。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0065",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "醍醐",
+  "text": "凶津…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0066",
+  "kind": "dialog",
+  "first": 125,
+  "last": 126,
+  "speaker": "凶津",
+  "text": "だが…、\n俺は鬼になれなかった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0067",
+  "kind": "dialog",
+  "first": 127,
+  "last": 127,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0068",
+  "kind": "dialog",
+  "first": 128,
+  "last": 128,
+  "speaker": "凶津",
+  "text": "クックック…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0069",
+  "kind": "dialog",
+  "first": 129,
+  "last": 129,
+  "speaker": "醍醐",
+  "text": "凶津…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0070",
+  "kind": "dialog",
+  "first": 130,
+  "last": 130,
+  "speaker": "醍醐",
+  "text": "奴らっていうのは一体―――？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0071",
+  "kind": "dialog",
+  "first": 131,
+  "last": 131,
+  "speaker": "凶津",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0072",
+  "kind": "dialog",
+  "first": 134,
+  "last": 135,
+  "speaker": "凶津",
+  "text": "いいさ。\n教えてやるぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0073",
+  "kind": "dialog",
+  "first": 139,
+  "last": 139,
+  "speaker": "凶津",
+  "text": "この街は――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0074",
+  "kind": "dialog",
+  "first": 140,
+  "last": 141,
+  "speaker": "凶津",
+  "text": "この東京は、もうすぐ\n鬼の支配する国になる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0075",
+  "kind": "dialog",
+  "first": 147,
+  "last": 148,
+  "speaker": "凶津",
+  "text": "俺たち、《力》をもつものと\n鬼たちの支配する国に―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0076",
+  "kind": "dialog",
+  "first": 149,
+  "last": 149,
+  "speaker": "醍醐",
+  "text": "どういうことだ―――、それは。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0077",
+  "kind": "dialog",
+  "first": 151,
+  "last": 152,
+  "speaker": "凶津",
+  "text": "奴らの名は、\n鬼道衆《きと゛うしゅう》――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0078",
+  "kind": "dialog",
+  "first": 153,
+  "last": 154,
+  "speaker": "凶津",
+  "text": "この東京は、間もなく狂気と\n戦乱の波に包まれるだろうよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0079",
+  "kind": "dialog",
+  "first": 155,
+  "last": 155,
+  "speaker": "凶津",
+  "text": "クックックッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0080",
+  "kind": "dialog",
+  "first": 156,
+  "last": 157,
+  "speaker": "凶津",
+  "text": "奴らは、いずれ、\nお前の前にも現れるだろうぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0081",
+  "kind": "dialog",
+  "first": 158,
+  "last": 158,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0082",
+  "kind": "dialog",
+  "first": 164,
+  "last": 164,
+  "speaker": "京一",
+  "text": "おい、醍醐ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0083",
+  "kind": "dialog",
+  "first": 165,
+  "last": 166,
+  "speaker": "京一",
+  "text": "お巡りが、そこまで来てる。\n見つかると面倒だぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0084",
+  "kind": "dialog",
+  "first": 168,
+  "last": 168,
+  "speaker": "凶津",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0085",
+  "kind": "dialog",
+  "first": 169,
+  "last": 169,
+  "speaker": "凶津",
+  "text": "行けよ、醍醐。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0086",
+  "kind": "dialog",
+  "first": 170,
+  "last": 170,
+  "speaker": "醍醐",
+  "text": "凶津、俺は―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0087",
+  "kind": "dialog",
+  "first": 171,
+  "last": 171,
+  "speaker": "凶津",
+  "text": "行けってんだッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0088",
+  "kind": "dialog",
+  "first": 173,
+  "last": 173,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0089",
+  "kind": "dialog",
+  "first": 174,
+  "last": 175,
+  "speaker": "凶津",
+  "text": "俺は、塀《へい》の中からのんびり\n見物させてもらうぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0090",
+  "kind": "dialog",
+  "first": 176,
+  "last": 177,
+  "speaker": "凶津",
+  "text": "この東京が地獄に変わり、\nその中で―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0091",
+  "kind": "dialog",
+  "first": 178,
+  "last": 179,
+  "speaker": "凶津",
+  "text": "お前らが、\n逃げ惑《まと゛》う様《さま》をな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0092",
+  "kind": "dialog",
+  "first": 180,
+  "last": 180,
+  "speaker": "京一",
+  "text": "行くぞ、醍醐ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0093",
+  "kind": "dialog",
+  "first": 181,
+  "last": 181,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0094",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "凶津",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0095",
+  "kind": "dialog",
+  "first": 186,
+  "last": 186,
+  "speaker": "凶津",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0096",
+  "kind": "dialog",
+  "first": 187,
+  "last": 187,
+  "speaker": "男の声",
+  "text": "所詮《しょせん》、ヒトか―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0097",
+  "kind": "dialog",
+  "first": 189,
+  "last": 189,
+  "speaker": "凶津",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0098",
+  "kind": "dialog",
+  "first": 190,
+  "last": 191,
+  "speaker": "男の声",
+  "text": "みすみす、\n敵を見逃すとはな―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0099",
+  "kind": "dialog",
+  "first": 192,
+  "last": 192,
+  "speaker": "男の声",
+  "text": "所詮《しょせん》、ヒトのなせる業《わさ゛》か。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0100",
+  "kind": "dialog",
+  "first": 194,
+  "last": 194,
+  "speaker": "凶津",
+  "text": "気に入らねェな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0101",
+  "kind": "dialog",
+  "first": 195,
+  "last": 196,
+  "speaker": "凶津",
+  "text": "こそこそ、俺の様子を\n窺《うかか゛》いやがって…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0102",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "凶津",
+  "text": "えッ、鬼道衆ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0103",
+  "kind": "dialog",
+  "first": 198,
+  "last": 198,
+  "speaker": "男の声",
+  "text": "くくく…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0104",
+  "kind": "dialog",
+  "first": 203,
+  "last": 204,
+  "speaker": "鬼面の男",
+  "text": "主《ぬし》が、あの男を本当に\n殺せるかどうか―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0105",
+  "kind": "dialog",
+  "first": 205,
+  "last": 205,
+  "speaker": "鬼面の男",
+  "text": "それを、見届けにな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0106",
+  "kind": "dialog",
+  "first": 206,
+  "last": 206,
+  "speaker": "凶津",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0107",
+  "kind": "dialog",
+  "first": 207,
+  "last": 208,
+  "speaker": "鬼面の男",
+  "text": "ヒトの情《し゛ょう》というのは、\n不思議なものよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0108",
+  "kind": "dialog",
+  "first": 209,
+  "last": 210,
+  "speaker": "鬼面の男",
+  "text": "希代《きた゛い》の剣豪もそのために\n命を落としたという…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0109",
+  "kind": "dialog",
+  "first": 211,
+  "last": 211,
+  "speaker": "凶津",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0110",
+  "kind": "dialog",
+  "first": 212,
+  "last": 213,
+  "speaker": "凶津",
+  "text": "けッ…、てめェらには、\n判らねェだろうが―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0111",
+  "kind": "dialog",
+  "first": 214,
+  "last": 214,
+  "speaker": "凶津",
+  "text": "人間はなァ…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0112",
+  "kind": "dialog",
+  "first": 215,
+  "last": 216,
+  "speaker": "凶津",
+  "text": "その情って奴を支えにして\n生きている。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0113",
+  "kind": "dialog",
+  "first": 217,
+  "last": 218,
+  "speaker": "凶津",
+  "text": "その情って奴の御陰《おかけ゛》で、信じられ\nねェ力を出せる時がある…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0114",
+  "kind": "dialog",
+  "first": 219,
+  "last": 219,
+  "speaker": "凶津",
+  "text": "俺は―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0115",
+  "kind": "dialog",
+  "first": 220,
+  "last": 221,
+  "speaker": "凶津",
+  "text": "醍醐《あいつ》に出会ってから、\nそうやって、生きてきた。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0116",
+  "kind": "dialog",
+  "first": 222,
+  "last": 222,
+  "speaker": "鬼面の男",
+  "text": "ふッ…、くだらぬ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0117",
+  "kind": "dialog",
+  "first": 223,
+  "last": 224,
+  "speaker": "鬼面の男",
+  "text": "やはり、曇《くも》った太刀《た　ち》で\nヒトは斬れぬか―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0118",
+  "kind": "dialog",
+  "first": 225,
+  "last": 225,
+  "speaker": "凶津",
+  "text": "けッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0119",
+  "kind": "dialog",
+  "first": 231,
+  "last": 232,
+  "speaker": "凶津",
+  "text": "てめェのいうくだらねェ\n人の力っていうのが、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0120",
+  "kind": "dialog",
+  "first": 233,
+  "last": 234,
+  "speaker": "凶津",
+  "text": "どれほどのものか\n見せてやるぜ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0121",
+  "kind": "dialog",
+  "first": 235,
+  "last": 235,
+  "speaker": "鬼面の男",
+  "text": "愚《おろ》かな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0122",
+  "kind": "dialog",
+  "first": 236,
+  "last": 237,
+  "speaker": "凶津",
+  "text": "石《いし》くれになってから、\n悔やんでも―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0123",
+  "kind": "dialog",
+  "first": 245,
+  "last": 245,
+  "speaker": "凶津",
+  "text": "うッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0124",
+  "kind": "dialog",
+  "first": 247,
+  "last": 247,
+  "speaker": "鬼面の男",
+  "text": "くくくッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0125",
+  "kind": "dialog",
+  "first": 248,
+  "last": 248,
+  "speaker": "凶津",
+  "text": "なにが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0126",
+  "kind": "dialog",
+  "first": 249,
+  "last": 250,
+  "speaker": "鬼面の男",
+  "text": "我が力、とくと\n味わうがいい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0127",
+  "kind": "dialog",
+  "first": 256,
+  "last": 256,
+  "speaker": "凶津",
+  "text": "ぐはッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0128",
+  "kind": "dialog",
+  "first": 257,
+  "last": 257,
+  "speaker": "鬼面の男",
+  "text": "くくくッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0129",
+  "kind": "dialog",
+  "first": 276,
+  "last": 276,
+  "speaker": "凶津",
+  "text": "う…、くッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0130",
+  "kind": "dialog",
+  "first": 277,
+  "last": 278,
+  "speaker": "鬼面の男",
+  "text": "どうした…。\nもう終わりか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0131",
+  "kind": "dialog",
+  "first": 279,
+  "last": 279,
+  "speaker": "凶津",
+  "text": "うゥ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0132",
+  "kind": "dialog",
+  "first": 282,
+  "last": 282,
+  "speaker": "鬼面の男",
+  "text": "くくくッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0133",
+  "kind": "dialog",
+  "first": 283,
+  "last": 284,
+  "speaker": "鬼面の男",
+  "text": "たかがヒトが鬼《われら》に勝てると\nおもったか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0134",
+  "kind": "dialog",
+  "first": 285,
+  "last": 285,
+  "speaker": "鬼面の男",
+  "text": "黄泉路《よ　み　し゛》の果てで、待っておれ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0135",
+  "kind": "dialog",
+  "first": 286,
+  "last": 287,
+  "speaker": "鬼面の男",
+  "text": "あの男も、すぐに後を\n追わせてやる―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0136",
+  "kind": "dialog",
+  "first": 289,
+  "last": 289,
+  "speaker": "凶津",
+  "text": "くッ――――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0137",
+  "kind": "dialog",
+  "first": 290,
+  "last": 290,
+  "speaker": "鬼面の男",
+  "text": "なにッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0138",
+  "kind": "dialog",
+  "first": 296,
+  "last": 297,
+  "speaker": "凶津",
+  "text": "へッ…、\nざまあみやがれ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0139",
+  "kind": "dialog",
+  "first": 301,
+  "last": 301,
+  "speaker": "鬼面の男",
+  "text": "こやつ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0140",
+  "kind": "dialog",
+  "first": 302,
+  "last": 302,
+  "speaker": "凶津",
+  "text": "醍…醐…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0141",
+  "kind": "dialog",
+  "first": 303,
+  "last": 303,
+  "speaker": "鬼面の男",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0142",
+  "kind": "dialog",
+  "first": 304,
+  "last": 304,
+  "speaker": "凶津",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0143",
+  "kind": "dialog",
+  "first": 306,
+  "last": 306,
+  "speaker": "鬼面の男",
+  "text": "くくくッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0144",
+  "kind": "dialog",
+  "first": 309,
+  "last": 309,
+  "speaker": "鬼面の男",
+  "text": "面白い。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0145",
+  "kind": "dialog",
+  "first": 310,
+  "last": 310,
+  "speaker": "鬼面の男",
+  "text": "まこと面白い…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0146",
+  "kind": "dialog",
+  "first": 311,
+  "last": 311,
+  "speaker": "鬼面の男",
+  "text": "ヒトの力、見せてもらおうぞ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0147",
+  "kind": "dialog",
+  "first": 312,
+  "last": 312,
+  "speaker": "鬼面の男",
+  "text": "くくくッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0148",
+  "kind": "dialog",
+  "first": 314,
+  "last": 314,
+  "speaker": "鬼面の男",
+  "text": "くくくくくッ―――。",
+  "end": "w40c",
+  "eol": ""
+ },
+ {
+  "id": "s030-0149",
+  "kind": "dialog",
+  "first": 319,
+  "last": 319,
+  "speaker": "小蒔",
+  "text": "どしたの？醍醐クン。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0150",
+  "kind": "dialog",
+  "first": 320,
+  "last": 320,
+  "speaker": "醍醐",
+  "text": "あッ、あァ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0151",
+  "kind": "dialog",
+  "first": 321,
+  "last": 321,
+  "speaker": "小蒔",
+  "text": "…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0152",
+  "kind": "dialog",
+  "first": 322,
+  "last": 323,
+  "speaker": "醍醐",
+  "text": "いや…、\n空耳《そらみみ》か―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0153",
+  "kind": "dialog",
+  "first": 324,
+  "last": 324,
+  "speaker": "小蒔",
+  "text": "へへへッ、ヘンなのッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0154",
+  "kind": "dialog",
+  "first": 325,
+  "last": 325,
+  "speaker": "醍醐",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0155",
+  "kind": "dialog",
+  "first": 326,
+  "last": 326,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s030-0156",
+  "kind": "dialog",
+  "first": 330,
+  "last": 330,
+  "speaker": "凶津",
+  "text": "（醍醐…）",
+  "end": "w40c",
+  "eol": ""
+ },
+ {
+  "id": "s030-0157",
+  "kind": "dialog",
+  "first": 332,
+  "last": 332,
+  "speaker": "凶津",
+  "text": "（死ぬなよ…醍醐）",
+  "end": "w60c",
+  "eol": ""
+ }
+]

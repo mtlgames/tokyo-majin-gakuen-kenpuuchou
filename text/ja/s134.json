@@ -1,0 +1,6662 @@
+[
+ {
+  "id": "s134-0001",
+  "kind": "dialog",
+  "first": 3,
+  "last": 4,
+  "speaker": "八剣",
+  "text": "ククッ…、\n威勢がいいのは結構だが、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0002",
+  "kind": "dialog",
+  "first": 5,
+  "last": 5,
+  "speaker": "八剣",
+  "text": "てめェは俺には勝てねえぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0003",
+  "kind": "dialog",
+  "first": 6,
+  "last": 7,
+  "speaker": "京一",
+  "text": "上等だぜ…。\nさっさと抜きなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0004",
+  "kind": "dialog",
+  "first": 8,
+  "last": 8,
+  "speaker": "八剣",
+  "text": "いいだろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0005",
+  "kind": "dialog",
+  "first": 9,
+  "last": 10,
+  "speaker": "八剣",
+  "text": "それじゃあ、\n楽しませてもらおうか―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0006",
+  "kind": "dialog",
+  "first": 19,
+  "last": 19,
+  "speaker": "京一",
+  "text": "――――――ッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0007",
+  "kind": "dialog",
+  "first": 20,
+  "last": 21,
+  "speaker": "京一",
+  "text": "なッ…なに…？\nこの氣は―――？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0008",
+  "kind": "dialog",
+  "first": 22,
+  "last": 22,
+  "speaker": "藤咲",
+  "text": "どッ、どうしたのよ、京一ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0009",
+  "kind": "dialog",
+  "first": 23,
+  "last": 23,
+  "speaker": "八剣",
+  "text": "ククク…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0010",
+  "kind": "dialog",
+  "first": 24,
+  "last": 24,
+  "speaker": "京一",
+  "text": "くッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0011",
+  "kind": "dialog",
+  "first": 25,
+  "last": 26,
+  "speaker": "八剣",
+  "text": "鬼勁《きけい》を見るのは、\n初めてか？ボ《・》ー《・》ヤ《・》。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0012",
+  "kind": "dialog",
+  "first": 27,
+  "last": 27,
+  "speaker": "京一",
+  "text": "鬼勁…だと…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0013",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "八剣",
+  "text": "ククク…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0014",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "京一",
+  "text": "てめェッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0015",
+  "kind": "dialog",
+  "first": 30,
+  "last": 30,
+  "speaker": "八剣",
+  "text": "馬鹿が…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0016",
+  "kind": "dialog",
+  "first": 32,
+  "last": 32,
+  "speaker": "八剣",
+  "text": "隙だらけなんだよ―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0017",
+  "kind": "dialog",
+  "first": 40,
+  "last": 40,
+  "speaker": "京一",
+  "text": "がッ―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0018",
+  "kind": "dialog",
+  "first": 42,
+  "last": 42,
+  "speaker": "藤咲",
+  "text": "京一―――！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0019",
+  "kind": "dialog",
+  "first": 43,
+  "last": 43,
+  "speaker": "京一",
+  "text": "氣が…詠《よ》めねェ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0020",
+  "kind": "dialog",
+  "first": 44,
+  "last": 45,
+  "speaker": "京一",
+  "text": "ヤツの氣は、\n一体……、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0021",
+  "kind": "dialog",
+  "first": 46,
+  "last": 47,
+  "speaker": "八剣",
+  "text": "クククッ…。\nいいザマだなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0022",
+  "kind": "dialog",
+  "first": 56,
+  "last": 56,
+  "speaker": "京一",
+  "text": "ぐはッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0023",
+  "kind": "dialog",
+  "first": 57,
+  "last": 57,
+  "speaker": "八剣",
+  "text": "あばよ…、ボ《・》ー《・》ヤ《・》。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0024",
+  "kind": "dialog",
+  "first": 58,
+  "last": 58,
+  "speaker": "京一",
+  "text": "にッ、逃げろ…藤咲…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0025",
+  "kind": "dialog",
+  "first": 59,
+  "last": 59,
+  "speaker": "藤咲",
+  "text": "でッ、でも…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0026",
+  "kind": "dialog",
+  "first": 60,
+  "last": 61,
+  "speaker": "京一",
+  "text": "いいから…、\n逃げろってんだよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0027",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "藤咲",
+  "text": "うッ、うん。待ってて、\nみんなを連れてくるからッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0028",
+  "kind": "dialog",
+  "first": 65,
+  "last": 65,
+  "speaker": "八剣",
+  "text": "おっと、逃がさねェぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0029",
+  "kind": "dialog",
+  "first": 66,
+  "last": 66,
+  "speaker": "京一",
+  "text": "待てよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0030",
+  "kind": "dialog",
+  "first": 67,
+  "last": 68,
+  "speaker": "京一",
+  "text": "てめェの相手は…、\nこの俺だ――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0031",
+  "kind": "dialog",
+  "first": 92,
+  "last": 92,
+  "speaker": "屋台の男",
+  "text": "へい、らっしゃいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0032",
+  "kind": "dialog",
+  "first": 94,
+  "last": 94,
+  "speaker": "屋台の男",
+  "text": "何にします？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0033",
+  "kind": "dialog",
+  "first": 95,
+  "last": 95,
+  "speaker": "京一",
+  "text": "…つ《・》く《・》ね《・》とが《・》ん《・》も《・》。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0034",
+  "kind": "dialog",
+  "first": 96,
+  "last": 96,
+  "speaker": "屋台の男",
+  "text": "あいよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0035",
+  "kind": "dialog",
+  "first": 97,
+  "last": 97,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0036",
+  "kind": "dialog",
+  "first": 98,
+  "last": 99,
+  "speaker": "屋台の男",
+  "text": "兄《にい》さん、ここいらじゃ\n見ない顔だねえ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0037",
+  "kind": "dialog",
+  "first": 100,
+  "last": 101,
+  "speaker": "屋台の男",
+  "text": "見た所、高校生だろう？\nどっから来たんだい？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0038",
+  "kind": "dialog",
+  "first": 102,
+  "last": 102,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0039",
+  "kind": "dialog",
+  "first": 103,
+  "last": 103,
+  "speaker": "屋台の男",
+  "text": "なんかワケありかい？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0040",
+  "kind": "dialog",
+  "first": 104,
+  "last": 104,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0041",
+  "kind": "dialog",
+  "first": 105,
+  "last": 106,
+  "speaker": "屋台の男",
+  "text": "はははッ、\nだんまりってワケか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0042",
+  "kind": "dialog",
+  "first": 107,
+  "last": 108,
+  "speaker": "屋台の男",
+  "text": "まァ、若い内は\nいろいろあらァな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0043",
+  "kind": "dialog",
+  "first": 109,
+  "last": 110,
+  "speaker": "屋台の男",
+  "text": "いちいち、気にして\n落ち込んでたら、キリないよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0044",
+  "kind": "dialog",
+  "first": 111,
+  "last": 111,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0045",
+  "kind": "dialog",
+  "first": 112,
+  "last": 112,
+  "speaker": "屋台の男",
+  "text": "ほらッ、なんていったかな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0046",
+  "kind": "dialog",
+  "first": 113,
+  "last": 114,
+  "speaker": "屋台の男",
+  "text": "えェと…、\nそうそう、ポチてぃぶ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0047",
+  "kind": "dialog",
+  "first": 115,
+  "last": 116,
+  "speaker": "屋台の男",
+  "text": "やっぱ、人間ポチてぃぶに\n生きなきゃな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0048",
+  "kind": "dialog",
+  "first": 117,
+  "last": 118,
+  "speaker": "京一",
+  "text": "…それをいうなら、\nポジティブだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0049",
+  "kind": "dialog",
+  "first": 119,
+  "last": 120,
+  "speaker": "屋台の男",
+  "text": "はははッ、そうそう。\nでも、ようやく喋《しゃへ゛》ってくれた。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0050",
+  "kind": "dialog",
+  "first": 121,
+  "last": 121,
+  "speaker": "京一",
+  "text": "ちッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0051",
+  "kind": "dialog",
+  "first": 122,
+  "last": 123,
+  "speaker": "屋台の男",
+  "text": "喋りついでだが…\n兄《にい》さん、鬼相《きそう》がでてるね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0052",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "京一",
+  "text": "鬼相？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0053",
+  "kind": "dialog",
+  "first": 125,
+  "last": 126,
+  "speaker": "屋台の男",
+  "text": "あんた、人の道から\n外《はす゛》れかけてるよ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0054",
+  "kind": "dialog",
+  "first": 127,
+  "last": 127,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0055",
+  "kind": "dialog",
+  "first": 128,
+  "last": 128,
+  "speaker": "屋台の男",
+  "text": "恐怖。憎悪。悲しみ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0056",
+  "kind": "dialog",
+  "first": 129,
+  "last": 130,
+  "speaker": "屋台の男",
+  "text": "いろんな感情が入り交じった\n修羅《しゅら》の相《そう》がでてるよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0057",
+  "kind": "dialog",
+  "first": 131,
+  "last": 131,
+  "speaker": "京一",
+  "text": "修羅…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0058",
+  "kind": "dialog",
+  "first": 132,
+  "last": 133,
+  "speaker": "屋台の男",
+  "text": "そんな顔をしてるんだ…、\nよっぽど、あんたが大切に",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0059",
+  "kind": "dialog",
+  "first": 134,
+  "last": 135,
+  "speaker": "屋台の男",
+  "text": "してたものを失くすような事が\nあったんだろうが、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0060",
+  "kind": "dialog",
+  "first": 136,
+  "last": 137,
+  "speaker": "屋台の男",
+  "text": "魂まで、売り渡しちゃ\nいけないよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0061",
+  "kind": "dialog",
+  "first": 138,
+  "last": 139,
+  "speaker": "屋台の男",
+  "text": "人の心をなくしてまで、進まな\nきゃならない道があるとしたら",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0062",
+  "kind": "dialog",
+  "first": 140,
+  "last": 140,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0063",
+  "kind": "dialog",
+  "first": 141,
+  "last": 142,
+  "speaker": "屋台の男",
+  "text": "それは―――、\n外道《け゛と゛う》に堕《お》ちる道さ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0064",
+  "kind": "dialog",
+  "first": 143,
+  "last": 143,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0065",
+  "kind": "dialog",
+  "first": 144,
+  "last": 145,
+  "speaker": "屋台の男",
+  "text": "はははッ、ちょっと、お喋りが\n過ぎちまったな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0066",
+  "kind": "dialog",
+  "first": 146,
+  "last": 146,
+  "speaker": "屋台の男",
+  "text": "気を悪くしないでくれよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0067",
+  "kind": "dialog",
+  "first": 147,
+  "last": 147,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0068",
+  "kind": "dialog",
+  "first": 148,
+  "last": 149,
+  "speaker": "屋台の男",
+  "text": "実は、この話はお客さんの\n受け売りでね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0069",
+  "kind": "dialog",
+  "first": 150,
+  "last": 151,
+  "speaker": "屋台の男",
+  "text": "何でも、風水師《ふうすいし》をやってる\nとかいってたっけなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0070",
+  "kind": "dialog",
+  "first": 152,
+  "last": 152,
+  "speaker": "京一",
+  "text": "俺は…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0071",
+  "kind": "dialog",
+  "first": 153,
+  "last": 153,
+  "speaker": "屋台の男",
+  "text": "え…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0072",
+  "kind": "dialog",
+  "first": 154,
+  "last": 154,
+  "speaker": "京一",
+  "text": "それでも、俺は――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0073",
+  "kind": "dialog",
+  "first": 158,
+  "last": 158,
+  "speaker": "少女の声",
+  "text": "止めて下さいッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0074",
+  "kind": "dialog",
+  "first": 159,
+  "last": 160,
+  "speaker": "チンピラＡ",
+  "text": "いいじゃねェかよ…、\n少しぐらい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0075",
+  "kind": "dialog",
+  "first": 162,
+  "last": 162,
+  "speaker": "屋台の男",
+  "text": "お…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0076",
+  "kind": "dialog",
+  "first": 165,
+  "last": 165,
+  "speaker": "少女の声",
+  "text": "何するんですかッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0077",
+  "kind": "dialog",
+  "first": 166,
+  "last": 167,
+  "speaker": "チンピラＢ",
+  "text": "少し、つきあってくれって\nいってるだけじゃねェか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0078",
+  "kind": "dialog",
+  "first": 168,
+  "last": 168,
+  "speaker": "チンピラＣ",
+  "text": "へへへッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0079",
+  "kind": "dialog",
+  "first": 170,
+  "last": 170,
+  "speaker": "少女の声",
+  "text": "お断りします。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0080",
+  "kind": "dialog",
+  "first": 171,
+  "last": 171,
+  "speaker": "チンピラＢ",
+  "text": "何だよ、つれねェなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0081",
+  "kind": "dialog",
+  "first": 172,
+  "last": 172,
+  "speaker": "チンピラＡ",
+  "text": "悪いようには、しねェよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0082",
+  "kind": "dialog",
+  "first": 173,
+  "last": 173,
+  "speaker": "少女の声",
+  "text": "失礼します―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0083",
+  "kind": "dialog",
+  "first": 175,
+  "last": 176,
+  "speaker": "チンピラＣ",
+  "text": "おっと―――、\n待ちなよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0084",
+  "kind": "dialog",
+  "first": 178,
+  "last": 178,
+  "speaker": "少女の声",
+  "text": "通して下さいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0085",
+  "kind": "dialog",
+  "first": 179,
+  "last": 180,
+  "speaker": "チンピラＣ",
+  "text": "いいのか？\nそんなコトいって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0086",
+  "kind": "dialog",
+  "first": 181,
+  "last": 182,
+  "speaker": "チンピラＣ",
+  "text": "あの小料理屋《み　　せ》をたたまなきゃ\nならなくなるぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0087",
+  "kind": "dialog",
+  "first": 183,
+  "last": 183,
+  "speaker": "少女の声",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0088",
+  "kind": "dialog",
+  "first": 184,
+  "last": 184,
+  "speaker": "チンピラＡ",
+  "text": "けっけっけっ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0089",
+  "kind": "dialog",
+  "first": 185,
+  "last": 186,
+  "speaker": "チンピラＢ",
+  "text": "そしたら、どうやって\n生活していくのかなァ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0090",
+  "kind": "dialog",
+  "first": 187,
+  "last": 187,
+  "speaker": "少女の声",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0091",
+  "kind": "dialog",
+  "first": 188,
+  "last": 189,
+  "speaker": "チンピラＢ",
+  "text": "あんた、確か、\n弟がいたよなァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0092",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "少女の声",
+  "text": "明《あきら》は…、\n明は関係ないわッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0093",
+  "kind": "dialog",
+  "first": 193,
+  "last": 194,
+  "speaker": "チンピラＡ",
+  "text": "けっけっけっ。\n関係ねェコトあるかよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0094",
+  "kind": "dialog",
+  "first": 195,
+  "last": 195,
+  "speaker": "チンピラＡ",
+  "text": "姉弟《きょうた゛い》じゃねェか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0095",
+  "kind": "dialog",
+  "first": 196,
+  "last": 197,
+  "speaker": "チンピラＡ",
+  "text": "何なら、弟交《まし゛》えて話し\n合ってもいいんだぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0096",
+  "kind": "dialog",
+  "first": 198,
+  "last": 199,
+  "speaker": "少女の声",
+  "text": "止めてッ。弟には\n手を出さないで―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0097",
+  "kind": "dialog",
+  "first": 200,
+  "last": 201,
+  "speaker": "チンピラＢ",
+  "text": "恨《うら》むんなら、借金背負《せ　お》って\n逃げた親父を恨むんだなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0098",
+  "kind": "dialog",
+  "first": 202,
+  "last": 202,
+  "speaker": "チンピラＣ",
+  "text": "へへへッ…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0099",
+  "kind": "dialog",
+  "first": 206,
+  "last": 206,
+  "speaker": "屋台の男",
+  "text": "あーあー、かわいそうに。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0100",
+  "kind": "dialog",
+  "first": 207,
+  "last": 208,
+  "speaker": "屋台の男",
+  "text": "ありゃ、この辺りでよく見る\nチンピラたちだな…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0101",
+  "kind": "dialog",
+  "first": 209,
+  "last": 210,
+  "speaker": "屋台の男",
+  "text": "おッ、おいッ。\n止めときなよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0102",
+  "kind": "dialog",
+  "first": 211,
+  "last": 212,
+  "speaker": "屋台の男",
+  "text": "あんなのと関わりあいに\nなるこたないよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0103",
+  "kind": "dialog",
+  "first": 213,
+  "last": 214,
+  "speaker": "屋台の男",
+  "text": "怪我でもしたら、\n馬鹿らしいって。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0104",
+  "kind": "dialog",
+  "first": 215,
+  "last": 216,
+  "speaker": "屋台の男",
+  "text": "道行く人も、みんな\n見ないふりしてるな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0105",
+  "kind": "dialog",
+  "first": 217,
+  "last": 217,
+  "speaker": "屋台の男",
+  "text": "そりゃ、そうだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0106",
+  "kind": "dialog",
+  "first": 218,
+  "last": 219,
+  "speaker": "屋台の男",
+  "text": "あんなのと関わりあいに\nなって、怪我でもしたら、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0107",
+  "kind": "dialog",
+  "first": 220,
+  "last": 220,
+  "speaker": "屋台の男",
+  "text": "馬鹿らしいからねェ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0108",
+  "kind": "dialog",
+  "first": 221,
+  "last": 222,
+  "speaker": "屋台の男",
+  "text": "やれやれ…。\n兄さんも物好きだね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0109",
+  "kind": "dialog",
+  "first": 223,
+  "last": 224,
+  "speaker": "屋台の男",
+  "text": "さては、あの娘《こ》に\n惚《ほ》れたかい？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0110",
+  "kind": "dialog",
+  "first": 225,
+  "last": 226,
+  "speaker": "屋台の男",
+  "text": "まァ、やるというなら\n止めないよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0111",
+  "kind": "dialog",
+  "first": 229,
+  "last": 229,
+  "speaker": "京一",
+  "text": "おい、おっさん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0112",
+  "kind": "dialog",
+  "first": 230,
+  "last": 230,
+  "speaker": "チンピラＡ",
+  "text": "あァん？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0113",
+  "kind": "dialog",
+  "first": 231,
+  "last": 232,
+  "speaker": "京一",
+  "text": "痛い目みたくなかったら、\nその辺にしておくんだな？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0114",
+  "kind": "dialog",
+  "first": 233,
+  "last": 233,
+  "speaker": "チンピラＡ",
+  "text": "何だと？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0115",
+  "kind": "dialog",
+  "first": 235,
+  "last": 236,
+  "speaker": "屋台の男",
+  "text": "そうそう。\nそれが、賢明だよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0116",
+  "kind": "dialog",
+  "first": 239,
+  "last": 239,
+  "speaker": "屋台の男",
+  "text": "ん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0117",
+  "kind": "dialog",
+  "first": 240,
+  "last": 241,
+  "speaker": "屋台の男",
+  "text": "あッ、あの娘《こ》、\nこっちに来るッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0118",
+  "kind": "dialog",
+  "first": 244,
+  "last": 244,
+  "speaker": "少女",
+  "text": "すいませんッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0119",
+  "kind": "dialog",
+  "first": 245,
+  "last": 246,
+  "speaker": "屋台の男",
+  "text": "なッ、何だよッ。\n揉め事ならお断りだよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0120",
+  "kind": "dialog",
+  "first": 247,
+  "last": 247,
+  "speaker": "少女",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0121",
+  "kind": "dialog",
+  "first": 248,
+  "last": 248,
+  "speaker": "少女",
+  "text": "あの…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0122",
+  "kind": "dialog",
+  "first": 249,
+  "last": 250,
+  "speaker": "少女",
+  "text": "警察へ連絡してもらえない\nでしょうかッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0123",
+  "kind": "dialog",
+  "first": 251,
+  "last": 252,
+  "speaker": "屋台の男",
+  "text": "れッ、連絡するって、あんた。\nうちは屋台だよ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0124",
+  "kind": "dialog",
+  "first": 253,
+  "last": 253,
+  "speaker": "少女",
+  "text": "公衆電話で―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0125",
+  "kind": "dialog",
+  "first": 254,
+  "last": 255,
+  "speaker": "屋台の男",
+  "text": "おッ、俺は店を離れる\n訳には行かないよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0126",
+  "kind": "dialog",
+  "first": 256,
+  "last": 256,
+  "speaker": "少女",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0127",
+  "kind": "dialog",
+  "first": 257,
+  "last": 258,
+  "speaker": "少女",
+  "text": "すいません。\nあなた―――ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0128",
+  "kind": "dialog",
+  "first": 259,
+  "last": 259,
+  "speaker": "少女",
+  "text": "お願いできませんか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0129",
+  "kind": "dialog",
+  "first": 260,
+  "last": 261,
+  "speaker": "少女",
+  "text": "あの人たちは、私がここに\n引き留めておきますから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0130",
+  "kind": "dialog",
+  "first": 262,
+  "last": 263,
+  "speaker": "チンピラＡ",
+  "text": "ほォ…、俺たちの事を\n引き留めるだってよォ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0131",
+  "kind": "dialog",
+  "first": 264,
+  "last": 264,
+  "speaker": "屋台の男",
+  "text": "ひッ―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0132",
+  "kind": "dialog",
+  "first": 265,
+  "last": 266,
+  "speaker": "チンピラＣ",
+  "text": "へへへッ。どうやんのか\n教えて欲しいねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0133",
+  "kind": "dialog",
+  "first": 267,
+  "last": 267,
+  "speaker": "少女",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0134",
+  "kind": "dialog",
+  "first": 268,
+  "last": 268,
+  "speaker": "チンピラＢ",
+  "text": "けけけけッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0135",
+  "kind": "dialog",
+  "first": 269,
+  "last": 270,
+  "speaker": "チンピラＡ",
+  "text": "ん？何だ、あんちゃん。\nなに見てんだよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0136",
+  "kind": "dialog",
+  "first": 271,
+  "last": 271,
+  "speaker": "チンピラＢ",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0137",
+  "kind": "dialog",
+  "first": 272,
+  "last": 272,
+  "speaker": "チンピラＣ",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0138",
+  "kind": "dialog",
+  "first": 273,
+  "last": 274,
+  "speaker": "チンピラＢ",
+  "text": "…気に入らねェな。\nちょっと、来いや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0139",
+  "kind": "dialog",
+  "first": 278,
+  "last": 278,
+  "speaker": "チンピラＢ",
+  "text": "てめェ…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0140",
+  "kind": "dialog",
+  "first": 279,
+  "last": 280,
+  "speaker": "チンピラＢ",
+  "text": "ずいぶんとナメた真似して\nくれるじゃねェか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0141",
+  "kind": "dialog",
+  "first": 281,
+  "last": 281,
+  "speaker": "チンピラＡ",
+  "text": "あんちゃん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0142",
+  "kind": "dialog",
+  "first": 282,
+  "last": 283,
+  "speaker": "チンピラＡ",
+  "text": "大人の世界の流儀《ルール》って\nのを教えてやるぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0143",
+  "kind": "dialog",
+  "first": 284,
+  "last": 284,
+  "speaker": "チンピラＣ",
+  "text": "へへへへッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0144",
+  "kind": "dialog",
+  "first": 286,
+  "last": 286,
+  "speaker": "少女",
+  "text": "止めてッ。この人は関係ないわッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0145",
+  "kind": "dialog",
+  "first": 293,
+  "last": 293,
+  "speaker": "少女",
+  "text": "あうッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0146",
+  "kind": "dialog",
+  "first": 295,
+  "last": 295,
+  "speaker": "チンピラＣ",
+  "text": "へへへへッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0147",
+  "kind": "dialog",
+  "first": 297,
+  "last": 297,
+  "speaker": "チンピラＡ",
+  "text": "上等だッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0148",
+  "kind": "dialog",
+  "first": 298,
+  "last": 298,
+  "speaker": "チンピラＢ",
+  "text": "うらぁぁぁッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0149",
+  "kind": "dialog",
+  "first": 305,
+  "last": 305,
+  "speaker": "チンピラＢ",
+  "text": "おっと、逃がさねェぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0150",
+  "kind": "dialog",
+  "first": 306,
+  "last": 306,
+  "speaker": "チンピラＢ",
+  "text": "うらぁぁぁッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0151",
+  "kind": "dialog",
+  "first": 318,
+  "last": 318,
+  "speaker": "少年",
+  "text": "はァ、はァ、はァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0152",
+  "kind": "dialog",
+  "first": 326,
+  "last": 327,
+  "speaker": "少年",
+  "text": "へへッ、ここまで来れば\nもう追って来ねェだろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0153",
+  "kind": "dialog",
+  "first": 328,
+  "last": 328,
+  "speaker": "少年",
+  "text": "ざまァみやがれッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0154",
+  "kind": "dialog",
+  "first": 329,
+  "last": 330,
+  "speaker": "少年",
+  "text": "くそッ、毎日毎日、\nこき使いやがって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0155",
+  "kind": "dialog",
+  "first": 336,
+  "last": 337,
+  "speaker": "少年",
+  "text": "さァて、街に降りたら\nなにすっかなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0156",
+  "kind": "dialog",
+  "first": 338,
+  "last": 339,
+  "speaker": "少年",
+  "text": "とりあえず、\nゲーセンでも―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0157",
+  "kind": "dialog",
+  "first": 341,
+  "last": 341,
+  "speaker": "男の声",
+  "text": "おらッ、さっさと歩けッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0158",
+  "kind": "dialog",
+  "first": 342,
+  "last": 342,
+  "speaker": "幼い声",
+  "text": "ひっく、ひっく…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0159",
+  "kind": "dialog",
+  "first": 343,
+  "last": 343,
+  "speaker": "少年",
+  "text": "ん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0160",
+  "kind": "dialog",
+  "first": 345,
+  "last": 345,
+  "speaker": "柄の悪い男",
+  "text": "泣くんじゃねえッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0161",
+  "kind": "dialog",
+  "first": 353,
+  "last": 354,
+  "speaker": "幼い子ども",
+  "text": "ひっく…、\nひっく―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0162",
+  "kind": "dialog",
+  "first": 355,
+  "last": 355,
+  "speaker": "柄の悪い男",
+  "text": "泣くなってんだよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0163",
+  "kind": "dialog",
+  "first": 357,
+  "last": 357,
+  "speaker": "幼い子ども",
+  "text": "あッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0164",
+  "kind": "dialog",
+  "first": 358,
+  "last": 359,
+  "speaker": "柄の悪い男",
+  "text": "ちッ、もっと奥へ行ってから\nバラそうかとおもったが、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0165",
+  "kind": "dialog",
+  "first": 360,
+  "last": 361,
+  "speaker": "柄の悪い男",
+  "text": "ここで、\n殺《や》っちまうか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0166",
+  "kind": "dialog",
+  "first": 362,
+  "last": 363,
+  "speaker": "幼い声",
+  "text": "ひっく…、\nひっく…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0167",
+  "kind": "dialog",
+  "first": 364,
+  "last": 365,
+  "speaker": "柄の悪い男",
+  "text": "身代金さえ、頂いちまえば、\nもう、てめェは用なしよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0168",
+  "kind": "dialog",
+  "first": 366,
+  "last": 366,
+  "speaker": "柄の悪い男",
+  "text": "へへへッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0169",
+  "kind": "dialog",
+  "first": 367,
+  "last": 368,
+  "speaker": "柄の悪い男",
+  "text": "ここなら、泣き叫んでも\n誰も来ねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0170",
+  "kind": "dialog",
+  "first": 376,
+  "last": 376,
+  "speaker": "幼い声",
+  "text": "ひっく、ひっく…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0171",
+  "kind": "dialog",
+  "first": 377,
+  "last": 377,
+  "speaker": "柄の悪い男",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0172",
+  "kind": "dialog",
+  "first": 378,
+  "last": 378,
+  "speaker": "少年",
+  "text": "おい、おっさん―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0173",
+  "kind": "dialog",
+  "first": 380,
+  "last": 380,
+  "speaker": "柄の悪い男",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0174",
+  "kind": "dialog",
+  "first": 381,
+  "last": 381,
+  "speaker": "少年",
+  "text": "止めときなよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0175",
+  "kind": "dialog",
+  "first": 382,
+  "last": 383,
+  "speaker": "少年",
+  "text": "そんなコトすると、山の神様の\nバチが当たるぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0176",
+  "kind": "dialog",
+  "first": 385,
+  "last": 386,
+  "speaker": "柄の悪い男",
+  "text": "…なんだ、餓鬼か。\n驚かせやがって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0177",
+  "kind": "dialog",
+  "first": 387,
+  "last": 388,
+  "speaker": "少年",
+  "text": "誘拐なんて、今どき\n流行《はや》んないぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0178",
+  "kind": "dialog",
+  "first": 389,
+  "last": 389,
+  "speaker": "柄の悪い男",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0179",
+  "kind": "dialog",
+  "first": 390,
+  "last": 391,
+  "speaker": "柄の悪い男",
+  "text": "へッ…へへへッ。\n面白ェ餓鬼だ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0180",
+  "kind": "dialog",
+  "first": 392,
+  "last": 392,
+  "speaker": "少年",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0181",
+  "kind": "dialog",
+  "first": 393,
+  "last": 394,
+  "speaker": "柄の悪い男",
+  "text": "（殺るなら、ひとりでも\nふたりでも一緒か）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0182",
+  "kind": "dialog",
+  "first": 395,
+  "last": 396,
+  "speaker": "柄の悪い男",
+  "text": "（どのみち、見られた以上\n生かしちゃ置けねェ）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0183",
+  "kind": "dialog",
+  "first": 397,
+  "last": 398,
+  "speaker": "少年",
+  "text": "なに、ブツブツいってんだよ。\n気味のわりィおっさんだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0184",
+  "kind": "dialog",
+  "first": 399,
+  "last": 399,
+  "speaker": "柄の悪い男",
+  "text": "へへへッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0185",
+  "kind": "dialog",
+  "first": 400,
+  "last": 400,
+  "speaker": "柄の悪い男",
+  "text": "運がなかったな、坊主。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0186",
+  "kind": "dialog",
+  "first": 408,
+  "last": 408,
+  "speaker": "少年",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0187",
+  "kind": "dialog",
+  "first": 409,
+  "last": 410,
+  "speaker": "柄の悪い男",
+  "text": "お前には、ここで\n死んでもらうぜ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0188",
+  "kind": "dialog",
+  "first": 411,
+  "last": 411,
+  "speaker": "少年",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0189",
+  "kind": "dialog",
+  "first": 412,
+  "last": 412,
+  "speaker": "柄の悪い男",
+  "text": "悪いな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0190",
+  "kind": "dialog",
+  "first": 413,
+  "last": 414,
+  "speaker": "少年",
+  "text": "俺とやろうってんなら\n止めといた方がいいぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0191",
+  "kind": "dialog",
+  "first": 415,
+  "last": 415,
+  "speaker": "柄の悪い男",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0192",
+  "kind": "dialog",
+  "first": 416,
+  "last": 417,
+  "speaker": "柄の悪い男",
+  "text": "…そんな木刀一本で\nどうしようってんだ、坊主。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0193",
+  "kind": "dialog",
+  "first": 418,
+  "last": 419,
+  "speaker": "少年",
+  "text": "ふんッ、おっさんなんて\n木刀《こいつ》だけで十分さ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0194",
+  "kind": "dialog",
+  "first": 420,
+  "last": 420,
+  "speaker": "柄の悪い男",
+  "text": "なんだとッ―――！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0195",
+  "kind": "dialog",
+  "first": 428,
+  "last": 428,
+  "speaker": "柄の悪い男",
+  "text": "うぎゃぁッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0196",
+  "kind": "dialog",
+  "first": 429,
+  "last": 429,
+  "speaker": "少年",
+  "text": "へッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0197",
+  "kind": "dialog",
+  "first": 430,
+  "last": 430,
+  "speaker": "柄の悪い男",
+  "text": "こッ、この餓鬼ィ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0198",
+  "kind": "dialog",
+  "first": 431,
+  "last": 431,
+  "speaker": "少年",
+  "text": "わりィ、わりィ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0199",
+  "kind": "dialog",
+  "first": 432,
+  "last": 433,
+  "speaker": "少年",
+  "text": "ちょっと、力いっぱい\nやりすぎちまった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0200",
+  "kind": "dialog",
+  "first": 434,
+  "last": 434,
+  "speaker": "柄の悪い男",
+  "text": "くッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0201",
+  "kind": "dialog",
+  "first": 435,
+  "last": 435,
+  "speaker": "少年",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0202",
+  "kind": "dialog",
+  "first": 436,
+  "last": 437,
+  "speaker": "別の男の声",
+  "text": "おいおいッ、そんな餓鬼\n相手になにやってんだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0203",
+  "kind": "dialog",
+  "first": 438,
+  "last": 438,
+  "speaker": "少年",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0204",
+  "kind": "dialog",
+  "first": 443,
+  "last": 443,
+  "speaker": "少年",
+  "text": "うッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0205",
+  "kind": "dialog",
+  "first": 444,
+  "last": 444,
+  "speaker": "柄の悪い男",
+  "text": "あッ、兄貴ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0206",
+  "kind": "dialog",
+  "first": 446,
+  "last": 447,
+  "speaker": "目付きの悪い男",
+  "text": "遅ェから見に来てみりゃ\nこのザマか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0207",
+  "kind": "dialog",
+  "first": 452,
+  "last": 452,
+  "speaker": "少年",
+  "text": "ぐッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0208",
+  "kind": "dialog",
+  "first": 453,
+  "last": 454,
+  "speaker": "目つきの悪い男",
+  "text": "何者なんだ、\nこの餓鬼は？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0209",
+  "kind": "dialog",
+  "first": 455,
+  "last": 456,
+  "speaker": "柄の悪い男",
+  "text": "そッ、それが、\nいきなり…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0210",
+  "kind": "dialog",
+  "first": 457,
+  "last": 457,
+  "speaker": "少年",
+  "text": "こッ、この野郎…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0211",
+  "kind": "dialog",
+  "first": 458,
+  "last": 459,
+  "speaker": "目つきの悪い男",
+  "text": "おっと、\n動くんじゃねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0212",
+  "kind": "dialog",
+  "first": 460,
+  "last": 461,
+  "speaker": "目つきの悪い男",
+  "text": "そこのチビのドテッ腹に\n穴が空くぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0213",
+  "kind": "dialog",
+  "first": 469,
+  "last": 469,
+  "speaker": "幼い声",
+  "text": "ひっく、ひっく…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0214",
+  "kind": "dialog",
+  "first": 470,
+  "last": 471,
+  "speaker": "目つきの悪い男",
+  "text": "ずいぶんと、威勢が\nいいじゃねェか、え？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0215",
+  "kind": "dialog",
+  "first": 476,
+  "last": 476,
+  "speaker": "少年",
+  "text": "うッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0216",
+  "kind": "dialog",
+  "first": 477,
+  "last": 477,
+  "speaker": "柄の悪い男",
+  "text": "へへへッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0217",
+  "kind": "dialog",
+  "first": 479,
+  "last": 479,
+  "speaker": "少年",
+  "text": "うわッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0218",
+  "kind": "dialog",
+  "first": 480,
+  "last": 480,
+  "speaker": "柄の悪い男",
+  "text": "けッ、ざまァ見ろッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0219",
+  "kind": "dialog",
+  "first": 481,
+  "last": 481,
+  "speaker": "目つきの悪い男",
+  "text": "おい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0220",
+  "kind": "dialog",
+  "first": 482,
+  "last": 483,
+  "speaker": "目つきの悪い男",
+  "text": "さっさと、この餓鬼も\n殺《や》っちまえ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0221",
+  "kind": "dialog",
+  "first": 486,
+  "last": 486,
+  "speaker": "柄の悪い男",
+  "text": "おうッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0222",
+  "kind": "dialog",
+  "first": 487,
+  "last": 488,
+  "speaker": "少年",
+  "text": "うッ…。\nやッ、止めろ…",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0223",
+  "kind": "dialog",
+  "first": 489,
+  "last": 490,
+  "speaker": "少年",
+  "text": "その子には…、\n手を…出すな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0224",
+  "kind": "dialog",
+  "first": 495,
+  "last": 495,
+  "speaker": "少年",
+  "text": "ぐはッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0225",
+  "kind": "dialog",
+  "first": 496,
+  "last": 497,
+  "speaker": "目つきの悪い男",
+  "text": "まだ、そんな口が利ける\nとは、たいしたもんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0226",
+  "kind": "dialog",
+  "first": 498,
+  "last": 498,
+  "speaker": "柄の悪い男",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0227",
+  "kind": "dialog",
+  "first": 499,
+  "last": 499,
+  "speaker": "少年",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0228",
+  "kind": "dialog",
+  "first": 500,
+  "last": 500,
+  "speaker": "柄の悪い男",
+  "text": "気を失いやがったか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0229",
+  "kind": "dialog",
+  "first": 509,
+  "last": 510,
+  "speaker": "若い男の声",
+  "text": "やれやれ、まったく\n情けねェ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0230",
+  "kind": "dialog",
+  "first": 512,
+  "last": 512,
+  "speaker": "柄の悪い男",
+  "text": "なにッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0231",
+  "kind": "dialog",
+  "first": 513,
+  "last": 514,
+  "speaker": "若い男",
+  "text": "どうなるのかと、\n様子を見ていりゃ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0232",
+  "kind": "dialog",
+  "first": 515,
+  "last": 516,
+  "speaker": "若い男",
+  "text": "ふむ。練気《れんき》修業の時間を\n倍に増やすか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0233",
+  "kind": "dialog",
+  "first": 517,
+  "last": 518,
+  "speaker": "柄の悪い男",
+  "text": "なッ、なんだ、てめェは。\nこの餓鬼の親父か？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0234",
+  "kind": "dialog",
+  "first": 519,
+  "last": 519,
+  "speaker": "若い男",
+  "text": "バカ野郎ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0235",
+  "kind": "dialog",
+  "first": 520,
+  "last": 521,
+  "speaker": "若い男",
+  "text": "こんな頭悪そうな奴が、\n俺の子ども《カ゛キ》な訳ねェだろッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0236",
+  "kind": "dialog",
+  "first": 522,
+  "last": 522,
+  "speaker": "柄の悪い男",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0237",
+  "kind": "dialog",
+  "first": 523,
+  "last": 524,
+  "speaker": "若い男",
+  "text": "修業はサボる、おまけに\nこの体《てい》たらく―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0238",
+  "kind": "dialog",
+  "first": 525,
+  "last": 526,
+  "speaker": "若い男",
+  "text": "まったく、嬉しくって、\n泣けてくるぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0239",
+  "kind": "dialog",
+  "first": 527,
+  "last": 527,
+  "speaker": "柄の悪い男",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0240",
+  "kind": "dialog",
+  "first": 528,
+  "last": 528,
+  "speaker": "若い男",
+  "text": "だが――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0241",
+  "kind": "dialog",
+  "first": 530,
+  "last": 531,
+  "speaker": "若い男",
+  "text": "この子を助けようとした\n心は、認めてやろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0242",
+  "kind": "dialog",
+  "first": 532,
+  "last": 532,
+  "speaker": "若い男",
+  "text": "偉かったぜ、京《・》一《・》。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0243",
+  "kind": "dialog",
+  "first": 533,
+  "last": 533,
+  "speaker": "柄の悪い男",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0244",
+  "kind": "dialog",
+  "first": 534,
+  "last": 534,
+  "speaker": "目つきの悪い男",
+  "text": "面白ェ兄《にい》さんだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0245",
+  "kind": "dialog",
+  "first": 535,
+  "last": 535,
+  "speaker": "若い男",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0246",
+  "kind": "dialog",
+  "first": 536,
+  "last": 537,
+  "speaker": "目つきの悪い男",
+  "text": "だが、運がなかった\nようだなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0247",
+  "kind": "dialog",
+  "first": 545,
+  "last": 546,
+  "speaker": "目つきの悪い男",
+  "text": "兄さんにも、ここで\n死んでもらうぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0248",
+  "kind": "dialog",
+  "first": 547,
+  "last": 548,
+  "speaker": "若い男",
+  "text": "いやいや、ずいぶんと俺の弟子を\n痛めつけてくれて、ありがとよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0249",
+  "kind": "dialog",
+  "first": 549,
+  "last": 549,
+  "speaker": "若い男",
+  "text": "京一《こいつ》に代わって礼をいうぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0250",
+  "kind": "dialog",
+  "first": 550,
+  "last": 550,
+  "speaker": "目つきの悪い男",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0251",
+  "kind": "dialog",
+  "first": 551,
+  "last": 552,
+  "speaker": "若い男",
+  "text": "それはそうと、あんたたち\n看護師《ナース》の制服は好きかい？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0252",
+  "kind": "dialog",
+  "first": 553,
+  "last": 553,
+  "speaker": "柄の悪い男",
+  "text": "はァ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0253",
+  "kind": "dialog",
+  "first": 554,
+  "last": 554,
+  "speaker": "若い男",
+  "text": "好きかっていってんだよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0254",
+  "kind": "dialog",
+  "first": 555,
+  "last": 556,
+  "speaker": "柄の悪い男",
+  "text": "まッ、まァ…、\n嫌いじゃないが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0255",
+  "kind": "dialog",
+  "first": 557,
+  "last": 558,
+  "speaker": "若い男",
+  "text": "そうか。それじゃ、遠慮なく\nやらしてもらうぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0256",
+  "kind": "dialog",
+  "first": 560,
+  "last": 560,
+  "speaker": "目つきの悪い男",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0257",
+  "kind": "dialog",
+  "first": 561,
+  "last": 562,
+  "speaker": "柄の悪い男",
+  "text": "あッ、兄貴ッ！！\nこいつ――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0258",
+  "kind": "dialog",
+  "first": 570,
+  "last": 571,
+  "speaker": "若い男",
+  "text": "せいぜい、病院で看護師の\nねェちゃんに甘えるんだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0259",
+  "kind": "dialog",
+  "first": 572,
+  "last": 572,
+  "speaker": "目つきの悪い男",
+  "text": "やッ、殺《や》っちまえッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0260",
+  "kind": "dialog",
+  "first": 573,
+  "last": 574,
+  "speaker": "若い男",
+  "text": "まッ、五体満足だったならの\n話だけどよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0261",
+  "kind": "dialog",
+  "first": 582,
+  "last": 582,
+  "speaker": "若い男",
+  "text": "行くぜッ！！円空旋《えんくうせん》―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0262",
+  "kind": "dialog",
+  "first": 594,
+  "last": 594,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0263",
+  "kind": "dialog",
+  "first": 595,
+  "last": 595,
+  "speaker": "京一",
+  "text": "ここは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0264",
+  "kind": "dialog",
+  "first": 596,
+  "last": 596,
+  "speaker": "少女の声",
+  "text": "あッ、気がついた？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0265",
+  "kind": "dialog",
+  "first": 597,
+  "last": 597,
+  "speaker": "京一",
+  "text": "…うッ、いてて。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0266",
+  "kind": "dialog",
+  "first": 600,
+  "last": 601,
+  "speaker": "少女",
+  "text": "まだ、少し横になって\nいた方が、いいわよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0267",
+  "kind": "dialog",
+  "first": 602,
+  "last": 602,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0268",
+  "kind": "dialog",
+  "first": 603,
+  "last": 603,
+  "speaker": "少女",
+  "text": "安心して。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0269",
+  "kind": "dialog",
+  "first": 604,
+  "last": 605,
+  "speaker": "少女",
+  "text": "ここは、うちがやってる\n小料理屋《こりょうりや》の二階。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0270",
+  "kind": "dialog",
+  "first": 606,
+  "last": 607,
+  "speaker": "少女",
+  "text": "あいつらに殴られて\n気を失ってたから、運んだの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0271",
+  "kind": "dialog",
+  "first": 608,
+  "last": 608,
+  "speaker": "京一",
+  "text": "いてて…、あいつらは？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0272",
+  "kind": "dialog",
+  "first": 609,
+  "last": 610,
+  "speaker": "少女",
+  "text": "あの後、警察が来て\n逃げていったわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0273",
+  "kind": "dialog",
+  "first": 611,
+  "last": 611,
+  "speaker": "京一",
+  "text": "そう…か。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0274",
+  "kind": "dialog",
+  "first": 612,
+  "last": 612,
+  "speaker": "京一",
+  "text": "（また、俺は負けたのか…）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0275",
+  "kind": "dialog",
+  "first": 613,
+  "last": 613,
+  "speaker": "少女",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0276",
+  "kind": "dialog",
+  "first": 614,
+  "last": 614,
+  "speaker": "少女",
+  "text": "あなた、真神学園の生徒でしょ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0277",
+  "kind": "dialog",
+  "first": 615,
+  "last": 615,
+  "speaker": "京一",
+  "text": "あッ、あァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0278",
+  "kind": "dialog",
+  "first": 616,
+  "last": 616,
+  "speaker": "少女",
+  "text": "３年生？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0279",
+  "kind": "dialog",
+  "first": 617,
+  "last": 617,
+  "speaker": "京一",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0280",
+  "kind": "dialog",
+  "first": 619,
+  "last": 619,
+  "speaker": "少女",
+  "text": "じゃ、あたしと同い年ね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0281",
+  "kind": "dialog",
+  "first": 620,
+  "last": 621,
+  "speaker": "少女",
+  "text": "あたし、那雲《なく゛も》　摩紀《ま　き》。\nあなたは―――？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0282",
+  "kind": "dialog",
+  "first": 622,
+  "last": 622,
+  "speaker": "摩紀",
+  "text": "へェ、いい名前じゃない。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0283",
+  "kind": "dialog",
+  "first": 623,
+  "last": 624,
+  "speaker": "摩紀",
+  "text": "まッ、いいたくなければ、\nいいけどね、京・一・くん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0284",
+  "kind": "dialog",
+  "first": 625,
+  "last": 625,
+  "speaker": "京一",
+  "text": "なんで、俺の名前を…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0285",
+  "kind": "dialog",
+  "first": 626,
+  "last": 627,
+  "speaker": "摩紀",
+  "text": "木刀の入ってた袋に\n書いてあったわよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0286",
+  "kind": "dialog",
+  "first": 628,
+  "last": 628,
+  "speaker": "摩紀",
+  "text": "蓬莱寺　京一くん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0287",
+  "kind": "dialog",
+  "first": 629,
+  "last": 629,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0288",
+  "kind": "dialog",
+  "first": 630,
+  "last": 631,
+  "speaker": "少年の声",
+  "text": "なんだ、ようやく\nお目覚めか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0289",
+  "kind": "dialog",
+  "first": 636,
+  "last": 637,
+  "speaker": "少年",
+  "text": "女ひとり助けられねェ\nなんて、情けねェ男だぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0290",
+  "kind": "dialog",
+  "first": 638,
+  "last": 638,
+  "speaker": "摩紀",
+  "text": "あッ、明《あきら》ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0291",
+  "kind": "dialog",
+  "first": 639,
+  "last": 640,
+  "speaker": "明",
+  "text": "ふんッ。オレは、ほんとの事\nいったまでさ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0292",
+  "kind": "dialog",
+  "first": 642,
+  "last": 643,
+  "speaker": "明",
+  "text": "へらへらしやがって、\nバカじゃねェのか。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0293",
+  "kind": "dialog",
+  "first": 645,
+  "last": 646,
+  "speaker": "明",
+  "text": "チンピラにノされときながら、\nよくそんな態度ができるな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0294",
+  "kind": "dialog",
+  "first": 647,
+  "last": 647,
+  "speaker": "摩紀",
+  "text": "明ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0295",
+  "kind": "dialog",
+  "first": 648,
+  "last": 648,
+  "speaker": "摩紀",
+  "text": "京一くんに、あやまりなさいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0296",
+  "kind": "dialog",
+  "first": 650,
+  "last": 650,
+  "speaker": "明",
+  "text": "へッ、負け犬ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0297",
+  "kind": "dialog",
+  "first": 656,
+  "last": 656,
+  "speaker": "摩紀",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0298",
+  "kind": "dialog",
+  "first": 658,
+  "last": 659,
+  "speaker": "摩紀",
+  "text": "…ごめんなさい。\n最近、ちょっと生意気で…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0299",
+  "kind": "dialog",
+  "first": 660,
+  "last": 661,
+  "speaker": "摩紀",
+  "text": "父さんがいなくなってからは\nなおさらなの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0300",
+  "kind": "dialog",
+  "first": 662,
+  "last": 662,
+  "speaker": "京一",
+  "text": "親父さん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0301",
+  "kind": "dialog",
+  "first": 665,
+  "last": 666,
+  "speaker": "摩紀",
+  "text": "この小料理屋をやってたんだけど、\nある日、いなくなって…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0302",
+  "kind": "dialog",
+  "first": 667,
+  "last": 668,
+  "speaker": "摩紀",
+  "text": "借金があったらしくて、それ以来\n暴力団風の男《ひと》が来てね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0303",
+  "kind": "dialog",
+  "first": 669,
+  "last": 670,
+  "speaker": "摩紀",
+  "text": "さっき、公園で会った\n人たちもそうなの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0304",
+  "kind": "dialog",
+  "first": 671,
+  "last": 671,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0305",
+  "kind": "dialog",
+  "first": 672,
+  "last": 672,
+  "speaker": "京一",
+  "text": "いま店は…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0306",
+  "kind": "dialog",
+  "first": 673,
+  "last": 673,
+  "speaker": "摩紀",
+  "text": "あたしひとりでやってるわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0307",
+  "kind": "dialog",
+  "first": 674,
+  "last": 675,
+  "speaker": "摩紀",
+  "text": "弟の明も学校に行かなきゃ\nいけないし…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0308",
+  "kind": "dialog",
+  "first": 676,
+  "last": 676,
+  "speaker": "京一",
+  "text": "…そうか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0309",
+  "kind": "dialog",
+  "first": 677,
+  "last": 677,
+  "speaker": "摩紀",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0310",
+  "kind": "dialog",
+  "first": 678,
+  "last": 679,
+  "speaker": "京一",
+  "text": "やれやれ、カッコわりィトコ\n見せちまったな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0311",
+  "kind": "dialog",
+  "first": 681,
+  "last": 681,
+  "speaker": "摩紀",
+  "text": "そんな事―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0312",
+  "kind": "dialog",
+  "first": 683,
+  "last": 683,
+  "speaker": "摩紀",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0313",
+  "kind": "dialog",
+  "first": 684,
+  "last": 684,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0314",
+  "kind": "dialog",
+  "first": 686,
+  "last": 686,
+  "speaker": "摩紀",
+  "text": "…あッ、そうだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0315",
+  "kind": "dialog",
+  "first": 687,
+  "last": 688,
+  "speaker": "摩紀",
+  "text": "お腹《なか》空《す》いてるでしょ？\n今、何か作ってあげる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0316",
+  "kind": "dialog",
+  "first": 689,
+  "last": 689,
+  "speaker": "京一",
+  "text": "いいよ、そんな―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0317",
+  "kind": "dialog",
+  "first": 691,
+  "last": 691,
+  "speaker": "摩紀",
+  "text": "うふふッ。遠慮しないで。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0318",
+  "kind": "dialog",
+  "first": 692,
+  "last": 693,
+  "speaker": "摩紀",
+  "text": "こう見えても、あたし、\n料理上手いんだから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0319",
+  "kind": "dialog",
+  "first": 695,
+  "last": 695,
+  "speaker": "摩紀",
+  "text": "ちょっと、待っててね―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0320",
+  "kind": "dialog",
+  "first": 698,
+  "last": 698,
+  "speaker": "京一",
+  "text": "あッ、おい―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0321",
+  "kind": "dialog",
+  "first": 700,
+  "last": 700,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0322",
+  "kind": "dialog",
+  "first": 701,
+  "last": 701,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0323",
+  "kind": "dialog",
+  "first": 702,
+  "last": 702,
+  "speaker": "京一",
+  "text": "よっと―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0324",
+  "kind": "dialog",
+  "first": 703,
+  "last": 703,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0325",
+  "kind": "dialog",
+  "first": 704,
+  "last": 705,
+  "speaker": "京一",
+  "text": "ちッ…、いったい、\nどうしちまったんだ、俺は。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0326",
+  "kind": "dialog",
+  "first": 708,
+  "last": 708,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0327",
+  "kind": "dialog",
+  "first": 710,
+  "last": 711,
+  "speaker": "京一",
+  "text": "{pr00}たち、\nどうしてっかな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0328",
+  "kind": "dialog",
+  "first": 718,
+  "last": 719,
+  "speaker": "摩紀",
+  "text": "京一くん、ありがとう。買い物に\n付き合ってもらっちゃって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0329",
+  "kind": "dialog",
+  "first": 720,
+  "last": 721,
+  "speaker": "京一",
+  "text": "いいってコトさ。昨日、\n泊めてもらったんだからよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0330",
+  "kind": "dialog",
+  "first": 722,
+  "last": 723,
+  "speaker": "京一",
+  "text": "しかし、偉いよな。\nひとりで、店やってるなんてよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0331",
+  "kind": "dialog",
+  "first": 724,
+  "last": 725,
+  "speaker": "京一",
+  "text": "ふらふらしてる、俺なんかと\n大違いだぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0332",
+  "kind": "dialog",
+  "first": 728,
+  "last": 728,
+  "speaker": "摩紀",
+  "text": "うふふッ。そんな事ないわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0333",
+  "kind": "dialog",
+  "first": 729,
+  "last": 729,
+  "speaker": "京一",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0334",
+  "kind": "dialog",
+  "first": 730,
+  "last": 730,
+  "speaker": "摩紀",
+  "text": "そうだッ、お夕飯なにがいい？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0335",
+  "kind": "dialog",
+  "first": 731,
+  "last": 732,
+  "speaker": "摩紀",
+  "text": "京一くんの好きな物\n作ってあげる。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0336",
+  "kind": "dialog",
+  "first": 733,
+  "last": 733,
+  "speaker": "摩紀",
+  "text": "いいわよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0337",
+  "kind": "dialog",
+  "first": 734,
+  "last": 734,
+  "speaker": "摩紀",
+  "text": "いいわよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0338",
+  "kind": "dialog",
+  "first": 736,
+  "last": 737,
+  "speaker": "摩紀",
+  "text": "そういえば、\n新宿の西口の方に",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0339",
+  "kind": "dialog",
+  "first": 738,
+  "last": 739,
+  "speaker": "摩紀",
+  "text": "おいしいラーメン屋さんが、\nあるんだってね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0340",
+  "kind": "dialog",
+  "first": 741,
+  "last": 741,
+  "speaker": "摩紀",
+  "text": "もうッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0341",
+  "kind": "dialog",
+  "first": 742,
+  "last": 743,
+  "speaker": "摩紀",
+  "text": "女の子に、そんな事ばっかり\nいってるんでしょ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0342",
+  "kind": "dialog",
+  "first": 744,
+  "last": 744,
+  "speaker": "京一",
+  "text": "うッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0343",
+  "kind": "dialog",
+  "first": 745,
+  "last": 745,
+  "speaker": "摩紀",
+  "text": "さーて、何を作ろうかな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0344",
+  "kind": "dialog",
+  "first": 746,
+  "last": 746,
+  "speaker": "摩紀",
+  "text": "うふふッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0345",
+  "kind": "dialog",
+  "first": 747,
+  "last": 747,
+  "speaker": "摩紀",
+  "text": "それじゃ、早く帰りましょ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0346",
+  "kind": "dialog",
+  "first": 758,
+  "last": 758,
+  "speaker": "摩紀",
+  "text": "あッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0347",
+  "kind": "dialog",
+  "first": 759,
+  "last": 759,
+  "speaker": "京一",
+  "text": "これは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0348",
+  "kind": "dialog",
+  "first": 761,
+  "last": 761,
+  "speaker": "摩紀",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0349",
+  "kind": "dialog",
+  "first": 762,
+  "last": 763,
+  "speaker": "摩紀",
+  "text": "きっと、昨日の奴よ。\n前にも、何回かあったから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0350",
+  "kind": "dialog",
+  "first": 764,
+  "last": 764,
+  "speaker": "京一",
+  "text": "警察には？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0351",
+  "kind": "dialog",
+  "first": 765,
+  "last": 765,
+  "speaker": "摩紀",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0352",
+  "kind": "dialog",
+  "first": 766,
+  "last": 767,
+  "speaker": "摩紀",
+  "text": "証拠がないって、取り合って\nもらえなかったわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0353",
+  "kind": "dialog",
+  "first": 768,
+  "last": 768,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0354",
+  "kind": "dialog",
+  "first": 772,
+  "last": 772,
+  "speaker": "明",
+  "text": "姉《ねえ》ちゃんッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0355",
+  "kind": "dialog",
+  "first": 773,
+  "last": 773,
+  "speaker": "摩紀",
+  "text": "明―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0356",
+  "kind": "dialog",
+  "first": 774,
+  "last": 774,
+  "speaker": "明",
+  "text": "ケガは？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0357",
+  "kind": "dialog",
+  "first": 775,
+  "last": 775,
+  "speaker": "摩紀",
+  "text": "あたしは、大丈夫。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0358",
+  "kind": "dialog",
+  "first": 777,
+  "last": 777,
+  "speaker": "明",
+  "text": "ちくしょー、あいつらッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0359",
+  "kind": "dialog",
+  "first": 779,
+  "last": 780,
+  "speaker": "摩紀",
+  "text": "ちょっと―――、\n待ちなさい、明ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0360",
+  "kind": "dialog",
+  "first": 782,
+  "last": 782,
+  "speaker": "明",
+  "text": "何だよ、姉《ねえ》ちゃん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0361",
+  "kind": "dialog",
+  "first": 783,
+  "last": 783,
+  "speaker": "摩紀",
+  "text": "どこへいくの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0362",
+  "kind": "dialog",
+  "first": 784,
+  "last": 784,
+  "speaker": "明",
+  "text": "チンピラ《あ　い　つ　ら》のトコロだよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0363",
+  "kind": "dialog",
+  "first": 785,
+  "last": 785,
+  "speaker": "摩紀",
+  "text": "ダメよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0364",
+  "kind": "dialog",
+  "first": 787,
+  "last": 787,
+  "speaker": "明",
+  "text": "何でだよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0365",
+  "kind": "dialog",
+  "first": 788,
+  "last": 789,
+  "speaker": "明",
+  "text": "やられっぱなしじゃ、\n悔しいじゃないかッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0366",
+  "kind": "dialog",
+  "first": 790,
+  "last": 790,
+  "speaker": "摩紀",
+  "text": "…ダメよ。お願い。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0367",
+  "kind": "dialog",
+  "first": 791,
+  "last": 791,
+  "speaker": "摩紀",
+  "text": "ねッ、わかるでしょ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0368",
+  "kind": "dialog",
+  "first": 793,
+  "last": 793,
+  "speaker": "明",
+  "text": "わからないねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0369",
+  "kind": "dialog",
+  "first": 794,
+  "last": 795,
+  "speaker": "明",
+  "text": "姉ちゃんは、女だから、\nそれでいいかもしれないけど、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0370",
+  "kind": "dialog",
+  "first": 796,
+  "last": 796,
+  "speaker": "明",
+  "text": "オレは、男だからな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0371",
+  "kind": "dialog",
+  "first": 797,
+  "last": 797,
+  "speaker": "明",
+  "text": "ふんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0372",
+  "kind": "dialog",
+  "first": 798,
+  "last": 799,
+  "speaker": "明",
+  "text": "お前みたいな、負け犬に\n何がわかるってんだッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0373",
+  "kind": "dialog",
+  "first": 800,
+  "last": 801,
+  "speaker": "明",
+  "text": "男にはなァ、どうしても譲れない\nプライドってのが、あるんだッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0374",
+  "kind": "dialog",
+  "first": 802,
+  "last": 802,
+  "speaker": "明",
+  "text": "ふんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0375",
+  "kind": "dialog",
+  "first": 803,
+  "last": 804,
+  "speaker": "明",
+  "text": "負け犬のくせに、まともな事、\nいうじゃねェかッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0376",
+  "kind": "dialog",
+  "first": 805,
+  "last": 806,
+  "speaker": "摩紀",
+  "text": "京一くんッ！！\n無責任な事いわないでッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0377",
+  "kind": "dialog",
+  "first": 809,
+  "last": 809,
+  "speaker": "摩紀",
+  "text": "明ッ。とにかく、絶対ダメよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0378",
+  "kind": "dialog",
+  "first": 810,
+  "last": 810,
+  "speaker": "明",
+  "text": "嫌だねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0379",
+  "kind": "dialog",
+  "first": 813,
+  "last": 814,
+  "speaker": "摩紀",
+  "text": "お願い、明。あなたまで、\n失ったら、あたし…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0380",
+  "kind": "dialog",
+  "first": 816,
+  "last": 816,
+  "speaker": "明",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0381",
+  "kind": "dialog",
+  "first": 817,
+  "last": 818,
+  "speaker": "摩紀",
+  "text": "お願い…、\n明…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0382",
+  "kind": "dialog",
+  "first": 819,
+  "last": 820,
+  "speaker": "摩紀",
+  "text": "あたしを、ひとりに\nしないで…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0383",
+  "kind": "dialog",
+  "first": 821,
+  "last": 821,
+  "speaker": "明",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0384",
+  "kind": "dialog",
+  "first": 823,
+  "last": 824,
+  "speaker": "明",
+  "text": "わかったよ…、\nだから、泣くなよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0385",
+  "kind": "dialog",
+  "first": 825,
+  "last": 825,
+  "speaker": "摩紀",
+  "text": "明…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0386",
+  "kind": "dialog",
+  "first": 826,
+  "last": 827,
+  "speaker": "明",
+  "text": "あいつらのところへは\n行かないよ。約束する。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0387",
+  "kind": "dialog",
+  "first": 828,
+  "last": 828,
+  "speaker": "摩紀",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0388",
+  "kind": "dialog",
+  "first": 829,
+  "last": 829,
+  "speaker": "明",
+  "text": "姉ちゃんは、俺が護ってやる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0389",
+  "kind": "dialog",
+  "first": 830,
+  "last": 830,
+  "speaker": "摩紀",
+  "text": "明…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0390",
+  "kind": "dialog",
+  "first": 831,
+  "last": 831,
+  "speaker": "明",
+  "text": "だから、泣くなよ。なッ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0391",
+  "kind": "dialog",
+  "first": 832,
+  "last": 832,
+  "speaker": "摩紀",
+  "text": "うん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0392",
+  "kind": "dialog",
+  "first": 833,
+  "last": 833,
+  "speaker": "明",
+  "text": "じゃ、片付けようぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0393",
+  "kind": "dialog",
+  "first": 834,
+  "last": 834,
+  "speaker": "摩紀",
+  "text": "…えェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0394",
+  "kind": "dialog",
+  "first": 835,
+  "last": 835,
+  "speaker": "明",
+  "text": "京一ッ。お前も手伝えよな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0395",
+  "kind": "dialog",
+  "first": 842,
+  "last": 842,
+  "speaker": "若い男",
+  "text": "京一…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0396",
+  "kind": "dialog",
+  "first": 844,
+  "last": 845,
+  "speaker": "若い男",
+  "text": "この降《ふ》り積《つも》る雪を見て\nどうおもう？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0397",
+  "kind": "dialog",
+  "first": 846,
+  "last": 847,
+  "speaker": "京一",
+  "text": "どう―――って、\nいわれても…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0398",
+  "kind": "dialog",
+  "first": 848,
+  "last": 849,
+  "speaker": "京一",
+  "text": "積ったら、修業が\n面倒臭ェなァ―――とか、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0399",
+  "kind": "dialog",
+  "first": 850,
+  "last": 851,
+  "speaker": "京一",
+  "text": "雪かきすんのが\n大変だなァ―――とか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0400",
+  "kind": "dialog",
+  "first": 856,
+  "last": 857,
+  "speaker": "京一",
+  "text": "いてッ！！\nなんで、殴んだよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0401",
+  "kind": "dialog",
+  "first": 858,
+  "last": 858,
+  "speaker": "若い男",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0402",
+  "kind": "dialog",
+  "first": 859,
+  "last": 860,
+  "speaker": "若い男",
+  "text": "雪ってのはな、京一。\n人の想《おも》いみたいなもんさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0403",
+  "kind": "dialog",
+  "first": 861,
+  "last": 862,
+  "speaker": "若い男",
+  "text": "白いが故《ゆえ》に、汚《けか゛》れ易く、\nはかないが故《ゆえ》に、壊れ易い。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0404",
+  "kind": "dialog",
+  "first": 863,
+  "last": 864,
+  "speaker": "若い男",
+  "text": "それは、純粋であるが\nための自然の摂理《せつり》―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0405",
+  "kind": "dialog",
+  "first": 865,
+  "last": 865,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0406",
+  "kind": "dialog",
+  "first": 866,
+  "last": 866,
+  "speaker": "若い男",
+  "text": "京一、忘れるな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0407",
+  "kind": "dialog",
+  "first": 867,
+  "last": 868,
+  "speaker": "若い男",
+  "text": "人の想いも、雪のように\n降り積っては、消えていく。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0408",
+  "kind": "dialog",
+  "first": 869,
+  "last": 869,
+  "speaker": "若い男",
+  "text": "幾日も、幾月も…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0409",
+  "kind": "dialog",
+  "first": 870,
+  "last": 871,
+  "speaker": "若い男",
+  "text": "だが、記憶は、決して\n消え去る事はない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0410",
+  "kind": "dialog",
+  "first": 872,
+  "last": 872,
+  "speaker": "若い男",
+  "text": "忘れるな、京一。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0411",
+  "kind": "dialog",
+  "first": 873,
+  "last": 874,
+  "speaker": "若い男",
+  "text": "お前が、ここで見た\nこの風景を―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0412",
+  "kind": "dialog",
+  "first": 875,
+  "last": 875,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0413",
+  "kind": "dialog",
+  "first": 877,
+  "last": 877,
+  "speaker": "若い男",
+  "text": "忘れるな、京一…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0414",
+  "kind": "dialog",
+  "first": 878,
+  "last": 879,
+  "speaker": "若い男",
+  "text": "お前の心に宿る\nその輝きを―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0415",
+  "kind": "dialog",
+  "first": 887,
+  "last": 887,
+  "speaker": "京一",
+  "text": "お銚子《ちょうし》３本お待ちッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0416",
+  "kind": "dialog",
+  "first": 888,
+  "last": 889,
+  "speaker": "客",
+  "text": "にーちゃん、こっちは\nビール２本ねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0417",
+  "kind": "dialog",
+  "first": 890,
+  "last": 890,
+  "speaker": "京一",
+  "text": "はいよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0418",
+  "kind": "dialog",
+  "first": 894,
+  "last": 894,
+  "speaker": "摩紀",
+  "text": "いらっしゃい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0419",
+  "kind": "dialog",
+  "first": 895,
+  "last": 896,
+  "speaker": "摩紀",
+  "text": "京一くん、悪いけど、裏から\nビールケースもってきて。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0420",
+  "kind": "dialog",
+  "first": 898,
+  "last": 898,
+  "speaker": "京一",
+  "text": "オッケーッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0421",
+  "kind": "dialog",
+  "first": 902,
+  "last": 902,
+  "speaker": "京一",
+  "text": "よっと―――ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0422",
+  "kind": "dialog",
+  "first": 903,
+  "last": 903,
+  "speaker": "京一",
+  "text": "ん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0423",
+  "kind": "dialog",
+  "first": 907,
+  "last": 907,
+  "speaker": "明",
+  "text": "よォ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0424",
+  "kind": "dialog",
+  "first": 908,
+  "last": 908,
+  "speaker": "京一",
+  "text": "おうッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0425",
+  "kind": "dialog",
+  "first": 910,
+  "last": 911,
+  "speaker": "明",
+  "text": "どうやら、真面目に\nやってるようだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0426",
+  "kind": "dialog",
+  "first": 912,
+  "last": 912,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0427",
+  "kind": "dialog",
+  "first": 913,
+  "last": 914,
+  "speaker": "明",
+  "text": "とりあえず、男の客に対する\n虫除《むしよ》けには、なるか。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0428",
+  "kind": "dialog",
+  "first": 920,
+  "last": 921,
+  "speaker": "明",
+  "text": "いてッ！！\nなッ、なにすんだよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0429",
+  "kind": "dialog",
+  "first": 922,
+  "last": 922,
+  "speaker": "京一",
+  "text": "ふんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0430",
+  "kind": "dialog",
+  "first": 924,
+  "last": 925,
+  "speaker": "明",
+  "text": "バカやろーッ。お前なんて\n早く、出てっちまえッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0431",
+  "kind": "dialog",
+  "first": 926,
+  "last": 926,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0432",
+  "kind": "dialog",
+  "first": 927,
+  "last": 927,
+  "speaker": "京一",
+  "text": "用がねェなら、行くぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0433",
+  "kind": "dialog",
+  "first": 929,
+  "last": 929,
+  "speaker": "明",
+  "text": "ちょっと、待てよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0434",
+  "kind": "dialog",
+  "first": 931,
+  "last": 932,
+  "speaker": "明",
+  "text": "やるよ。\nじゃあなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0435",
+  "kind": "dialog",
+  "first": 936,
+  "last": 936,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0436",
+  "kind": "dialog",
+  "first": 937,
+  "last": 937,
+  "speaker": "摩紀",
+  "text": "京一くーんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0437",
+  "kind": "dialog",
+  "first": 938,
+  "last": 938,
+  "speaker": "京一",
+  "text": "おうッ、いま行くぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0438",
+  "kind": "dialog",
+  "first": 943,
+  "last": 944,
+  "speaker": "摩紀",
+  "text": "京一くん。\n今日は、お疲れさま。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0439",
+  "kind": "dialog",
+  "first": 945,
+  "last": 946,
+  "speaker": "京一",
+  "text": "いや、こっちこそ、わりィな。\nまた、泊めてもらって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0440",
+  "kind": "dialog",
+  "first": 948,
+  "last": 948,
+  "speaker": "摩紀",
+  "text": "ううん。そんな事。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0441",
+  "kind": "dialog",
+  "first": 949,
+  "last": 950,
+  "speaker": "摩紀",
+  "text": "こっちこそ、男手があって\n大助かり。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0442",
+  "kind": "dialog",
+  "first": 951,
+  "last": 951,
+  "speaker": "京一",
+  "text": "なら、いいけどよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0443",
+  "kind": "dialog",
+  "first": 953,
+  "last": 953,
+  "speaker": "摩紀",
+  "text": "うふふッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0444",
+  "kind": "dialog",
+  "first": 954,
+  "last": 954,
+  "speaker": "京一",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0445",
+  "kind": "dialog",
+  "first": 956,
+  "last": 956,
+  "speaker": "摩紀",
+  "text": "京一くんって、不思議ね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0446",
+  "kind": "dialog",
+  "first": 957,
+  "last": 957,
+  "speaker": "京一",
+  "text": "なにが？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0447",
+  "kind": "dialog",
+  "first": 958,
+  "last": 958,
+  "speaker": "摩紀",
+  "text": "素《そ》っ気《け》ないようで、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0448",
+  "kind": "dialog",
+  "first": 959,
+  "last": 960,
+  "speaker": "摩紀",
+  "text": "でも本当は、人一倍、\n他の人の事を、考えてる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0449",
+  "kind": "dialog",
+  "first": 961,
+  "last": 961,
+  "speaker": "京一",
+  "text": "そんなコトねェよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0450",
+  "kind": "dialog",
+  "first": 962,
+  "last": 962,
+  "speaker": "摩紀",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0451",
+  "kind": "dialog",
+  "first": 963,
+  "last": 964,
+  "speaker": "摩紀",
+  "text": "あたしたちの事、心配で、ここに\n残ってくれているんでしょ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0452",
+  "kind": "dialog",
+  "first": 965,
+  "last": 966,
+  "speaker": "摩紀",
+  "text": "また、チンピラに襲われるんじゃ\nないか…って。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0453",
+  "kind": "dialog",
+  "first": 967,
+  "last": 967,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0454",
+  "kind": "dialog",
+  "first": 968,
+  "last": 969,
+  "speaker": "京一",
+  "text": "…別に、行くトコが\nねェだけさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0455",
+  "kind": "dialog",
+  "first": 971,
+  "last": 971,
+  "speaker": "摩紀",
+  "text": "うふふ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0456",
+  "kind": "dialog",
+  "first": 973,
+  "last": 973,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0457",
+  "kind": "dialog",
+  "first": 975,
+  "last": 975,
+  "speaker": "摩紀",
+  "text": "じゃ、もう寝るね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0458",
+  "kind": "dialog",
+  "first": 977,
+  "last": 977,
+  "speaker": "京一",
+  "text": "あッ、あァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0459",
+  "kind": "dialog",
+  "first": 978,
+  "last": 978,
+  "speaker": "摩紀",
+  "text": "おやすみなさい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0460",
+  "kind": "dialog",
+  "first": 980,
+  "last": 980,
+  "speaker": "京一",
+  "text": "あァ、おやすみ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0461",
+  "kind": "dialog",
+  "first": 985,
+  "last": 985,
+  "speaker": "若い男の声",
+  "text": "京一…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0462",
+  "kind": "dialog",
+  "first": 986,
+  "last": 986,
+  "speaker": "若い男の声",
+  "text": "起きろ…京一。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0463",
+  "kind": "dialog",
+  "first": 987,
+  "last": 987,
+  "speaker": "若い男の声",
+  "text": "起きろッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0464",
+  "kind": "dialog",
+  "first": 992,
+  "last": 992,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0465",
+  "kind": "dialog",
+  "first": 993,
+  "last": 993,
+  "speaker": "若い男",
+  "text": "ようやく、目が覚めたか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0466",
+  "kind": "dialog",
+  "first": 994,
+  "last": 994,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0467",
+  "kind": "dialog",
+  "first": 996,
+  "last": 997,
+  "speaker": "若い男",
+  "text": "あれぐらいで、気絶するたァ\n鍛練《たんれん》が足りねェ証拠だな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0468",
+  "kind": "dialog",
+  "first": 999,
+  "last": 999,
+  "speaker": "京一",
+  "text": "いてて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0469",
+  "kind": "dialog",
+  "first": 1000,
+  "last": 1000,
+  "speaker": "若い男",
+  "text": "やれやれ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0470",
+  "kind": "dialog",
+  "first": 1001,
+  "last": 1002,
+  "speaker": "京一",
+  "text": "あのなァ、あんなの\n避けられるかよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0471",
+  "kind": "dialog",
+  "first": 1003,
+  "last": 1004,
+  "speaker": "京一",
+  "text": "第一、俺が真っ向勝負で、てめェに\n勝てるわきゃねェじゃねェかッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0472",
+  "kind": "dialog",
+  "first": 1005,
+  "last": 1005,
+  "speaker": "若い男",
+  "text": "何でだ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0473",
+  "kind": "dialog",
+  "first": 1006,
+  "last": 1007,
+  "speaker": "京一",
+  "text": "なんで…って、んなコト\nやる前から、わかんじゃねェか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0474",
+  "kind": "dialog",
+  "first": 1008,
+  "last": 1008,
+  "speaker": "若い男",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0475",
+  "kind": "dialog",
+  "first": 1009,
+  "last": 1010,
+  "speaker": "若い男",
+  "text": "そんなこったから、いつまで\nたっても上達しねェんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0476",
+  "kind": "dialog",
+  "first": 1011,
+  "last": 1011,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0477",
+  "kind": "dialog",
+  "first": 1012,
+  "last": 1013,
+  "speaker": "若い男",
+  "text": "お前には、まだ、\n護るべきものがない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0478",
+  "kind": "dialog",
+  "first": 1014,
+  "last": 1015,
+  "speaker": "若い男",
+  "text": "自分が、心から護りたいと\nおもうものがな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0479",
+  "kind": "dialog",
+  "first": 1016,
+  "last": 1016,
+  "speaker": "若い男",
+  "text": "京一。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0480",
+  "kind": "dialog",
+  "first": 1017,
+  "last": 1018,
+  "speaker": "若い男",
+  "text": "お前は、そ《・》れ《・》を見つけた時、\nそれを、護りきれるか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0481",
+  "kind": "dialog",
+  "first": 1019,
+  "last": 1019,
+  "speaker": "京一",
+  "text": "さァね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0482",
+  "kind": "dialog",
+  "first": 1020,
+  "last": 1020,
+  "speaker": "若い男",
+  "text": "自分から逃げるな。京一。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0483",
+  "kind": "dialog",
+  "first": 1021,
+  "last": 1022,
+  "speaker": "若い男",
+  "text": "自分の心に負けて、相手に\n勝つ事などできるはずがない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0484",
+  "kind": "dialog",
+  "first": 1024,
+  "last": 1024,
+  "speaker": "若い男",
+  "text": "まず、自分の弱い心に勝つ事だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0485",
+  "kind": "dialog",
+  "first": 1030,
+  "last": 1030,
+  "speaker": "京一",
+  "text": "なんだッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0486",
+  "kind": "dialog",
+  "first": 1031,
+  "last": 1031,
+  "speaker": "摩紀",
+  "text": "やッ、やめて下さいッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0487",
+  "kind": "dialog",
+  "first": 1034,
+  "last": 1034,
+  "speaker": "京一",
+  "text": "くそッ、やつらかッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0488",
+  "kind": "dialog",
+  "first": 1041,
+  "last": 1041,
+  "speaker": "京一",
+  "text": "摩紀ちゃんッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0489",
+  "kind": "dialog",
+  "first": 1042,
+  "last": 1042,
+  "speaker": "京一",
+  "text": "くそッ、いねェ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0490",
+  "kind": "dialog",
+  "first": 1043,
+  "last": 1043,
+  "speaker": "京一",
+  "text": "そうだな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0491",
+  "kind": "dialog",
+  "first": 1044,
+  "last": 1045,
+  "speaker": "京一",
+  "text": "今の俺じゃ、チンピラ《あ　い　つ　ら》にも\n勝てねェしな…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0492",
+  "kind": "dialog",
+  "first": 1050,
+  "last": 1050,
+  "speaker": "明",
+  "text": "姉ちゃんッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0493",
+  "kind": "dialog",
+  "first": 1051,
+  "last": 1051,
+  "speaker": "明",
+  "text": "京一ッ、姉ちゃんはッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0494",
+  "kind": "dialog",
+  "first": 1052,
+  "last": 1052,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0495",
+  "kind": "dialog",
+  "first": 1054,
+  "last": 1054,
+  "speaker": "明",
+  "text": "くそッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0496",
+  "kind": "dialog",
+  "first": 1056,
+  "last": 1057,
+  "speaker": "京一",
+  "text": "おッ、おい、明ッ！！\nどこいくんだッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0497",
+  "kind": "dialog",
+  "first": 1059,
+  "last": 1060,
+  "speaker": "明",
+  "text": "チンピラが、たむろしてる\n廃屋がある。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0498",
+  "kind": "dialog",
+  "first": 1061,
+  "last": 1062,
+  "speaker": "明",
+  "text": "たぶん、あいつらは、そこに姉ちゃん\nを連れてったに違いねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0499",
+  "kind": "dialog",
+  "first": 1063,
+  "last": 1064,
+  "speaker": "京一",
+  "text": "お前が、行ったところで\nどうなるんだよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0500",
+  "kind": "dialog",
+  "first": 1065,
+  "last": 1065,
+  "speaker": "京一",
+  "text": "まァ、待て―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0501",
+  "kind": "dialog",
+  "first": 1067,
+  "last": 1067,
+  "speaker": "明",
+  "text": "離せッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0502",
+  "kind": "dialog",
+  "first": 1068,
+  "last": 1069,
+  "speaker": "明",
+  "text": "俺は、姉ちゃんを護《・》る《・》って\n約束したんだッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0503",
+  "kind": "dialog",
+  "first": 1070,
+  "last": 1071,
+  "speaker": "京一",
+  "text": "しかし、お前、あいつらに\n勝てるわきゃねェだろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0504",
+  "kind": "dialog",
+  "first": 1077,
+  "last": 1077,
+  "speaker": "京一",
+  "text": "いてッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0505",
+  "kind": "dialog",
+  "first": 1079,
+  "last": 1080,
+  "speaker": "明",
+  "text": "お前になにがわかるッ！！\nお前みたいな負け犬に―――ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0506",
+  "kind": "dialog",
+  "first": 1081,
+  "last": 1081,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0507",
+  "kind": "dialog",
+  "first": 1082,
+  "last": 1083,
+  "speaker": "明",
+  "text": "なんで、やる前から、\n負けたような事いえんだよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0508",
+  "kind": "dialog",
+  "first": 1084,
+  "last": 1084,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0509",
+  "kind": "dialog",
+  "first": 1085,
+  "last": 1086,
+  "speaker": "明",
+  "text": "俺は、姉ちゃんを\n護るために闘うッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0510",
+  "kind": "dialog",
+  "first": 1087,
+  "last": 1087,
+  "speaker": "明",
+  "text": "姉ちゃんは、俺が護るッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0511",
+  "kind": "dialog",
+  "first": 1088,
+  "last": 1088,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0512",
+  "kind": "dialog",
+  "first": 1089,
+  "last": 1089,
+  "speaker": "京一",
+  "text": "まったく、口の達者なガキだぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0513",
+  "kind": "dialog",
+  "first": 1090,
+  "last": 1091,
+  "speaker": "京一",
+  "text": "わかったよ…、\n付き合ってやら。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0514",
+  "kind": "dialog",
+  "first": 1093,
+  "last": 1093,
+  "speaker": "明",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0515",
+  "kind": "dialog",
+  "first": 1094,
+  "last": 1094,
+  "speaker": "明",
+  "text": "ふんッ、足手まといになるなよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0516",
+  "kind": "dialog",
+  "first": 1095,
+  "last": 1095,
+  "speaker": "京一",
+  "text": "よしッ、行くぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0517",
+  "kind": "dialog",
+  "first": 1106,
+  "last": 1107,
+  "speaker": "チンピラＡ",
+  "text": "おら―――ッ、\nさっさと入んなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0518",
+  "kind": "dialog",
+  "first": 1110,
+  "last": 1110,
+  "speaker": "摩紀",
+  "text": "きゃッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0519",
+  "kind": "dialog",
+  "first": 1111,
+  "last": 1111,
+  "speaker": "チンピラＡ",
+  "text": "へへへッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0520",
+  "kind": "dialog",
+  "first": 1112,
+  "last": 1112,
+  "speaker": "摩紀",
+  "text": "何するんですかッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0521",
+  "kind": "dialog",
+  "first": 1113,
+  "last": 1114,
+  "speaker": "チンピラＢ",
+  "text": "いや、あんたがあんまり\n強情だからよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0522",
+  "kind": "dialog",
+  "first": 1115,
+  "last": 1115,
+  "speaker": "摩紀",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0523",
+  "kind": "dialog",
+  "first": 1116,
+  "last": 1116,
+  "speaker": "チンピラＢ",
+  "text": "あの店の証書はどこだ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0524",
+  "kind": "dialog",
+  "first": 1117,
+  "last": 1118,
+  "speaker": "チンピラＣ",
+  "text": "おとなしく、教えた方が\n身のためだぜ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0525",
+  "kind": "dialog",
+  "first": 1119,
+  "last": 1119,
+  "speaker": "摩紀",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0526",
+  "kind": "dialog",
+  "first": 1120,
+  "last": 1120,
+  "speaker": "チンピラＢ",
+  "text": "教えねェなら―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0527",
+  "kind": "dialog",
+  "first": 1121,
+  "last": 1122,
+  "speaker": "チンピラＢ",
+  "text": "俺たちも不本意な手を\n使わなきゃならねェ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0528",
+  "kind": "dialog",
+  "first": 1123,
+  "last": 1123,
+  "speaker": "チンピラＣ",
+  "text": "うへへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0529",
+  "kind": "dialog",
+  "first": 1130,
+  "last": 1130,
+  "speaker": "京一",
+  "text": "ほんとに、こっちなのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0530",
+  "kind": "dialog",
+  "first": 1132,
+  "last": 1133,
+  "speaker": "明",
+  "text": "あァ、この先にある廃屋が\nあいつらの溜り場なんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0531",
+  "kind": "dialog",
+  "first": 1134,
+  "last": 1134,
+  "speaker": "京一",
+  "text": "そうか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0532",
+  "kind": "dialog",
+  "first": 1135,
+  "last": 1136,
+  "speaker": "明",
+  "text": "なんだ、お前、\n木刀もってきたのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0533",
+  "kind": "dialog",
+  "first": 1137,
+  "last": 1138,
+  "speaker": "京一",
+  "text": "あッ、あァ…、\nいつものクセでな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0534",
+  "kind": "dialog",
+  "first": 1139,
+  "last": 1139,
+  "speaker": "明",
+  "text": "ふーん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0535",
+  "kind": "dialog",
+  "first": 1140,
+  "last": 1140,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0536",
+  "kind": "dialog",
+  "first": 1141,
+  "last": 1141,
+  "speaker": "京一",
+  "text": "お前、震えてんのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0537",
+  "kind": "dialog",
+  "first": 1143,
+  "last": 1144,
+  "speaker": "明",
+  "text": "うッ…。\nばッ、バカやろーッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0538",
+  "kind": "dialog",
+  "first": 1145,
+  "last": 1145,
+  "speaker": "京一",
+  "text": "怖いのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0539",
+  "kind": "dialog",
+  "first": 1146,
+  "last": 1146,
+  "speaker": "明",
+  "text": "こッ、怖かなんかねェぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0540",
+  "kind": "dialog",
+  "first": 1147,
+  "last": 1147,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0541",
+  "kind": "dialog",
+  "first": 1148,
+  "last": 1148,
+  "speaker": "京一",
+  "text": "…行くぞ、明。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0542",
+  "kind": "dialog",
+  "first": 1150,
+  "last": 1150,
+  "speaker": "明",
+  "text": "あァ―――うわッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0543",
+  "kind": "dialog",
+  "first": 1151,
+  "last": 1151,
+  "speaker": "京一",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0544",
+  "kind": "dialog",
+  "first": 1152,
+  "last": 1153,
+  "speaker": "チンピラＤ",
+  "text": "おっと、\n動くんじゃねェぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0545",
+  "kind": "dialog",
+  "first": 1154,
+  "last": 1155,
+  "speaker": "チンピラＤ",
+  "text": "お前ら、もしかして、\nあの女を助けに来たのか？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0546",
+  "kind": "dialog",
+  "first": 1156,
+  "last": 1157,
+  "speaker": "チンピラＤ",
+  "text": "ずいぶんとナメた口\n聞いてくれんじゃねェか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0547",
+  "kind": "dialog",
+  "first": 1158,
+  "last": 1159,
+  "speaker": "チンピラＤ",
+  "text": "いつまで、そういって\nられるか楽しみだぜ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0548",
+  "kind": "dialog",
+  "first": 1160,
+  "last": 1160,
+  "speaker": "チンピラＤ",
+  "text": "がはははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0549",
+  "kind": "dialog",
+  "first": 1161,
+  "last": 1162,
+  "speaker": "チンピラＤ",
+  "text": "ずいぶんと、弱気な\n正義の味方だぜ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0550",
+  "kind": "dialog",
+  "first": 1163,
+  "last": 1163,
+  "speaker": "チンピラＤ",
+  "text": "へへへッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0551",
+  "kind": "dialog",
+  "first": 1164,
+  "last": 1165,
+  "speaker": "チンピラＤ",
+  "text": "待ってな。\n今、女に会わせてやるぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0552",
+  "kind": "dialog",
+  "first": 1166,
+  "last": 1166,
+  "speaker": "チンピラＤ",
+  "text": "おいッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0553",
+  "kind": "dialog",
+  "first": 1167,
+  "last": 1167,
+  "speaker": "チンピラＥ",
+  "text": "へェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0554",
+  "kind": "dialog",
+  "first": 1172,
+  "last": 1172,
+  "speaker": "チンピラＤ",
+  "text": "すこし、おねんねしてな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0555",
+  "kind": "dialog",
+  "first": 1173,
+  "last": 1173,
+  "speaker": "チンピラＤ",
+  "text": "へへへッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0556",
+  "kind": "dialog",
+  "first": 1191,
+  "last": 1192,
+  "speaker": "若い男",
+  "text": "年ごとに、咲くや吉野《よしの》の山桜《やまさ゛くら》、\n木を割りてみよ花の在処《ありか》は。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0557",
+  "kind": "dialog",
+  "first": 1193,
+  "last": 1193,
+  "speaker": "京一",
+  "text": "なッ、なんだよ。それは。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0558",
+  "kind": "dialog",
+  "first": 1194,
+  "last": 1195,
+  "speaker": "若い男",
+  "text": "昔、武士《もののふ》が、剣《けん》の道を説《と》く時に\n教えられたという詠《うた》だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0559",
+  "kind": "dialog",
+  "first": 1196,
+  "last": 1197,
+  "speaker": "若い男",
+  "text": "俺が、以前に剣を交えた\n相手から教えられた。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0560",
+  "kind": "dialog",
+  "first": 1198,
+  "last": 1198,
+  "speaker": "京一",
+  "text": "ふ～ん。何だそりゃ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0561",
+  "kind": "dialog",
+  "first": 1199,
+  "last": 1200,
+  "speaker": "京一",
+  "text": "んな事いう時代錯誤な奴が、他にも\nいた事の方が俺には驚きだぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0562",
+  "kind": "dialog",
+  "first": 1203,
+  "last": 1204,
+  "speaker": "若い男",
+  "text": "お前…《しんき》って\n知っているか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0563",
+  "kind": "dialog",
+  "first": 1205,
+  "last": 1206,
+  "speaker": "京一",
+  "text": "しんきって、アレだろ。\n性格が暗い―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0564",
+  "kind": "dialog",
+  "first": 1211,
+  "last": 1211,
+  "speaker": "若い男",
+  "text": "阿呆《あ　ほ》。そりゃ、陰気《いんき》だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0565",
+  "kind": "dialog",
+  "first": 1212,
+  "last": 1213,
+  "speaker": "京一",
+  "text": "いててて…、\n木刀で殴るこたねェじゃねェか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0566",
+  "kind": "dialog",
+  "first": 1214,
+  "last": 1215,
+  "speaker": "若い男",
+  "text": "神の氣―――と書いて\n《神氣《しんき》》という。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0567",
+  "kind": "dialog",
+  "first": 1216,
+  "last": 1217,
+  "speaker": "若い男",
+  "text": "柳生新陰流の術理《し゛ゅつり》を記した兵法《へいほう》\n家伝書《かて゛んしょ》などに出てくる言葉だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0568",
+  "kind": "dialog",
+  "first": 1218,
+  "last": 1218,
+  "speaker": "若い男",
+  "text": "《神氣》っていうのは―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0569",
+  "kind": "dialog",
+  "first": 1219,
+  "last": 1220,
+  "speaker": "若い男",
+  "text": "そのものがそうであろうとする\n意志やエネルギーを指している。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0570",
+  "kind": "dialog",
+  "first": 1221,
+  "last": 1222,
+  "speaker": "若い男",
+  "text": "つまり、人を生かしめているのは\n人の《神氣》であり―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0571",
+  "kind": "dialog",
+  "first": 1223,
+  "last": 1223,
+  "speaker": "若い男",
+  "text": "桜の木に花が咲くのも、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0572",
+  "kind": "dialog",
+  "first": 1224,
+  "last": 1225,
+  "speaker": "若い男",
+  "text": "木の《神氣》のなせる\n業《わさ゛》だという事さ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0573",
+  "kind": "dialog",
+  "first": 1226,
+  "last": 1227,
+  "speaker": "若い男",
+  "text": "しかし、その《神氣》って\nいうのは、身体を裂こうが、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0574",
+  "kind": "dialog",
+  "first": 1228,
+  "last": 1229,
+  "speaker": "若い男",
+  "text": "木を割ろうが\n目に見えるもんじゃねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0575",
+  "kind": "dialog",
+  "first": 1230,
+  "last": 1231,
+  "speaker": "京一",
+  "text": "じゃあ、あるかどうか\n判らねェじゃねーか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0576",
+  "kind": "dialog",
+  "first": 1232,
+  "last": 1233,
+  "speaker": "若い男",
+  "text": "まったく、俺も良くお前みたいな\nバカ弟子をもったもんだぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0577",
+  "kind": "dialog",
+  "first": 1234,
+  "last": 1234,
+  "speaker": "若い男",
+  "text": "いいか―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0578",
+  "kind": "dialog",
+  "first": 1235,
+  "last": 1236,
+  "speaker": "若い男",
+  "text": "人が目に見えないというのは、\nそれをとらえて形として",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0579",
+  "kind": "dialog",
+  "first": 1237,
+  "last": 1238,
+  "speaker": "若い男",
+  "text": "目の前《こ　　こ》に出す事が\nできないという事さ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0580",
+  "kind": "dialog",
+  "first": 1239,
+  "last": 1240,
+  "speaker": "若い男",
+  "text": "そのものの存在は理解しても\nそれを具現化できなければ",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0581",
+  "kind": "dialog",
+  "first": 1241,
+  "last": 1241,
+  "speaker": "若い男",
+  "text": "存在しないも同じ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0582",
+  "kind": "dialog",
+  "first": 1242,
+  "last": 1243,
+  "speaker": "若い男",
+  "text": "そういった考えが、多くの\n誤解を招いているのさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0583",
+  "kind": "dialog",
+  "first": 1244,
+  "last": 1244,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0584",
+  "kind": "dialog",
+  "first": 1245,
+  "last": 1246,
+  "speaker": "若い男",
+  "text": "目に見えなくても、存在する\nものは、たくさんある。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0585",
+  "kind": "dialog",
+  "first": 1247,
+  "last": 1247,
+  "speaker": "若い男",
+  "text": "風の流れ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0586",
+  "kind": "dialog",
+  "first": 1248,
+  "last": 1248,
+  "speaker": "若い男",
+  "text": "川のせせらぎ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0587",
+  "kind": "dialog",
+  "first": 1249,
+  "last": 1250,
+  "speaker": "若い男",
+  "text": "そういったものと同じように\n氣というのも存在するのさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0588",
+  "kind": "dialog",
+  "first": 1251,
+  "last": 1251,
+  "speaker": "京一",
+  "text": "んな事いわれても…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0589",
+  "kind": "dialog",
+  "first": 1254,
+  "last": 1254,
+  "speaker": "若い男",
+  "text": "《神氣》というのは、人の心。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0590",
+  "kind": "dialog",
+  "first": 1255,
+  "last": 1255,
+  "speaker": "若い男",
+  "text": "それを感じとれ、京一。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0591",
+  "kind": "dialog",
+  "first": 1256,
+  "last": 1256,
+  "speaker": "若い男",
+  "text": "氣の流れを――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0592",
+  "kind": "dialog",
+  "first": 1266,
+  "last": 1266,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0593",
+  "kind": "dialog",
+  "first": 1267,
+  "last": 1268,
+  "speaker": "京一",
+  "text": "くッ…、\nいててて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0594",
+  "kind": "dialog",
+  "first": 1269,
+  "last": 1269,
+  "speaker": "摩紀",
+  "text": "やッ、やめて―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0595",
+  "kind": "dialog",
+  "first": 1271,
+  "last": 1272,
+  "speaker": "チンピラＡ",
+  "text": "ヘヘヘッ。\n安心しな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0596",
+  "kind": "dialog",
+  "first": 1273,
+  "last": 1274,
+  "speaker": "チンピラＡ",
+  "text": "すぐ、天国のような気分を\n味あわせてやるよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0597",
+  "kind": "dialog",
+  "first": 1275,
+  "last": 1275,
+  "speaker": "摩紀",
+  "text": "やッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0598",
+  "kind": "dialog",
+  "first": 1276,
+  "last": 1276,
+  "speaker": "チンピラＢ",
+  "text": "けけけけッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0599",
+  "kind": "dialog",
+  "first": 1277,
+  "last": 1278,
+  "speaker": "明",
+  "text": "ね…、ねーちゃんに\n触るな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0600",
+  "kind": "dialog",
+  "first": 1279,
+  "last": 1280,
+  "speaker": "チンピラＣ",
+  "text": "なんだ、このガキ。\nもう目が覚めたのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0601",
+  "kind": "dialog",
+  "first": 1281,
+  "last": 1281,
+  "speaker": "明",
+  "text": "やめろッ…、クソやろー。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0602",
+  "kind": "dialog",
+  "first": 1282,
+  "last": 1283,
+  "speaker": "チンピラＡ",
+  "text": "痛めつけ方が、まだ\n足りねェようだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0603",
+  "kind": "dialog",
+  "first": 1284,
+  "last": 1284,
+  "speaker": "摩紀",
+  "text": "やッ…やめて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0604",
+  "kind": "dialog",
+  "first": 1285,
+  "last": 1285,
+  "speaker": "摩紀",
+  "text": "明…逃げなさい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0605",
+  "kind": "dialog",
+  "first": 1286,
+  "last": 1286,
+  "speaker": "チンピラＣ",
+  "text": "うるせェ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0606",
+  "kind": "dialog",
+  "first": 1292,
+  "last": 1292,
+  "speaker": "摩紀",
+  "text": "あッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0607",
+  "kind": "dialog",
+  "first": 1293,
+  "last": 1293,
+  "speaker": "明",
+  "text": "ねッ、ねーちゃんッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0608",
+  "kind": "dialog",
+  "first": 1294,
+  "last": 1294,
+  "speaker": "摩紀",
+  "text": "うゥ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0609",
+  "kind": "dialog",
+  "first": 1295,
+  "last": 1295,
+  "speaker": "チンピラＡ",
+  "text": "へへへッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0610",
+  "kind": "dialog",
+  "first": 1296,
+  "last": 1296,
+  "speaker": "チンピラＡ",
+  "text": "おらッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0611",
+  "kind": "dialog",
+  "first": 1302,
+  "last": 1302,
+  "speaker": "摩紀",
+  "text": "あうッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0612",
+  "kind": "dialog",
+  "first": 1303,
+  "last": 1303,
+  "speaker": "チンピラＢ",
+  "text": "けけけけッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0613",
+  "kind": "dialog",
+  "first": 1304,
+  "last": 1304,
+  "speaker": "チンピラＢ",
+  "text": "俺も、俺も―――。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s134-0614",
+  "kind": "dialog",
+  "first": 1305,
+  "last": 1305,
+  "speaker": "京一",
+  "text": "止めろッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0615",
+  "kind": "dialog",
+  "first": 1306,
+  "last": 1306,
+  "speaker": "明",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0616",
+  "kind": "dialog",
+  "first": 1307,
+  "last": 1307,
+  "speaker": "チンピラＡ",
+  "text": "あァん？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0617",
+  "kind": "dialog",
+  "first": 1308,
+  "last": 1309,
+  "speaker": "京一",
+  "text": "おっさん…、\nいい加減にしとけよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0618",
+  "kind": "dialog",
+  "first": 1310,
+  "last": 1311,
+  "speaker": "チンピラＢ",
+  "text": "ヘヘヘッ、正義の味方の\nお目覚めだぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0619",
+  "kind": "dialog",
+  "first": 1312,
+  "last": 1313,
+  "speaker": "チンピラＣ",
+  "text": "ボクちゃん、お漏《も》らしは\nしてないかなァ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0620",
+  "kind": "dialog",
+  "first": 1314,
+  "last": 1314,
+  "speaker": "チンピラＣ",
+  "text": "ヒャハハハハッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0621",
+  "kind": "dialog",
+  "first": 1315,
+  "last": 1316,
+  "speaker": "京一",
+  "text": "おっさん、悪ィのはオツムだけ\nじゃねェよーだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0622",
+  "kind": "dialog",
+  "first": 1317,
+  "last": 1318,
+  "speaker": "チンピラＢ",
+  "text": "けけけッ、なんか吠えてるぜ\nこのにーちゃんよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0623",
+  "kind": "dialog",
+  "first": 1319,
+  "last": 1320,
+  "speaker": "チンピラＢ",
+  "text": "前に、ノされたの\n忘れてるよーだぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0624",
+  "kind": "dialog",
+  "first": 1321,
+  "last": 1321,
+  "speaker": "摩紀",
+  "text": "京一…くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0625",
+  "kind": "dialog",
+  "first": 1323,
+  "last": 1323,
+  "speaker": "京一",
+  "text": "摩紀ちゃん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0626",
+  "kind": "dialog",
+  "first": 1324,
+  "last": 1324,
+  "speaker": "チンピラＡ",
+  "text": "ヘヘヘッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0627",
+  "kind": "dialog",
+  "first": 1325,
+  "last": 1325,
+  "speaker": "明",
+  "text": "く…くそ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0628",
+  "kind": "dialog",
+  "first": 1326,
+  "last": 1326,
+  "speaker": "京一",
+  "text": "明…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0629",
+  "kind": "dialog",
+  "first": 1327,
+  "last": 1327,
+  "speaker": "明",
+  "text": "う…うるせェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0630",
+  "kind": "dialog",
+  "first": 1328,
+  "last": 1329,
+  "speaker": "明",
+  "text": "京一。俺があいつらを引きつけて\nおくから、お前は早く逃げろ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0631",
+  "kind": "dialog",
+  "first": 1330,
+  "last": 1330,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0632",
+  "kind": "dialog",
+  "first": 1331,
+  "last": 1331,
+  "speaker": "明",
+  "text": "う…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0633",
+  "kind": "dialog",
+  "first": 1333,
+  "last": 1334,
+  "speaker": "京一",
+  "text": "明。ねェちゃんは、\n俺が助けてやる…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0634",
+  "kind": "dialog",
+  "first": 1335,
+  "last": 1336,
+  "speaker": "明",
+  "text": "バッ、バカやろー。\nお前に勝てるわきゃねェだろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0635",
+  "kind": "dialog",
+  "first": 1337,
+  "last": 1337,
+  "speaker": "明",
+  "text": "おい…京一ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0636",
+  "kind": "dialog",
+  "first": 1338,
+  "last": 1338,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0637",
+  "kind": "dialog",
+  "first": 1339,
+  "last": 1339,
+  "speaker": "京一",
+  "text": "昔の夢を見たよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0638",
+  "kind": "dialog",
+  "first": 1340,
+  "last": 1340,
+  "speaker": "明",
+  "text": "夢ェ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0639",
+  "kind": "dialog",
+  "first": 1341,
+  "last": 1342,
+  "speaker": "京一",
+  "text": "まだ、何も分からず、\n自分の力に自惚れていた",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0640",
+  "kind": "dialog",
+  "first": 1343,
+  "last": 1343,
+  "speaker": "京一",
+  "text": "ガキの頃の夢を―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0641",
+  "kind": "dialog",
+  "first": 1344,
+  "last": 1344,
+  "speaker": "明",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0642",
+  "kind": "dialog",
+  "first": 1345,
+  "last": 1345,
+  "speaker": "京一",
+  "text": "成長して、大きくなる内に、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0643",
+  "kind": "dialog",
+  "first": 1346,
+  "last": 1347,
+  "speaker": "京一",
+  "text": "俺は、なにかを\n失ってたのかもしれねェ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0644",
+  "kind": "dialog",
+  "first": 1348,
+  "last": 1348,
+  "speaker": "明",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0645",
+  "kind": "dialog",
+  "first": 1349,
+  "last": 1350,
+  "speaker": "京一",
+  "text": "お前を見てると、\nあの頃の俺を思い出す。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0646",
+  "kind": "dialog",
+  "first": 1351,
+  "last": 1352,
+  "speaker": "京一",
+  "text": "だからかもしれねェな。\nあんな夢を見たのは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0647",
+  "kind": "dialog",
+  "first": 1353,
+  "last": 1353,
+  "speaker": "明",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0648",
+  "kind": "dialog",
+  "first": 1354,
+  "last": 1355,
+  "speaker": "京一",
+  "text": "俺の師匠だったヤツと\nガキの頃の俺がいうんだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0649",
+  "kind": "dialog",
+  "first": 1356,
+  "last": 1357,
+  "speaker": "京一",
+  "text": "いつまで、そんなトコに\nいるつもりだ…ってな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0650",
+  "kind": "dialog",
+  "first": 1358,
+  "last": 1358,
+  "speaker": "京一",
+  "text": "ありがとよ…明。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0651",
+  "kind": "dialog",
+  "first": 1359,
+  "last": 1360,
+  "speaker": "京一",
+  "text": "俺に、忘れかけていたものを\n思い出させてくれたのは、お前だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0652",
+  "kind": "dialog",
+  "first": 1362,
+  "last": 1362,
+  "speaker": "明",
+  "text": "なッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0653",
+  "kind": "dialog",
+  "first": 1363,
+  "last": 1363,
+  "speaker": "チンピラＢ",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0654",
+  "kind": "dialog",
+  "first": 1364,
+  "last": 1364,
+  "speaker": "チンピラＣ",
+  "text": "こッ、こいつッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0655",
+  "kind": "dialog",
+  "first": 1365,
+  "last": 1366,
+  "speaker": "チンピラＡ",
+  "text": "なッ、何だッ、\nこの光はッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0656",
+  "kind": "dialog",
+  "first": 1367,
+  "last": 1368,
+  "speaker": "若い男の声",
+  "text": "（《神氣》というのは\n人の心―――）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0657",
+  "kind": "dialog",
+  "first": 1369,
+  "last": 1369,
+  "speaker": "若い男の声",
+  "text": "（それを感じとれ、京一）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0658",
+  "kind": "dialog",
+  "first": 1370,
+  "last": 1370,
+  "speaker": "若い男の声",
+  "text": "（氣の流れを――――――）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0659",
+  "kind": "dialog",
+  "first": 1371,
+  "last": 1371,
+  "speaker": "京一",
+  "text": "あァ、わかってるぜ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0660",
+  "kind": "dialog",
+  "first": 1372,
+  "last": 1373,
+  "speaker": "京一",
+  "text": "今、はっきりと\nあんたのいった事がわかる…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0661",
+  "kind": "dialog",
+  "first": 1374,
+  "last": 1375,
+  "speaker": "京一",
+  "text": "そうさ。\n俺は――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0662",
+  "kind": "dialog",
+  "first": 1376,
+  "last": 1376,
+  "speaker": "摩紀",
+  "text": "京一くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0663",
+  "kind": "dialog",
+  "first": 1377,
+  "last": 1378,
+  "speaker": "京一",
+  "text": "摩紀ちゃん、\nそして、明。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0664",
+  "kind": "dialog",
+  "first": 1379,
+  "last": 1380,
+  "speaker": "京一",
+  "text": "待ってな。\n今、助けてやる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0665",
+  "kind": "dialog",
+  "first": 1381,
+  "last": 1381,
+  "speaker": "京一",
+  "text": "行くぜッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s134-0666",
+  "kind": "narration",
+  "first": 1387,
+  "last": 1388,
+  "speaker": null,
+  "text": "顔も\n",
+  "end": "",
+  "eol": "\r"
+ }
+]

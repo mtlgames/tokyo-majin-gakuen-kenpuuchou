@@ -1,0 +1,382 @@
+[
+ {
+  "id": "s132-0001",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "渦王須",
+  "text": "ウオォォォォォッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0002",
+  "kind": "dialog",
+  "first": 9,
+  "last": 9,
+  "speaker": "渦王須",
+  "text": "ウオォォウオオォォーッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0003",
+  "kind": "dialog",
+  "first": 15,
+  "last": 16,
+  "speaker": "醍醐",
+  "text": "見ろッ、黄龍《こうりゅう》が\n消えていく―――ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0004",
+  "kind": "dialog",
+  "first": 27,
+  "last": 27,
+  "speaker": "渦王須",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0005",
+  "kind": "dialog",
+  "first": 126,
+  "last": 126,
+  "speaker": "美里",
+  "text": "陽《ひ》が…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0006",
+  "kind": "dialog",
+  "first": 127,
+  "last": 128,
+  "speaker": "醍醐",
+  "text": "いつの間にか、\n朝になってたんだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0007",
+  "kind": "dialog",
+  "first": 129,
+  "last": 129,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0008",
+  "kind": "dialog",
+  "first": 130,
+  "last": 130,
+  "speaker": "美里",
+  "text": "終わったのね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0009",
+  "kind": "dialog",
+  "first": 132,
+  "last": 132,
+  "speaker": "醍醐",
+  "text": "ああ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0010",
+  "kind": "dialog",
+  "first": 133,
+  "last": 134,
+  "speaker": "醍醐",
+  "text": "もう、渦王須《や　つ》の《力》も\n柳生宗祟の氣も感じない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0011",
+  "kind": "dialog",
+  "first": 135,
+  "last": 135,
+  "speaker": "京一",
+  "text": "完全に消滅しちまったって事か。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0012",
+  "kind": "dialog",
+  "first": 136,
+  "last": 137,
+  "speaker": "醍醐",
+  "text": "龍脈の力を我が物にしようと\nした者たちの末路だ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0013",
+  "kind": "dialog",
+  "first": 138,
+  "last": 138,
+  "speaker": "小蒔",
+  "text": "これで本当に終わったのかな？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0014",
+  "kind": "dialog",
+  "first": 139,
+  "last": 140,
+  "speaker": "小蒔",
+  "text": "だって、龍脈は今も流れているし、\nまた龍脈が乱れたら……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0015",
+  "kind": "dialog",
+  "first": 141,
+  "last": 141,
+  "speaker": "醍醐",
+  "text": "そうだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0016",
+  "kind": "dialog",
+  "first": 142,
+  "last": 142,
+  "speaker": "醍醐",
+  "text": "人の欲望が尽《つ》きない限り―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0017",
+  "kind": "dialog",
+  "first": 143,
+  "last": 143,
+  "speaker": "醍醐",
+  "text": "心の奥底に陰《かけ゛》がある限り―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0018",
+  "kind": "dialog",
+  "first": 144,
+  "last": 145,
+  "speaker": "醍醐",
+  "text": "これからも、柳生《やつら》の様な者たちは\n現れるだろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0019",
+  "kind": "dialog",
+  "first": 147,
+  "last": 147,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0020",
+  "kind": "dialog",
+  "first": 152,
+  "last": 153,
+  "speaker": "醍醐",
+  "text": "だが、俺たちがそうであったように\n人の心には、陽《ひかり》がある。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0021",
+  "kind": "dialog",
+  "first": 154,
+  "last": 154,
+  "speaker": "小蒔",
+  "text": "うん…、そうだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0022",
+  "kind": "dialog",
+  "first": 155,
+  "last": 156,
+  "speaker": "小蒔",
+  "text": "人には、誰かを護りたいと\n思う心がある―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0023",
+  "kind": "dialog",
+  "first": 157,
+  "last": 157,
+  "speaker": "京一",
+  "text": "あァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0024",
+  "kind": "dialog",
+  "first": 158,
+  "last": 158,
+  "speaker": "京一",
+  "text": "希望のために闘う心がある―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0025",
+  "kind": "dialog",
+  "first": 159,
+  "last": 160,
+  "speaker": "美里",
+  "text": "それに、人を愛する\n心がある―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0026",
+  "kind": "dialog",
+  "first": 161,
+  "last": 161,
+  "speaker": "醍醐",
+  "text": "ああ。そうだ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0027",
+  "kind": "dialog",
+  "first": 163,
+  "last": 164,
+  "speaker": "醍醐",
+  "text": "その心がある限り、\n何度でも闘ってやるさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0028",
+  "kind": "dialog",
+  "first": 166,
+  "last": 167,
+  "speaker": "醍醐",
+  "text": "たとえ、陽《ひかり》と陰《かけ゛》の闘いに\n終わりはないとしても。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0029",
+  "kind": "dialog",
+  "first": 171,
+  "last": 171,
+  "speaker": "美里",
+  "text": "えェ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0030",
+  "kind": "dialog",
+  "first": 172,
+  "last": 173,
+  "speaker": "美里",
+  "text": "この心があれば、\nきっと、乗り越えて行ける。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0031",
+  "kind": "dialog",
+  "first": 174,
+  "last": 174,
+  "speaker": "美里",
+  "text": "何度だって…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0032",
+  "kind": "dialog",
+  "first": 175,
+  "last": 175,
+  "speaker": "美里",
+  "text": "きっと…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0033",
+  "kind": "dialog",
+  "first": 176,
+  "last": 176,
+  "speaker": "美里",
+  "text": "きっと――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0034",
+  "kind": "dialog",
+  "first": 184,
+  "last": 184,
+  "speaker": "小蒔",
+  "text": "あッ、そうだッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0035",
+  "kind": "dialog",
+  "first": 187,
+  "last": 188,
+  "speaker": "小蒔",
+  "text": "出がけにアン子から、\nこれ、預かってたの忘れてた。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0036",
+  "kind": "dialog",
+  "first": 189,
+  "last": 189,
+  "speaker": "小蒔",
+  "text": "{pr03}にだってッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0037",
+  "kind": "dialog",
+  "first": 191,
+  "last": 191,
+  "speaker": "小蒔",
+  "text": "えへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s132-0038",
+  "kind": "dialog",
+  "first": 192,
+  "last": 192,
+  "speaker": "小蒔",
+  "text": "それじゃ、帰ろう―――。",
+  "end": "wc",
+  "eol": ""
+ }
+]

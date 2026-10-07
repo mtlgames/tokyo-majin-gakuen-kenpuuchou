@@ -1,0 +1,1152 @@
+[
+ {
+  "id": "s090-0001",
+  "kind": "dialog",
+  "first": 4,
+  "last": 5,
+  "speaker": "帯脇",
+  "text": "この我が…、\n人間如きに……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0002",
+  "kind": "dialog",
+  "first": 6,
+  "last": 7,
+  "speaker": "帯脇",
+  "text": "これは…、我の求むる\n体《うつわ》ではなかったのか…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0003",
+  "kind": "dialog",
+  "first": 8,
+  "last": 8,
+  "speaker": "帯脇",
+  "text": "うぐッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0004",
+  "kind": "dialog",
+  "first": 25,
+  "last": 26,
+  "speaker": "帯脇",
+  "text": "ううッ…、\nク…クソッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0005",
+  "kind": "dialog",
+  "first": 27,
+  "last": 28,
+  "speaker": "帯脇",
+  "text": "大蛇《オロチ》と融合《ゆうこ゛う》した俺様は、\n不死身じゃなかったのかッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0006",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "帯脇",
+  "text": "あのホラ吹きめッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0007",
+  "kind": "dialog",
+  "first": 30,
+  "last": 31,
+  "speaker": "帯脇",
+  "text": "恨んでやる…。\n恨んでやるぞ、あ《・》の《・》野《・》郎《・》！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0008",
+  "kind": "dialog",
+  "first": 34,
+  "last": 34,
+  "speaker": "醍醐",
+  "text": "あの野郎…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0009",
+  "kind": "dialog",
+  "first": 35,
+  "last": 35,
+  "speaker": "醍醐",
+  "text": "一体、何をいってるんだ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0010",
+  "kind": "dialog",
+  "first": 38,
+  "last": 39,
+  "speaker": "帯脇",
+  "text": "さやか…、\nさ…や…か…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0011",
+  "kind": "dialog",
+  "first": 42,
+  "last": 42,
+  "speaker": "舞園",
+  "text": "あッ……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0012",
+  "kind": "dialog",
+  "first": 43,
+  "last": 44,
+  "speaker": "小蒔",
+  "text": "さやかちゃん、\n――――――下がって！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0013",
+  "kind": "dialog",
+  "first": 45,
+  "last": 46,
+  "speaker": "京一",
+  "text": "帯脇ッ！！\n往生際《おうし゛ょうき゛わ》がわりィぞッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0014",
+  "kind": "dialog",
+  "first": 49,
+  "last": 50,
+  "speaker": "帯脇",
+  "text": "テメェら…、\nあんまりいい気になんなよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0015",
+  "kind": "dialog",
+  "first": 51,
+  "last": 51,
+  "speaker": "帯脇",
+  "text": "獣になりたがってるのは―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0016",
+  "kind": "dialog",
+  "first": 52,
+  "last": 52,
+  "speaker": "帯脇",
+  "text": "俺様だけじゃねェ…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0017",
+  "kind": "dialog",
+  "first": 56,
+  "last": 57,
+  "speaker": "小蒔",
+  "text": "まさか…、\n飛び降りる気じゃ…！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0018",
+  "kind": "dialog",
+  "first": 59,
+  "last": 59,
+  "speaker": "帯脇",
+  "text": "ククク…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0019",
+  "kind": "dialog",
+  "first": 60,
+  "last": 61,
+  "speaker": "帯脇",
+  "text": "ケケケッ、忘れるなよ、\n全ては―――これからさァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0020",
+  "kind": "dialog",
+  "first": 62,
+  "last": 62,
+  "speaker": "美里",
+  "text": "あッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0021",
+  "kind": "dialog",
+  "first": 68,
+  "last": 68,
+  "speaker": "舞園",
+  "text": "帯脇くん――――――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0022",
+  "kind": "dialog",
+  "first": 70,
+  "last": 71,
+  "speaker": "帯脇",
+  "text": "ケケケッ…。\nハーッハッハッハッ…！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0023",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "醍醐",
+  "text": "結局、奴が落ちた\n跡はなかったな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0024",
+  "kind": "dialog",
+  "first": 84,
+  "last": 85,
+  "speaker": "小蒔",
+  "text": "うん…。\n一体、どこに行ったんだろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0025",
+  "kind": "dialog",
+  "first": 86,
+  "last": 87,
+  "speaker": "小蒔",
+  "text": "何だか、\n謎だけが残っちゃったね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0026",
+  "kind": "dialog",
+  "first": 89,
+  "last": 90,
+  "speaker": "小蒔",
+  "text": "獣になりたいのは\n自分だけじゃない…って、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0027",
+  "kind": "dialog",
+  "first": 91,
+  "last": 92,
+  "speaker": "小蒔",
+  "text": "どういう\n意味なんだろう…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0028",
+  "kind": "dialog",
+  "first": 95,
+  "last": 95,
+  "speaker": "京一",
+  "text": "さァな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0029",
+  "kind": "dialog",
+  "first": 96,
+  "last": 97,
+  "speaker": "京一",
+  "text": "それより、さやかちゃんが\n無事でよかったぜ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s090-0030",
+  "kind": "dialog",
+  "first": 101,
+  "last": 102,
+  "speaker": "舞園",
+  "text": "みなさん…、本当に\nありがとうございました。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s090-0031",
+  "kind": "dialog",
+  "first": 105,
+  "last": 105,
+  "speaker": "舞園",
+  "text": "{pr18}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0032",
+  "kind": "dialog",
+  "first": 106,
+  "last": 107,
+  "speaker": "舞園",
+  "text": "そんなッ、\n私……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0033",
+  "kind": "dialog",
+  "first": 110,
+  "last": 111,
+  "speaker": "京一",
+  "text": "こらッ、{pr00}！！\n調子に乗るんじゃねェッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0034",
+  "kind": "dialog",
+  "first": 112,
+  "last": 113,
+  "speaker": "京一",
+  "text": "今日一番活躍したのは、\nこの俺だからなッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0035",
+  "kind": "dialog",
+  "first": 116,
+  "last": 116,
+  "speaker": "小蒔",
+  "text": "何いってんだよ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0036",
+  "kind": "dialog",
+  "first": 117,
+  "last": 118,
+  "speaker": "小蒔",
+  "text": "みんなで協力したから、\n解決できたんだよッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s090-0037",
+  "kind": "dialog",
+  "first": 121,
+  "last": 121,
+  "speaker": "舞園",
+  "text": "{pr18}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0038",
+  "kind": "dialog",
+  "first": 122,
+  "last": 123,
+  "speaker": "舞園",
+  "text": "{pr18}やみなさんが\n来てくれた時…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0039",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "舞園",
+  "text": "私、本当に嬉しかったです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0040",
+  "kind": "dialog",
+  "first": 125,
+  "last": 126,
+  "speaker": "舞園",
+  "text": "何もかも…、\n皆さんのおかげですッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0041",
+  "kind": "dialog",
+  "first": 129,
+  "last": 130,
+  "speaker": "小蒔",
+  "text": "えへへッ。\nホント、無事でよかったね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s090-0042",
+  "kind": "dialog",
+  "first": 133,
+  "last": 133,
+  "speaker": "舞園",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0043",
+  "kind": "dialog",
+  "first": 134,
+  "last": 135,
+  "speaker": "舞園",
+  "text": "何もかも…、\n皆さんのおかげですッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0044",
+  "kind": "dialog",
+  "first": 138,
+  "last": 139,
+  "speaker": "小蒔",
+  "text": "えへへッ。\nホント、無事でよかったね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s090-0045",
+  "kind": "dialog",
+  "first": 142,
+  "last": 143,
+  "speaker": "舞園",
+  "text": "あの、\n{pr18}…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0046",
+  "kind": "dialog",
+  "first": 146,
+  "last": 147,
+  "speaker": "京一",
+  "text": "ッたく、\n素直じゃねェな、{pr00}は。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0047",
+  "kind": "dialog",
+  "first": 148,
+  "last": 149,
+  "speaker": "京一",
+  "text": "さやかちゃんが無事だったんだ。\nもうちょっと嬉しそうな顔しろよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0048",
+  "kind": "dialog",
+  "first": 152,
+  "last": 153,
+  "speaker": "小蒔",
+  "text": "ホント、\n京一のいう通りだよッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s090-0049",
+  "kind": "dialog",
+  "first": 156,
+  "last": 156,
+  "speaker": "舞園",
+  "text": "{pr18}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0050",
+  "kind": "dialog",
+  "first": 157,
+  "last": 158,
+  "speaker": "舞園",
+  "text": "本当に、ご迷惑をおかけして\n申し訳ありませんでした…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0051",
+  "kind": "dialog",
+  "first": 161,
+  "last": 162,
+  "speaker": "京一",
+  "text": "{pr00}！！\nお前、そりゃねェだろッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0052",
+  "kind": "dialog",
+  "first": 163,
+  "last": 164,
+  "speaker": "京一",
+  "text": "さやかちゃんが無事だったんだ。\nもうちょっと嬉しそうな顔しろよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0053",
+  "kind": "dialog",
+  "first": 167,
+  "last": 168,
+  "speaker": "小蒔",
+  "text": "ホント、\n京一のいう通りだよッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s090-0054",
+  "kind": "dialog",
+  "first": 171,
+  "last": 172,
+  "speaker": "小蒔",
+  "text": "あ、でもさやかチャン。\nお礼なんていいからさ、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0055",
+  "kind": "dialog",
+  "first": 173,
+  "last": 174,
+  "speaker": "小蒔",
+  "text": "自分の力に自信持って、\nこれからも、がんばって…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0056",
+  "kind": "dialog",
+  "first": 175,
+  "last": 176,
+  "speaker": "小蒔",
+  "text": "さやかちゃんを待ってるみんなの\nために、歌い続けてよねッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s090-0057",
+  "kind": "dialog",
+  "first": 180,
+  "last": 180,
+  "speaker": "舞園",
+  "text": "桜井さん…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s090-0058",
+  "kind": "dialog",
+  "first": 182,
+  "last": 183,
+  "speaker": "舞園",
+  "text": "本当に…、\nありがとうございました。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0059",
+  "kind": "dialog",
+  "first": 184,
+  "last": 185,
+  "speaker": "舞園",
+  "text": "皆さんも、お気をつけて…。\nこれからもがんばってくださいね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0060",
+  "kind": "dialog",
+  "first": 187,
+  "last": 188,
+  "speaker": "舞園",
+  "text": "私、どこにいても、\nきっと、応援してますから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0061",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "美里",
+  "text": "ありがとう、\nさやかちゃん。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s090-0062",
+  "kind": "dialog",
+  "first": 194,
+  "last": 195,
+  "speaker": "舞園",
+  "text": "私…、これからも、\n皆さんのお役にたちたいです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0063",
+  "kind": "dialog",
+  "first": 196,
+  "last": 197,
+  "speaker": "舞園",
+  "text": "私の《力》を当たり前のように\n受け入れてくれたのは、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0064",
+  "kind": "dialog",
+  "first": 198,
+  "last": 199,
+  "speaker": "舞園",
+  "text": "他でもない、\n皆さんですもの…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0065",
+  "kind": "dialog",
+  "first": 201,
+  "last": 202,
+  "speaker": "舞園",
+  "text": "私の《力》が必要な時は、\nいつでも呼んでくださいね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0066",
+  "kind": "dialog",
+  "first": 205,
+  "last": 206,
+  "speaker": "京一",
+  "text": "本当かよ、\nさやかちゃん！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0067",
+  "kind": "dialog",
+  "first": 207,
+  "last": 208,
+  "speaker": "京一",
+  "text": "俺、明日にでも\n必要かも……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0068",
+  "kind": "dialog",
+  "first": 211,
+  "last": 212,
+  "speaker": "小蒔",
+  "text": "こらッ！！\n調子に乗るなッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0069",
+  "kind": "dialog",
+  "first": 215,
+  "last": 215,
+  "speaker": "美里",
+  "text": "うふふ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s090-0070",
+  "kind": "dialog",
+  "first": 217,
+  "last": 218,
+  "speaker": "美里",
+  "text": "それじゃあ、みんな\nそろそろ帰りましょう。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s090-0071",
+  "kind": "dialog",
+  "first": 222,
+  "last": 223,
+  "speaker": "京一",
+  "text": "あァ、\n桜ヶ丘に寄って、な？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0072",
+  "kind": "dialog",
+  "first": 226,
+  "last": 226,
+  "speaker": "舞園",
+  "text": "はいッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0073",
+  "kind": "dialog",
+  "first": 227,
+  "last": 227,
+  "speaker": "京一",
+  "text": "そうそう。その笑顔―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0074",
+  "kind": "dialog",
+  "first": 230,
+  "last": 230,
+  "speaker": "京一",
+  "text": "霧島《アイツ》が見たら、きっと喜ぶぜ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s090-0075",
+  "kind": "dialog",
+  "first": 232,
+  "last": 232,
+  "speaker": "美里",
+  "text": "霧島くんも――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0076",
+  "kind": "dialog",
+  "first": 233,
+  "last": 234,
+  "speaker": "霧島",
+  "text": "あッ、\nはい……、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0077",
+  "kind": "dialog",
+  "first": 235,
+  "last": 235,
+  "speaker": "霧島",
+  "text": "うッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0078",
+  "kind": "dialog",
+  "first": 237,
+  "last": 237,
+  "speaker": "美里",
+  "text": "霧島くん！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0079",
+  "kind": "dialog",
+  "first": 243,
+  "last": 244,
+  "speaker": "舞園",
+  "text": "霧島くん！！\n大丈夫…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0080",
+  "kind": "dialog",
+  "first": 245,
+  "last": 245,
+  "speaker": "霧島",
+  "text": "うん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0081",
+  "kind": "dialog",
+  "first": 246,
+  "last": 247,
+  "speaker": "霧島",
+  "text": "なんかホッとしたら、\n体の力が……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0082",
+  "kind": "dialog",
+  "first": 249,
+  "last": 250,
+  "speaker": "醍醐",
+  "text": "出血してるな…。\n傷が開いたんじゃないのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0083",
+  "kind": "dialog",
+  "first": 251,
+  "last": 252,
+  "speaker": "醍醐",
+  "text": "それに…もともと、動ける\nような体じゃなかったはずだぞ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0084",
+  "kind": "dialog",
+  "first": 255,
+  "last": 256,
+  "speaker": "舞園",
+  "text": "霧島くん…、\nこんなにひどい怪我なのに、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0085",
+  "kind": "dialog",
+  "first": 257,
+  "last": 258,
+  "speaker": "舞園",
+  "text": "私のために……、\n本当に、ありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0086",
+  "kind": "dialog",
+  "first": 259,
+  "last": 259,
+  "speaker": "霧島",
+  "text": "さやかちゃん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0087",
+  "kind": "dialog",
+  "first": 262,
+  "last": 263,
+  "speaker": "京一",
+  "text": "まったく、\nしょうがねェなあ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0088",
+  "kind": "dialog",
+  "first": 264,
+  "last": 265,
+  "speaker": "京一",
+  "text": "ほら、手ェ貸してやるから。\n…立てるか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0089",
+  "kind": "dialog",
+  "first": 267,
+  "last": 268,
+  "speaker": "霧島",
+  "text": "は、はい…。\nすいません、京一先輩。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0090",
+  "kind": "dialog",
+  "first": 269,
+  "last": 269,
+  "speaker": "霧島",
+  "text": "僕…、カッコ悪いですよね？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0091",
+  "kind": "dialog",
+  "first": 270,
+  "last": 270,
+  "speaker": "京一",
+  "text": "何いってんだ、バカ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0092",
+  "kind": "dialog",
+  "first": 271,
+  "last": 272,
+  "speaker": "京一",
+  "text": "今日、一番カッコよかったのは、\n誰が見ても、お前だぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0093",
+  "kind": "dialog",
+  "first": 273,
+  "last": 273,
+  "speaker": "小蒔",
+  "text": "そうそう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0094",
+  "kind": "dialog",
+  "first": 274,
+  "last": 275,
+  "speaker": "小蒔",
+  "text": "さやかちゃん、助けに来た時\nなんて、サイコーだったよ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0095",
+  "kind": "dialog",
+  "first": 277,
+  "last": 278,
+  "speaker": "京一",
+  "text": "まッ、\n次は譲らねェけどなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0096",
+  "kind": "dialog",
+  "first": 279,
+  "last": 280,
+  "speaker": "京一",
+  "text": "マジで\nカッコよかったぜ、諸羽。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0097",
+  "kind": "dialog",
+  "first": 283,
+  "last": 283,
+  "speaker": "霧島",
+  "text": "京一先輩…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0098",
+  "kind": "dialog",
+  "first": 284,
+  "last": 285,
+  "speaker": "京一",
+  "text": "さァて、帰るかッ。\nって、いっても―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0099",
+  "kind": "dialog",
+  "first": 286,
+  "last": 287,
+  "speaker": "京一",
+  "text": "行き先は、\n桜ヶ丘だけどな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0100",
+  "kind": "dialog",
+  "first": 289,
+  "last": 290,
+  "speaker": "霧島",
+  "text": "えェッ！？僕、また、\nあそこに戻るんですかァ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0101",
+  "kind": "dialog",
+  "first": 293,
+  "last": 293,
+  "speaker": "醍醐",
+  "text": "気持ちはわかるが、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0102",
+  "kind": "dialog",
+  "first": 294,
+  "last": 295,
+  "speaker": "醍醐",
+  "text": "大方《おおかた》、黙って\n抜け出して来たんだろう？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0103",
+  "kind": "dialog",
+  "first": 296,
+  "last": 297,
+  "speaker": "醍醐",
+  "text": "早く戻らないと、\n院長先生に可愛がられるぞ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0104",
+  "kind": "dialog",
+  "first": 298,
+  "last": 299,
+  "speaker": "小蒔",
+  "text": "それは、どっちにしろ、\n逃れられないとおもうけど…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0105",
+  "kind": "dialog",
+  "first": 302,
+  "last": 302,
+  "speaker": "霧島",
+  "text": "はい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0106",
+  "kind": "dialog",
+  "first": 303,
+  "last": 303,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0107",
+  "kind": "dialog",
+  "first": 304,
+  "last": 305,
+  "speaker": "京一",
+  "text": "諸羽―――、\nもっと強くなれよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0108",
+  "kind": "dialog",
+  "first": 306,
+  "last": 307,
+  "speaker": "京一",
+  "text": "さやかちゃんを護れるのは、\nお前だけだからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0109",
+  "kind": "dialog",
+  "first": 309,
+  "last": 310,
+  "speaker": "霧島",
+  "text": "は、はいッ、京一先輩！！\n僕―――頑張りますッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0110",
+  "kind": "dialog",
+  "first": 313,
+  "last": 313,
+  "speaker": "京一",
+  "text": "よっしゃ―――、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s090-0111",
+  "kind": "dialog",
+  "first": 316,
+  "last": 317,
+  "speaker": "京一",
+  "text": "さッ、帰ろうぜ。\n{pr00}――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0112",
+  "kind": "dialog",
+  "first": 324,
+  "last": 324,
+  "speaker": "帯脇",
+  "text": "ククク…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0113",
+  "kind": "dialog",
+  "first": 330,
+  "last": 331,
+  "speaker": "帯脇",
+  "text": "ケケケッ、忘れるなよ、\n全ては―――これからさァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0114",
+  "kind": "dialog",
+  "first": 337,
+  "last": 338,
+  "speaker": "帯脇",
+  "text": "クククッ…。\nハーッハッハッハッ…！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s090-0115",
+  "kind": "narration",
+  "first": 356,
+  "last": 357,
+  "speaker": null,
+  "text": "黷驍ﾈよ、\n全ては―――これからさァ。",
+  "end": "wc",
+  "eol": "\r"
+ }
+]

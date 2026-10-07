@@ -1,0 +1,712 @@
+[
+ {
+  "id": "s010-0001",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "美里",
+  "text": "みんな…、大丈夫？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0002",
+  "kind": "dialog",
+  "first": 5,
+  "last": 5,
+  "speaker": "醍醐",
+  "text": "美里――――――ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0003",
+  "kind": "dialog",
+  "first": 6,
+  "last": 6,
+  "speaker": "小蒔",
+  "text": "葵ッ、なんで戻って―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0004",
+  "kind": "dialog",
+  "first": 7,
+  "last": 7,
+  "speaker": "美里",
+  "text": "ごめんね…、小蒔。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0005",
+  "kind": "dialog",
+  "first": 8,
+  "last": 9,
+  "speaker": "美里",
+  "text": "私…、みんなの事が\n心配で…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0006",
+  "kind": "dialog",
+  "first": 11,
+  "last": 12,
+  "speaker": "美里",
+  "text": "アン子ちゃんには、先生を\n呼びに行ってもらって…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0007",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "醍醐",
+  "text": "美里、お前…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0008",
+  "kind": "dialog",
+  "first": 14,
+  "last": 14,
+  "speaker": "小蒔",
+  "text": "葵…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0009",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0010",
+  "kind": "dialog",
+  "first": 16,
+  "last": 16,
+  "speaker": "小蒔",
+  "text": "葵？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0011",
+  "kind": "dialog",
+  "first": 24,
+  "last": 24,
+  "speaker": "美里",
+  "text": "熱い…、体が…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0012",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "小蒔",
+  "text": "葵ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0013",
+  "kind": "dialog",
+  "first": 26,
+  "last": 27,
+  "speaker": "醍醐",
+  "text": "一体、どうしたっていうんだ。\nこれは―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0014",
+  "kind": "dialog",
+  "first": 33,
+  "last": 34,
+  "speaker": "京一",
+  "text": "醍醐ッ。\nともかく表へ出ようぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0015",
+  "kind": "dialog",
+  "first": 36,
+  "last": 37,
+  "speaker": "京一",
+  "text": "ここは、チョット\n普通じゃねェッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0016",
+  "kind": "dialog",
+  "first": 38,
+  "last": 38,
+  "speaker": "醍醐",
+  "text": "ああ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0017",
+  "kind": "dialog",
+  "first": 39,
+  "last": 39,
+  "speaker": "小蒔",
+  "text": "醍醐クン…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0018",
+  "kind": "dialog",
+  "first": 42,
+  "last": 42,
+  "speaker": "醍醐",
+  "text": "ん――――――？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0019",
+  "kind": "dialog",
+  "first": 43,
+  "last": 43,
+  "speaker": "小蒔",
+  "text": "これ…コウモリなの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0020",
+  "kind": "dialog",
+  "first": 46,
+  "last": 46,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0021",
+  "kind": "dialog",
+  "first": 47,
+  "last": 47,
+  "speaker": "小蒔",
+  "text": "スゴイ牙と爪だよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0022",
+  "kind": "dialog",
+  "first": 48,
+  "last": 49,
+  "speaker": "醍醐",
+  "text": "本来、コウモリって\nいうのは、多少の差はあれ、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0023",
+  "kind": "dialog",
+  "first": 50,
+  "last": 51,
+  "speaker": "醍醐",
+  "text": "昆虫や木の実を食べる生き物だと\n聞いた事がある。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0024",
+  "kind": "dialog",
+  "first": 52,
+  "last": 53,
+  "speaker": "醍醐",
+  "text": "中には、小動物の血を吸う種《しゅ》も\nいるそうだが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0025",
+  "kind": "dialog",
+  "first": 54,
+  "last": 55,
+  "speaker": "小蒔",
+  "text": "にしたって、こんな風に人を襲って\n喰《た》べようとするなんて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0026",
+  "kind": "dialog",
+  "first": 58,
+  "last": 59,
+  "speaker": "醍醐",
+  "text": "あァ…、そうだな。\n普通じゃない…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0027",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "小蒔",
+  "text": "何か良くないコトの前兆《せ゛んちょう》じゃ\nなきゃイイけど…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0028",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0029",
+  "kind": "dialog",
+  "first": 67,
+  "last": 67,
+  "speaker": "小蒔",
+  "text": "醍醐…クン？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0030",
+  "kind": "dialog",
+  "first": 68,
+  "last": 68,
+  "speaker": "醍醐",
+  "text": "くッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0031",
+  "kind": "dialog",
+  "first": 71,
+  "last": 72,
+  "speaker": "醍醐",
+  "text": "どうやら、おかしいのは\n美里だけじゃないらしい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0032",
+  "kind": "dialog",
+  "first": 74,
+  "last": 74,
+  "speaker": "醍醐",
+  "text": "俺の体も…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0033",
+  "kind": "dialog",
+  "first": 86,
+  "last": 86,
+  "speaker": "小蒔",
+  "text": "―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0034",
+  "kind": "dialog",
+  "first": 98,
+  "last": 98,
+  "speaker": "京一",
+  "text": "こいつは―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0035",
+  "kind": "dialog",
+  "first": 108,
+  "last": 108,
+  "speaker": "醍醐",
+  "text": "この氣《き》は、いったい―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0036",
+  "kind": "dialog",
+  "first": 116,
+  "last": 116,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0037",
+  "kind": "dialog",
+  "first": 118,
+  "last": 118,
+  "speaker": "醍醐",
+  "text": "う…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0038",
+  "kind": "dialog",
+  "first": 120,
+  "last": 120,
+  "speaker": "京一",
+  "text": "いててて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0039",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "醍醐",
+  "text": "ここは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0040",
+  "kind": "dialog",
+  "first": 125,
+  "last": 125,
+  "speaker": "京一",
+  "text": "ん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0041",
+  "kind": "dialog",
+  "first": 126,
+  "last": 126,
+  "speaker": "小蒔",
+  "text": "うーん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0042",
+  "kind": "dialog",
+  "first": 127,
+  "last": 127,
+  "speaker": "醍醐",
+  "text": "桜井ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0043",
+  "kind": "dialog",
+  "first": 128,
+  "last": 128,
+  "speaker": "美里",
+  "text": "小蒔、だいじょうぶ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0044",
+  "kind": "dialog",
+  "first": 129,
+  "last": 129,
+  "speaker": "小蒔",
+  "text": "葵…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0045",
+  "kind": "dialog",
+  "first": 132,
+  "last": 132,
+  "speaker": "醍醐",
+  "text": "どうやら、みんな無事か…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0046",
+  "kind": "dialog",
+  "first": 133,
+  "last": 133,
+  "speaker": "京一",
+  "text": "俺たちは、いったい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0047",
+  "kind": "dialog",
+  "first": 136,
+  "last": 136,
+  "speaker": "小蒔",
+  "text": "ここって、旧校舎の前だよね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0048",
+  "kind": "dialog",
+  "first": 137,
+  "last": 137,
+  "speaker": "醍醐",
+  "text": "あ…ああ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0049",
+  "kind": "dialog",
+  "first": 139,
+  "last": 140,
+  "speaker": "小蒔",
+  "text": "なんだろう。急に目眩《めまい》がして、\n気が遠くなって…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0050",
+  "kind": "dialog",
+  "first": 141,
+  "last": 141,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0051",
+  "kind": "dialog",
+  "first": 144,
+  "last": 145,
+  "speaker": "京一",
+  "text": "ちッ、いったいぜんたい\nどーなってやがんだッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0052",
+  "kind": "dialog",
+  "first": 148,
+  "last": 148,
+  "speaker": "醍醐",
+  "text": "美里、体は何ともないか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0053",
+  "kind": "dialog",
+  "first": 151,
+  "last": 152,
+  "speaker": "美里",
+  "text": "ええ…、大丈夫。\nありがとう、みんな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0054",
+  "kind": "dialog",
+  "first": 153,
+  "last": 153,
+  "speaker": "小蒔",
+  "text": "えへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0055",
+  "kind": "dialog",
+  "first": 155,
+  "last": 155,
+  "speaker": "醍醐",
+  "text": "ふむ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0056",
+  "kind": "dialog",
+  "first": 157,
+  "last": 158,
+  "speaker": "醍醐",
+  "text": "コウモリといい、俺たちを包んだ\n青い光といい―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0057",
+  "kind": "dialog",
+  "first": 159,
+  "last": 160,
+  "speaker": "醍醐",
+  "text": "この旧校舎には、\n何があるというんだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0058",
+  "kind": "dialog",
+  "first": 161,
+  "last": 161,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0059",
+  "kind": "dialog",
+  "first": 163,
+  "last": 164,
+  "speaker": "京一",
+  "text": "まァ、いいじゃねェか。\n美里も無事だったんだしよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0060",
+  "kind": "dialog",
+  "first": 165,
+  "last": 165,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0061",
+  "kind": "dialog",
+  "first": 166,
+  "last": 166,
+  "speaker": "醍醐",
+  "text": "そうだな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0062",
+  "kind": "dialog",
+  "first": 168,
+  "last": 168,
+  "speaker": "京一",
+  "text": "そうそうッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0063",
+  "kind": "dialog",
+  "first": 172,
+  "last": 173,
+  "speaker": "小蒔",
+  "text": "なんか安心したら、\nお腹減っちゃった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0064",
+  "kind": "dialog",
+  "first": 174,
+  "last": 174,
+  "speaker": "京一",
+  "text": "まったく、おめェは―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0065",
+  "kind": "dialog",
+  "first": 176,
+  "last": 176,
+  "speaker": "小蒔",
+  "text": "なんだよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0066",
+  "kind": "dialog",
+  "first": 177,
+  "last": 178,
+  "speaker": "醍醐",
+  "text": "はははッ。\n桜井らしいな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0067",
+  "kind": "dialog",
+  "first": 181,
+  "last": 181,
+  "speaker": "醍醐",
+  "text": "じゃあ、何か食ってくとするか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0068",
+  "kind": "dialog",
+  "first": 182,
+  "last": 183,
+  "speaker": "小蒔",
+  "text": "そうだねッ。\nいこー、いこーッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0069",
+  "kind": "dialog",
+  "first": 184,
+  "last": 184,
+  "speaker": "美里",
+  "text": "ふふふッ…、小蒔ったら。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0070",
+  "kind": "dialog",
+  "first": 187,
+  "last": 188,
+  "speaker": "京一",
+  "text": "よっしゃッ、そうと決まりゃ\n早くいこーぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s010-0071",
+  "kind": "dialog",
+  "first": 190,
+  "last": 191,
+  "speaker": "小蒔",
+  "text": "あッ、\n待ってよ、京一ッ！！",
+  "end": "wc",
+  "eol": ""
+ }
+]

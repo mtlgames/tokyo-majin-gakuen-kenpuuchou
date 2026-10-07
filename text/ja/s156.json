@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "s156-0001",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "佐久間",
+  "text": "クッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0002",
+  "kind": "dialog",
+  "first": 5,
+  "last": 5,
+  "speaker": "京一",
+  "text": "もう、やめときな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0003",
+  "kind": "dialog",
+  "first": 7,
+  "last": 8,
+  "speaker": "京一",
+  "text": "これ以上やるってんなら\n俺も容赦《ようしゃ》しないぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0004",
+  "kind": "dialog",
+  "first": 9,
+  "last": 9,
+  "speaker": "佐久間",
+  "text": "うるせェ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0005",
+  "kind": "dialog",
+  "first": 10,
+  "last": 11,
+  "speaker": "佐久間",
+  "text": "ぶっ…殺して…、\nや…るッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0006",
+  "kind": "dialog",
+  "first": 12,
+  "last": 12,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0007",
+  "kind": "dialog",
+  "first": 14,
+  "last": 14,
+  "speaker": "佐久間",
+  "text": "ま…まちやがれ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0008",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "佐久間",
+  "text": "クソッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0009",
+  "kind": "dialog",
+  "first": 16,
+  "last": 16,
+  "speaker": "男生徒",
+  "text": "そこまでだ、佐久間ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0010",
+  "kind": "dialog",
+  "first": 18,
+  "last": 18,
+  "speaker": "佐久間",
+  "text": "醍醐《た゛いこ゛》――――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0011",
+  "kind": "dialog",
+  "first": 19,
+  "last": 20,
+  "speaker": "醍醐",
+  "text": "そのぐらいでやめとけ、\n佐久間……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0012",
+  "kind": "dialog",
+  "first": 24,
+  "last": 24,
+  "speaker": "美里",
+  "text": "佐久間くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0013",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "佐久間",
+  "text": "みさ…と…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0014",
+  "kind": "dialog",
+  "first": 26,
+  "last": 26,
+  "speaker": "美里",
+  "text": "もう止めて、佐久間くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0015",
+  "kind": "dialog",
+  "first": 27,
+  "last": 27,
+  "speaker": "佐久間",
+  "text": "クッ、クソ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0016",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0017",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "美里",
+  "text": "…佐久間くん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0018",
+  "kind": "dialog",
+  "first": 30,
+  "last": 30,
+  "speaker": "佐久間",
+  "text": "うゥ……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0019",
+  "kind": "dialog",
+  "first": 31,
+  "last": 31,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0020",
+  "kind": "dialog",
+  "first": 34,
+  "last": 35,
+  "speaker": "醍醐",
+  "text": "今やめれば、私刑《リンチ》の事は\n目をつぶってやろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0021",
+  "kind": "dialog",
+  "first": 36,
+  "last": 36,
+  "speaker": "佐久間",
+  "text": "クッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0022",
+  "kind": "dialog",
+  "first": 37,
+  "last": 37,
+  "speaker": "醍醐",
+  "text": "佐久間ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0023",
+  "kind": "dialog",
+  "first": 40,
+  "last": 40,
+  "speaker": "佐久間",
+  "text": "わ…わかった…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0024",
+  "kind": "dialog",
+  "first": 41,
+  "last": 42,
+  "speaker": "京一",
+  "text": "そうそう、良《よ》いコは\n聞き分けがイイのに限るぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0025",
+  "kind": "dialog",
+  "first": 43,
+  "last": 43,
+  "speaker": "佐久間",
+  "text": "て、てめえッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0026",
+  "kind": "dialog",
+  "first": 45,
+  "last": 45,
+  "speaker": "醍醐",
+  "text": "よさないかッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0027",
+  "kind": "dialog",
+  "first": 46,
+  "last": 47,
+  "speaker": "醍醐",
+  "text": "京一ッ、\nお前も佐久間を挑発《ちょうはつ》するなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0028",
+  "kind": "dialog",
+  "first": 48,
+  "last": 48,
+  "speaker": "京一",
+  "text": "へいへいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0029",
+  "kind": "dialog",
+  "first": 50,
+  "last": 50,
+  "speaker": "醍醐",
+  "text": "まったく…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0030",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "醍醐",
+  "text": "俺が、学校にいない時に、\n問題を起こしてくれるな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0031",
+  "kind": "dialog",
+  "first": 53,
+  "last": 54,
+  "speaker": "京一",
+  "text": "ふんッ。そういや、今日は\n姿が見えなかったな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0032",
+  "kind": "dialog",
+  "first": 56,
+  "last": 57,
+  "speaker": "醍醐",
+  "text": "トレーニングジムに\n篭《こも》りっきりだったのさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0033",
+  "kind": "dialog",
+  "first": 58,
+  "last": 58,
+  "speaker": "京一",
+  "text": "格闘技オタクが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0034",
+  "kind": "dialog",
+  "first": 60,
+  "last": 60,
+  "speaker": "醍醐",
+  "text": "ははは。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0035",
+  "kind": "dialog",
+  "first": 64,
+  "last": 65,
+  "speaker": "醍醐",
+  "text": "転校生―――、\n{pr02}とかいったか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0036",
+  "kind": "dialog",
+  "first": 66,
+  "last": 67,
+  "speaker": "醍醐",
+  "text": "レスリング部《う　　　　ち》の部員がいいがかりを\nつけたようであやまるよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s156-0037",
+  "kind": "dialog",
+  "first": 69,
+  "last": 69,
+  "speaker": "醍醐",
+  "text": "――――――すまん。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s156-0038",
+  "kind": "dialog",
+  "first": 72,
+  "last": 72,
+  "speaker": "醍醐",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0039",
+  "kind": "dialog",
+  "first": 74,
+  "last": 75,
+  "speaker": "醍醐",
+  "text": "どこまで本気でいってるのか\nわからんが、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0040",
+  "kind": "dialog",
+  "first": 76,
+  "last": 77,
+  "speaker": "醍醐",
+  "text": "そういってもらえると\n助かるよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s156-0041",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "醍醐",
+  "text": "いや、先に喧嘩《けんか》を売ったのは\nこっちだからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0042",
+  "kind": "dialog",
+  "first": 83,
+  "last": 84,
+  "speaker": "醍醐",
+  "text": "だが…、そういって\nもらえると助かるよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s156-0043",
+  "kind": "dialog",
+  "first": 87,
+  "last": 88,
+  "speaker": "醍醐",
+  "text": "いや、先に喧嘩《けんか》を売ったのは\nこっちだからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0044",
+  "kind": "dialog",
+  "first": 89,
+  "last": 89,
+  "speaker": "醍醐",
+  "text": "謝るのは、当然さ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s156-0045",
+  "kind": "dialog",
+  "first": 92,
+  "last": 93,
+  "speaker": "醍醐",
+  "text": "さっき、佐久間相手に立ち回りを\n見せた男とは別人だな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s156-0046",
+  "kind": "dialog",
+  "first": 95,
+  "last": 95,
+  "speaker": "醍醐",
+  "text": "案外、執念《しゅうねん》深いんだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0047",
+  "kind": "dialog",
+  "first": 97,
+  "last": 98,
+  "speaker": "醍醐",
+  "text": "いや…、先に喧嘩を\n売ったのはこっちだからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0048",
+  "kind": "dialog",
+  "first": 99,
+  "last": 99,
+  "speaker": "醍醐",
+  "text": "謝るのは、当然か。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s156-0049",
+  "kind": "dialog",
+  "first": 102,
+  "last": 102,
+  "speaker": "醍醐",
+  "text": "俺は、醍醐《た゛いこ゛》　雄矢《ゆうや》。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0050",
+  "kind": "dialog",
+  "first": 103,
+  "last": 104,
+  "speaker": "醍醐",
+  "text": "お前と同じＣ組の生徒だ。\nレスリング部の部長をしている。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s156-0051",
+  "kind": "dialog",
+  "first": 106,
+  "last": 106,
+  "speaker": "醍醐",
+  "text": "よろしく。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s156-0052",
+  "kind": "dialog",
+  "first": 109,
+  "last": 110,
+  "speaker": "醍醐",
+  "text": "人の趣味をどうこういうつもりは\nないが、俺はその…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0053",
+  "kind": "dialog",
+  "first": 111,
+  "last": 111,
+  "speaker": "醍醐",
+  "text": "まァ、なんだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0054",
+  "kind": "dialog",
+  "first": 112,
+  "last": 113,
+  "speaker": "京一",
+  "text": "シャレの通じねェヤツだな。\nんな事マジメに考えんなよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0055",
+  "kind": "dialog",
+  "first": 114,
+  "last": 114,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s156-0056",
+  "kind": "dialog",
+  "first": 117,
+  "last": 117,
+  "speaker": "醍醐",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0057",
+  "kind": "dialog",
+  "first": 118,
+  "last": 119,
+  "speaker": "醍醐",
+  "text": "佐久間も、その雰囲気《ふんいき》に\nだまされたって訳か。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0058",
+  "kind": "dialog",
+  "first": 121,
+  "last": 121,
+  "speaker": "醍醐",
+  "text": "それにしても…、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s156-0059",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "醍醐",
+  "text": "はははッ。おもしろい奴だな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0060",
+  "kind": "dialog",
+  "first": 126,
+  "last": 126,
+  "speaker": "醍醐",
+  "text": "それにしても…、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s156-0061",
+  "kind": "dialog",
+  "first": 129,
+  "last": 129,
+  "speaker": "醍醐",
+  "text": "あァ、こっちこそ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0062",
+  "kind": "dialog",
+  "first": 130,
+  "last": 130,
+  "speaker": "醍醐",
+  "text": "それにしても…、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s156-0063",
+  "kind": "dialog",
+  "first": 133,
+  "last": 134,
+  "speaker": "醍醐",
+  "text": "ははははッ。\nそんな顔すんな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0064",
+  "kind": "dialog",
+  "first": 136,
+  "last": 137,
+  "speaker": "醍醐",
+  "text": "こう見えても、俺は\nやさしいんだぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0065",
+  "kind": "dialog",
+  "first": 139,
+  "last": 139,
+  "speaker": "醍醐",
+  "text": "しかし、お前も無茶するなァ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s156-0066",
+  "kind": "dialog",
+  "first": 142,
+  "last": 143,
+  "speaker": "醍醐",
+  "text": "ははははッ。\nだんまりか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0067",
+  "kind": "dialog",
+  "first": 145,
+  "last": 146,
+  "speaker": "醍醐",
+  "text": "まァ、最近は、口数《くちかす゛》の多い男が\n多いから、貴重な存在だな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0068",
+  "kind": "dialog",
+  "first": 148,
+  "last": 148,
+  "speaker": "醍醐",
+  "text": "しかし…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0069",
+  "kind": "dialog",
+  "first": 149,
+  "last": 150,
+  "speaker": "醍醐",
+  "text": "その調子でやられたんじゃ、\n佐久間が怒るのも無理ないな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0070",
+  "kind": "dialog",
+  "first": 151,
+  "last": 152,
+  "speaker": "醍醐",
+  "text": "まァ、そうでなくてもウチの\n部員は、血の気が多いからな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s156-0071",
+  "kind": "dialog",
+  "first": 155,
+  "last": 155,
+  "speaker": "醍醐",
+  "text": "ははははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0072",
+  "kind": "dialog",
+  "first": 156,
+  "last": 157,
+  "speaker": "醍醐",
+  "text": "その調子でやられたんじゃ、\n佐久間が怒るのも無理ないな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0073",
+  "kind": "dialog",
+  "first": 159,
+  "last": 160,
+  "speaker": "醍醐",
+  "text": "まァ、そうでなくてもウチの\n部員は、血の気が多いからな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s156-0074",
+  "kind": "dialog",
+  "first": 163,
+  "last": 164,
+  "speaker": "醍醐",
+  "text": "俺が駆けつけたから\nいいようなものの、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0075",
+  "kind": "dialog",
+  "first": 165,
+  "last": 165,
+  "speaker": "醍醐",
+  "text": "君もあんまり粋《いき》がらない事だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0076",
+  "kind": "dialog",
+  "first": 166,
+  "last": 167,
+  "speaker": "京一",
+  "text": "まァまァ。\nいいじゃねェか、醍醐。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0077",
+  "kind": "dialog",
+  "first": 169,
+  "last": 169,
+  "speaker": "醍醐",
+  "text": "お前なァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0078",
+  "kind": "dialog",
+  "first": 170,
+  "last": 171,
+  "speaker": "京一",
+  "text": "それにしても、\nよくここがわかったな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0079",
+  "kind": "dialog",
+  "first": 173,
+  "last": 173,
+  "speaker": "醍醐",
+  "text": "あァ、それなんだが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0080",
+  "kind": "dialog",
+  "first": 174,
+  "last": 174,
+  "speaker": "醍醐",
+  "text": "美里に感謝するんだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0081",
+  "kind": "dialog",
+  "first": 175,
+  "last": 176,
+  "speaker": "醍醐",
+  "text": "彼女が、真《ま》っ先《さき》に俺に\n知らせてくれたんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0082",
+  "kind": "dialog",
+  "first": 179,
+  "last": 179,
+  "speaker": "美里",
+  "text": "あ…あの、私…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0083",
+  "kind": "dialog",
+  "first": 180,
+  "last": 181,
+  "speaker": "醍醐",
+  "text": "あの慌《あわ》て方は、尋常《し゛んし゛ょう》じゃ\nなかったぜ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0084",
+  "kind": "dialog",
+  "first": 182,
+  "last": 182,
+  "speaker": "醍醐",
+  "text": "{pm}くんが危ない、ってな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0085",
+  "kind": "dialog",
+  "first": 184,
+  "last": 184,
+  "speaker": "美里",
+  "text": "もうッ、醍醐くん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0086",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "醍醐",
+  "text": "はははははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0087",
+  "kind": "dialog",
+  "first": 188,
+  "last": 189,
+  "speaker": "醍醐",
+  "text": "まァ、いらぬ心配だった\nみたいだな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0088",
+  "kind": "dialog",
+  "first": 190,
+  "last": 190,
+  "speaker": "醍醐",
+  "text": "それにしても、凄《すこ゛》い技だな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0089",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "醍醐",
+  "text": "昔、古武道《こふ゛と゛う》で似たような技を\n見たことがあるが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0090",
+  "kind": "dialog",
+  "first": 193,
+  "last": 194,
+  "speaker": "京一",
+  "text": "醍醐―――、お前も\n手合《て　あ》わせしてみるか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0091",
+  "kind": "dialog",
+  "first": 196,
+  "last": 196,
+  "speaker": "醍醐",
+  "text": "さあ…な。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0092",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "京一",
+  "text": "ふんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0093",
+  "kind": "dialog",
+  "first": 199,
+  "last": 200,
+  "speaker": "醍醐",
+  "text": "まァ、いずれにせよ、\nよく来たな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0094",
+  "kind": "dialog",
+  "first": 201,
+  "last": 201,
+  "speaker": "醍醐",
+  "text": "我が真神《まか゛み》―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0095",
+  "kind": "dialog",
+  "first": 203,
+  "last": 203,
+  "speaker": "醍醐",
+  "text": "いや…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0096",
+  "kind": "dialog",
+  "first": 204,
+  "last": 205,
+  "speaker": "醍醐",
+  "text": "もうひとつの呼び名を\n教えておいた方がいいかな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0097",
+  "kind": "dialog",
+  "first": 206,
+  "last": 206,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0098",
+  "kind": "dialog",
+  "first": 207,
+  "last": 207,
+  "speaker": "醍醐",
+  "text": "誰がいいだしたかは知らんが、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0099",
+  "kind": "dialog",
+  "first": 210,
+  "last": 211,
+  "speaker": "醍醐",
+  "text": "いつの頃からか、この真神学園《か゛　く　え　ん》は\nこう呼ばれている…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s156-0100",
+  "kind": "dialog",
+  "first": 213,
+  "last": 213,
+  "speaker": "醍醐",
+  "text": "魔人学園《まし゛んか゛くえん》―――とな。",
+  "end": "w60c",
+  "eol": ""
+ }
+]

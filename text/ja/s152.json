@@ -1,0 +1,2422 @@
+[
+ {
+  "id": "s152-0001",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "莎草",
+  "text": "ウゥ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0002",
+  "kind": "dialog",
+  "first": 11,
+  "last": 11,
+  "speaker": "莎草",
+  "text": "ウッ、ウオォッッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0003",
+  "kind": "dialog",
+  "first": 12,
+  "last": 12,
+  "speaker": "莎草",
+  "text": "カッ、カラダガ溶ケル…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0004",
+  "kind": "dialog",
+  "first": 19,
+  "last": 20,
+  "speaker": "莎草",
+  "text": "イッ、イヤダッ！！\n死ニタクナイ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0005",
+  "kind": "dialog",
+  "first": 21,
+  "last": 21,
+  "speaker": "莎草",
+  "text": "死ニタクナイヨオォォォッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0006",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "莎草",
+  "text": "グオオォォォォッッッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0007",
+  "kind": "dialog",
+  "first": 34,
+  "last": 34,
+  "speaker": "比嘉",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0008",
+  "kind": "dialog",
+  "first": 35,
+  "last": 35,
+  "speaker": "比嘉",
+  "text": "いったい、何が…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0009",
+  "kind": "dialog",
+  "first": 36,
+  "last": 37,
+  "speaker": "比嘉",
+  "text": "何がどうなっているんだ…。\n莎草は…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0010",
+  "kind": "dialog",
+  "first": 38,
+  "last": 38,
+  "speaker": "さとみ",
+  "text": "う…うん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0011",
+  "kind": "dialog",
+  "first": 39,
+  "last": 39,
+  "speaker": "比嘉",
+  "text": "さとみッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0012",
+  "kind": "dialog",
+  "first": 45,
+  "last": 45,
+  "speaker": "さとみ",
+  "text": "{pm}くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0013",
+  "kind": "dialog",
+  "first": 46,
+  "last": 47,
+  "speaker": "比嘉",
+  "text": "あァ。{pm}が\n救けに来てくれたぞ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0014",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "さとみ",
+  "text": "ひ…が…\nくん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0015",
+  "kind": "dialog",
+  "first": 53,
+  "last": 53,
+  "speaker": "比嘉",
+  "text": "大丈夫か？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0016",
+  "kind": "dialog",
+  "first": 56,
+  "last": 56,
+  "speaker": "さとみ",
+  "text": "う…うん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0017",
+  "kind": "dialog",
+  "first": 57,
+  "last": 57,
+  "speaker": "さとみ",
+  "text": "莎草くんは…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0018",
+  "kind": "dialog",
+  "first": 58,
+  "last": 58,
+  "speaker": "比嘉",
+  "text": "あッ、あァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0019",
+  "kind": "dialog",
+  "first": 59,
+  "last": 59,
+  "speaker": "さとみ",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0020",
+  "kind": "dialog",
+  "first": 61,
+  "last": 61,
+  "speaker": "比嘉",
+  "text": "{pm}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0021",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "比嘉",
+  "text": "俺には、もう何がなんだか\nわからない…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0022",
+  "kind": "dialog",
+  "first": 64,
+  "last": 65,
+  "speaker": "比嘉",
+  "text": "いったい、莎草は、\nどうなったんだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0023",
+  "kind": "dialog",
+  "first": 66,
+  "last": 66,
+  "speaker": "さとみ",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0024",
+  "kind": "dialog",
+  "first": 69,
+  "last": 69,
+  "speaker": "比嘉",
+  "text": "{pm}、お前…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0025",
+  "kind": "dialog",
+  "first": 70,
+  "last": 70,
+  "speaker": "比嘉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0026",
+  "kind": "dialog",
+  "first": 73,
+  "last": 74,
+  "speaker": "比嘉",
+  "text": "そうか…、\nお前にもわからないのか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0027",
+  "kind": "dialog",
+  "first": 75,
+  "last": 75,
+  "speaker": "さとみ",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0028",
+  "kind": "dialog",
+  "first": 78,
+  "last": 79,
+  "speaker": "比嘉",
+  "text": "…とにかく、\n病院へ行こう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0029",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "比嘉",
+  "text": "さとみを手当てするのが\n先決だ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0030",
+  "kind": "dialog",
+  "first": 84,
+  "last": 84,
+  "speaker": "比嘉",
+  "text": "あァ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0031",
+  "kind": "dialog",
+  "first": 90,
+  "last": 90,
+  "speaker": "男の声",
+  "text": "…どうやら、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0032",
+  "kind": "dialog",
+  "first": 91,
+  "last": 92,
+  "speaker": "男の声",
+  "text": "どうやら、\n斃《たお》せたようだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0033",
+  "kind": "dialog",
+  "first": 93,
+  "last": 94,
+  "speaker": "男の声",
+  "text": "少し荒療治《あらりょうし゛》だったが、\n功《こう》を奏《そう》したようだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0034",
+  "kind": "dialog",
+  "first": 97,
+  "last": 97,
+  "speaker": "鳴瀧",
+  "text": "あの少年も土に還《かえ》ったか―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0035",
+  "kind": "dialog",
+  "first": 99,
+  "last": 100,
+  "speaker": "鳴瀧",
+  "text": "どうやら、人としての精神《こころ》が\n陰《かけ゛》に侵《おか》され過ぎたらしいな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0036",
+  "kind": "dialog",
+  "first": 101,
+  "last": 102,
+  "speaker": "鳴瀧",
+  "text": "過ぎた《力》は、人のその姿さえも\n変生《へんし゛ょう》させる…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0037",
+  "kind": "dialog",
+  "first": 103,
+  "last": 104,
+  "speaker": "鳴瀧",
+  "text": "鬼に変生した者は、その肉体を\n現世《このよ》に留《とと゛》めておく事はできない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0038",
+  "kind": "dialog",
+  "first": 105,
+  "last": 106,
+  "speaker": "鳴瀧",
+  "text": "《力》を悪用した報《むく》いだ―――、\n黄泉路《よみし゛》の果てで悔やむがいい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0039",
+  "kind": "dialog",
+  "first": 107,
+  "last": 107,
+  "speaker": "鳴瀧",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0040",
+  "kind": "dialog",
+  "first": 108,
+  "last": 108,
+  "speaker": "鳴瀧",
+  "text": "弦麻よ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0041",
+  "kind": "dialog",
+  "first": 109,
+  "last": 110,
+  "speaker": "鳴瀧",
+  "text": "お前の息子は、確実に\n覚醒し《めさ゛め》つつある―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0042",
+  "kind": "dialog",
+  "first": 112,
+  "last": 113,
+  "speaker": "鳴瀧",
+  "text": "きっと、今頃、雲の上で、\n俺を恨んでいるのだろうな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0043",
+  "kind": "dialog",
+  "first": 114,
+  "last": 115,
+  "speaker": "鳴瀧",
+  "text": "だが、今また、東京には、\nお前の《力》が必要なのだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0044",
+  "kind": "dialog",
+  "first": 116,
+  "last": 117,
+  "speaker": "鳴瀧",
+  "text": "お前の血筋を引く者の\n《力》が―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0045",
+  "kind": "dialog",
+  "first": 118,
+  "last": 119,
+  "speaker": "鳴瀧",
+  "text": "お前の息子なら、きっと、\n私たちの期待に答えてくれる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0046",
+  "kind": "dialog",
+  "first": 120,
+  "last": 121,
+  "speaker": "鳴瀧",
+  "text": "私は…、\nそう―――信じている。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0047",
+  "kind": "caption",
+  "first": 134,
+  "last": 134,
+  "speaker": null,
+  "text": "拳武館道場―――早朝",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s152-0048",
+  "kind": "dialog",
+  "first": 135,
+  "last": 136,
+  "speaker": "男の声",
+  "text": "こんなに早くから、\n私に用かね？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0049",
+  "kind": "dialog",
+  "first": 139,
+  "last": 139,
+  "speaker": "鳴瀧",
+  "text": "おはよう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0050",
+  "kind": "dialog",
+  "first": 140,
+  "last": 140,
+  "speaker": "鳴瀧",
+  "text": "どうやら、無事だったようだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0051",
+  "kind": "dialog",
+  "first": 141,
+  "last": 142,
+  "speaker": "鳴瀧",
+  "text": "莎草《かれ》の事と事後処理《し゛こ゛しょり》は\n私に任せておくといい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0052",
+  "kind": "dialog",
+  "first": 143,
+  "last": 143,
+  "speaker": "鳴瀧",
+  "text": "本当に、よく還って来た。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0053",
+  "kind": "dialog",
+  "first": 146,
+  "last": 147,
+  "speaker": "比嘉",
+  "text": "それじゃ、俺はさとみを\n病院へ連れて行く。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0054",
+  "kind": "dialog",
+  "first": 149,
+  "last": 149,
+  "speaker": "さとみ",
+  "text": "{pm}くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0055",
+  "kind": "dialog",
+  "first": 150,
+  "last": 150,
+  "speaker": "比嘉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0056",
+  "kind": "dialog",
+  "first": 151,
+  "last": 151,
+  "speaker": "さとみ",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0057",
+  "kind": "dialog",
+  "first": 152,
+  "last": 153,
+  "speaker": "さとみ",
+  "text": "…行きましょう、\n比嘉くん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0058",
+  "kind": "dialog",
+  "first": 155,
+  "last": 155,
+  "speaker": "比嘉",
+  "text": "あッ、あァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0059",
+  "kind": "dialog",
+  "first": 157,
+  "last": 157,
+  "speaker": "比嘉",
+  "text": "じゃあな…{pm}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0060",
+  "kind": "caption",
+  "first": 164,
+  "last": 164,
+  "speaker": null,
+  "text": "拳武館道場―――深夜",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s152-0061",
+  "kind": "dialog",
+  "first": 165,
+  "last": 166,
+  "speaker": "男の声",
+  "text": "無事に還《かえ》って\n来たようだな―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0062",
+  "kind": "dialog",
+  "first": 170,
+  "last": 170,
+  "speaker": "鳴瀧",
+  "text": "よく生きて還って来た。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0063",
+  "kind": "dialog",
+  "first": 172,
+  "last": 173,
+  "speaker": "鳴瀧",
+  "text": "莎草《かれ》の事と事後処理《し゛こ゛しょり》は\n私に任せておくといい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0064",
+  "kind": "dialog",
+  "first": 174,
+  "last": 174,
+  "speaker": "鳴瀧",
+  "text": "部下に傷の手当てをさせよう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0065",
+  "kind": "dialog",
+  "first": 175,
+  "last": 176,
+  "speaker": "鳴瀧",
+  "text": "今日のところは、\nゆっくり休みたまえ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0066",
+  "kind": "caption",
+  "first": 190,
+  "last": 190,
+  "speaker": null,
+  "text": "拳武館道場―――早朝",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s152-0067",
+  "kind": "dialog",
+  "first": 191,
+  "last": 191,
+  "speaker": "男の声",
+  "text": "目が―――覚めたかね？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0068",
+  "kind": "dialog",
+  "first": 194,
+  "last": 194,
+  "speaker": "鳴瀧",
+  "text": "おはよう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0069",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "鳴瀧",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0070",
+  "kind": "dialog",
+  "first": 198,
+  "last": 198,
+  "speaker": "鳴瀧",
+  "text": "{pn}君…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0071",
+  "kind": "dialog",
+  "first": 199,
+  "last": 199,
+  "speaker": "鳴瀧",
+  "text": "君には、先天的《せんてんてき》な武道の才《さい》がある。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0072",
+  "kind": "dialog",
+  "first": 200,
+  "last": 201,
+  "speaker": "鳴瀧",
+  "text": "やはり、君の身体には\n{pm}の血が流れている―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0073",
+  "kind": "dialog",
+  "first": 202,
+  "last": 202,
+  "speaker": "鳴瀧",
+  "text": "あの弦麻の血が―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0074",
+  "kind": "dialog",
+  "first": 203,
+  "last": 203,
+  "speaker": "鳴瀧",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0075",
+  "kind": "dialog",
+  "first": 206,
+  "last": 207,
+  "speaker": "鳴瀧",
+  "text": "君は―――父親のように\n強くなりたいか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0076",
+  "kind": "dialog",
+  "first": 210,
+  "last": 210,
+  "speaker": "鳴瀧",
+  "text": "そうか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0077",
+  "kind": "dialog",
+  "first": 213,
+  "last": 213,
+  "speaker": "鳴瀧",
+  "text": "それは、君の真意《しんい》か？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0078",
+  "kind": "dialog",
+  "first": 214,
+  "last": 215,
+  "speaker": "鳴瀧",
+  "text": "…強くなりたくない\n人間など、いない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0079",
+  "kind": "dialog",
+  "first": 216,
+  "last": 217,
+  "speaker": "鳴瀧",
+  "text": "それが、肉体的にという\n意味でなくとも、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0080",
+  "kind": "dialog",
+  "first": 218,
+  "last": 218,
+  "speaker": "鳴瀧",
+  "text": "人は、強さを求めている。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0081",
+  "kind": "dialog",
+  "first": 221,
+  "last": 222,
+  "speaker": "鳴瀧",
+  "text": "…それでは、大切なものを\n護り抜く自信はあるか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0082",
+  "kind": "dialog",
+  "first": 226,
+  "last": 226,
+  "speaker": "鳴瀧",
+  "text": "大した自信だな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0083",
+  "kind": "dialog",
+  "first": 227,
+  "last": 227,
+  "speaker": "鳴瀧",
+  "text": "だが、気をつける事だ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0084",
+  "kind": "dialog",
+  "first": 228,
+  "last": 229,
+  "speaker": "鳴瀧",
+  "text": "いつでも、護ろうと思って、\n護れるものではない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0085",
+  "kind": "dialog",
+  "first": 230,
+  "last": 231,
+  "speaker": "鳴瀧",
+  "text": "君は、何かを失った時、\nその哀《かな》しみに耐えられるかね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0086",
+  "kind": "dialog",
+  "first": 232,
+  "last": 233,
+  "speaker": "鳴瀧",
+  "text": "それを、乗り越えられなければ、\n強くなる事などできはしない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0087",
+  "kind": "dialog",
+  "first": 237,
+  "last": 237,
+  "speaker": "鳴瀧",
+  "text": "護ろうとするのではない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0088",
+  "kind": "dialog",
+  "first": 238,
+  "last": 239,
+  "speaker": "鳴瀧",
+  "text": "護りたいという精神《こころ》を\n失《な》くさない事だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0089",
+  "kind": "dialog",
+  "first": 240,
+  "last": 241,
+  "speaker": "鳴瀧",
+  "text": "その精神が、君を\n前へ進ませてくれる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0090",
+  "kind": "dialog",
+  "first": 245,
+  "last": 245,
+  "speaker": "鳴瀧",
+  "text": "…新宿《しんし゛ゅく》へ行きたまえ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0091",
+  "kind": "dialog",
+  "first": 246,
+  "last": 246,
+  "speaker": "鳴瀧",
+  "text": "新宿の真神学園《まか゛みか゛くえん》へ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0092",
+  "kind": "dialog",
+  "first": 248,
+  "last": 248,
+  "speaker": "鳴瀧",
+  "text": "いや…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0093",
+  "kind": "dialog",
+  "first": 249,
+  "last": 249,
+  "speaker": "鳴瀧",
+  "text": "君は、行かなければならない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0094",
+  "kind": "dialog",
+  "first": 250,
+  "last": 251,
+  "speaker": "鳴瀧",
+  "text": "君の《力》を必要とする\n者たちのために―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0095",
+  "kind": "dialog",
+  "first": 252,
+  "last": 252,
+  "speaker": "鳴瀧",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0096",
+  "kind": "dialog",
+  "first": 254,
+  "last": 254,
+  "speaker": "鳴瀧",
+  "text": "君の《力》は、まだ未熟だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0097",
+  "kind": "dialog",
+  "first": 255,
+  "last": 256,
+  "speaker": "鳴瀧",
+  "text": "そう―――まるで、\n産まれたての雛《ひな》のようにね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0098",
+  "kind": "dialog",
+  "first": 257,
+  "last": 257,
+  "speaker": "鳴瀧",
+  "text": "この道場へ通《かよ》いたまえ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0099",
+  "kind": "dialog",
+  "first": 258,
+  "last": 258,
+  "speaker": "鳴瀧",
+  "text": "君に、古武道《こふ゛と゛う》を教えよう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0100",
+  "kind": "dialog",
+  "first": 259,
+  "last": 260,
+  "speaker": "鳴瀧",
+  "text": "君の父親―――弦麻と\n私が体得《たいとく》した古武道を。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0101",
+  "kind": "dialog",
+  "first": 261,
+  "last": 262,
+  "speaker": "鳴瀧",
+  "text": "だが、私は君に、私が修《おさ》めた技を\n教えようとは思っていない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0102",
+  "kind": "dialog",
+  "first": 263,
+  "last": 264,
+  "speaker": "鳴瀧",
+  "text": "君は、弦麻が修めたものと同じ、\nこの古武道の表《おもて》の―――",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0103",
+  "kind": "dialog",
+  "first": 265,
+  "last": 266,
+  "speaker": "鳴瀧",
+  "text": "陽《よう》の技を覚えるべきだと\n思っている。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0104",
+  "kind": "dialog",
+  "first": 267,
+  "last": 268,
+  "speaker": "鳴瀧",
+  "text": "当然ながら、その奥義《おうき゛》までは\n私も知らないが、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0105",
+  "kind": "dialog",
+  "first": 269,
+  "last": 270,
+  "speaker": "鳴瀧",
+  "text": "それは、君が修練《しゅうれん》する内に体得して\nいけるものだと、信じている。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0106",
+  "kind": "dialog",
+  "first": 271,
+  "last": 271,
+  "speaker": "鳴瀧",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0107",
+  "kind": "dialog",
+  "first": 272,
+  "last": 272,
+  "speaker": "鳴瀧",
+  "text": "弦麻の意志を継ぐために…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0108",
+  "kind": "caption",
+  "first": 291,
+  "last": 291,
+  "speaker": null,
+  "text": "明日香学園校庭―――早朝",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s152-0109",
+  "kind": "dialog",
+  "first": 292,
+  "last": 292,
+  "speaker": "少女の声",
+  "text": "{pm}くん―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0110",
+  "kind": "dialog",
+  "first": 295,
+  "last": 295,
+  "speaker": "さとみ",
+  "text": "おはよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0111",
+  "kind": "dialog",
+  "first": 296,
+  "last": 296,
+  "speaker": "さとみ",
+  "text": "転校するって…ほんと？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0112",
+  "kind": "dialog",
+  "first": 299,
+  "last": 300,
+  "speaker": "さとみ",
+  "text": "そう…、\nほんとなんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0113",
+  "kind": "dialog",
+  "first": 304,
+  "last": 304,
+  "speaker": "さとみ",
+  "text": "やっぱりねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0114",
+  "kind": "dialog",
+  "first": 306,
+  "last": 306,
+  "speaker": "さとみ",
+  "text": "あはははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0115",
+  "kind": "dialog",
+  "first": 307,
+  "last": 307,
+  "speaker": "さとみ",
+  "text": "あはは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0116",
+  "kind": "dialog",
+  "first": 308,
+  "last": 308,
+  "speaker": "さとみ",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0117",
+  "kind": "dialog",
+  "first": 310,
+  "last": 311,
+  "speaker": "さとみ",
+  "text": "{pm}くんって、\nうそが下手ね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0118",
+  "kind": "dialog",
+  "first": 315,
+  "last": 315,
+  "speaker": "さとみ",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0119",
+  "kind": "dialog",
+  "first": 316,
+  "last": 316,
+  "speaker": "さとみ",
+  "text": "…あの時からよね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0120",
+  "kind": "dialog",
+  "first": 317,
+  "last": 318,
+  "speaker": "さとみ",
+  "text": "莎草くんとの事が\nあってからでしょ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0121",
+  "kind": "dialog",
+  "first": 319,
+  "last": 320,
+  "speaker": "さとみ",
+  "text": "{pm}くんが、転校しようと\n考えてたの…って。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0122",
+  "kind": "dialog",
+  "first": 321,
+  "last": 321,
+  "speaker": "さとみ",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0123",
+  "kind": "dialog",
+  "first": 323,
+  "last": 323,
+  "speaker": "さとみ",
+  "text": "きっと、どこかで…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0124",
+  "kind": "dialog",
+  "first": 324,
+  "last": 325,
+  "speaker": "さとみ",
+  "text": "{pm}くんの力を必要と\nしている人がいるのね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0125",
+  "kind": "dialog",
+  "first": 329,
+  "last": 329,
+  "speaker": "さとみ",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0126",
+  "kind": "dialog",
+  "first": 330,
+  "last": 331,
+  "speaker": "さとみ",
+  "text": "覚えてる？\n最初に会った頃の事―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0127",
+  "kind": "dialog",
+  "first": 334,
+  "last": 335,
+  "speaker": "さとみ",
+  "text": "あたしが両手いっぱいに\n荷物を持ってて―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0128",
+  "kind": "dialog",
+  "first": 336,
+  "last": 337,
+  "speaker": "さとみ",
+  "text": "廊下に出てきた{pm}くんに\nぶつかって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0129",
+  "kind": "dialog",
+  "first": 338,
+  "last": 338,
+  "speaker": "さとみ",
+  "text": "ふふふッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0130",
+  "kind": "dialog",
+  "first": 339,
+  "last": 340,
+  "speaker": "さとみ",
+  "text": "まだ、知り合って、\n半年も経たないのに。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0131",
+  "kind": "dialog",
+  "first": 343,
+  "last": 343,
+  "speaker": "さとみ",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0132",
+  "kind": "dialog",
+  "first": 346,
+  "last": 346,
+  "speaker": "さとみ",
+  "text": "{pm}くん…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0133",
+  "kind": "dialog",
+  "first": 353,
+  "last": 353,
+  "speaker": "さとみ",
+  "text": "いつか―――また逢えるよね？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s152-0134",
+  "kind": "dialog",
+  "first": 356,
+  "last": 356,
+  "speaker": "さとみ",
+  "text": "うん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0135",
+  "kind": "dialog",
+  "first": 359,
+  "last": 360,
+  "speaker": "さとみ",
+  "text": "あたしも、\n{pm}くんの事…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0136",
+  "kind": "dialog",
+  "first": 363,
+  "last": 364,
+  "speaker": "さとみ",
+  "text": "もう…、\n最後までそうなんだから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0137",
+  "kind": "dialog",
+  "first": 369,
+  "last": 369,
+  "speaker": "さとみ",
+  "text": "うん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0138",
+  "kind": "dialog",
+  "first": 374,
+  "last": 375,
+  "speaker": "さとみ",
+  "text": "もう…、\nそんな顔しないでよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0139",
+  "kind": "dialog",
+  "first": 376,
+  "last": 377,
+  "speaker": "さとみ",
+  "text": "せっかく、あたしだって\n我慢しているのに―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0140",
+  "kind": "dialog",
+  "first": 381,
+  "last": 382,
+  "speaker": "さとみ",
+  "text": "そんな顔…\nしないでよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0141",
+  "kind": "dialog",
+  "first": 388,
+  "last": 388,
+  "speaker": "さとみ",
+  "text": "ごめんなさい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0142",
+  "kind": "dialog",
+  "first": 391,
+  "last": 391,
+  "speaker": "さとみ",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0143",
+  "kind": "dialog",
+  "first": 393,
+  "last": 393,
+  "speaker": "さとみ",
+  "text": "手紙書く―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0144",
+  "kind": "dialog",
+  "first": 394,
+  "last": 394,
+  "speaker": "さとみ",
+  "text": "必ず…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0145",
+  "kind": "dialog",
+  "first": 396,
+  "last": 397,
+  "speaker": "さとみ",
+  "text": "だから、あたしたちの事、\n忘れないでね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0146",
+  "kind": "dialog",
+  "first": 398,
+  "last": 399,
+  "speaker": "さとみ",
+  "text": "あたしたちも―――あたしも、\n{pm}くんの事、忘れない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0147",
+  "kind": "dialog",
+  "first": 401,
+  "last": 401,
+  "speaker": "さとみ",
+  "text": "忘れないから…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0148",
+  "kind": "dialog",
+  "first": 402,
+  "last": 402,
+  "speaker": "さとみ",
+  "text": "それじゃ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0149",
+  "kind": "dialog",
+  "first": 410,
+  "last": 411,
+  "speaker": "さとみ",
+  "text": "…ごめんなさい。\nひとりではしゃいで。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0150",
+  "kind": "dialog",
+  "first": 412,
+  "last": 412,
+  "speaker": "さとみ",
+  "text": "それじゃ、さよなら―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0151",
+  "kind": "dialog",
+  "first": 422,
+  "last": 422,
+  "speaker": "男の声",
+  "text": "{pn}―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0152",
+  "kind": "dialog",
+  "first": 423,
+  "last": 423,
+  "speaker": "男の声",
+  "text": "{pn}よ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0153",
+  "kind": "dialog",
+  "first": 424,
+  "last": 424,
+  "speaker": "男の声",
+  "text": "強く生きろ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0154",
+  "kind": "dialog",
+  "first": 425,
+  "last": 425,
+  "speaker": "男の声",
+  "text": "誰よりも強く―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0155",
+  "kind": "dialog",
+  "first": 426,
+  "last": 426,
+  "speaker": "男の声",
+  "text": "誰よりもやさしく―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0156",
+  "kind": "dialog",
+  "first": 427,
+  "last": 428,
+  "speaker": "男の声",
+  "text": "お前の大切なものを\n護るために―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0157",
+  "kind": "dialog",
+  "first": 430,
+  "last": 430,
+  "speaker": "男の声",
+  "text": "強くなれ―――{pn}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0158",
+  "kind": "dialog",
+  "first": 432,
+  "last": 432,
+  "speaker": "男の声",
+  "text": "強く―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0159",
+  "kind": "caption",
+  "first": 443,
+  "last": 443,
+  "speaker": null,
+  "text": "拳武館―――支部道場",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s152-0160",
+  "kind": "dialog",
+  "first": 444,
+  "last": 444,
+  "speaker": "男の声",
+  "text": "お前さんも酔狂《すいきょう》だねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0161",
+  "kind": "dialog",
+  "first": 445,
+  "last": 446,
+  "speaker": "男の声",
+  "text": "あんな餓鬼《か゛き》の世話焼いても\n一文《いちもん》の徳にもならねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0162",
+  "kind": "dialog",
+  "first": 449,
+  "last": 449,
+  "speaker": "鳴瀧",
+  "text": "フッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0163",
+  "kind": "dialog",
+  "first": 450,
+  "last": 451,
+  "speaker": "男",
+  "text": "相変わらず、無駄な労力を\nかけんのが好きだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0164",
+  "kind": "dialog",
+  "first": 452,
+  "last": 453,
+  "speaker": "男",
+  "text": "あの―――なんてったっけ、\n病気の母親を抱えた餓鬼も、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0165",
+  "kind": "dialog",
+  "first": 454,
+  "last": 455,
+  "speaker": "男",
+  "text": "世話してやってる\nそうじゃネェか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0166",
+  "kind": "dialog",
+  "first": 456,
+  "last": 456,
+  "speaker": "鳴瀧",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0167",
+  "kind": "dialog",
+  "first": 457,
+  "last": 458,
+  "speaker": "男",
+  "text": "あんまり甘《あめ》ェ事やってると、\nいつか足元すくわれるぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0168",
+  "kind": "dialog",
+  "first": 460,
+  "last": 460,
+  "speaker": "鳴瀧",
+  "text": "ほう…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0169",
+  "kind": "dialog",
+  "first": 461,
+  "last": 461,
+  "speaker": "男",
+  "text": "なッ、何だよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0170",
+  "kind": "dialog",
+  "first": 462,
+  "last": 463,
+  "speaker": "鳴瀧",
+  "text": "お前の口から、そんな台詞《せりふ》が\n聴けるとは思わなかった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0171",
+  "kind": "dialog",
+  "first": 464,
+  "last": 465,
+  "speaker": "鳴瀧",
+  "text": "月日は、人を変えるものだな。\nえ？―――神夷《かむい》。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0172",
+  "kind": "dialog",
+  "first": 466,
+  "last": 466,
+  "speaker": "神夷",
+  "text": "うッ、うるせェッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0173",
+  "kind": "dialog",
+  "first": 469,
+  "last": 469,
+  "speaker": "鳴瀧",
+  "text": "はははッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0174",
+  "kind": "dialog",
+  "first": 471,
+  "last": 471,
+  "speaker": "神夷",
+  "text": "ちッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0175",
+  "kind": "dialog",
+  "first": 472,
+  "last": 473,
+  "speaker": "神夷",
+  "text": "それより、ホントに、あんな\n小僧にできると思ってんのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0176",
+  "kind": "dialog",
+  "first": 474,
+  "last": 474,
+  "speaker": "神夷",
+  "text": "東京を救う事がよ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0177",
+  "kind": "dialog",
+  "first": 475,
+  "last": 475,
+  "speaker": "鳴瀧",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0178",
+  "kind": "dialog",
+  "first": 476,
+  "last": 476,
+  "speaker": "鳴瀧",
+  "text": "さァな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0179",
+  "kind": "dialog",
+  "first": 478,
+  "last": 479,
+  "speaker": "神夷",
+  "text": "さァな―――って、\nお前な…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0180",
+  "kind": "dialog",
+  "first": 481,
+  "last": 481,
+  "speaker": "鳴瀧",
+  "text": "全ては、星の宿命《さた゛め》が決める事だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0181",
+  "kind": "dialog",
+  "first": 482,
+  "last": 483,
+  "speaker": "鳴瀧",
+  "text": "俺もお前も、あの少年に\n賭《か》けるしかないだろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0182",
+  "kind": "dialog",
+  "first": 484,
+  "last": 485,
+  "speaker": "鳴瀧",
+  "text": "すでに、起こりつつある異変は\n俺たちの手では、防ぎようがない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0183",
+  "kind": "dialog",
+  "first": 486,
+  "last": 487,
+  "speaker": "鳴瀧",
+  "text": "唯一、それを防ぎうるのは、\nあの少年のもつ龍の《力》だけだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0184",
+  "kind": "dialog",
+  "first": 488,
+  "last": 488,
+  "speaker": "神夷",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0185",
+  "kind": "dialog",
+  "first": 490,
+  "last": 490,
+  "speaker": "鳴瀧",
+  "text": "フッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0186",
+  "kind": "dialog",
+  "first": 491,
+  "last": 492,
+  "speaker": "鳴瀧",
+  "text": "あの少年は、まだ、自分に眠る\n真の《力》を知らん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0187",
+  "kind": "dialog",
+  "first": 493,
+  "last": 494,
+  "speaker": "鳴瀧",
+  "text": "お前が、弦麻たちと\n出会ったように、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0188",
+  "kind": "dialog",
+  "first": 495,
+  "last": 496,
+  "speaker": "鳴瀧",
+  "text": "あの少年も、この先、共に\n闘うべく仲間と出逢う事だろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0189",
+  "kind": "dialog",
+  "first": 497,
+  "last": 498,
+  "speaker": "鳴瀧",
+  "text": "俺たちは、その行く末を\n見護る事にしよう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0190",
+  "kind": "dialog",
+  "first": 499,
+  "last": 499,
+  "speaker": "鳴瀧",
+  "text": "あの少年の未来と―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0191",
+  "kind": "dialog",
+  "first": 500,
+  "last": 500,
+  "speaker": "鳴瀧",
+  "text": "東京の未来を―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0192",
+  "kind": "dialog",
+  "first": 501,
+  "last": 501,
+  "speaker": "神夷",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0193",
+  "kind": "dialog",
+  "first": 502,
+  "last": 502,
+  "speaker": "神夷",
+  "text": "やれやれ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0194",
+  "kind": "dialog",
+  "first": 503,
+  "last": 504,
+  "speaker": "神夷",
+  "text": "あんな小僧に、任せなきゃ\nならねェなんてよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0195",
+  "kind": "dialog",
+  "first": 505,
+  "last": 505,
+  "speaker": "鳴瀧",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0196",
+  "kind": "dialog",
+  "first": 506,
+  "last": 507,
+  "speaker": "神夷",
+  "text": "俺が昔、鍛《きた》えてやった餓鬼《か゛き》も\n新宿に住んでいるはずだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0197",
+  "kind": "dialog",
+  "first": 508,
+  "last": 509,
+  "speaker": "神夷",
+  "text": "（願わくば、出逢い、その力を\n貸してやれ―――）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0198",
+  "kind": "dialog",
+  "first": 510,
+  "last": 510,
+  "speaker": "鳴瀧",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0199",
+  "kind": "dialog",
+  "first": 511,
+  "last": 512,
+  "speaker": "神夷",
+  "text": "さァて、それじゃ、\n俺は、そろそろ行くぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0200",
+  "kind": "dialog",
+  "first": 514,
+  "last": 514,
+  "speaker": "鳴瀧",
+  "text": "何処《と゛こ》へ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0201",
+  "kind": "dialog",
+  "first": 515,
+  "last": 516,
+  "speaker": "神夷",
+  "text": "ちょいと、やり残した事が\nあるんでな。中国《ちゅうこ゛く》へ行ってくる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0202",
+  "kind": "dialog",
+  "first": 517,
+  "last": 518,
+  "speaker": "神夷",
+  "text": "二・三年は戻らねェから、\n後は、よろしく頼むぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0203",
+  "kind": "dialog",
+  "first": 519,
+  "last": 520,
+  "speaker": "鳴瀧",
+  "text": "フッ、お前こそ、相変わらず\n気紛《きまく゛》れな男だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0204",
+  "kind": "dialog",
+  "first": 521,
+  "last": 522,
+  "speaker": "鳴瀧",
+  "text": "向こうで死んだら、\n墓は建ててやるから安心しろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0205",
+  "kind": "dialog",
+  "first": 523,
+  "last": 523,
+  "speaker": "神夷",
+  "text": "ふんッ、やかましい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0206",
+  "kind": "dialog",
+  "first": 525,
+  "last": 525,
+  "speaker": "鳴瀧",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0207",
+  "kind": "dialog",
+  "first": 526,
+  "last": 526,
+  "speaker": "神夷",
+  "text": "じゃあなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0208",
+  "kind": "dialog",
+  "first": 527,
+  "last": 527,
+  "speaker": "鳴瀧",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0209",
+  "kind": "dialog",
+  "first": 533,
+  "last": 533,
+  "speaker": "鳴瀧",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0210",
+  "kind": "dialog",
+  "first": 534,
+  "last": 534,
+  "speaker": "鳴瀧",
+  "text": "（弦麻―――）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0211",
+  "kind": "dialog",
+  "first": 535,
+  "last": 535,
+  "speaker": "鳴瀧",
+  "text": "（見ているか、弦麻―――）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0212",
+  "kind": "dialog",
+  "first": 536,
+  "last": 536,
+  "speaker": "鳴瀧",
+  "text": "（お前の息子は旅立った）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0213",
+  "kind": "dialog",
+  "first": 537,
+  "last": 537,
+  "speaker": "鳴瀧",
+  "text": "（因縁《いんねん》と宿星《しゅくせい》が導く都へ―――）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0214",
+  "kind": "dialog",
+  "first": 538,
+  "last": 538,
+  "speaker": "鳴瀧",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0215",
+  "kind": "dialog",
+  "first": 539,
+  "last": 539,
+  "speaker": "鳴瀧",
+  "text": "（俺もお前と共に見護ろう）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0216",
+  "kind": "dialog",
+  "first": 540,
+  "last": 541,
+  "speaker": "鳴瀧",
+  "text": "（お前の息子が何を\n為《な》すのか―――）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0217",
+  "kind": "dialog",
+  "first": 542,
+  "last": 542,
+  "speaker": "鳴瀧",
+  "text": "（お前の息子の未来を―――）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0218",
+  "kind": "caption",
+  "first": 554,
+  "last": 554,
+  "speaker": null,
+  "text": "明日香学園校庭―――早朝",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s152-0219",
+  "kind": "dialog",
+  "first": 555,
+  "last": 555,
+  "speaker": "少年の声",
+  "text": "{pm}―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0220",
+  "kind": "dialog",
+  "first": 558,
+  "last": 558,
+  "speaker": "比嘉",
+  "text": "よォ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0221",
+  "kind": "dialog",
+  "first": 559,
+  "last": 559,
+  "speaker": "比嘉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0222",
+  "kind": "dialog",
+  "first": 560,
+  "last": 561,
+  "speaker": "比嘉",
+  "text": "あのさ…、\n転校するのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0223",
+  "kind": "dialog",
+  "first": 564,
+  "last": 564,
+  "speaker": "比嘉",
+  "text": "そうか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0224",
+  "kind": "dialog",
+  "first": 567,
+  "last": 568,
+  "speaker": "比嘉",
+  "text": "いいよ、別に気を\n使ってくれなくても。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0225",
+  "kind": "dialog",
+  "first": 573,
+  "last": 573,
+  "speaker": "比嘉",
+  "text": "寂しくなるな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0226",
+  "kind": "dialog",
+  "first": 574,
+  "last": 575,
+  "speaker": "比嘉",
+  "text": "お前とは、ずっと、いい友達で\nいられると思ったんだけどな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0227",
+  "kind": "dialog",
+  "first": 576,
+  "last": 577,
+  "speaker": "比嘉",
+  "text": "でも、一生逢えない訳\nじゃないし―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0228",
+  "kind": "dialog",
+  "first": 579,
+  "last": 580,
+  "speaker": "比嘉",
+  "text": "はははッ。\n何いってんだろ俺。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0229",
+  "kind": "dialog",
+  "first": 581,
+  "last": 582,
+  "speaker": "比嘉",
+  "text": "俺、こういうのに\n慣れてなくてさ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0230",
+  "kind": "dialog",
+  "first": 583,
+  "last": 583,
+  "speaker": "比嘉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0231",
+  "kind": "dialog",
+  "first": 585,
+  "last": 585,
+  "speaker": "比嘉",
+  "text": "{pm}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0232",
+  "kind": "dialog",
+  "first": 588,
+  "last": 588,
+  "speaker": "比嘉",
+  "text": "元気でな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s152-0233",
+  "kind": "dialog",
+  "first": 593,
+  "last": 593,
+  "speaker": "比嘉",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0234",
+  "kind": "dialog",
+  "first": 594,
+  "last": 594,
+  "speaker": "比嘉",
+  "text": "ありがとう…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0235",
+  "kind": "dialog",
+  "first": 597,
+  "last": 597,
+  "speaker": "比嘉",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0236",
+  "kind": "dialog",
+  "first": 602,
+  "last": 602,
+  "speaker": "比嘉",
+  "text": "はははッ、そんな顔するなよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0237",
+  "kind": "dialog",
+  "first": 606,
+  "last": 607,
+  "speaker": "比嘉",
+  "text": "引っ越したら、\n連絡してくれよな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0238",
+  "kind": "dialog",
+  "first": 608,
+  "last": 609,
+  "speaker": "比嘉",
+  "text": "短い付き合いだったけど、\nお前の事、忘れないよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0239",
+  "kind": "dialog",
+  "first": 610,
+  "last": 610,
+  "speaker": "比嘉",
+  "text": "絶対に…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0240",
+  "kind": "dialog",
+  "first": 612,
+  "last": 612,
+  "speaker": "比嘉",
+  "text": "じゃあなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0241",
+  "kind": "dialog",
+  "first": 616,
+  "last": 616,
+  "speaker": "比嘉",
+  "text": "それだけ、いいたかったんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s152-0242",
+  "kind": "dialog",
+  "first": 618,
+  "last": 618,
+  "speaker": "比嘉",
+  "text": "じゃあな―――。",
+  "end": "wc",
+  "eol": ""
+ }
+]

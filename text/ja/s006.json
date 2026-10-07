@@ -1,0 +1,2722 @@
+[
+ {
+  "id": "s006-0001",
+  "kind": "caption",
+  "first": 4,
+  "last": 4,
+  "speaker": null,
+  "text": "数日前―――真神学園旧校舎",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s006-0002",
+  "kind": "dialog",
+  "first": 8,
+  "last": 8,
+  "speaker": "女生徒",
+  "text": "ねェ、どこまでいくのォ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0003",
+  "kind": "dialog",
+  "first": 9,
+  "last": 9,
+  "speaker": "男生徒",
+  "text": "へへへッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0004",
+  "kind": "dialog",
+  "first": 10,
+  "last": 10,
+  "speaker": "男生徒",
+  "text": "いいから、来いよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0005",
+  "kind": "dialog",
+  "first": 11,
+  "last": 11,
+  "speaker": "女生徒",
+  "text": "なによォ、ヘンなの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0006",
+  "kind": "dialog",
+  "first": 12,
+  "last": 12,
+  "speaker": "男生徒",
+  "text": "いいからよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0007",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "女生徒",
+  "text": "もう…、フフフッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0008",
+  "kind": "dialog",
+  "first": 17,
+  "last": 18,
+  "speaker": "男生徒",
+  "text": "アッ―――！！\nオイッ、待てよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0009",
+  "kind": "dialog",
+  "first": 22,
+  "last": 22,
+  "speaker": "女生徒",
+  "text": "早くおいでよォ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0010",
+  "kind": "dialog",
+  "first": 23,
+  "last": 24,
+  "speaker": "男生徒",
+  "text": "待てったら…、\nあんま、走んじゃねェよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0011",
+  "kind": "dialog",
+  "first": 25,
+  "last": 26,
+  "speaker": "女生徒",
+  "text": "早く、早くゥ。\n――――――ヒッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0012",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "女生徒",
+  "text": "アッ……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0013",
+  "kind": "dialog",
+  "first": 29,
+  "last": 30,
+  "speaker": "男生徒",
+  "text": "ん？なんだよ。\n怖《こ》えェ顔すんなよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0014",
+  "kind": "dialog",
+  "first": 31,
+  "last": 32,
+  "speaker": "女生徒",
+  "text": "あッ、あそこ…。\n何か…何かいる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0015",
+  "kind": "dialog",
+  "first": 33,
+  "last": 33,
+  "speaker": "男生徒",
+  "text": "あーん？ナニが？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0016",
+  "kind": "dialog",
+  "first": 35,
+  "last": 35,
+  "speaker": "男生徒",
+  "text": "どこに―――――あッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0017",
+  "kind": "dialog",
+  "first": 37,
+  "last": 37,
+  "speaker": "男生徒",
+  "text": "あ、あッ……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0018",
+  "kind": "dialog",
+  "first": 40,
+  "last": 40,
+  "speaker": "女生徒",
+  "text": "キッ、キャ―――ッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0019",
+  "kind": "caption",
+  "first": 55,
+  "last": 55,
+  "speaker": null,
+  "text": "３―Ｃ教室―――放課後",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s006-0020",
+  "kind": "dialog",
+  "first": 57,
+  "last": 58,
+  "speaker": "男生徒",
+  "text": "おいっ、\n{pr00}―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0021",
+  "kind": "dialog",
+  "first": 59,
+  "last": 60,
+  "speaker": "男生徒",
+  "text": "待てよ―――。\n待てったらッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0022",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "京一",
+  "text": "へへへッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0023",
+  "kind": "dialog",
+  "first": 66,
+  "last": 66,
+  "speaker": "京一",
+  "text": "一緒に帰ろーぜッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0024",
+  "kind": "dialog",
+  "first": 69,
+  "last": 69,
+  "speaker": "京一",
+  "text": "{pr00}、お前な…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0025",
+  "kind": "dialog",
+  "first": 70,
+  "last": 71,
+  "speaker": "京一",
+  "text": "知らない人間が見たら\n誤解すんだろーがッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0026",
+  "kind": "dialog",
+  "first": 76,
+  "last": 77,
+  "speaker": "京一",
+  "text": "なんだよッ。\n別に、怒る事ないだろが。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0027",
+  "kind": "dialog",
+  "first": 79,
+  "last": 80,
+  "speaker": "京一",
+  "text": "いいからさ―――。\nはやく帰ろうぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0028",
+  "kind": "dialog",
+  "first": 85,
+  "last": 85,
+  "speaker": "京一",
+  "text": "そうか。ヘヘヘッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0029",
+  "kind": "dialog",
+  "first": 86,
+  "last": 87,
+  "speaker": "京一",
+  "text": "しかし―――、\nそんなに喜ばれると、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0030",
+  "kind": "dialog",
+  "first": 89,
+  "last": 90,
+  "speaker": "京一",
+  "text": "それはそれで、なんか\n気持ちわりィな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0031",
+  "kind": "dialog",
+  "first": 95,
+  "last": 96,
+  "speaker": "京一",
+  "text": "なんだよッ。\n悩むこたァねェだろがッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0032",
+  "kind": "dialog",
+  "first": 98,
+  "last": 98,
+  "speaker": "京一",
+  "text": "さっさと帰ーろうぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0033",
+  "kind": "dialog",
+  "first": 103,
+  "last": 103,
+  "speaker": "京一",
+  "text": "んなカオすんなって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0034",
+  "kind": "dialog",
+  "first": 104,
+  "last": 105,
+  "speaker": "京一",
+  "text": "お前だって、ひとりで帰るより、\nふたりの方がイイだろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0035",
+  "kind": "dialog",
+  "first": 107,
+  "last": 108,
+  "speaker": "京一",
+  "text": "旅は道連れっていうじゃねェか。\n――――――なッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0036",
+  "kind": "dialog",
+  "first": 113,
+  "last": 113,
+  "speaker": "京一",
+  "text": "んなカオすんなって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0037",
+  "kind": "dialog",
+  "first": 114,
+  "last": 115,
+  "speaker": "京一",
+  "text": "お前だって、ひとりで帰るより、\nふたりの方がイイだろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0038",
+  "kind": "dialog",
+  "first": 117,
+  "last": 118,
+  "speaker": "京一",
+  "text": "旅は道連れっていうじゃねェか。\n――――――なッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0039",
+  "kind": "dialog",
+  "first": 123,
+  "last": 123,
+  "speaker": "京一",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0040",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "京一",
+  "text": "じゃ、はやいトコ行こうぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0041",
+  "kind": "dialog",
+  "first": 125,
+  "last": 125,
+  "speaker": "京一",
+  "text": "実はさ――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0042",
+  "kind": "dialog",
+  "first": 126,
+  "last": 127,
+  "speaker": "京一",
+  "text": "この時間、学校帰りの女子高生が\nたむろしてる場所があんだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0043",
+  "kind": "dialog",
+  "first": 128,
+  "last": 129,
+  "speaker": "京一",
+  "text": "もう俺なんて、考えただけで、\nよだれが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0044",
+  "kind": "dialog",
+  "first": 131,
+  "last": 132,
+  "speaker": "京一",
+  "text": "っと、こんなコトいってる\n場合じゃねェぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0045",
+  "kind": "dialog",
+  "first": 134,
+  "last": 135,
+  "speaker": "京一",
+  "text": "はやく行かねェと、俺の\nカワイイ子羊ちゃんたちが",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0046",
+  "kind": "dialog",
+  "first": 136,
+  "last": 137,
+  "speaker": "京一",
+  "text": "タチの悪いオオカミに\n喰われちまうからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0047",
+  "kind": "dialog",
+  "first": 139,
+  "last": 139,
+  "speaker": "京一",
+  "text": "はやく、行こ―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0048",
+  "kind": "dialog",
+  "first": 144,
+  "last": 144,
+  "speaker": "京一",
+  "text": "んなカオすんなって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0049",
+  "kind": "dialog",
+  "first": 146,
+  "last": 147,
+  "speaker": "京一",
+  "text": "お前だって、ひとりで帰るより、\nふたりの方がイイだろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0050",
+  "kind": "dialog",
+  "first": 148,
+  "last": 149,
+  "speaker": "京一",
+  "text": "旅は道連れっていうじゃねェか。\n――――――なッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0051",
+  "kind": "dialog",
+  "first": 155,
+  "last": 155,
+  "speaker": "杏子",
+  "text": "{pm}・く・んッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0052",
+  "kind": "dialog",
+  "first": 158,
+  "last": 158,
+  "speaker": "杏子",
+  "text": "一緒に帰りましょッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0053",
+  "kind": "dialog",
+  "first": 159,
+  "last": 159,
+  "speaker": "京一",
+  "text": "げッ、アン子ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0054",
+  "kind": "dialog",
+  "first": 160,
+  "last": 161,
+  "speaker": "京一",
+  "text": "お前なァ…、\nいつも、いきなり出るなッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0055",
+  "kind": "dialog",
+  "first": 162,
+  "last": 162,
+  "speaker": "京一",
+  "text": "心臓にわりィだろーがッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0056",
+  "kind": "dialog",
+  "first": 164,
+  "last": 164,
+  "speaker": "杏子",
+  "text": "あらッ、京一。いたの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0057",
+  "kind": "dialog",
+  "first": 167,
+  "last": 168,
+  "speaker": "京一",
+  "text": "いたの？―――じゃねェッ！！\nはじめからいるだろーがッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0058",
+  "kind": "dialog",
+  "first": 171,
+  "last": 172,
+  "speaker": "杏子",
+  "text": "京一、あんたカルシウム\n足んないんじゃない？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0059",
+  "kind": "dialog",
+  "first": 173,
+  "last": 174,
+  "speaker": "杏子",
+  "text": "大の男が、細かい事\nウジウジいわないの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0060",
+  "kind": "dialog",
+  "first": 175,
+  "last": 175,
+  "speaker": "京一",
+  "text": "お前なァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0061",
+  "kind": "dialog",
+  "first": 177,
+  "last": 178,
+  "speaker": "杏子",
+  "text": "ねぇ、{pr26}。\n昨日の事だけど―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0062",
+  "kind": "dialog",
+  "first": 186,
+  "last": 187,
+  "speaker": "佐久間",
+  "text": "へッ…。\n{pm}とかいったな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0063",
+  "kind": "dialog",
+  "first": 188,
+  "last": 189,
+  "speaker": "佐久間",
+  "text": "ずいぶんと、女に囲まれて\n御満悦《こ゛まんえつ》じゃねェか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0064",
+  "kind": "dialog",
+  "first": 190,
+  "last": 191,
+  "speaker": "佐久間",
+  "text": "さいわい、あの剣道バカは\nいねェし―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0065",
+  "kind": "dialog",
+  "first": 192,
+  "last": 193,
+  "speaker": "佐久間",
+  "text": "俺たちだけで\n話《ナシ》つけようじゃねェか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0066",
+  "kind": "dialog",
+  "first": 194,
+  "last": 195,
+  "speaker": "杏子",
+  "text": "ダメよ、{pr26}。\nこいつは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0067",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "佐久間",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0068",
+  "kind": "dialog",
+  "first": 198,
+  "last": 199,
+  "speaker": "佐久間",
+  "text": "体育館の裏まで、来いや。\n逃げんじゃねェぜ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0069",
+  "kind": "dialog",
+  "first": 200,
+  "last": 200,
+  "speaker": "佐久間",
+  "text": "まァ…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0070",
+  "kind": "dialog",
+  "first": 201,
+  "last": 202,
+  "speaker": "佐久間",
+  "text": "イヤだといっても一緒に\n来てもらうまでだがな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0071",
+  "kind": "dialog",
+  "first": 210,
+  "last": 211,
+  "speaker": "杏子",
+  "text": "―――昨日、\nあの後、あいつらと…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0072",
+  "kind": "dialog",
+  "first": 214,
+  "last": 215,
+  "speaker": "杏子",
+  "text": "{pr26}―――、\n何があったの？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0073",
+  "kind": "dialog",
+  "first": 218,
+  "last": 219,
+  "speaker": "杏子",
+  "text": "ふふふッ、\n愛のムチってワケ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0074",
+  "kind": "dialog",
+  "first": 221,
+  "last": 222,
+  "speaker": "杏子",
+  "text": "まァ、あいつらには\nイイ薬かもね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0075",
+  "kind": "dialog",
+  "first": 225,
+  "last": 226,
+  "speaker": "杏子",
+  "text": "まッ、{pr26}がいわなくても\nあいつらの姿見れば、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0076",
+  "kind": "dialog",
+  "first": 227,
+  "last": 227,
+  "speaker": "杏子",
+  "text": "だいたい想像つくけどね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0077",
+  "kind": "dialog",
+  "first": 230,
+  "last": 231,
+  "speaker": "杏子",
+  "text": "なによォ、\nニヤニヤしちゃって。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0078",
+  "kind": "dialog",
+  "first": 233,
+  "last": 234,
+  "speaker": "杏子",
+  "text": "まッ、{pr26}がいわなくても\nあいつらの姿見れば、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0079",
+  "kind": "dialog",
+  "first": 235,
+  "last": 235,
+  "speaker": "杏子",
+  "text": "だいたい想像つくけどね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0080",
+  "kind": "dialog",
+  "first": 238,
+  "last": 238,
+  "speaker": "杏子",
+  "text": "あのねェ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0081",
+  "kind": "dialog",
+  "first": 239,
+  "last": 240,
+  "speaker": "杏子",
+  "text": "殴りあって友情が芽生えるなんて、\nそんな事、あるわけないでしょッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0082",
+  "kind": "dialog",
+  "first": 242,
+  "last": 243,
+  "speaker": "杏子",
+  "text": "だいいち、あいつらが\nそんなタマなワケないじゃないッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0083",
+  "kind": "dialog",
+  "first": 246,
+  "last": 247,
+  "speaker": "杏子",
+  "text": "{pr26}って、\n変わってるわね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0084",
+  "kind": "dialog",
+  "first": 249,
+  "last": 250,
+  "speaker": "杏子",
+  "text": "あんなやつらに同情なんて\nする事ないのに…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0085",
+  "kind": "dialog",
+  "first": 253,
+  "last": 254,
+  "speaker": "杏子",
+  "text": "ふふふッ。\nあいつらには、イイ薬よ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0086",
+  "kind": "dialog",
+  "first": 256,
+  "last": 257,
+  "speaker": "杏子",
+  "text": "あたし、断然、{pr26}の\nファンになっちゃったわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0087",
+  "kind": "dialog",
+  "first": 259,
+  "last": 260,
+  "speaker": "杏子",
+  "text": "今度、ボディーガード\n御願いしようかしら…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0088",
+  "kind": "dialog",
+  "first": 263,
+  "last": 264,
+  "speaker": "杏子",
+  "text": "でも、{pr26}って…、\n見掛けによらず凄いのね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0089",
+  "kind": "dialog",
+  "first": 265,
+  "last": 266,
+  "speaker": "杏子",
+  "text": "あいつらだって、\n結構ケンカ慣れしてるはずでしょ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0090",
+  "kind": "dialog",
+  "first": 268,
+  "last": 269,
+  "speaker": "杏子",
+  "text": "それを、ひとりで\n倒しちゃうなんて。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0091",
+  "kind": "dialog",
+  "first": 270,
+  "last": 270,
+  "speaker": "京一",
+  "text": "あの～、俺もいたんですけど。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0092",
+  "kind": "dialog",
+  "first": 272,
+  "last": 272,
+  "speaker": "杏子",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0093",
+  "kind": "dialog",
+  "first": 273,
+  "last": 273,
+  "speaker": "杏子",
+  "text": "よしッ。決めたわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0094",
+  "kind": "dialog",
+  "first": 275,
+  "last": 276,
+  "speaker": "杏子",
+  "text": "{pm}{pn}、強さの秘密ッ！！\n次の見出しは、コレよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0095",
+  "kind": "dialog",
+  "first": 278,
+  "last": 279,
+  "speaker": "杏子",
+  "text": "―――というワケで、\nチョット、今から取材させてね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0096",
+  "kind": "dialog",
+  "first": 282,
+  "last": 282,
+  "speaker": "京一",
+  "text": "なにが、というワケで、だッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0097",
+  "kind": "dialog",
+  "first": 283,
+  "last": 283,
+  "speaker": "京一",
+  "text": "俺たちは、いそがしいんだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0098",
+  "kind": "dialog",
+  "first": 284,
+  "last": 285,
+  "speaker": "京一",
+  "text": "興味本位のヤジ馬に\n付き合ってるヒマはねェよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0099",
+  "kind": "dialog",
+  "first": 286,
+  "last": 287,
+  "speaker": "杏子",
+  "text": "別に、京一に付き合ってくれとは\nいってないわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0100",
+  "kind": "dialog",
+  "first": 289,
+  "last": 289,
+  "speaker": "京一",
+  "text": "お生憎《あいにく》サマ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0101",
+  "kind": "dialog",
+  "first": 290,
+  "last": 291,
+  "speaker": "京一",
+  "text": "俺たち、これから、\nラーメン食いに行くのッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0102",
+  "kind": "dialog",
+  "first": 294,
+  "last": 294,
+  "speaker": "杏子",
+  "text": "あんたねェ―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0103",
+  "kind": "dialog",
+  "first": 295,
+  "last": 296,
+  "speaker": "杏子",
+  "text": "ラーメンとあたしの取材と\nどっちが大事だとおもってんのッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0104",
+  "kind": "dialog",
+  "first": 299,
+  "last": 299,
+  "speaker": "京一",
+  "text": "ラーメンッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0105",
+  "kind": "dialog",
+  "first": 300,
+  "last": 300,
+  "speaker": "杏子",
+  "text": "うッ…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0106",
+  "kind": "dialog",
+  "first": 304,
+  "last": 305,
+  "speaker": "杏子",
+  "text": "{pr26}も、この京一《ア　ホ》に\n付き合う事ないのよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0107",
+  "kind": "dialog",
+  "first": 308,
+  "last": 308,
+  "speaker": "杏子",
+  "text": "{pr26}…あなた…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0108",
+  "kind": "dialog",
+  "first": 309,
+  "last": 310,
+  "speaker": "杏子",
+  "text": "もしかして…。\nソノ気《け》があったの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0109",
+  "kind": "dialog",
+  "first": 312,
+  "last": 312,
+  "speaker": "杏子",
+  "text": "あァ…、杏子《きょうこ》ショック。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0110",
+  "kind": "dialog",
+  "first": 313,
+  "last": 314,
+  "speaker": "京一",
+  "text": "バッ、バカ野郎《やろー》ッ。\nヘンな誤解すんじゃねェよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0111",
+  "kind": "dialog",
+  "first": 315,
+  "last": 315,
+  "speaker": "京一",
+  "text": "俺たちはだな―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0112",
+  "kind": "dialog",
+  "first": 316,
+  "last": 316,
+  "speaker": "杏子",
+  "text": "ぷッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0113",
+  "kind": "dialog",
+  "first": 318,
+  "last": 318,
+  "speaker": "杏子",
+  "text": "あはははははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0114",
+  "kind": "dialog",
+  "first": 319,
+  "last": 319,
+  "speaker": "京一",
+  "text": "……！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0115",
+  "kind": "dialog",
+  "first": 320,
+  "last": 321,
+  "speaker": "杏子",
+  "text": "んなワケないでしょッ。\nバッカじゃないの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0116",
+  "kind": "dialog",
+  "first": 322,
+  "last": 322,
+  "speaker": "京一",
+  "text": "おッ、お前なァ―――！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0117",
+  "kind": "dialog",
+  "first": 325,
+  "last": 326,
+  "speaker": "杏子",
+  "text": "そうそう。\n無理しなくていいのよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0118",
+  "kind": "dialog",
+  "first": 327,
+  "last": 328,
+  "speaker": "杏子",
+  "text": "嫌《いや》なら嫌《いや》っていわないと。\nねッ、京一ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0119",
+  "kind": "dialog",
+  "first": 331,
+  "last": 331,
+  "speaker": "京一",
+  "text": "ふんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0120",
+  "kind": "dialog",
+  "first": 332,
+  "last": 333,
+  "speaker": "京一",
+  "text": "俺の誘いを断って、\nアン子を選ぶたァ…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0121",
+  "kind": "dialog",
+  "first": 336,
+  "last": 337,
+  "speaker": "京一",
+  "text": "お前、さてはアン子に\n惚れたな？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0122",
+  "kind": "dialog",
+  "first": 340,
+  "last": 341,
+  "speaker": "京一",
+  "text": "わりィ事はいわねェ、\n考え直せ、{pr00}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0123",
+  "kind": "dialog",
+  "first": 342,
+  "last": 343,
+  "speaker": "京一",
+  "text": "こいつと、付き合った日にゃ、\n待ってんのは、イバラの道だぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0124",
+  "kind": "dialog",
+  "first": 345,
+  "last": 346,
+  "speaker": "京一",
+  "text": "もっと、他に女なんて、\nいっぱい居んだから、なッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0125",
+  "kind": "dialog",
+  "first": 347,
+  "last": 348,
+  "speaker": "杏子",
+  "text": "うっさいわねェ。\n京一には関係ないでしょッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0126",
+  "kind": "dialog",
+  "first": 349,
+  "last": 350,
+  "speaker": "杏子",
+  "text": "{pr26}がそういってんだから\nイイじゃない…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0127",
+  "kind": "dialog",
+  "first": 352,
+  "last": 352,
+  "speaker": "京一",
+  "text": "ふ～ん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0128",
+  "kind": "dialog",
+  "first": 355,
+  "last": 355,
+  "speaker": "杏子",
+  "text": "なッ、なによォ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0129",
+  "kind": "dialog",
+  "first": 356,
+  "last": 356,
+  "speaker": "京一",
+  "text": "いや、別にィ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0130",
+  "kind": "dialog",
+  "first": 358,
+  "last": 358,
+  "speaker": "杏子",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0131",
+  "kind": "dialog",
+  "first": 361,
+  "last": 361,
+  "speaker": "京一",
+  "text": "友情ねェ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0132",
+  "kind": "dialog",
+  "first": 363,
+  "last": 364,
+  "speaker": "京一",
+  "text": "俺は、男と女の間にゃ、友情は\n成立しねェとおもってるからなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0133",
+  "kind": "dialog",
+  "first": 365,
+  "last": 366,
+  "speaker": "京一",
+  "text": "まッ、お前のいわんとするコトは\n判るけどな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0134",
+  "kind": "dialog",
+  "first": 367,
+  "last": 367,
+  "speaker": "杏子",
+  "text": "イイじゃないッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0135",
+  "kind": "dialog",
+  "first": 370,
+  "last": 371,
+  "speaker": "杏子",
+  "text": "{pr26}は、どっかの誰かと\n違って、紳士なんだからねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0136",
+  "kind": "dialog",
+  "first": 372,
+  "last": 373,
+  "speaker": "京一",
+  "text": "ふんッ。俺だってカワイ気のある\n女の前じゃ紳士なんだがなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0137",
+  "kind": "dialog",
+  "first": 375,
+  "last": 375,
+  "speaker": "杏子",
+  "text": "ナンですってェ―――ッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0138",
+  "kind": "dialog",
+  "first": 379,
+  "last": 380,
+  "speaker": "杏子",
+  "text": "なッ、\nなによォ、{pr26}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0139",
+  "kind": "dialog",
+  "first": 381,
+  "last": 382,
+  "speaker": "京一",
+  "text": "アン子―――、この際だから\nハッキリいっておこう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0140",
+  "kind": "dialog",
+  "first": 384,
+  "last": 384,
+  "speaker": "杏子",
+  "text": "なッ、なによッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0141",
+  "kind": "dialog",
+  "first": 385,
+  "last": 385,
+  "speaker": "京一",
+  "text": "しつこい女は、嫌われるぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0142",
+  "kind": "dialog",
+  "first": 387,
+  "last": 388,
+  "speaker": "杏子",
+  "text": "なッ、なんですってェ。\nあんたにいわれたくは―――。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0143",
+  "kind": "dialog",
+  "first": 391,
+  "last": 392,
+  "speaker": "杏子",
+  "text": "{pr26}って、やさしいのね。\nこんな京一《ア　ホ》をかばうなんて。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0144",
+  "kind": "dialog",
+  "first": 394,
+  "last": 395,
+  "speaker": "杏子",
+  "text": "でも、無理しなくていいのよ。\n嫌《いや》なら嫌《いや》っていわないと。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0145",
+  "kind": "dialog",
+  "first": 396,
+  "last": 397,
+  "speaker": "杏子",
+  "text": "ラーメンなんかより、あたしと\n喫茶店《さ　て　ん》でお茶でもどう？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0146",
+  "kind": "dialog",
+  "first": 398,
+  "last": 398,
+  "speaker": "京一",
+  "text": "アン子、あきらめろよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0147",
+  "kind": "dialog",
+  "first": 399,
+  "last": 400,
+  "speaker": "京一",
+  "text": "俺たちは、お前と違って\n美食家《ク゛ルメ》だからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0148",
+  "kind": "dialog",
+  "first": 402,
+  "last": 402,
+  "speaker": "杏子",
+  "text": "雑食《さ゛っしょく》なだけでしょッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0149",
+  "kind": "dialog",
+  "first": 405,
+  "last": 405,
+  "speaker": "杏子",
+  "text": "そうそう―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0150",
+  "kind": "dialog",
+  "first": 406,
+  "last": 407,
+  "speaker": "杏子",
+  "text": "こいつに、いちいち\n付き合ってたらキリがないわよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0151",
+  "kind": "dialog",
+  "first": 409,
+  "last": 409,
+  "speaker": "杏子",
+  "text": "なんたって、京一に比べたら、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0152",
+  "kind": "dialog",
+  "first": 410,
+  "last": 411,
+  "speaker": "杏子",
+  "text": "まだ、糸の切れた凧《たこ》の方が\nマシなんだからね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0153",
+  "kind": "dialog",
+  "first": 412,
+  "last": 412,
+  "speaker": "京一",
+  "text": "わかってねェな、アン子は…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0154",
+  "kind": "dialog",
+  "first": 414,
+  "last": 414,
+  "speaker": "杏子",
+  "text": "なによォ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0155",
+  "kind": "dialog",
+  "first": 415,
+  "last": 416,
+  "speaker": "京一",
+  "text": "{pr00}が、俺の誘いを\n断るワケねェだろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0156",
+  "kind": "dialog",
+  "first": 417,
+  "last": 418,
+  "speaker": "京一",
+  "text": "俺と{pr00}は、ふっかーい\n絆《きす゛な》で結ばれてんのさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0157",
+  "kind": "dialog",
+  "first": 419,
+  "last": 420,
+  "speaker": "京一",
+  "text": "まッ、それが判んねェよーじゃ、\n記者として失格なんじゃねェの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0158",
+  "kind": "dialog",
+  "first": 422,
+  "last": 422,
+  "speaker": "杏子",
+  "text": "京一、あんたって…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0159",
+  "kind": "dialog",
+  "first": 424,
+  "last": 424,
+  "speaker": "杏子",
+  "text": "本ッ物の馬鹿ね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0160",
+  "kind": "dialog",
+  "first": 427,
+  "last": 427,
+  "speaker": "杏子",
+  "text": "…もういいわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0161",
+  "kind": "dialog",
+  "first": 428,
+  "last": 429,
+  "speaker": "杏子",
+  "text": "二人で勝手にラーメン屋で\nデートでもしてなさい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0162",
+  "kind": "dialog",
+  "first": 430,
+  "last": 431,
+  "speaker": "京一",
+  "text": "はははッ、\n残念だったな、アン子。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0163",
+  "kind": "dialog",
+  "first": 433,
+  "last": 434,
+  "speaker": "杏子",
+  "text": "あーあッ、どっかにおもしろい記事《ネ　タ》\n転がってないかしら…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0164",
+  "kind": "dialog",
+  "first": 435,
+  "last": 436,
+  "speaker": "杏子",
+  "text": "生徒会の副会長の汚職《おしょく》は\nこの間、取り上げたしなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0165",
+  "kind": "dialog",
+  "first": 437,
+  "last": 438,
+  "speaker": "杏子",
+  "text": "学校に、怪盗《かいとう》からの予告状とか、\nテロリストとか来ないかしら。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0166",
+  "kind": "dialog",
+  "first": 439,
+  "last": 440,
+  "speaker": "京一",
+  "text": "あのなァ…。ここは、\n中近東《ちゅうきんとう》じゃねェんだから。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0167",
+  "kind": "dialog",
+  "first": 442,
+  "last": 443,
+  "speaker": "杏子",
+  "text": "あッ、あんた辻斬《つし゛き゛》りでも\nやってみない？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0168",
+  "kind": "dialog",
+  "first": 444,
+  "last": 444,
+  "speaker": "杏子",
+  "text": "そこらへんの不良狙ってさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0169",
+  "kind": "dialog",
+  "first": 445,
+  "last": 446,
+  "speaker": "京一",
+  "text": "お前、俺を犯罪者にする\nつもりかッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0170",
+  "kind": "dialog",
+  "first": 448,
+  "last": 448,
+  "speaker": "杏子",
+  "text": "ふんッ、意気地《い　く　し゛》がないわねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0171",
+  "kind": "dialog",
+  "first": 449,
+  "last": 449,
+  "speaker": "京一",
+  "text": "そういう問題じゃねェだろ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0172",
+  "kind": "dialog",
+  "first": 451,
+  "last": 451,
+  "speaker": "杏子",
+  "text": "{pr26}―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0173",
+  "kind": "dialog",
+  "first": 452,
+  "last": 453,
+  "speaker": "杏子",
+  "text": "今度は、この京一《ア　ホ》のいない時に\nゆっくり話しましょッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0174",
+  "kind": "dialog",
+  "first": 455,
+  "last": 455,
+  "speaker": "杏子",
+  "text": "じゃあねッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0175",
+  "kind": "dialog",
+  "first": 459,
+  "last": 459,
+  "speaker": "杏子",
+  "text": "あッ、そうだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0176",
+  "kind": "dialog",
+  "first": 461,
+  "last": 461,
+  "speaker": "杏子",
+  "text": "これ、あげるわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0177",
+  "kind": "dialog",
+  "first": 463,
+  "last": 464,
+  "speaker": "杏子",
+  "text": "新聞部《う　ち》が発行《た゛》している新聞―――。\n読んどいてッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0178",
+  "kind": "dialog",
+  "first": 465,
+  "last": 465,
+  "speaker": "杏子",
+  "text": "それじゃ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0179",
+  "kind": "dialog",
+  "first": 470,
+  "last": 470,
+  "speaker": "京一",
+  "text": "アン子、まっすぐ帰れよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0180",
+  "kind": "dialog",
+  "first": 471,
+  "last": 472,
+  "speaker": "京一",
+  "text": "腹いせに下級生なんて\n襲うんじゃねェ―――どわッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0181",
+  "kind": "dialog",
+  "first": 478,
+  "last": 478,
+  "speaker": "京一",
+  "text": "がッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0182",
+  "kind": "dialog",
+  "first": 479,
+  "last": 479,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0183",
+  "kind": "dialog",
+  "first": 480,
+  "last": 480,
+  "speaker": "京一",
+  "text": "くッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0184",
+  "kind": "dialog",
+  "first": 482,
+  "last": 483,
+  "speaker": "京一",
+  "text": "クソッ、アイツおもいっきり\n黒板消し投げつけやがって…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0185",
+  "kind": "dialog",
+  "first": 484,
+  "last": 485,
+  "speaker": "京一",
+  "text": "当たりドコロ悪くて、\n死んだらどーするつもりなんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0186",
+  "kind": "dialog",
+  "first": 486,
+  "last": 486,
+  "speaker": "京一",
+  "text": "いてて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0187",
+  "kind": "dialog",
+  "first": 490,
+  "last": 491,
+  "speaker": "醍醐",
+  "text": "まったく、お前は\n見てて飽きん男だよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0188",
+  "kind": "dialog",
+  "first": 492,
+  "last": 493,
+  "speaker": "京一",
+  "text": "醍醐…。なんだ、お前ッ。\nいつから、そこに…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0189",
+  "kind": "dialog",
+  "first": 495,
+  "last": 495,
+  "speaker": "醍醐",
+  "text": "そうだなァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0190",
+  "kind": "dialog",
+  "first": 496,
+  "last": 497,
+  "speaker": "醍醐",
+  "text": "げッ、アン子ッ―――の\nあたりからか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0191",
+  "kind": "dialog",
+  "first": 498,
+  "last": 499,
+  "speaker": "京一",
+  "text": "お前な―――、\nそれじゃ、助け舟ぐらいだせよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0192",
+  "kind": "dialog",
+  "first": 501,
+  "last": 501,
+  "speaker": "醍醐",
+  "text": "はははッ、悪い悪い。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0193",
+  "kind": "dialog",
+  "first": 502,
+  "last": 503,
+  "speaker": "醍醐",
+  "text": "見ていたら、あんまり\nおもしろかったんでな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0194",
+  "kind": "dialog",
+  "first": 506,
+  "last": 506,
+  "speaker": "京一",
+  "text": "チッ、どいつもこいつも。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0195",
+  "kind": "dialog",
+  "first": 507,
+  "last": 507,
+  "speaker": "京一",
+  "text": "お前、部活じゃねェのかよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0196",
+  "kind": "dialog",
+  "first": 508,
+  "last": 509,
+  "speaker": "京一",
+  "text": "それとも、ついに格闘技オタクの\n部長が、部員の首でも折って、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0197",
+  "kind": "dialog",
+  "first": 510,
+  "last": 511,
+  "speaker": "京一",
+  "text": "レスリング部は、\n廃部にでもなったか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0198",
+  "kind": "dialog",
+  "first": 514,
+  "last": 514,
+  "speaker": "醍醐",
+  "text": "はははッ。残念ながら、まだだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0199",
+  "kind": "dialog",
+  "first": 515,
+  "last": 515,
+  "speaker": "京一",
+  "text": "ふんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0200",
+  "kind": "dialog",
+  "first": 517,
+  "last": 517,
+  "speaker": "醍醐",
+  "text": "そうだ、京一。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0201",
+  "kind": "dialog",
+  "first": 518,
+  "last": 519,
+  "speaker": "醍醐",
+  "text": "ちょっと、{pr02}を\n借りていいか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0202",
+  "kind": "dialog",
+  "first": 520,
+  "last": 520,
+  "speaker": "京一",
+  "text": "ん……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0203",
+  "kind": "dialog",
+  "first": 521,
+  "last": 521,
+  "speaker": "京一",
+  "text": "はは～ん…なるほどな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0204",
+  "kind": "dialog",
+  "first": 522,
+  "last": 522,
+  "speaker": "醍醐",
+  "text": "何がだ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0205",
+  "kind": "dialog",
+  "first": 523,
+  "last": 523,
+  "speaker": "京一",
+  "text": "昨日の事か。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0206",
+  "kind": "dialog",
+  "first": 525,
+  "last": 525,
+  "speaker": "醍醐",
+  "text": "昨日の事？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0207",
+  "kind": "dialog",
+  "first": 526,
+  "last": 526,
+  "speaker": "京一",
+  "text": "あァ、昨日の事さ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0208",
+  "kind": "dialog",
+  "first": 527,
+  "last": 527,
+  "speaker": "醍醐",
+  "text": "何の事だ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0209",
+  "kind": "dialog",
+  "first": 530,
+  "last": 531,
+  "speaker": "京一",
+  "text": "とぼけるなよ。まったく…\nウソのつけねェヤツだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0210",
+  "kind": "dialog",
+  "first": 532,
+  "last": 532,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0211",
+  "kind": "dialog",
+  "first": 533,
+  "last": 534,
+  "speaker": "京一",
+  "text": "お前がそうやって、\nニヤニヤしてるときは、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0212",
+  "kind": "dialog",
+  "first": 535,
+  "last": 536,
+  "speaker": "京一",
+  "text": "プロレス中継観ているときか、\nウソついてるときしかねェだろッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0213",
+  "kind": "dialog",
+  "first": 538,
+  "last": 539,
+  "speaker": "京一",
+  "text": "さては、お前。昨日、最初から\n見てやがったな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0214",
+  "kind": "dialog",
+  "first": 541,
+  "last": 542,
+  "speaker": "京一",
+  "text": "大方《おおかた》、俺と佐久間がやり合うのを\n見るつもりだったんだろうが…",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0215",
+  "kind": "dialog",
+  "first": 543,
+  "last": 543,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0216",
+  "kind": "dialog",
+  "first": 544,
+  "last": 545,
+  "speaker": "京一",
+  "text": "こいつ―――{pr00}の技に\n興味をもった…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0217",
+  "kind": "dialog",
+  "first": 547,
+  "last": 547,
+  "speaker": "京一",
+  "text": "そんなトコじゃねェのか、醍醐。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0218",
+  "kind": "dialog",
+  "first": 550,
+  "last": 550,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0219",
+  "kind": "dialog",
+  "first": 551,
+  "last": 551,
+  "speaker": "醍醐",
+  "text": "まったく、お前には驚かされるよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0220",
+  "kind": "dialog",
+  "first": 552,
+  "last": 553,
+  "speaker": "醍醐",
+  "text": "それだけ、頭がキレながら、学校の\n成績は最悪っていうんだからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0221",
+  "kind": "dialog",
+  "first": 554,
+  "last": 555,
+  "speaker": "京一",
+  "text": "お前なァ。ホめるか、けなすか\nどっちかにしろッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0222",
+  "kind": "dialog",
+  "first": 556,
+  "last": 557,
+  "speaker": "京一",
+  "text": "それに、最《・》悪《・》ってなナンだ、\n最《・》悪《・》ってなァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0223",
+  "kind": "dialog",
+  "first": 558,
+  "last": 559,
+  "speaker": "京一",
+  "text": "せめて、おもわしくないとか、\nかんばしくないとかいえッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0224",
+  "kind": "dialog",
+  "first": 561,
+  "last": 562,
+  "speaker": "醍醐",
+  "text": "はははッ。\n俺は、良い友達をもったよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0225",
+  "kind": "dialog",
+  "first": 563,
+  "last": 563,
+  "speaker": "京一",
+  "text": "ふんッ。やかましいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0226",
+  "kind": "dialog",
+  "first": 565,
+  "last": 566,
+  "speaker": "醍醐",
+  "text": "まァ、そこまで判ってるなら\n話が早い―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0227",
+  "kind": "dialog",
+  "first": 567,
+  "last": 568,
+  "speaker": "醍醐",
+  "text": "{pr02}。\nそういう事なんだ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0228",
+  "kind": "dialog",
+  "first": 570,
+  "last": 571,
+  "speaker": "醍醐",
+  "text": "すまんが、ちょっと、\n俺につきあってくれないか？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0229",
+  "kind": "dialog",
+  "first": 574,
+  "last": 575,
+  "speaker": "醍醐",
+  "text": "いッ、いや…。そういった\n意味じゃなくてだな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0230",
+  "kind": "dialog",
+  "first": 576,
+  "last": 576,
+  "speaker": "京一",
+  "text": "醍醐、イイじゃねェか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0231",
+  "kind": "dialog",
+  "first": 577,
+  "last": 578,
+  "speaker": "京一",
+  "text": "いつでもＯＫッて事に\n変わりはねェだろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0232",
+  "kind": "dialog",
+  "first": 580,
+  "last": 580,
+  "speaker": "醍醐",
+  "text": "おッ、俺はだな…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0233",
+  "kind": "dialog",
+  "first": 583,
+  "last": 584,
+  "speaker": "醍醐",
+  "text": "まァ、そういうな。\n時間は取らせんよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0234",
+  "kind": "dialog",
+  "first": 587,
+  "last": 588,
+  "speaker": "醍醐",
+  "text": "そうか…。\n話の判る男で助かるよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0235",
+  "kind": "dialog",
+  "first": 589,
+  "last": 589,
+  "speaker": "醍醐",
+  "text": "じゃ、ついてきてくれ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0236",
+  "kind": "dialog",
+  "first": 592,
+  "last": 592,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0237",
+  "kind": "dialog",
+  "first": 593,
+  "last": 594,
+  "speaker": "醍醐",
+  "text": "快《こころよ》く、とはいかないだろうが\n一緒に来てくれないか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0238",
+  "kind": "dialog",
+  "first": 596,
+  "last": 596,
+  "speaker": "醍醐",
+  "text": "俺は、別に―――。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0239",
+  "kind": "dialog",
+  "first": 600,
+  "last": 601,
+  "speaker": "京一",
+  "text": "あーッ、ゴチャゴチャと\n男のクセにうるせェなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0240",
+  "kind": "dialog",
+  "first": 602,
+  "last": 603,
+  "speaker": "京一",
+  "text": "いちいち、相手にお伺いたてる\nようなコトじゃねェだろッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0241",
+  "kind": "dialog",
+  "first": 604,
+  "last": 605,
+  "speaker": "京一",
+  "text": "{pr00}。お前もおとなしく\n醍醐についてきゃイイんだよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0242",
+  "kind": "dialog",
+  "first": 607,
+  "last": 608,
+  "speaker": "京一",
+  "text": "醍醐―――ッ。{pr00}を\nドコに連れてくつもりなんだ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0243",
+  "kind": "dialog",
+  "first": 609,
+  "last": 610,
+  "speaker": "醍醐",
+  "text": "あッ、あァ…。\nレスリング部の部室だが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0244",
+  "kind": "dialog",
+  "first": 612,
+  "last": 613,
+  "speaker": "京一",
+  "text": "よしッ、\n行くぜ、{pr00}ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0245",
+  "kind": "dialog",
+  "first": 615,
+  "last": 616,
+  "speaker": "醍醐",
+  "text": "おッ、おいッ。京一ッ。\nおいッ――――――。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s006-0246",
+  "kind": "caption",
+  "first": 625,
+  "last": 625,
+  "speaker": null,
+  "text": "レスリング部―――部室",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s006-0247",
+  "kind": "dialog",
+  "first": 627,
+  "last": 627,
+  "speaker": "京一",
+  "text": "ここも、相変わらずだな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0248",
+  "kind": "dialog",
+  "first": 629,
+  "last": 630,
+  "speaker": "京一",
+  "text": "ん―――？\n他の部員はどうしたんだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0249",
+  "kind": "dialog",
+  "first": 633,
+  "last": 633,
+  "speaker": "醍醐",
+  "text": "うむ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0250",
+  "kind": "dialog",
+  "first": 634,
+  "last": 635,
+  "speaker": "醍醐",
+  "text": "昨日の夜、佐久間と他校生が\n歌舞伎町《かふ゛きちょう》でモメてな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0251",
+  "kind": "dialog",
+  "first": 636,
+  "last": 637,
+  "speaker": "京一",
+  "text": "昨日っていや、\n{pr00}と―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0252",
+  "kind": "dialog",
+  "first": 638,
+  "last": 638,
+  "speaker": "醍醐",
+  "text": "ああ、その帰りさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0253",
+  "kind": "dialog",
+  "first": 639,
+  "last": 639,
+  "speaker": "京一",
+  "text": "ちッ、あのバカ野郎ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0254",
+  "kind": "dialog",
+  "first": 641,
+  "last": 642,
+  "speaker": "醍醐",
+  "text": "その件で、相手の学校とＰＴＡから\n学校に苦情が来たらしくてな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0255",
+  "kind": "dialog",
+  "first": 643,
+  "last": 644,
+  "speaker": "醍醐",
+  "text": "処分はまだ出てないが、自主謹慎《し゛しゅきんしん》の\n意味も込めて、しばらく休部さ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0256",
+  "kind": "dialog",
+  "first": 647,
+  "last": 648,
+  "speaker": "京一",
+  "text": "んなの、しらばっくれちまえば\nイイじゃねェかよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0257",
+  "kind": "dialog",
+  "first": 649,
+  "last": 649,
+  "speaker": "醍醐",
+  "text": "はははッ。そうもいくまい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0258",
+  "kind": "dialog",
+  "first": 651,
+  "last": 652,
+  "speaker": "京一",
+  "text": "まったく―――、\nお前はカタすぎるぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0259",
+  "kind": "dialog",
+  "first": 655,
+  "last": 656,
+  "speaker": "醍醐",
+  "text": "そういうな、京一。\nそれよりも―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0260",
+  "kind": "dialog",
+  "first": 658,
+  "last": 659,
+  "speaker": "醍醐",
+  "text": "お前、いつまでここに\nいるつもりなんだ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0261",
+  "kind": "dialog",
+  "first": 660,
+  "last": 660,
+  "speaker": "京一",
+  "text": "かァ―――ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0262",
+  "kind": "dialog",
+  "first": 661,
+  "last": 662,
+  "speaker": "京一",
+  "text": "そこが、カテェってんだよッ。\nいいじゃねェか、別に。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0263",
+  "kind": "dialog",
+  "first": 664,
+  "last": 664,
+  "speaker": "醍醐",
+  "text": "まったく、お前って奴は…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0264",
+  "kind": "dialog",
+  "first": 666,
+  "last": 667,
+  "speaker": "醍醐",
+  "text": "仕方ない。行けといって行く\n男じゃないか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0265",
+  "kind": "dialog",
+  "first": 668,
+  "last": 668,
+  "speaker": "京一",
+  "text": "ふんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0266",
+  "kind": "dialog",
+  "first": 670,
+  "last": 671,
+  "speaker": "醍醐",
+  "text": "その代わり―――、\n手を出すなよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0267",
+  "kind": "dialog",
+  "first": 672,
+  "last": 673,
+  "speaker": "京一",
+  "text": "誰が頼まれて、猛獣の闘いに、\nチョッカイ出すかよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0268",
+  "kind": "dialog",
+  "first": 674,
+  "last": 674,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0269",
+  "kind": "dialog",
+  "first": 675,
+  "last": 676,
+  "speaker": "京一",
+  "text": "それよりも、お前…、\n微笑《わ　ら》ってんな？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0270",
+  "kind": "dialog",
+  "first": 677,
+  "last": 678,
+  "speaker": "醍醐",
+  "text": "あァ、強いヤツを眼にすると\n自然に顔が緩《ゆる》んでくる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0271",
+  "kind": "dialog",
+  "first": 679,
+  "last": 679,
+  "speaker": "醍醐",
+  "text": "{pr02}――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s006-0272",
+  "kind": "dialog",
+  "first": 681,
+  "last": 682,
+  "speaker": "醍醐",
+  "text": "悪いが、お前が何といおうと\n俺と、闘《たたか》ってもらうぞッ！！",
+  "end": "wc",
+  "eol": ""
+ }
+]

@@ -1,9 +1,11 @@
 """ROM -> patched ROM -> xdelta.  Usage: .venv/Scripts/python tools/build.py"""
+import json
 from pathlib import Path
 
 import ndspy.rom
 
 import pak
+import scenario
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'out'
@@ -26,6 +28,8 @@ import subprocess
 
 def main():
     rom, p = load()
+    glossary = json.loads((ROOT / 'glossary.json').read_text('utf-8'))
+    scenario.insert_all(p, ROOT / 'text', glossary['speakers'])
     rom.setFileByName('main.pak', pak.build(p))
     OUT.mkdir(exist_ok=True)
     out = OUT / 'tmgk-en.nds'

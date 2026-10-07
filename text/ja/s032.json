@@ -1,0 +1,6012 @@
+[
+ {
+  "id": "s032-0001",
+  "kind": "caption",
+  "first": 7,
+  "last": 7,
+  "speaker": null,
+  "text": "桜塚高校―――放課後",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s032-0002",
+  "kind": "dialog",
+  "first": 8,
+  "last": 8,
+  "speaker": "男生徒",
+  "text": "よ…、よお。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0003",
+  "kind": "dialog",
+  "first": 9,
+  "last": 10,
+  "speaker": "男生徒",
+  "text": "声が…、\n聞こえたから…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0004",
+  "kind": "dialog",
+  "first": 11,
+  "last": 11,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0005",
+  "kind": "dialog",
+  "first": 12,
+  "last": 12,
+  "speaker": "男生徒",
+  "text": "まだ、帰らないのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0006",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0007",
+  "kind": "dialog",
+  "first": 14,
+  "last": 14,
+  "speaker": "男生徒",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0008",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "男生徒",
+  "text": "いい唄だな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0009",
+  "kind": "dialog",
+  "first": 16,
+  "last": 16,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0010",
+  "kind": "dialog",
+  "first": 17,
+  "last": 18,
+  "speaker": "男生徒",
+  "text": "い、いや、さっき、比良坂《ひらさか》が\n歌ってた唄《うた》だよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0011",
+  "kind": "dialog",
+  "first": 19,
+  "last": 20,
+  "speaker": "男生徒",
+  "text": "なんか上手くいえないけど、\n胸が切なくなる…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0012",
+  "kind": "dialog",
+  "first": 21,
+  "last": 21,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0013",
+  "kind": "dialog",
+  "first": 26,
+  "last": 26,
+  "speaker": "男生徒",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0014",
+  "kind": "dialog",
+  "first": 27,
+  "last": 27,
+  "speaker": "男生徒",
+  "text": "あのさ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0015",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "男生徒",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0016",
+  "kind": "dialog",
+  "first": 29,
+  "last": 30,
+  "speaker": "男生徒",
+  "text": "比良坂って、今、\n付き合ってる奴いるのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0017",
+  "kind": "dialog",
+  "first": 31,
+  "last": 31,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0018",
+  "kind": "dialog",
+  "first": 32,
+  "last": 32,
+  "speaker": "男生徒",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0019",
+  "kind": "dialog",
+  "first": 33,
+  "last": 33,
+  "speaker": "男生徒",
+  "text": "そうか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0020",
+  "kind": "dialog",
+  "first": 35,
+  "last": 35,
+  "speaker": "比良坂",
+  "text": "あの唄―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0021",
+  "kind": "dialog",
+  "first": 36,
+  "last": 36,
+  "speaker": "男生徒",
+  "text": "え…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0022",
+  "kind": "dialog",
+  "first": 39,
+  "last": 39,
+  "speaker": "比良坂",
+  "text": "あの唄は、悲しみの唄…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0023",
+  "kind": "dialog",
+  "first": 40,
+  "last": 40,
+  "speaker": "男生徒",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0024",
+  "kind": "dialog",
+  "first": 41,
+  "last": 42,
+  "speaker": "比良坂",
+  "text": "人を恋焦《こ》がれても、決して\n叶《かな》う事のない少女の唄。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0025",
+  "kind": "dialog",
+  "first": 43,
+  "last": 44,
+  "speaker": "比良坂",
+  "text": "誰からも愛されず、\n誰も愛する事なく…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0026",
+  "kind": "dialog",
+  "first": 45,
+  "last": 45,
+  "speaker": "男生徒",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0027",
+  "kind": "dialog",
+  "first": 46,
+  "last": 47,
+  "speaker": "男生徒",
+  "text": "なんて名前の唄なんだ？\nその唄…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0028",
+  "kind": "dialog",
+  "first": 48,
+  "last": 48,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0029",
+  "kind": "dialog",
+  "first": 49,
+  "last": 49,
+  "speaker": "比良坂",
+  "text": "その唄の…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0030",
+  "kind": "dialog",
+  "first": 52,
+  "last": 52,
+  "speaker": "比良坂",
+  "text": "その唄の名前はね―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0031",
+  "kind": "caption",
+  "first": 71,
+  "last": 71,
+  "speaker": null,
+  "text": "３―Ｃ教室―――放課後",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s032-0032",
+  "kind": "dialog",
+  "first": 72,
+  "last": 72,
+  "speaker": "女生徒",
+  "text": "せんせー、さよならー。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0033",
+  "kind": "dialog",
+  "first": 73,
+  "last": 73,
+  "speaker": "女生徒",
+  "text": "さよならー。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0034",
+  "kind": "dialog",
+  "first": 75,
+  "last": 76,
+  "speaker": "マリア",
+  "text": "フフフッ、さようなら。\n気を付けて帰るんですよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0035",
+  "kind": "dialog",
+  "first": 77,
+  "last": 77,
+  "speaker": "女生徒",
+  "text": "は～い。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0036",
+  "kind": "dialog",
+  "first": 78,
+  "last": 78,
+  "speaker": "マリア",
+  "text": "あッ、{pm}クン。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0037",
+  "kind": "dialog",
+  "first": 82,
+  "last": 82,
+  "speaker": "マリア",
+  "text": "あッ、{pm}クン。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0038",
+  "kind": "dialog",
+  "first": 88,
+  "last": 88,
+  "speaker": "マリア",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0039",
+  "kind": "dialog",
+  "first": 90,
+  "last": 91,
+  "speaker": "マリア",
+  "text": "いえ…、\nやっぱりいいわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0040",
+  "kind": "dialog",
+  "first": 93,
+  "last": 93,
+  "speaker": "マリア",
+  "text": "気をつけて帰りなさい。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0041",
+  "kind": "dialog",
+  "first": 98,
+  "last": 99,
+  "speaker": "マリア",
+  "text": "後で、職員室へ来て。\n話があるの…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0042",
+  "kind": "dialog",
+  "first": 102,
+  "last": 102,
+  "speaker": "マリア",
+  "text": "フフフ…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0043",
+  "kind": "dialog",
+  "first": 104,
+  "last": 105,
+  "speaker": "マリア",
+  "text": "{pm}クン…。\nふざけないで。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0044",
+  "kind": "dialog",
+  "first": 106,
+  "last": 107,
+  "speaker": "マリア",
+  "text": "センセイは、真面目に\nいってるのよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0045",
+  "kind": "dialog",
+  "first": 110,
+  "last": 110,
+  "speaker": "マリア",
+  "text": "フフフ…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0046",
+  "kind": "dialog",
+  "first": 113,
+  "last": 113,
+  "speaker": "マリア",
+  "text": "フフフ…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0047",
+  "kind": "dialog",
+  "first": 116,
+  "last": 117,
+  "speaker": "マリア",
+  "text": "どうかしたの…。\nセンセイの事嫌い？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0048",
+  "kind": "dialog",
+  "first": 120,
+  "last": 121,
+  "speaker": "マリア",
+  "text": "フフフ…。\nありがと、{pm}クン。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0049",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "マリア",
+  "text": "フフフ…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0050",
+  "kind": "dialog",
+  "first": 127,
+  "last": 128,
+  "speaker": "マリア",
+  "text": "フフフ。\n{pm}クンって、面白いコね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0051",
+  "kind": "dialog",
+  "first": 131,
+  "last": 131,
+  "speaker": "マリア",
+  "text": "{pm}クンに限らず…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0052",
+  "kind": "dialog",
+  "first": 132,
+  "last": 133,
+  "speaker": "マリア",
+  "text": "センセイは、この学園《か゛っこう》の\n生徒《みんな》の事スキよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0053",
+  "kind": "dialog",
+  "first": 134,
+  "last": 134,
+  "speaker": "マリア",
+  "text": "フフフ…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0054",
+  "kind": "dialog",
+  "first": 137,
+  "last": 137,
+  "speaker": "マリア",
+  "text": "そう…わかったわ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0055",
+  "kind": "dialog",
+  "first": 139,
+  "last": 139,
+  "speaker": "京一",
+  "text": "{pr00}ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0056",
+  "kind": "dialog",
+  "first": 140,
+  "last": 140,
+  "speaker": "マリア",
+  "text": "じゃあね、{pm}クン。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0057",
+  "kind": "dialog",
+  "first": 145,
+  "last": 145,
+  "speaker": "京一",
+  "text": "ん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0058",
+  "kind": "dialog",
+  "first": 146,
+  "last": 146,
+  "speaker": "京一",
+  "text": "どうしたんだ、マリアせんせ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0059",
+  "kind": "dialog",
+  "first": 149,
+  "last": 150,
+  "speaker": "京一",
+  "text": "{pr00}―――、\nお前ナニいったんだよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0060",
+  "kind": "dialog",
+  "first": 153,
+  "last": 153,
+  "speaker": "京一",
+  "text": "お前も、懲《こ》りねェ奴だなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0061",
+  "kind": "dialog",
+  "first": 155,
+  "last": 155,
+  "speaker": "京一",
+  "text": "まァ、なんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0062",
+  "kind": "dialog",
+  "first": 156,
+  "last": 157,
+  "speaker": "京一",
+  "text": "なんにせよ、あんな美人に\n話かけられるってェのは、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0063",
+  "kind": "dialog",
+  "first": 158,
+  "last": 158,
+  "speaker": "京一",
+  "text": "男としてイイ気分だからなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0064",
+  "kind": "dialog",
+  "first": 160,
+  "last": 161,
+  "speaker": "京一",
+  "text": "お前が、血迷う気持ちも\nわからねェじゃねーがな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0065",
+  "kind": "dialog",
+  "first": 162,
+  "last": 162,
+  "speaker": "京一",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0066",
+  "kind": "dialog",
+  "first": 163,
+  "last": 163,
+  "speaker": "女生徒の声",
+  "text": "京一の場合―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0067",
+  "kind": "dialog",
+  "first": 164,
+  "last": 165,
+  "speaker": "女生徒の声",
+  "text": "下心が服着て歩いてる\nようなもんだけどね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0068",
+  "kind": "dialog",
+  "first": 168,
+  "last": 168,
+  "speaker": "京一",
+  "text": "…まッ、いいけどよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0069",
+  "kind": "dialog",
+  "first": 170,
+  "last": 171,
+  "speaker": "京一",
+  "text": "なんにせよ、あんな美人に\n話かけられるってェのは、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0070",
+  "kind": "dialog",
+  "first": 172,
+  "last": 172,
+  "speaker": "京一",
+  "text": "男としてイイ気分だからなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0071",
+  "kind": "dialog",
+  "first": 173,
+  "last": 174,
+  "speaker": "京一",
+  "text": "俺も、個人的に手とり足とり\n腰とり教えてもらいてェもんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0072",
+  "kind": "dialog",
+  "first": 175,
+  "last": 176,
+  "speaker": "女生徒の声",
+  "text": "京一の場合、\n下心ミエミエなんだよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0073",
+  "kind": "dialog",
+  "first": 179,
+  "last": 179,
+  "speaker": "京一",
+  "text": "なにニヤついてんだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0074",
+  "kind": "dialog",
+  "first": 181,
+  "last": 182,
+  "speaker": "京一",
+  "text": "さては、またヘンな事でも\nいったんだろ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0075",
+  "kind": "dialog",
+  "first": 184,
+  "last": 184,
+  "speaker": "京一",
+  "text": "デカいとか、モませろとか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0076",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "女生徒の声",
+  "text": "京一じゃあるまいし、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0077",
+  "kind": "dialog",
+  "first": 186,
+  "last": 187,
+  "speaker": "女生徒の声",
+  "text": "んな事あるわけ\nないだろッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0078",
+  "kind": "dialog",
+  "first": 189,
+  "last": 189,
+  "speaker": "京一",
+  "text": "",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0079",
+  "kind": "dialog",
+  "first": 192,
+  "last": 192,
+  "speaker": "京一",
+  "text": "あのなァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0080",
+  "kind": "dialog",
+  "first": 193,
+  "last": 193,
+  "speaker": "京一",
+  "text": "お前、俺の事、誤解してないか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0081",
+  "kind": "dialog",
+  "first": 195,
+  "last": 196,
+  "speaker": "京一",
+  "text": "いくらなんでも、マリアせんせに\n手ェだすワケねーだろッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0082",
+  "kind": "dialog",
+  "first": 197,
+  "last": 198,
+  "speaker": "女生徒の声",
+  "text": "京一の場合、どーだか\nわかんないだろ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0083",
+  "kind": "dialog",
+  "first": 201,
+  "last": 201,
+  "speaker": "京一",
+  "text": "なんだ、そりゃ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0084",
+  "kind": "dialog",
+  "first": 202,
+  "last": 203,
+  "speaker": "京一",
+  "text": "まさか、マリアせんせにも、そんな\n態度とったんじゃねェだろうな？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0085",
+  "kind": "dialog",
+  "first": 205,
+  "last": 205,
+  "speaker": "京一",
+  "text": "俺だったら―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0086",
+  "kind": "dialog",
+  "first": 206,
+  "last": 207,
+  "speaker": "京一",
+  "text": "あのデカい胸に\n甘えちゃうけどな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0087",
+  "kind": "dialog",
+  "first": 208,
+  "last": 208,
+  "speaker": "京一",
+  "text": "へへへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0088",
+  "kind": "dialog",
+  "first": 209,
+  "last": 210,
+  "speaker": "女生徒の声",
+  "text": "京一の場合、\n下心ミエミエなんだよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0089",
+  "kind": "dialog",
+  "first": 213,
+  "last": 213,
+  "speaker": "京一",
+  "text": "ナンだ、そりゃ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0090",
+  "kind": "dialog",
+  "first": 214,
+  "last": 215,
+  "speaker": "京一",
+  "text": "それで、母性本能でも、\nくすぐるつもりか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0091",
+  "kind": "dialog",
+  "first": 216,
+  "last": 216,
+  "speaker": "女生徒の声",
+  "text": "京一じゃあるまいし、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0092",
+  "kind": "dialog",
+  "first": 217,
+  "last": 218,
+  "speaker": "女生徒の声",
+  "text": "んな事あるわけ\nないだろッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0093",
+  "kind": "dialog",
+  "first": 220,
+  "last": 220,
+  "speaker": "京一",
+  "text": "{pr00}ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0094",
+  "kind": "dialog",
+  "first": 221,
+  "last": 221,
+  "speaker": "マリア",
+  "text": "それじゃ、後で。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0095",
+  "kind": "dialog",
+  "first": 226,
+  "last": 226,
+  "speaker": "京一",
+  "text": "ん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0096",
+  "kind": "dialog",
+  "first": 227,
+  "last": 227,
+  "speaker": "京一",
+  "text": "なんだ、呼び出しか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0097",
+  "kind": "dialog",
+  "first": 229,
+  "last": 229,
+  "speaker": "京一",
+  "text": "うらやましーねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0098",
+  "kind": "dialog",
+  "first": 230,
+  "last": 231,
+  "speaker": "京一",
+  "text": "なんにせよ、あんな美人に\n呼び出されるってのは、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0099",
+  "kind": "dialog",
+  "first": 232,
+  "last": 232,
+  "speaker": "京一",
+  "text": "男としてイイ気分だよなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0100",
+  "kind": "dialog",
+  "first": 233,
+  "last": 234,
+  "speaker": "京一",
+  "text": "俺も、個人的に手とり足とり\n腰とり教えてもらいてェもんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0101",
+  "kind": "dialog",
+  "first": 235,
+  "last": 235,
+  "speaker": "女生徒の声",
+  "text": "京一の場合―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0102",
+  "kind": "dialog",
+  "first": 236,
+  "last": 237,
+  "speaker": "女生徒の声",
+  "text": "教えてもらいたい意味が、\n違うだろッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0103",
+  "kind": "dialog",
+  "first": 240,
+  "last": 240,
+  "speaker": "京一",
+  "text": "―――小蒔ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0104",
+  "kind": "dialog",
+  "first": 242,
+  "last": 242,
+  "speaker": "京一",
+  "text": "お前…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0105",
+  "kind": "dialog",
+  "first": 243,
+  "last": 244,
+  "speaker": "京一",
+  "text": "人の話を立ち聞きするなんて\n趣味わりィぞッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0106",
+  "kind": "dialog",
+  "first": 249,
+  "last": 249,
+  "speaker": "小蒔",
+  "text": "べーッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0107",
+  "kind": "dialog",
+  "first": 250,
+  "last": 251,
+  "speaker": "小蒔",
+  "text": "でかい声で、そんな話\nしてる方が悪いんだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0108",
+  "kind": "dialog",
+  "first": 252,
+  "last": 252,
+  "speaker": "小蒔",
+  "text": "ネッ、葵。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0109",
+  "kind": "dialog",
+  "first": 256,
+  "last": 256,
+  "speaker": "美里",
+  "text": "うふふ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0110",
+  "kind": "dialog",
+  "first": 259,
+  "last": 259,
+  "speaker": "京一",
+  "text": "あのなァ、美里…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0111",
+  "kind": "dialog",
+  "first": 260,
+  "last": 261,
+  "speaker": "京一",
+  "text": "お前も、こんな男女《おとこおんな》のいう事\n真《ま》に受けるなよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0112",
+  "kind": "dialog",
+  "first": 262,
+  "last": 262,
+  "speaker": "小蒔",
+  "text": "なんだよォ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0113",
+  "kind": "dialog",
+  "first": 264,
+  "last": 265,
+  "speaker": "京一",
+  "text": "こいつは、ナンだ…、\nほらッ、見てわかんだろ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0114",
+  "kind": "dialog",
+  "first": 266,
+  "last": 267,
+  "speaker": "京一",
+  "text": "女の服なんか着てるが、\nきっと、男だぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0115",
+  "kind": "dialog",
+  "first": 268,
+  "last": 268,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0116",
+  "kind": "dialog",
+  "first": 270,
+  "last": 270,
+  "speaker": "京一",
+  "text": "その証拠に、胸がないッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0117",
+  "kind": "dialog",
+  "first": 271,
+  "last": 271,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0118",
+  "kind": "dialog",
+  "first": 272,
+  "last": 272,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0119",
+  "kind": "dialog",
+  "first": 273,
+  "last": 273,
+  "speaker": "小蒔",
+  "text": "京一くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0120",
+  "kind": "dialog",
+  "first": 275,
+  "last": 275,
+  "speaker": "京一",
+  "text": "なんだい、美少年。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0121",
+  "kind": "dialog",
+  "first": 276,
+  "last": 276,
+  "speaker": "小蒔",
+  "text": "ボクは、チョット誤解してたよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0122",
+  "kind": "dialog",
+  "first": 277,
+  "last": 278,
+  "speaker": "小蒔",
+  "text": "キミの事、アホだアホだって\nおもってたけど、間違ってた。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0123",
+  "kind": "dialog",
+  "first": 280,
+  "last": 281,
+  "speaker": "京一",
+  "text": "うんうん。\n過《あやま》ちは、誰にでもあるもんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0124",
+  "kind": "dialog",
+  "first": 282,
+  "last": 283,
+  "speaker": "京一",
+  "text": "問題は、それに気付くか\nどうかだからな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0125",
+  "kind": "dialog",
+  "first": 286,
+  "last": 287,
+  "speaker": "京一",
+  "text": "俺のように、完璧な人間は\nナカナカいるもんじゃないぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0126",
+  "kind": "dialog",
+  "first": 288,
+  "last": 288,
+  "speaker": "京一",
+  "text": "なッ、{pr00}。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0127",
+  "kind": "dialog",
+  "first": 290,
+  "last": 291,
+  "speaker": "京一",
+  "text": "そんな風にいわれると、\nチョット気持ち悪いが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0128",
+  "kind": "dialog",
+  "first": 292,
+  "last": 293,
+  "speaker": "京一",
+  "text": "まァ、イイ男はイイ男を\n知るってヤツよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0129",
+  "kind": "dialog",
+  "first": 295,
+  "last": 295,
+  "speaker": "京一",
+  "text": "わははははははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0130",
+  "kind": "dialog",
+  "first": 296,
+  "last": 296,
+  "speaker": "小蒔",
+  "text": "なんか、熱出そ…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0131",
+  "kind": "dialog",
+  "first": 299,
+  "last": 300,
+  "speaker": "京一",
+  "text": "いやァ、それほどでも…、\nあるけどな。へへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0132",
+  "kind": "dialog",
+  "first": 302,
+  "last": 303,
+  "speaker": "京一",
+  "text": "お前なら、わかってくれると\nおもってたぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0133",
+  "kind": "dialog",
+  "first": 305,
+  "last": 306,
+  "speaker": "京一",
+  "text": "それに引き替え、\nコイツはなァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0134",
+  "kind": "dialog",
+  "first": 307,
+  "last": 307,
+  "speaker": "小蒔",
+  "text": "ナンだよォ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0135",
+  "kind": "dialog",
+  "first": 310,
+  "last": 310,
+  "speaker": "京一",
+  "text": "あッ、お前バカにしてんなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0136",
+  "kind": "dialog",
+  "first": 312,
+  "last": 312,
+  "speaker": "京一",
+  "text": "ちッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0137",
+  "kind": "dialog",
+  "first": 313,
+  "last": 314,
+  "speaker": "京一",
+  "text": "お前だけは、俺の事わかって\nくれるとおもったんだけどな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0138",
+  "kind": "dialog",
+  "first": 315,
+  "last": 316,
+  "speaker": "京一",
+  "text": "俺の良さがわかんねェとは、\nカワイそうな奴らだぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0139",
+  "kind": "dialog",
+  "first": 317,
+  "last": 318,
+  "speaker": "小蒔",
+  "text": "別にィ。\nわかりたいともおもわないね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0140",
+  "kind": "dialog",
+  "first": 320,
+  "last": 321,
+  "speaker": "京一",
+  "text": "お前なら、わかってくれると\nおもってたぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0141",
+  "kind": "dialog",
+  "first": 323,
+  "last": 324,
+  "speaker": "京一",
+  "text": "それに引き替え、\nコイツはなァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0142",
+  "kind": "dialog",
+  "first": 325,
+  "last": 325,
+  "speaker": "小蒔",
+  "text": "ナンだよォ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0143",
+  "kind": "dialog",
+  "first": 328,
+  "last": 328,
+  "speaker": "京一",
+  "text": "ちッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0144",
+  "kind": "dialog",
+  "first": 329,
+  "last": 330,
+  "speaker": "京一",
+  "text": "お前だけは、俺の事わかって\nくれるとおもったんだけどな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0145",
+  "kind": "dialog",
+  "first": 331,
+  "last": 332,
+  "speaker": "京一",
+  "text": "俺の良さがわかんねェとは、\nカワイそうな奴らだぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0146",
+  "kind": "dialog",
+  "first": 333,
+  "last": 334,
+  "speaker": "小蒔",
+  "text": "別にィ。\nわかりたいともおもわないね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0147",
+  "kind": "dialog",
+  "first": 337,
+  "last": 337,
+  "speaker": "京一",
+  "text": "ちッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0148",
+  "kind": "dialog",
+  "first": 338,
+  "last": 339,
+  "speaker": "京一",
+  "text": "お前だけは、俺の事わかって\nくれるとおもったんだけどな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0149",
+  "kind": "dialog",
+  "first": 340,
+  "last": 341,
+  "speaker": "京一",
+  "text": "俺の良さがわかんねェとは、\nカワイそうな奴らだぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0150",
+  "kind": "dialog",
+  "first": 342,
+  "last": 343,
+  "speaker": "小蒔",
+  "text": "別にィ。\nわかりたいともおもわないね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0151",
+  "kind": "dialog",
+  "first": 346,
+  "last": 347,
+  "speaker": "京一",
+  "text": "まッ、男は、背の\nデカさじゃないからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0152",
+  "kind": "dialog",
+  "first": 348,
+  "last": 349,
+  "speaker": "京一",
+  "text": "気を落とさず生きていくこった。\nなッ、桜井くん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0153",
+  "kind": "dialog",
+  "first": 351,
+  "last": 351,
+  "speaker": "京一",
+  "text": "わははははははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0154",
+  "kind": "dialog",
+  "first": 354,
+  "last": 354,
+  "speaker": "小蒔",
+  "text": "えへへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0155",
+  "kind": "dialog",
+  "first": 355,
+  "last": 355,
+  "speaker": "京一",
+  "text": "わははははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0156",
+  "kind": "dialog",
+  "first": 356,
+  "last": 356,
+  "speaker": "小蒔",
+  "text": "あははははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0157",
+  "kind": "narration",
+  "first": 358,
+  "last": 358,
+  "speaker": null,
+  "text": "（ごそごそ）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0158",
+  "kind": "dialog",
+  "first": 359,
+  "last": 359,
+  "speaker": "京一",
+  "text": "わはははッ―――はッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0159",
+  "kind": "narration",
+  "first": 360,
+  "last": 360,
+  "speaker": null,
+  "text": "（ごそごそ）",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0160",
+  "kind": "dialog",
+  "first": 362,
+  "last": 363,
+  "speaker": "京一",
+  "text": "どわッ。こ、小蒔ッ。\nナンだ、その弓は。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0161",
+  "kind": "dialog",
+  "first": 367,
+  "last": 367,
+  "speaker": "小蒔",
+  "text": "京一…、死んでくれ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0162",
+  "kind": "dialog",
+  "first": 368,
+  "last": 369,
+  "speaker": "京一",
+  "text": "チッ、チョット待て。\n落ち着け小蒔ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0163",
+  "kind": "dialog",
+  "first": 371,
+  "last": 372,
+  "speaker": "小蒔",
+  "text": "キミみたいな男は\n全人類の女の敵だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0164",
+  "kind": "dialog",
+  "first": 373,
+  "last": 373,
+  "speaker": "京一",
+  "text": "う…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0165",
+  "kind": "dialog",
+  "first": 374,
+  "last": 375,
+  "speaker": "京一",
+  "text": "いくら、お前より俺の方が\n背もナ《・》ニ《・》も、デカいからって、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0166",
+  "kind": "dialog",
+  "first": 376,
+  "last": 376,
+  "speaker": "京一",
+  "text": "いきなり殺すってのは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0167",
+  "kind": "dialog",
+  "first": 379,
+  "last": 379,
+  "speaker": "小蒔",
+  "text": "ふふふふッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0168",
+  "kind": "dialog",
+  "first": 381,
+  "last": 381,
+  "speaker": "京一",
+  "text": "へへへへッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0169",
+  "kind": "dialog",
+  "first": 383,
+  "last": 383,
+  "speaker": "小蒔",
+  "text": "殺すッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0170",
+  "kind": "dialog",
+  "first": 387,
+  "last": 388,
+  "speaker": "京一",
+  "text": "あ―――ッ、\n醍醐が、女ナンパしてるッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0171",
+  "kind": "dialog",
+  "first": 389,
+  "last": 389,
+  "speaker": "小蒔",
+  "text": "えッ？―――あッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0172",
+  "kind": "dialog",
+  "first": 392,
+  "last": 393,
+  "speaker": "京一",
+  "text": "じゃあな、小蒔。\nまた明日、遊んでやるよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0173",
+  "kind": "dialog",
+  "first": 394,
+  "last": 394,
+  "speaker": "京一",
+  "text": "はははははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0174",
+  "kind": "dialog",
+  "first": 395,
+  "last": 395,
+  "speaker": "小蒔",
+  "text": "こらッ、待てッ、京一ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0175",
+  "kind": "dialog",
+  "first": 396,
+  "last": 396,
+  "speaker": "京一",
+  "text": "はははははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0176",
+  "kind": "dialog",
+  "first": 397,
+  "last": 397,
+  "speaker": "小蒔",
+  "text": "待てーッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0177",
+  "kind": "dialog",
+  "first": 399,
+  "last": 399,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0178",
+  "kind": "dialog",
+  "first": 400,
+  "last": 400,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0179",
+  "kind": "dialog",
+  "first": 403,
+  "last": 403,
+  "speaker": "美里",
+  "text": "ふふふッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0180",
+  "kind": "dialog",
+  "first": 405,
+  "last": 405,
+  "speaker": "美里",
+  "text": "あ―――、もうこんな時間。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0181",
+  "kind": "dialog",
+  "first": 407,
+  "last": 408,
+  "speaker": "美里",
+  "text": "ごめんね、{pr01}。\n私もそろそろいかなくちゃ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0182",
+  "kind": "dialog",
+  "first": 409,
+  "last": 409,
+  "speaker": "美里",
+  "text": "今日、生徒会だから…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0183",
+  "kind": "dialog",
+  "first": 411,
+  "last": 411,
+  "speaker": "美里",
+  "text": "それじゃあ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0184",
+  "kind": "caption",
+  "first": 422,
+  "last": 422,
+  "speaker": null,
+  "text": "１階廊下",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s032-0185",
+  "kind": "caption",
+  "first": 429,
+  "last": 429,
+  "speaker": null,
+  "text": "職員室",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s032-0186",
+  "kind": "dialog",
+  "first": 431,
+  "last": 432,
+  "speaker": "マリア",
+  "text": "フフフッ。\n来たわね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0187",
+  "kind": "dialog",
+  "first": 434,
+  "last": 435,
+  "speaker": "マリア",
+  "text": "そこの、空いている椅子に\n座って―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0188",
+  "kind": "dialog",
+  "first": 436,
+  "last": 437,
+  "speaker": "マリア",
+  "text": "他のセンセイ方は、会議中で\nいないから、大丈夫よ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0189",
+  "kind": "dialog",
+  "first": 439,
+  "last": 439,
+  "speaker": "マリア",
+  "text": "そう…いい？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0190",
+  "kind": "dialog",
+  "first": 441,
+  "last": 441,
+  "speaker": "マリア",
+  "text": "それじゃ―――、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0191",
+  "kind": "dialog",
+  "first": 443,
+  "last": 444,
+  "speaker": "マリア",
+  "text": "{pr27}、何でアナタが\n呼ばれたかわかる？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0192",
+  "kind": "dialog",
+  "first": 446,
+  "last": 446,
+  "speaker": "マリア",
+  "text": "フフフッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0193",
+  "kind": "dialog",
+  "first": 447,
+  "last": 448,
+  "speaker": "マリア",
+  "text": "その気持ちは、うれしいけど\n{pr27}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0194",
+  "kind": "dialog",
+  "first": 449,
+  "last": 450,
+  "speaker": "マリア",
+  "text": "アナタとワタシは、\n生徒と教師―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0195",
+  "kind": "dialog",
+  "first": 451,
+  "last": 452,
+  "speaker": "マリア",
+  "text": "そんな、特別な関係に\nなるワケにはいかないの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0196",
+  "kind": "dialog",
+  "first": 453,
+  "last": 453,
+  "speaker": "マリア",
+  "text": "ネッ、わかるでしょ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0197",
+  "kind": "dialog",
+  "first": 455,
+  "last": 455,
+  "speaker": "マリア",
+  "text": "フフフッ…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0198",
+  "kind": "dialog",
+  "first": 457,
+  "last": 457,
+  "speaker": "マリア",
+  "text": "フフフッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0199",
+  "kind": "dialog",
+  "first": 458,
+  "last": 459,
+  "speaker": "マリア",
+  "text": "{pr27}も、なんだか\n蓬莱寺クンに似てきたわね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0200",
+  "kind": "dialog",
+  "first": 461,
+  "last": 462,
+  "speaker": "マリア",
+  "text": "フフフッ。\nわからない？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0201",
+  "kind": "dialog",
+  "first": 464,
+  "last": 464,
+  "speaker": "マリア",
+  "text": "フフフッ、怒らないで。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0202",
+  "kind": "dialog",
+  "first": 465,
+  "last": 466,
+  "speaker": "マリア",
+  "text": "アナタの方に用がなくても、\nセンセイにはあるのよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0203",
+  "kind": "dialog",
+  "first": 468,
+  "last": 469,
+  "speaker": "マリア",
+  "text": "アナタを呼んだのは、\n他でもないわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0204",
+  "kind": "dialog",
+  "first": 471,
+  "last": 472,
+  "speaker": "マリア",
+  "text": "いつか、みんなで\nお花見に行ったでしょ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0205",
+  "kind": "dialog",
+  "first": 473,
+  "last": 473,
+  "speaker": "マリア",
+  "text": "その時のコトなの…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0206",
+  "kind": "dialog",
+  "first": 479,
+  "last": 479,
+  "speaker": "醍醐",
+  "text": "それにしても―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0207",
+  "kind": "dialog",
+  "first": 480,
+  "last": 481,
+  "speaker": "醍醐",
+  "text": "俺たちのこの《力》は、\nいったい…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0208",
+  "kind": "dialog",
+  "first": 482,
+  "last": 482,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0209",
+  "kind": "dialog",
+  "first": 485,
+  "last": 485,
+  "speaker": "杏子",
+  "text": "あんたたち…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0210",
+  "kind": "dialog",
+  "first": 486,
+  "last": 486,
+  "speaker": "小蒔",
+  "text": "アン子…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0211",
+  "kind": "dialog",
+  "first": 489,
+  "last": 490,
+  "speaker": "醍醐",
+  "text": "遠野、この事は、\n誰にもいうな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0212",
+  "kind": "dialog",
+  "first": 491,
+  "last": 491,
+  "speaker": "杏子",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0213",
+  "kind": "dialog",
+  "first": 492,
+  "last": 493,
+  "speaker": "醍醐",
+  "text": "先生―――、先生も\nお願いします。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0214",
+  "kind": "dialog",
+  "first": 494,
+  "last": 494,
+  "speaker": "醍醐",
+  "text": "この事は―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0215",
+  "kind": "dialog",
+  "first": 495,
+  "last": 496,
+  "speaker": "マリア",
+  "text": "アナタたちは、\nいったい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0216",
+  "kind": "dialog",
+  "first": 498,
+  "last": 499,
+  "speaker": "醍醐",
+  "text": "俺たちにも判らないんです。\n何故、こんな《力》が使えるのか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0217",
+  "kind": "dialog",
+  "first": 500,
+  "last": 500,
+  "speaker": "醍醐",
+  "text": "俺たちは―――ッ、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0218",
+  "kind": "dialog",
+  "first": 501,
+  "last": 501,
+  "speaker": "マリア",
+  "text": "わかりました…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0219",
+  "kind": "dialog",
+  "first": 502,
+  "last": 503,
+  "speaker": "マリア",
+  "text": "今日のコトは、ここだけの\n秘密にしておきましょう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0220",
+  "kind": "dialog",
+  "first": 504,
+  "last": 505,
+  "speaker": "マリア",
+  "text": "いずれ…、何か判る時が\n来るでしょう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0221",
+  "kind": "dialog",
+  "first": 506,
+  "last": 507,
+  "speaker": "マリア",
+  "text": "その時まで、このコトは\n誰にもいわないでおきます。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0222",
+  "kind": "dialog",
+  "first": 509,
+  "last": 509,
+  "speaker": "醍醐",
+  "text": "すいません…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0223",
+  "kind": "dialog",
+  "first": 514,
+  "last": 515,
+  "speaker": "マリア",
+  "text": "あれから、ずっと考えて\nいたんだけど、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0224",
+  "kind": "dialog",
+  "first": 516,
+  "last": 517,
+  "speaker": "マリア",
+  "text": "アナタたちのあの―――《力》と\nいうのかしら…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0225",
+  "kind": "dialog",
+  "first": 518,
+  "last": 518,
+  "speaker": "マリア",
+  "text": "あれは、なんなのかしら？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0226",
+  "kind": "dialog",
+  "first": 519,
+  "last": 520,
+  "speaker": "マリア",
+  "text": "超能力とは違うし、生まれもった\nものでもないようだし…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0227",
+  "kind": "dialog",
+  "first": 521,
+  "last": 521,
+  "speaker": "マリア",
+  "text": "アナタは、どう？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0228",
+  "kind": "dialog",
+  "first": 522,
+  "last": 522,
+  "speaker": "マリア",
+  "text": "《力》の源は何だとおもう？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0229",
+  "kind": "dialog",
+  "first": 523,
+  "last": 523,
+  "speaker": "マリア",
+  "text": "フフフッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0230",
+  "kind": "dialog",
+  "first": 524,
+  "last": 524,
+  "speaker": "マリア",
+  "text": "アナタはロマンチストね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0231",
+  "kind": "dialog",
+  "first": 525,
+  "last": 526,
+  "speaker": "マリア",
+  "text": "でも、もしかしたら、アナタの\nいうとおりかもしれないわ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0232",
+  "kind": "dialog",
+  "first": 527,
+  "last": 528,
+  "speaker": "マリア",
+  "text": "フフフッ。\nごめんなさい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0233",
+  "kind": "dialog",
+  "first": 529,
+  "last": 529,
+  "speaker": "マリア",
+  "text": "そうよね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0234",
+  "kind": "dialog",
+  "first": 530,
+  "last": 531,
+  "speaker": "マリア",
+  "text": "突然のコトだから、\nわからないわよね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0235",
+  "kind": "dialog",
+  "first": 532,
+  "last": 533,
+  "speaker": "マリア",
+  "text": "フフフッ。\n{pr27}らしいわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0236",
+  "kind": "dialog",
+  "first": 534,
+  "last": 534,
+  "speaker": "マリア",
+  "text": "そうね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0237",
+  "kind": "dialog",
+  "first": 535,
+  "last": 536,
+  "speaker": "マリア",
+  "text": "友達の存在っていうのは、\nそれだけで、力となるかもね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0238",
+  "kind": "dialog",
+  "first": 537,
+  "last": 537,
+  "speaker": "マリア",
+  "text": "ワタシの考えを聞きたいの？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0239",
+  "kind": "dialog",
+  "first": 538,
+  "last": 539,
+  "speaker": "マリア",
+  "text": "そう…。どうやら\nわからないみたいね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0240",
+  "kind": "dialog",
+  "first": 540,
+  "last": 540,
+  "speaker": "マリア",
+  "text": "落ち着いて、{pr27}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0241",
+  "kind": "dialog",
+  "first": 541,
+  "last": 541,
+  "speaker": "マリア",
+  "text": "センセイが悪かったわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0242",
+  "kind": "dialog",
+  "first": 542,
+  "last": 543,
+  "speaker": "マリア",
+  "text": "ごめんなさい…。\nヘンな事を聞いて。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0243",
+  "kind": "dialog",
+  "first": 544,
+  "last": 544,
+  "speaker": "マリア",
+  "text": "フフフッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0244",
+  "kind": "dialog",
+  "first": 545,
+  "last": 545,
+  "speaker": "マリア",
+  "text": "おもしろいわね、アナタは。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0245",
+  "kind": "dialog",
+  "first": 546,
+  "last": 546,
+  "speaker": "マリア",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0246",
+  "kind": "dialog",
+  "first": 547,
+  "last": 548,
+  "speaker": "マリア",
+  "text": "ワタシはね{pr27}…。\nこう思うの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0247",
+  "kind": "dialog",
+  "first": 549,
+  "last": 550,
+  "speaker": "マリア",
+  "text": "アナタたちの―――いいえ、\nアナタの《力》は、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0248",
+  "kind": "dialog",
+  "first": 551,
+  "last": 552,
+  "speaker": "マリア",
+  "text": "何かの鍵《・》なんじゃ\nないか…って。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0249",
+  "kind": "dialog",
+  "first": 553,
+  "last": 553,
+  "speaker": "マリア",
+  "text": "そう―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0250",
+  "kind": "dialog",
+  "first": 554,
+  "last": 555,
+  "speaker": "マリア",
+  "text": "例えば、何か別の大きな\n《力》を手に入れるための。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0251",
+  "kind": "dialog",
+  "first": 556,
+  "last": 556,
+  "speaker": "マリア",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0252",
+  "kind": "dialog",
+  "first": 557,
+  "last": 557,
+  "speaker": "マリア",
+  "text": "ネェ、{pr27}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0253",
+  "kind": "dialog",
+  "first": 559,
+  "last": 560,
+  "speaker": "マリア",
+  "text": "ちょっと、ここで\n服を脱いでくれる？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0254",
+  "kind": "dialog",
+  "first": 561,
+  "last": 561,
+  "speaker": "マリア",
+  "text": "アナタの体を見たいの…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0255",
+  "kind": "dialog",
+  "first": 563,
+  "last": 563,
+  "speaker": "マリア",
+  "text": "アリガト…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0256",
+  "kind": "dialog",
+  "first": 565,
+  "last": 565,
+  "speaker": "マリア",
+  "text": "それじゃ―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0257",
+  "kind": "dialog",
+  "first": 568,
+  "last": 568,
+  "speaker": "マリア",
+  "text": "―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0258",
+  "kind": "dialog",
+  "first": 575,
+  "last": 575,
+  "speaker": "犬神",
+  "text": "よォ、{pr29}じゃないか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0259",
+  "kind": "dialog",
+  "first": 576,
+  "last": 577,
+  "speaker": "犬神",
+  "text": "何だ、なんか悪さでも\nしたのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0260",
+  "kind": "dialog",
+  "first": 578,
+  "last": 578,
+  "speaker": "マリア",
+  "text": "犬神…センセイ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0261",
+  "kind": "dialog",
+  "first": 579,
+  "last": 580,
+  "speaker": "犬神",
+  "text": "ん？どうしました\nマリア先生。恐い顔して。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0262",
+  "kind": "dialog",
+  "first": 581,
+  "last": 581,
+  "speaker": "マリア",
+  "text": "いッ…いえ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0263",
+  "kind": "dialog",
+  "first": 582,
+  "last": 582,
+  "speaker": "犬神",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0264",
+  "kind": "dialog",
+  "first": 583,
+  "last": 583,
+  "speaker": "マリア",
+  "text": "何で、アナタがここに…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0265",
+  "kind": "dialog",
+  "first": 585,
+  "last": 585,
+  "speaker": "犬神",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0266",
+  "kind": "dialog",
+  "first": 586,
+  "last": 587,
+  "speaker": "犬神",
+  "text": "何で―――って、\nここは職員室ですよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0267",
+  "kind": "dialog",
+  "first": 588,
+  "last": 589,
+  "speaker": "犬神",
+  "text": "いやあ、僕がいくら物臭さな\n教師だからって、ひどいなあ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0268",
+  "kind": "dialog",
+  "first": 590,
+  "last": 590,
+  "speaker": "マリア",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0269",
+  "kind": "dialog",
+  "first": 591,
+  "last": 591,
+  "speaker": "犬神",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0270",
+  "kind": "dialog",
+  "first": 592,
+  "last": 593,
+  "speaker": "マリア",
+  "text": "{pm}クン。\nもう、行ってもいいわ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0271",
+  "kind": "dialog",
+  "first": 594,
+  "last": 595,
+  "speaker": "犬神",
+  "text": "あッ…。僕の事なら\n気にせず、話を続けて下さい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0272",
+  "kind": "dialog",
+  "first": 596,
+  "last": 597,
+  "speaker": "マリア",
+  "text": "{pm}クン、ありがとう。\nこの続きは、また今度…ね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0273",
+  "kind": "dialog",
+  "first": 598,
+  "last": 598,
+  "speaker": "犬神",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0274",
+  "kind": "dialog",
+  "first": 599,
+  "last": 599,
+  "speaker": "マリア",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0275",
+  "kind": "dialog",
+  "first": 601,
+  "last": 601,
+  "speaker": "犬神",
+  "text": "そういや、{pr29}。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0276",
+  "kind": "dialog",
+  "first": 602,
+  "last": 603,
+  "speaker": "犬神",
+  "text": "お前、旧校舎には\n入ってないだろうな？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0277",
+  "kind": "dialog",
+  "first": 604,
+  "last": 605,
+  "speaker": "犬神",
+  "text": "あそこには、入るなと\nいったはずだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0278",
+  "kind": "dialog",
+  "first": 606,
+  "last": 606,
+  "speaker": "犬神",
+  "text": "興味も持つんじゃない。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0279",
+  "kind": "dialog",
+  "first": 607,
+  "last": 608,
+  "speaker": "犬神",
+  "text": "ふんッ。\nおかしな奴だ…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0280",
+  "kind": "dialog",
+  "first": 609,
+  "last": 610,
+  "speaker": "犬神",
+  "text": "考える事かッ。\n自分の事だろう。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0281",
+  "kind": "dialog",
+  "first": 611,
+  "last": 611,
+  "speaker": "犬神",
+  "text": "ならいい…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0282",
+  "kind": "dialog",
+  "first": 612,
+  "last": 613,
+  "speaker": "犬神",
+  "text": "そうか…。\n疑って悪かったな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0283",
+  "kind": "dialog",
+  "first": 614,
+  "last": 614,
+  "speaker": "犬神",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0284",
+  "kind": "dialog",
+  "first": 615,
+  "last": 615,
+  "speaker": "犬神",
+  "text": "もう一度だけ、いっておくが、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0285",
+  "kind": "dialog",
+  "first": 616,
+  "last": 616,
+  "speaker": "犬神",
+  "text": "旧校舎《あ　そ　こ》には、近付くな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0286",
+  "kind": "dialog",
+  "first": 617,
+  "last": 618,
+  "speaker": "犬神",
+  "text": "あそこは―――、\n良《・》く《・》な《・》い《・》…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0287",
+  "kind": "dialog",
+  "first": 619,
+  "last": 619,
+  "speaker": "マリア",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0288",
+  "kind": "dialog",
+  "first": 621,
+  "last": 622,
+  "speaker": "犬神",
+  "text": "じゃあな…。\n気をつけて帰れよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0289",
+  "kind": "dialog",
+  "first": 632,
+  "last": 632,
+  "speaker": "マリア",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0290",
+  "kind": "dialog",
+  "first": 633,
+  "last": 633,
+  "speaker": "マリア",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0291",
+  "kind": "dialog",
+  "first": 635,
+  "last": 635,
+  "speaker": "マリア",
+  "text": "わかったわ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0292",
+  "kind": "dialog",
+  "first": 636,
+  "last": 636,
+  "speaker": "マリア",
+  "text": "もう、帰っていいわよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0293",
+  "kind": "dialog",
+  "first": 637,
+  "last": 638,
+  "speaker": "マリア",
+  "text": "また、今度、\n続きは話しましょう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0294",
+  "kind": "dialog",
+  "first": 639,
+  "last": 639,
+  "speaker": "マリア",
+  "text": "それじゃ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0295",
+  "kind": "caption",
+  "first": 649,
+  "last": 649,
+  "speaker": null,
+  "text": "１階廊下",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s032-0296",
+  "kind": "dialog",
+  "first": 650,
+  "last": 651,
+  "speaker": "女生徒の声",
+  "text": "あら？\n{pr26}じゃない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0297",
+  "kind": "dialog",
+  "first": 655,
+  "last": 655,
+  "speaker": "杏子",
+  "text": "元気？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0298",
+  "kind": "dialog",
+  "first": 657,
+  "last": 658,
+  "speaker": "杏子",
+  "text": "何、呼び出し？{pr26}も\n見掛けによらずワルねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0299",
+  "kind": "dialog",
+  "first": 660,
+  "last": 660,
+  "speaker": "杏子",
+  "text": "誰に呼び出されたの？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0300",
+  "kind": "dialog",
+  "first": 662,
+  "last": 662,
+  "speaker": "杏子",
+  "text": "ふーん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0301",
+  "kind": "dialog",
+  "first": 663,
+  "last": 664,
+  "speaker": "杏子",
+  "text": "でも、ちょっと\n嬉しいんじゃないのォ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0302",
+  "kind": "dialog",
+  "first": 665,
+  "last": 665,
+  "speaker": "杏子",
+  "text": "美人に呼び出されて。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0303",
+  "kind": "dialog",
+  "first": 667,
+  "last": 668,
+  "speaker": "杏子",
+  "text": "教え子と教師の\n禁じられた愛…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0304",
+  "kind": "dialog",
+  "first": 669,
+  "last": 669,
+  "speaker": "杏子",
+  "text": "これは、記事になるわ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0305",
+  "kind": "dialog",
+  "first": 671,
+  "last": 672,
+  "speaker": "杏子",
+  "text": "進展したら、取材させてよね。\nもちろん、匿名《とくめい》にするから。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0306",
+  "kind": "dialog",
+  "first": 674,
+  "last": 675,
+  "speaker": "杏子",
+  "text": "ふーん。\nつまんないの。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0307",
+  "kind": "dialog",
+  "first": 677,
+  "last": 678,
+  "speaker": "杏子",
+  "text": "いやいや、みなまでいわなくても\nわかるわよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0308",
+  "kind": "dialog",
+  "first": 679,
+  "last": 680,
+  "speaker": "杏子",
+  "text": "男子生徒の憧《あこか゛》れの的だもんね、\nマリア先生は。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0309",
+  "kind": "dialog",
+  "first": 682,
+  "last": 682,
+  "speaker": "杏子",
+  "text": "あら、そう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0310",
+  "kind": "dialog",
+  "first": 683,
+  "last": 684,
+  "speaker": "杏子",
+  "text": "結構、堅《かた》いのね、\n{pr26}って。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0311",
+  "kind": "dialog",
+  "first": 686,
+  "last": 687,
+  "speaker": "杏子",
+  "text": "いいじゃない、\n呼び出しぐらい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0312",
+  "kind": "dialog",
+  "first": 688,
+  "last": 689,
+  "speaker": "杏子",
+  "text": "そんな顔するほどの\n事でもないでしょ…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0313",
+  "kind": "dialog",
+  "first": 691,
+  "last": 691,
+  "speaker": "杏子",
+  "text": "まァ、いいわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0314",
+  "kind": "dialog",
+  "first": 692,
+  "last": 693,
+  "speaker": "杏子",
+  "text": "{pr26}は、新聞部《う　　ち》のいいネタ\n―――じゃなかった、お客だから、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0315",
+  "kind": "dialog",
+  "first": 694,
+  "last": 695,
+  "speaker": "杏子",
+  "text": "あたしも、いろいろ\n期待してるって事、忘れないでよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0316",
+  "kind": "dialog",
+  "first": 696,
+  "last": 697,
+  "speaker": "杏子",
+  "text": "それじゃ、あたしも犬神先生に\n呼ばれてるから―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0317",
+  "kind": "dialog",
+  "first": 699,
+  "last": 699,
+  "speaker": "杏子",
+  "text": "じゃあねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0318",
+  "kind": "dialog",
+  "first": 703,
+  "last": 704,
+  "speaker": "杏子",
+  "text": "遅くなってすいませーん。\nＢ組―――遠野《とおの》杏子《きょうこ》、入りまーす。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0319",
+  "kind": "dialog",
+  "first": 707,
+  "last": 707,
+  "speaker": "杏子",
+  "text": "あッ、そうだッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0320",
+  "kind": "dialog",
+  "first": 711,
+  "last": 712,
+  "speaker": "杏子",
+  "text": "そういえば、\n忘れる所だったわ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0321",
+  "kind": "dialog",
+  "first": 714,
+  "last": 714,
+  "speaker": "杏子",
+  "text": "これ、あ・げ・る。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0322",
+  "kind": "dialog",
+  "first": 716,
+  "last": 716,
+  "speaker": "杏子",
+  "text": "読んでね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0323",
+  "kind": "dialog",
+  "first": 717,
+  "last": 718,
+  "speaker": "杏子",
+  "text": "あァ、あと、校門の所に\n女の子が待ってたわよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0324",
+  "kind": "dialog",
+  "first": 720,
+  "last": 721,
+  "speaker": "杏子",
+  "text": "もゥ、隅に置けないわねッ、\nこのォ、えっち。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0325",
+  "kind": "dialog",
+  "first": 723,
+  "last": 723,
+  "speaker": "杏子",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0326",
+  "kind": "dialog",
+  "first": 724,
+  "last": 724,
+  "speaker": "杏子",
+  "text": "じゃ、またね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0327",
+  "kind": "dialog",
+  "first": 725,
+  "last": 726,
+  "speaker": "杏子",
+  "text": "校門の所に\n女の子が待ってたわよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0328",
+  "kind": "dialog",
+  "first": 728,
+  "last": 729,
+  "speaker": "杏子",
+  "text": "もゥ、隅に置けないわねッ、\nこのォ、えっち。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0329",
+  "kind": "dialog",
+  "first": 731,
+  "last": 731,
+  "speaker": "杏子",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0330",
+  "kind": "dialog",
+  "first": 732,
+  "last": 732,
+  "speaker": "杏子",
+  "text": "じゃ、またね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0331",
+  "kind": "dialog",
+  "first": 734,
+  "last": 735,
+  "speaker": "杏子",
+  "text": "へェ。\nやっぱり…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0332",
+  "kind": "dialog",
+  "first": 737,
+  "last": 738,
+  "speaker": "杏子",
+  "text": "犬神先生、{pr26}に\n関心があるらしいからね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0333",
+  "kind": "dialog",
+  "first": 739,
+  "last": 740,
+  "speaker": "杏子",
+  "text": "若い男の子が\n好きなのかしら？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0334",
+  "kind": "dialog",
+  "first": 741,
+  "last": 741,
+  "speaker": "杏子",
+  "text": "―――なァんてね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0335",
+  "kind": "caption",
+  "first": 748,
+  "last": 748,
+  "speaker": null,
+  "text": "真神学園正門前",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s032-0336",
+  "kind": "dialog",
+  "first": 752,
+  "last": 752,
+  "speaker": "少女",
+  "text": "あ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0337",
+  "kind": "dialog",
+  "first": 753,
+  "last": 753,
+  "speaker": "少女",
+  "text": "{pr24}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0338",
+  "kind": "dialog",
+  "first": 759,
+  "last": 759,
+  "speaker": "比良坂",
+  "text": "こんにちは。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0339",
+  "kind": "dialog",
+  "first": 760,
+  "last": 761,
+  "speaker": "比良坂",
+  "text": "あの、ごめんなさい。\n突然、来てしまって…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0340",
+  "kind": "dialog",
+  "first": 762,
+  "last": 763,
+  "speaker": "比良坂",
+  "text": "この間の、お礼が\nいいたくて―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0341",
+  "kind": "dialog",
+  "first": 768,
+  "last": 769,
+  "speaker": "不良Ａ",
+  "text": "人を呼びますよ、だってさ。\nカワイイねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0342",
+  "kind": "dialog",
+  "first": 770,
+  "last": 771,
+  "speaker": "不良Ａ",
+  "text": "いいからさァ、\n俺たちと遊ぼうよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0343",
+  "kind": "dialog",
+  "first": 772,
+  "last": 772,
+  "speaker": "比良坂",
+  "text": "いやッ、離してください。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0344",
+  "kind": "dialog",
+  "first": 773,
+  "last": 774,
+  "speaker": "不良Ｂ",
+  "text": "オレたちの車で、\nいいトコ行こうよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0345",
+  "kind": "dialog",
+  "first": 775,
+  "last": 775,
+  "speaker": "不良Ｂ",
+  "text": "なッ？いいじゃねェか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0346",
+  "kind": "dialog",
+  "first": 776,
+  "last": 776,
+  "speaker": "比良坂",
+  "text": "やめてッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0347",
+  "kind": "dialog",
+  "first": 777,
+  "last": 777,
+  "speaker": "比良坂",
+  "text": "あッ―――、{pr24}ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0348",
+  "kind": "dialog",
+  "first": 783,
+  "last": 784,
+  "speaker": "比良坂",
+  "text": "あの時は、本当に\n助かりました。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0349",
+  "kind": "dialog",
+  "first": 785,
+  "last": 785,
+  "speaker": "比良坂",
+  "text": "ありがとう。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0350",
+  "kind": "dialog",
+  "first": 787,
+  "last": 787,
+  "speaker": "比良坂",
+  "text": "うれしい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0351",
+  "kind": "dialog",
+  "first": 788,
+  "last": 789,
+  "speaker": "比良坂",
+  "text": "わたしも、{pr24}の事\n好きです…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0352",
+  "kind": "dialog",
+  "first": 791,
+  "last": 791,
+  "speaker": "比良坂",
+  "text": "{pr24}ったら。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0353",
+  "kind": "dialog",
+  "first": 792,
+  "last": 793,
+  "speaker": "比良坂",
+  "text": "わたし、本気に\nしちゃいますよ？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0354",
+  "kind": "dialog",
+  "first": 795,
+  "last": 796,
+  "speaker": "比良坂",
+  "text": "わたし、友達いないから\nうれしいです。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0355",
+  "kind": "dialog",
+  "first": 797,
+  "last": 798,
+  "speaker": "比良坂",
+  "text": "ううん。\nほんとにありがとう。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0356",
+  "kind": "dialog",
+  "first": 800,
+  "last": 800,
+  "speaker": "比良坂",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0357",
+  "kind": "dialog",
+  "first": 801,
+  "last": 801,
+  "speaker": "比良坂",
+  "text": "{pr24}って、おもしろい。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0358",
+  "kind": "dialog",
+  "first": 803,
+  "last": 803,
+  "speaker": "比良坂",
+  "text": "ごめんなさい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0359",
+  "kind": "dialog",
+  "first": 804,
+  "last": 804,
+  "speaker": "比良坂",
+  "text": "ただ、お礼がいいたくて…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0360",
+  "kind": "dialog",
+  "first": 806,
+  "last": 806,
+  "speaker": "比良坂",
+  "text": "あの…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0361",
+  "kind": "dialog",
+  "first": 808,
+  "last": 808,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0362",
+  "kind": "dialog",
+  "first": 809,
+  "last": 809,
+  "speaker": "比良坂",
+  "text": "実はね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0363",
+  "kind": "dialog",
+  "first": 810,
+  "last": 811,
+  "speaker": "比良坂",
+  "text": "今日は、お願いが\nあるんです…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0364",
+  "kind": "dialog",
+  "first": 812,
+  "last": 812,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0365",
+  "kind": "dialog",
+  "first": 814,
+  "last": 814,
+  "speaker": "比良坂",
+  "text": "ええと―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0366",
+  "kind": "dialog",
+  "first": 815,
+  "last": 815,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0367",
+  "kind": "dialog",
+  "first": 816,
+  "last": 817,
+  "speaker": "比良坂",
+  "text": "今から、わたしと…、\nデートしてくれませんか？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0368",
+  "kind": "dialog",
+  "first": 819,
+  "last": 819,
+  "speaker": "比良坂",
+  "text": "うれしい…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0369",
+  "kind": "dialog",
+  "first": 821,
+  "last": 821,
+  "speaker": "比良坂",
+  "text": "やったーッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0370",
+  "kind": "dialog",
+  "first": 822,
+  "last": 823,
+  "speaker": "比良坂",
+  "text": "良かったァ…、\n勇気だして…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0371",
+  "kind": "dialog",
+  "first": 825,
+  "last": 825,
+  "speaker": "比良坂",
+  "text": "お願いしますッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0372",
+  "kind": "dialog",
+  "first": 826,
+  "last": 826,
+  "speaker": "比良坂",
+  "text": "１回でいいんです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0373",
+  "kind": "dialog",
+  "first": 827,
+  "last": 827,
+  "speaker": "比良坂",
+  "text": "わたしに付き合って下さい。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0374",
+  "kind": "dialog",
+  "first": 829,
+  "last": 829,
+  "speaker": "比良坂",
+  "text": "やったーッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0375",
+  "kind": "dialog",
+  "first": 830,
+  "last": 831,
+  "speaker": "比良坂",
+  "text": "良かったァ…、\n勇気だして…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0376",
+  "kind": "dialog",
+  "first": 833,
+  "last": 833,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0377",
+  "kind": "dialog",
+  "first": 834,
+  "last": 835,
+  "speaker": "比良坂",
+  "text": "わかりました…。\n迷惑かけて、ごめんなさい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0378",
+  "kind": "dialog",
+  "first": 836,
+  "last": 836,
+  "speaker": "比良坂",
+  "text": "さようなら。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0379",
+  "kind": "dialog",
+  "first": 840,
+  "last": 841,
+  "speaker": "男の声",
+  "text": "あーあー。\nもったいねェなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0380",
+  "kind": "dialog",
+  "first": 845,
+  "last": 845,
+  "speaker": "京一",
+  "text": "よォ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0381",
+  "kind": "dialog",
+  "first": 847,
+  "last": 848,
+  "speaker": "京一",
+  "text": "お前も、罪な男だねェ。\n泣いてたぞ、紗夜《さ　よ》ちゃん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0382",
+  "kind": "dialog",
+  "first": 850,
+  "last": 851,
+  "speaker": "京一",
+  "text": "いいじゃねェか、\nデートの１回や２回。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0383",
+  "kind": "dialog",
+  "first": 852,
+  "last": 853,
+  "speaker": "京一",
+  "text": "お前、紗夜ちゃんの事、\n嫌いなのかよ？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0384",
+  "kind": "dialog",
+  "first": 855,
+  "last": 855,
+  "speaker": "京一",
+  "text": "なら、問題ねェだろ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0385",
+  "kind": "dialog",
+  "first": 857,
+  "last": 857,
+  "speaker": "京一",
+  "text": "行ってこいよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0386",
+  "kind": "dialog",
+  "first": 858,
+  "last": 859,
+  "speaker": "京一",
+  "text": "今から、追っかけてきゃ\n間に合うぜッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0387",
+  "kind": "dialog",
+  "first": 860,
+  "last": 861,
+  "speaker": "京一",
+  "text": "美里には、内緒にしといて\nやるからよッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0388",
+  "kind": "dialog",
+  "first": 862,
+  "last": 863,
+  "speaker": "京一",
+  "text": "小蒔には、内緒にしといて\nやるからよッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0389",
+  "kind": "dialog",
+  "first": 864,
+  "last": 865,
+  "speaker": "京一",
+  "text": "アン子には、内緒にしといて\nやるからよッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0390",
+  "kind": "dialog",
+  "first": 866,
+  "last": 867,
+  "speaker": "京一",
+  "text": "裏密には、内緒にしといて\nやるからよッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0391",
+  "kind": "dialog",
+  "first": 868,
+  "last": 869,
+  "speaker": "京一",
+  "text": "マリアせんせには、内緒に\nしといてやるからよッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0392",
+  "kind": "dialog",
+  "first": 870,
+  "last": 871,
+  "speaker": "京一",
+  "text": "そうか…。\nなら、しょうがねェな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0393",
+  "kind": "dialog",
+  "first": 873,
+  "last": 874,
+  "speaker": "京一",
+  "text": "まッ、今度、俺がデートに\n誘ってやっか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0394",
+  "kind": "dialog",
+  "first": 876,
+  "last": 876,
+  "speaker": "京一",
+  "text": "じゃ、一緒に帰ろうぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0395",
+  "kind": "caption",
+  "first": 886,
+  "last": 886,
+  "speaker": null,
+  "text": "３―Ｃ教室―――放課後",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s032-0396",
+  "kind": "dialog",
+  "first": 887,
+  "last": 887,
+  "speaker": "男生徒",
+  "text": "おいッ、帰ろうぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0397",
+  "kind": "dialog",
+  "first": 888,
+  "last": 888,
+  "speaker": "男生徒",
+  "text": "あー、腹減ったァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0398",
+  "kind": "dialog",
+  "first": 889,
+  "last": 889,
+  "speaker": "女生徒",
+  "text": "じゃーね、{pm}くん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0399",
+  "kind": "dialog",
+  "first": 891,
+  "last": 891,
+  "speaker": "女生徒",
+  "text": "バイバーイ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0400",
+  "kind": "dialog",
+  "first": 893,
+  "last": 893,
+  "speaker": "男生徒",
+  "text": "そういや、{pn}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0401",
+  "kind": "dialog",
+  "first": 894,
+  "last": 895,
+  "speaker": "男生徒",
+  "text": "さっき、校門のとこで、\n女の子が待ってたぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0402",
+  "kind": "dialog",
+  "first": 896,
+  "last": 897,
+  "speaker": "男生徒",
+  "text": "けっこう、かわいい娘《こ》\nだったなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0403",
+  "kind": "dialog",
+  "first": 898,
+  "last": 899,
+  "speaker": "男生徒",
+  "text": "どこで、引っ掛けたんだよ。\nいいなァ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0404",
+  "kind": "dialog",
+  "first": 900,
+  "last": 900,
+  "speaker": "男生徒",
+  "text": "ちぇ…。じゃあな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0405",
+  "kind": "dialog",
+  "first": 901,
+  "last": 901,
+  "speaker": "女生徒",
+  "text": "{pn}くん、誰か待ってるの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0406",
+  "kind": "dialog",
+  "first": 902,
+  "last": 903,
+  "speaker": "女生徒",
+  "text": "醍醐くんと蓬莱寺くんなら\nもう帰ったわよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0407",
+  "kind": "dialog",
+  "first": 904,
+  "last": 904,
+  "speaker": "女生徒",
+  "text": "さては、置いてきぼりね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0408",
+  "kind": "dialog",
+  "first": 905,
+  "last": 905,
+  "speaker": "女生徒",
+  "text": "あははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0409",
+  "kind": "dialog",
+  "first": 906,
+  "last": 907,
+  "speaker": "女生徒",
+  "text": "じゃ、わたしも帰ろーっと。\nさよならッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0410",
+  "kind": "dialog",
+  "first": 911,
+  "last": 912,
+  "speaker": "女生徒",
+  "text": "あれ、{pm}君。\n小蒔待ってるの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0411",
+  "kind": "dialog",
+  "first": 913,
+  "last": 914,
+  "speaker": "女生徒",
+  "text": "小蒔なら、友達が来て\n一緒に帰ったわよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0412",
+  "kind": "dialog",
+  "first": 915,
+  "last": 916,
+  "speaker": "女生徒",
+  "text": "確か、荒川《あらかわ》区のゆきみヶ原高校\nの娘《こ》じゃなかったかしら。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0413",
+  "kind": "dialog",
+  "first": 917,
+  "last": 917,
+  "speaker": "女生徒",
+  "text": "残念だったわねえ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0414",
+  "kind": "dialog",
+  "first": 918,
+  "last": 918,
+  "speaker": "女生徒",
+  "text": "じゃあね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0415",
+  "kind": "dialog",
+  "first": 919,
+  "last": 920,
+  "speaker": "男生徒",
+  "text": "何だ、{pm}。\nバカ面《つ゛ら》して…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0416",
+  "kind": "dialog",
+  "first": 921,
+  "last": 922,
+  "speaker": "男生徒",
+  "text": "ははーん。\nさては、美里だな？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0417",
+  "kind": "dialog",
+  "first": 923,
+  "last": 923,
+  "speaker": "男生徒",
+  "text": "でも、残念だったな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0418",
+  "kind": "dialog",
+  "first": 924,
+  "last": 925,
+  "speaker": "男生徒",
+  "text": "美里なら、マリア先生と\n出掛けてったぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0419",
+  "kind": "dialog",
+  "first": 926,
+  "last": 927,
+  "speaker": "男生徒",
+  "text": "いやー、美人が二人並んでいると\n壮観だよなァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0420",
+  "kind": "dialog",
+  "first": 928,
+  "last": 928,
+  "speaker": "男生徒",
+  "text": "オレも仲間に入りたいぜ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0421",
+  "kind": "dialog",
+  "first": 929,
+  "last": 929,
+  "speaker": "男生徒",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0422",
+  "kind": "dialog",
+  "first": 930,
+  "last": 931,
+  "speaker": "男生徒",
+  "text": "おっと、こんな事してる\n場合じゃないんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0423",
+  "kind": "dialog",
+  "first": 932,
+  "last": 932,
+  "speaker": "男生徒",
+  "text": "じゃあな、{pm}ッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0424",
+  "kind": "caption",
+  "first": 942,
+  "last": 942,
+  "speaker": null,
+  "text": "真神学園正門前",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s032-0425",
+  "kind": "dialog",
+  "first": 944,
+  "last": 944,
+  "speaker": "幼い声",
+  "text": "ねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0426",
+  "kind": "dialog",
+  "first": 945,
+  "last": 945,
+  "speaker": "幼い声",
+  "text": "ねェ、にいちゃん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0427",
+  "kind": "dialog",
+  "first": 946,
+  "last": 946,
+  "speaker": "幼い声",
+  "text": "にいちゃん、{pm}{pn}？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0428",
+  "kind": "dialog",
+  "first": 947,
+  "last": 947,
+  "speaker": "幼い声",
+  "text": "じゃ、これあげるよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0429",
+  "kind": "dialog",
+  "first": 949,
+  "last": 950,
+  "speaker": "幼い声",
+  "text": "じゃ、これ、{pm}っていう\n人に渡しといて。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0430",
+  "kind": "dialog",
+  "first": 951,
+  "last": 951,
+  "speaker": "幼い声",
+  "text": "バイバイ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0431",
+  "kind": "narration",
+  "first": 962,
+  "last": 962,
+  "speaker": null,
+  "text": "♀親愛なる{pm}{pn}君へ―――",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0432",
+  "kind": "narration",
+  "first": 963,
+  "last": 963,
+  "speaker": null,
+  "text": "♀君が転校してきてからの噂、聞いています。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0433",
+  "kind": "narration",
+  "first": 964,
+  "last": 965,
+  "speaker": null,
+  "text": "♀渋谷の街の鴉《からす》、高い鉄骨《てっこつ》の上での闘いは、\nさぞかし、大変だった事と思います。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0434",
+  "kind": "narration",
+  "first": 966,
+  "last": 967,
+  "speaker": null,
+  "text": "♀そして桜ヶ丘《さくらか゛おか》病院に、君の同級生の女の子が\n入院した時には、僕も心が痛みました。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0435",
+  "kind": "narration",
+  "first": 968,
+  "last": 969,
+  "speaker": null,
+  "text": "♀非力《ひりき》な人の力では、どうする事もできない\n事件でも、君は立ち向かって行きましたね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0436",
+  "kind": "narration",
+  "first": 970,
+  "last": 970,
+  "speaker": null,
+  "text": "♀僕は、君の《力》を羨《うらや》ましく思います。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0437",
+  "kind": "narration",
+  "first": 971,
+  "last": 971,
+  "speaker": null,
+  "text": "♀是非《せ゛ひ》、一度直接会って、話をしたいです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0438",
+  "kind": "narration",
+  "first": 972,
+  "last": 973,
+  "speaker": null,
+  "text": "♀たぶん、君は僕の申し出を断るでしょう。\nだから、ある人にも協力してもらいました。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0439",
+  "kind": "narration",
+  "first": 974,
+  "last": 975,
+  "speaker": null,
+  "text": "♀その人は、君もよく知っている人です。\n彼女は、今、僕の手の中にあります。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0440",
+  "kind": "narration",
+  "first": 976,
+  "last": 977,
+  "speaker": null,
+  "text": "♀君は、その人のために、僕と会わなければ\nなりません。その人を護《・》る《・》ために。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0441",
+  "kind": "narration",
+  "first": 978,
+  "last": 979,
+  "speaker": null,
+  "text": "♀場所は、別紙の地図を見て下さい。\n今は、使われていない古い建物です。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0442",
+  "kind": "narration",
+  "first": 980,
+  "last": 981,
+  "speaker": null,
+  "text": "♀必ず、ひとりで来て下さい。誰かに話しても\n駄目です。君には選択の余地はありません。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0443",
+  "kind": "narration",
+  "first": 982,
+  "last": 982,
+  "speaker": null,
+  "text": "♀では、一刻も早く会える事を祈って―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0444",
+  "kind": "narration",
+  "first": 983,
+  "last": 983,
+  "speaker": null,
+  "text": "♀　　　　　君の友　Ｄｒ．ファウスト　より",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0445",
+  "kind": "caption",
+  "first": 988,
+  "last": 988,
+  "speaker": null,
+  "text": "廃屋前",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s032-0446",
+  "kind": "narration",
+  "first": 997,
+  "last": 997,
+  "speaker": null,
+  "text": "♀親愛なる{pm}{pn}君へ―――",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0447",
+  "kind": "narration",
+  "first": 998,
+  "last": 999,
+  "speaker": null,
+  "text": "♀この建物の右に５メートル歩いた所に、\n錆《さ》びた鉄のドアがあります。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0448",
+  "kind": "narration",
+  "first": 1000,
+  "last": 1001,
+  "speaker": null,
+  "text": "♀そのドアを開け、そこから入って下さい。\n中に入ったら、中から鍵を掛けて下さい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0449",
+  "kind": "narration",
+  "first": 1002,
+  "last": 1002,
+  "speaker": null,
+  "text": "♀では、一刻も早く会える事を祈って―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0450",
+  "kind": "narration",
+  "first": 1003,
+  "last": 1003,
+  "speaker": null,
+  "text": "♀　　　　　君の友　Ｄｒ．ファウスト　より",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0451",
+  "kind": "caption",
+  "first": 1011,
+  "last": 1011,
+  "speaker": null,
+  "text": "廃屋内",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s032-0452",
+  "kind": "narration",
+  "first": 1019,
+  "last": 1019,
+  "speaker": null,
+  "text": "♀親愛なる{pm}{pn}君へ―――",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0453",
+  "kind": "narration",
+  "first": 1020,
+  "last": 1021,
+  "speaker": null,
+  "text": "♀ここまで来た、君の正義感、勇気に、僕は\n敬意を表《ひょう》します。素晴らしいです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0454",
+  "kind": "narration",
+  "first": 1022,
+  "last": 1023,
+  "speaker": null,
+  "text": "♀君は、そうやって、今まで君の友達と一緒に\n困難を克服《こくふく》し、切り抜けてきましたよね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0455",
+  "kind": "narration",
+  "first": 1024,
+  "last": 1025,
+  "speaker": null,
+  "text": "♀しかし、それは、あくまで人の助けを借りて\n馴《な》れ合いの中で過ごしてきたにすぎません。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0456",
+  "kind": "narration",
+  "first": 1026,
+  "last": 1027,
+  "speaker": null,
+  "text": "♀人は、常に孤独です。そして、人は、常に\nひとりでは、無力な存在なのです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0457",
+  "kind": "narration",
+  "first": 1028,
+  "last": 1029,
+  "speaker": null,
+  "text": "♀君が、果たして、君個人という存在のみで\nその存在理由を証明できうるのか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0458",
+  "kind": "narration",
+  "first": 1030,
+  "last": 1030,
+  "speaker": null,
+  "text": "♀僕は、それを見てみたいのです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0459",
+  "kind": "narration",
+  "first": 1031,
+  "last": 1032,
+  "speaker": null,
+  "text": "♀君の《力》を、僕に見せて下さい。\n君のその見せ掛けの勇気を見せて下さい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0460",
+  "kind": "narration",
+  "first": 1033,
+  "last": 1033,
+  "speaker": null,
+  "text": "♀では、健闘を祈っています――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0461",
+  "kind": "narration",
+  "first": 1034,
+  "last": 1034,
+  "speaker": null,
+  "text": "♀　　　　　君の友　Ｄｒ．ファウスト　より",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0462",
+  "kind": "dialog",
+  "first": 1053,
+  "last": 1053,
+  "speaker": "異形の者",
+  "text": "ぐおぉぉぉぉッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0463",
+  "kind": "dialog",
+  "first": 1057,
+  "last": 1057,
+  "speaker": "京一",
+  "text": "ほら、行った行ったッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0464",
+  "kind": "dialog",
+  "first": 1065,
+  "last": 1066,
+  "speaker": "比良坂",
+  "text": "どうしたんですか？\n{pr24}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0465",
+  "kind": "dialog",
+  "first": 1067,
+  "last": 1067,
+  "speaker": "比良坂",
+  "text": "そんなに、息切らせて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0466",
+  "kind": "dialog",
+  "first": 1069,
+  "last": 1070,
+  "speaker": "比良坂",
+  "text": "もしかして、追い掛けて\n来てくれたんですか？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0467",
+  "kind": "dialog",
+  "first": 1072,
+  "last": 1073,
+  "speaker": "比良坂",
+  "text": "ありがとう。\nうれしいです…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0468",
+  "kind": "dialog",
+  "first": 1075,
+  "last": 1075,
+  "speaker": "比良坂",
+  "text": "えへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0469",
+  "kind": "dialog",
+  "first": 1076,
+  "last": 1076,
+  "speaker": "比良坂",
+  "text": "ありがとう。{pr24}。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0470",
+  "kind": "dialog",
+  "first": 1077,
+  "last": 1078,
+  "speaker": "比良坂",
+  "text": "いいんです。\nわたしの事、嫌いでも。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0471",
+  "kind": "dialog",
+  "first": 1079,
+  "last": 1080,
+  "speaker": "比良坂",
+  "text": "{pr24}と、一緒に\n過ごせるなら…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0472",
+  "kind": "dialog",
+  "first": 1082,
+  "last": 1083,
+  "speaker": "比良坂",
+  "text": "えへへッ…。\nわたし、変ですよねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0473",
+  "kind": "dialog",
+  "first": 1084,
+  "last": 1084,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0474",
+  "kind": "dialog",
+  "first": 1086,
+  "last": 1087,
+  "speaker": "比良坂",
+  "text": "{pr24}とデートできる\nなんて、なんだか夢みたい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0475",
+  "kind": "dialog",
+  "first": 1088,
+  "last": 1088,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0476",
+  "kind": "dialog",
+  "first": 1090,
+  "last": 1091,
+  "speaker": "比良坂",
+  "text": "わたし、行きたい所が\nあるんです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0477",
+  "kind": "dialog",
+  "first": 1092,
+  "last": 1093,
+  "speaker": "比良坂",
+  "text": "今日は、そこに一緒に行って\nもらえますか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0478",
+  "kind": "dialog",
+  "first": 1099,
+  "last": 1099,
+  "speaker": "比良坂",
+  "text": "わァ、かわいい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0479",
+  "kind": "dialog",
+  "first": 1100,
+  "last": 1101,
+  "speaker": "比良坂",
+  "text": "おいでッ、\nこっちにおいでッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0480",
+  "kind": "caption",
+  "first": 1104,
+  "last": 1104,
+  "speaker": null,
+  "text": "しながわ水族館",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s032-0481",
+  "kind": "dialog",
+  "first": 1105,
+  "last": 1105,
+  "speaker": "比良坂",
+  "text": "あ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0482",
+  "kind": "dialog",
+  "first": 1107,
+  "last": 1108,
+  "speaker": "比良坂",
+  "text": "ごめんなさい。\nひとりで、はしゃいじゃって。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0483",
+  "kind": "dialog",
+  "first": 1110,
+  "last": 1110,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0484",
+  "kind": "dialog",
+  "first": 1112,
+  "last": 1112,
+  "speaker": "比良坂",
+  "text": "えへへッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0485",
+  "kind": "dialog",
+  "first": 1113,
+  "last": 1114,
+  "speaker": "比良坂",
+  "text": "あの…、\nごめんなさい…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0486",
+  "kind": "dialog",
+  "first": 1116,
+  "last": 1116,
+  "speaker": "比良坂",
+  "text": "ただ…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0487",
+  "kind": "dialog",
+  "first": 1117,
+  "last": 1118,
+  "speaker": "比良坂",
+  "text": "{pr24}にわたしの住んでる\n街を見せたくて…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0488",
+  "kind": "dialog",
+  "first": 1119,
+  "last": 1119,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0489",
+  "kind": "dialog",
+  "first": 1120,
+  "last": 1121,
+  "speaker": "比良坂",
+  "text": "あの…、\nそろそろ、出ましょうか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0490",
+  "kind": "dialog",
+  "first": 1127,
+  "last": 1128,
+  "speaker": "比良坂",
+  "text": "{pr24}ッ。\n見て見て、魚がいますよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0491",
+  "kind": "dialog",
+  "first": 1129,
+  "last": 1130,
+  "speaker": "比良坂",
+  "text": "あッ、でも魚なら水族館で\n見てきましたよね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0492",
+  "kind": "dialog",
+  "first": 1131,
+  "last": 1131,
+  "speaker": "比良坂",
+  "text": "えへへッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0493",
+  "kind": "dialog",
+  "first": 1135,
+  "last": 1135,
+  "speaker": "比良坂",
+  "text": "きもちいい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0494",
+  "kind": "dialog",
+  "first": 1136,
+  "last": 1136,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0495",
+  "kind": "dialog",
+  "first": 1138,
+  "last": 1138,
+  "speaker": "比良坂",
+  "text": "{pr24}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0496",
+  "kind": "dialog",
+  "first": 1139,
+  "last": 1139,
+  "speaker": "比良坂",
+  "text": "ひとつ聞いていいですか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0497",
+  "kind": "dialog",
+  "first": 1141,
+  "last": 1141,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0498",
+  "kind": "dialog",
+  "first": 1143,
+  "last": 1144,
+  "speaker": "比良坂",
+  "text": "{pr24}は、奇跡って\n信じますか？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0499",
+  "kind": "dialog",
+  "first": 1146,
+  "last": 1146,
+  "speaker": "比良坂",
+  "text": "愛の奇跡…ですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0500",
+  "kind": "dialog",
+  "first": 1147,
+  "last": 1148,
+  "speaker": "比良坂",
+  "text": "{pr24}って、\n夢があるんですね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0501",
+  "kind": "dialog",
+  "first": 1152,
+  "last": 1153,
+  "speaker": "比良坂",
+  "text": "友情から生まれる奇跡なんて\nあるんでしょうか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0502",
+  "kind": "dialog",
+  "first": 1154,
+  "last": 1154,
+  "speaker": "比良坂",
+  "text": "他人は、所詮《しょせん》他人です。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0503",
+  "kind": "dialog",
+  "first": 1157,
+  "last": 1157,
+  "speaker": "比良坂",
+  "text": "そうですか…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0504",
+  "kind": "dialog",
+  "first": 1159,
+  "last": 1160,
+  "speaker": "比良坂",
+  "text": "奇跡はないと\nおもいますか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0505",
+  "kind": "dialog",
+  "first": 1163,
+  "last": 1164,
+  "speaker": "比良坂",
+  "text": "ごめんなさい…。\n変な事聞いて…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0506",
+  "kind": "dialog",
+  "first": 1165,
+  "last": 1165,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0507",
+  "kind": "dialog",
+  "first": 1166,
+  "last": 1166,
+  "speaker": "比良坂",
+  "text": "わたしは―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0508",
+  "kind": "dialog",
+  "first": 1167,
+  "last": 1168,
+  "speaker": "比良坂",
+  "text": "わたしは、奇跡なんて\nないとおもいます…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0509",
+  "kind": "dialog",
+  "first": 1169,
+  "last": 1170,
+  "speaker": "比良坂",
+  "text": "だって、奇跡が\nあるなら―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0510",
+  "kind": "dialog",
+  "first": 1171,
+  "last": 1172,
+  "speaker": "比良坂",
+  "text": "大切な人を失う事なんて\nないじゃないですか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0511",
+  "kind": "dialog",
+  "first": 1173,
+  "last": 1173,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0512",
+  "kind": "dialog",
+  "first": 1174,
+  "last": 1174,
+  "speaker": "比良坂",
+  "text": "{pr24}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0513",
+  "kind": "dialog",
+  "first": 1175,
+  "last": 1176,
+  "speaker": "比良坂",
+  "text": "わたしね…、\n夢があるんです…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0514",
+  "kind": "dialog",
+  "first": 1177,
+  "last": 1177,
+  "speaker": "比良坂",
+  "text": "何だとおもいます？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0515",
+  "kind": "dialog",
+  "first": 1178,
+  "last": 1178,
+  "speaker": "比良坂",
+  "text": "そうですね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0516",
+  "kind": "dialog",
+  "first": 1179,
+  "last": 1180,
+  "speaker": "比良坂",
+  "text": "愛する人と結ばれるのも\nいいかもしれませんね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0517",
+  "kind": "dialog",
+  "first": 1182,
+  "last": 1183,
+  "speaker": "比良坂",
+  "text": "もうッ、まじめに答えて\n下さいよォ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0518",
+  "kind": "dialog",
+  "first": 1186,
+  "last": 1186,
+  "speaker": "比良坂",
+  "text": "友達は…いりません。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0519",
+  "kind": "dialog",
+  "first": 1187,
+  "last": 1187,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0520",
+  "kind": "dialog",
+  "first": 1188,
+  "last": 1189,
+  "speaker": "比良坂",
+  "text": "わたしの夢は、{pr24}の\n夢とは、違うとおもいますよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0521",
+  "kind": "dialog",
+  "first": 1190,
+  "last": 1191,
+  "speaker": "比良坂",
+  "text": "そうですよね…。\nわかりませんよね。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0522",
+  "kind": "dialog",
+  "first": 1192,
+  "last": 1192,
+  "speaker": "比良坂",
+  "text": "わかりませんか？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0523",
+  "kind": "dialog",
+  "first": 1193,
+  "last": 1193,
+  "speaker": "比良坂",
+  "text": "わたしの夢…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0524",
+  "kind": "dialog",
+  "first": 1194,
+  "last": 1195,
+  "speaker": "比良坂",
+  "text": "えへへッ、\n笑わないでくださいね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0525",
+  "kind": "dialog",
+  "first": 1196,
+  "last": 1196,
+  "speaker": "比良坂",
+  "text": "それはね…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0526",
+  "kind": "dialog",
+  "first": 1197,
+  "last": 1197,
+  "speaker": "比良坂",
+  "text": "看護師さんになる事―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0527",
+  "kind": "dialog",
+  "first": 1198,
+  "last": 1198,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0528",
+  "kind": "dialog",
+  "first": 1200,
+  "last": 1201,
+  "speaker": "比良坂",
+  "text": "あの…、変ですか？\nこんな夢…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0529",
+  "kind": "dialog",
+  "first": 1202,
+  "last": 1202,
+  "speaker": "比良坂",
+  "text": "…ありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0530",
+  "kind": "dialog",
+  "first": 1205,
+  "last": 1205,
+  "speaker": "比良坂",
+  "text": "{pr24}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0531",
+  "kind": "dialog",
+  "first": 1206,
+  "last": 1206,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0532",
+  "kind": "dialog",
+  "first": 1207,
+  "last": 1207,
+  "speaker": "比良坂",
+  "text": "ありがとう…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0533",
+  "kind": "dialog",
+  "first": 1210,
+  "last": 1210,
+  "speaker": "比良坂",
+  "text": "そう…ですよね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0534",
+  "kind": "dialog",
+  "first": 1212,
+  "last": 1212,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0535",
+  "kind": "dialog",
+  "first": 1213,
+  "last": 1214,
+  "speaker": "比良坂",
+  "text": "わたしなんかに、なれるわけ\nありませんよね…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0536",
+  "kind": "dialog",
+  "first": 1215,
+  "last": 1215,
+  "speaker": "比良坂",
+  "text": "ありがとう…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0537",
+  "kind": "dialog",
+  "first": 1216,
+  "last": 1217,
+  "speaker": "比良坂",
+  "text": "{pr24}に、そういって\nもらえてうれしいです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0538",
+  "kind": "dialog",
+  "first": 1220,
+  "last": 1220,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0539",
+  "kind": "dialog",
+  "first": 1222,
+  "last": 1222,
+  "speaker": "比良坂",
+  "text": "{pr24}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0540",
+  "kind": "dialog",
+  "first": 1223,
+  "last": 1223,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0541",
+  "kind": "dialog",
+  "first": 1224,
+  "last": 1224,
+  "speaker": "比良坂",
+  "text": "ありがとう…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s032-0542",
+  "kind": "dialog",
+  "first": 1228,
+  "last": 1228,
+  "speaker": "比良坂",
+  "text": "ごめんなさい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0543",
+  "kind": "dialog",
+  "first": 1230,
+  "last": 1230,
+  "speaker": "比良坂",
+  "text": "わたしって、ダメですね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0544",
+  "kind": "dialog",
+  "first": 1231,
+  "last": 1232,
+  "speaker": "比良坂",
+  "text": "こんな事ばっかりいってるから\n彼氏もできないのかな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0545",
+  "kind": "dialog",
+  "first": 1233,
+  "last": 1233,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0546",
+  "kind": "dialog",
+  "first": 1235,
+  "last": 1236,
+  "speaker": "比良坂",
+  "text": "今日は、つきあってくれて\nありがとうございました。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0547",
+  "kind": "dialog",
+  "first": 1237,
+  "last": 1237,
+  "speaker": "比良坂",
+  "text": "もう…、帰ります。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0548",
+  "kind": "dialog",
+  "first": 1238,
+  "last": 1238,
+  "speaker": "比良坂",
+  "text": "本当に、ありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0549",
+  "kind": "dialog",
+  "first": 1240,
+  "last": 1240,
+  "speaker": "比良坂",
+  "text": "さようなら…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0550",
+  "kind": "dialog",
+  "first": 1257,
+  "last": 1257,
+  "speaker": "比良坂",
+  "text": "えへへ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0551",
+  "kind": "dialog",
+  "first": 1258,
+  "last": 1258,
+  "speaker": "比良坂",
+  "text": "なんか、のど乾きましたね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0552",
+  "kind": "dialog",
+  "first": 1264,
+  "last": 1264,
+  "speaker": "比良坂",
+  "text": "あァ、おいしいッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0553",
+  "kind": "dialog",
+  "first": 1268,
+  "last": 1268,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0554",
+  "kind": "dialog",
+  "first": 1270,
+  "last": 1271,
+  "speaker": "比良坂",
+  "text": "わたし…、小さい頃に\n両親を亡くしてるんです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0555",
+  "kind": "dialog",
+  "first": 1272,
+  "last": 1272,
+  "speaker": "比良坂",
+  "text": "飛行機事故で…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0556",
+  "kind": "dialog",
+  "first": 1273,
+  "last": 1274,
+  "speaker": "比良坂",
+  "text": "たくさんの人が、その事故で\n死にました。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0557",
+  "kind": "dialog",
+  "first": 1275,
+  "last": 1275,
+  "speaker": "比良坂",
+  "text": "わたしは…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0558",
+  "kind": "dialog",
+  "first": 1276,
+  "last": 1277,
+  "speaker": "比良坂",
+  "text": "父と母に護られて、ほとんど\nケガもなかったそうです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0559",
+  "kind": "dialog",
+  "first": 1278,
+  "last": 1278,
+  "speaker": "比良坂",
+  "text": "でも、父と母は―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0560",
+  "kind": "dialog",
+  "first": 1279,
+  "last": 1279,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0561",
+  "kind": "dialog",
+  "first": 1280,
+  "last": 1281,
+  "speaker": "比良坂",
+  "text": "だからかも、しれません。\n看護師さんに憧れるのは―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0562",
+  "kind": "dialog",
+  "first": 1282,
+  "last": 1283,
+  "speaker": "比良坂",
+  "text": "看護師さんになって、\n苦しんでいる人を助けたり、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0563",
+  "kind": "dialog",
+  "first": 1284,
+  "last": 1284,
+  "speaker": "比良坂",
+  "text": "誰かの命を救ってあげたい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0564",
+  "kind": "dialog",
+  "first": 1285,
+  "last": 1285,
+  "speaker": "比良坂",
+  "text": "誰かの命を…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0565",
+  "kind": "dialog",
+  "first": 1286,
+  "last": 1286,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0566",
+  "kind": "dialog",
+  "first": 1290,
+  "last": 1291,
+  "speaker": "比良坂",
+  "text": "ごめんなさい。\nこんな話して…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0567",
+  "kind": "dialog",
+  "first": 1292,
+  "last": 1293,
+  "speaker": "比良坂",
+  "text": "でも、{pr24}には\n聞いて欲しかったんです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0568",
+  "kind": "dialog",
+  "first": 1295,
+  "last": 1295,
+  "speaker": "比良坂",
+  "text": "だって、わたしッ―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0569",
+  "kind": "dialog",
+  "first": 1297,
+  "last": 1297,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0570",
+  "kind": "dialog",
+  "first": 1299,
+  "last": 1299,
+  "speaker": "比良坂",
+  "text": "いえ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0571",
+  "kind": "dialog",
+  "first": 1300,
+  "last": 1300,
+  "speaker": "比良坂",
+  "text": "何でもないです…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0572",
+  "kind": "dialog",
+  "first": 1302,
+  "last": 1303,
+  "speaker": "比良坂",
+  "text": "今日は、つきあってくれて\nありがとうございました。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0573",
+  "kind": "dialog",
+  "first": 1305,
+  "last": 1305,
+  "speaker": "比良坂",
+  "text": "もう…、帰ります。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0574",
+  "kind": "dialog",
+  "first": 1306,
+  "last": 1306,
+  "speaker": "比良坂",
+  "text": "本当に、ありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0575",
+  "kind": "dialog",
+  "first": 1308,
+  "last": 1308,
+  "speaker": "比良坂",
+  "text": "ごめんなさい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s032-0576",
+  "kind": "narration",
+  "first": 1313,
+  "last": 1313,
+  "speaker": null,
+  "text": "た。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0577",
+  "kind": "dialog",
+  "first": 1315,
+  "last": 1315,
+  "speaker": "比良坂",
+  "text": "もう…、帰ります。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0578",
+  "kind": "dialog",
+  "first": 1317,
+  "last": 1317,
+  "speaker": "比良坂",
+  "text": "本当に、ありがとう。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0579",
+  "kind": "dialog",
+  "first": 1321,
+  "last": 1321,
+  "speaker": "比良坂",
+  "text": "さようなら…。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0580",
+  "kind": "dialog",
+  "first": 1355,
+  "last": 1355,
+  "speaker": "比良坂",
+  "text": "えへへ。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0581",
+  "kind": "dialog",
+  "first": 1357,
+  "last": 1357,
+  "speaker": "比良坂",
+  "text": "なんか、のど乾きましたね。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0582",
+  "kind": "dialog",
+  "first": 1367,
+  "last": 1367,
+  "speaker": "比良坂",
+  "text": "あァ、おいしいッ。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0583",
+  "kind": "dialog",
+  "first": 1375,
+  "last": 1375,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0584",
+  "kind": "dialog",
+  "first": 1379,
+  "last": 1380,
+  "speaker": "比良坂",
+  "text": "わたし…、小さい頃に\n両親を亡くしてるんです。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0585",
+  "kind": "dialog",
+  "first": 1382,
+  "last": 1382,
+  "speaker": "比良坂",
+  "text": "飛行機事故で…。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0586",
+  "kind": "dialog",
+  "first": 1384,
+  "last": 1385,
+  "speaker": "比良坂",
+  "text": "たくさんの人が、その事故で\n死にました。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0587",
+  "kind": "dialog",
+  "first": 1387,
+  "last": 1387,
+  "speaker": "比良坂",
+  "text": "わたしは…、",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0588",
+  "kind": "dialog",
+  "first": 1389,
+  "last": 1390,
+  "speaker": "比良坂",
+  "text": "父と母に護られて、ほとんど\nケガもなかったそうです。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0589",
+  "kind": "dialog",
+  "first": 1392,
+  "last": 1392,
+  "speaker": "比良坂",
+  "text": "でも、父と母は―――。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0590",
+  "kind": "dialog",
+  "first": 1394,
+  "last": 1394,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0591",
+  "kind": "dialog",
+  "first": 1396,
+  "last": 1397,
+  "speaker": "比良坂",
+  "text": "だからかも、しれません。\n看護師さんに憧れるのは―――。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0592",
+  "kind": "dialog",
+  "first": 1399,
+  "last": 1400,
+  "speaker": "比良坂",
+  "text": "看護師さんになって、\n苦しんでいる人を助けたり、",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0593",
+  "kind": "dialog",
+  "first": 1402,
+  "last": 1402,
+  "speaker": "比良坂",
+  "text": "誰かの命を救ってあげたい。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0594",
+  "kind": "dialog",
+  "first": 1404,
+  "last": 1404,
+  "speaker": "比良坂",
+  "text": "誰かの命を…。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0595",
+  "kind": "dialog",
+  "first": 1406,
+  "last": 1406,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0596",
+  "kind": "dialog",
+  "first": 1413,
+  "last": 1414,
+  "speaker": "比良坂",
+  "text": "ごめんなさい。\nこんな話して…。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0597",
+  "kind": "dialog",
+  "first": 1416,
+  "last": 1417,
+  "speaker": "比良坂",
+  "text": "でも、{pr24}には\n聞いて欲しかったんです。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0598",
+  "kind": "dialog",
+  "first": 1421,
+  "last": 1421,
+  "speaker": "比良坂",
+  "text": "だって、わたしッ―――、",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0599",
+  "kind": "dialog",
+  "first": 1425,
+  "last": 1425,
+  "speaker": "比良坂",
+  "text": "……。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0600",
+  "kind": "dialog",
+  "first": 1429,
+  "last": 1429,
+  "speaker": "比良坂",
+  "text": "いえ…。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s032-0601",
+  "kind": "dialog",
+  "first": 1431,
+  "last": 1431,
+  "speaker": "比良坂",
+  "text": "何でもないです…。",
+  "end": "wc",
+  "eol": "\r"
+ }
+]

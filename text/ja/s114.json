@@ -1,0 +1,2232 @@
+[
+ {
+  "id": "s114-0001",
+  "kind": "dialog",
+  "first": 4,
+  "last": 5,
+  "speaker": "京一",
+  "text": "一体、\n何がどうなってんだッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0002",
+  "kind": "dialog",
+  "first": 6,
+  "last": 7,
+  "speaker": "京一",
+  "text": "今更、鬼なんて…、\nタチが悪すぎるぜッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0003",
+  "kind": "dialog",
+  "first": 10,
+  "last": 10,
+  "speaker": "小蒔",
+  "text": "もしかして…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0004",
+  "kind": "dialog",
+  "first": 11,
+  "last": 11,
+  "speaker": "小蒔",
+  "text": "まだ、鬼道衆が…？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0005",
+  "kind": "dialog",
+  "first": 15,
+  "last": 16,
+  "speaker": "劉",
+  "text": "せやけど…今のわいは\n私　怨　で《し゛ふ゛んのために》闘うてるだけや。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0006",
+  "kind": "dialog",
+  "first": 18,
+  "last": 18,
+  "speaker": "劉",
+  "text": "せやけど…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0007",
+  "kind": "dialog",
+  "first": 19,
+  "last": 19,
+  "speaker": "劉",
+  "text": "{pr19}、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0008",
+  "kind": "dialog",
+  "first": 21,
+  "last": 22,
+  "speaker": "劉",
+  "text": "わいの話…、\n聞いてくれるか？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0009",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "劉",
+  "text": "{pr19}……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0010",
+  "kind": "dialog",
+  "first": 26,
+  "last": 27,
+  "speaker": "劉",
+  "text": "なんや、わい、\nほんまに泣けてきたわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0011",
+  "kind": "dialog",
+  "first": 28,
+  "last": 29,
+  "speaker": "劉",
+  "text": "あの人も…、\nきっとええ人やったんやろな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0012",
+  "kind": "dialog",
+  "first": 30,
+  "last": 30,
+  "speaker": "劉",
+  "text": "弦麻殿も……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0013",
+  "kind": "dialog",
+  "first": 33,
+  "last": 33,
+  "speaker": "劉",
+  "text": "{pr19}……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0014",
+  "kind": "dialog",
+  "first": 34,
+  "last": 35,
+  "speaker": "劉",
+  "text": "アンタ…、\nほんまにええやっちゃな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0015",
+  "kind": "dialog",
+  "first": 36,
+  "last": 37,
+  "speaker": "劉",
+  "text": "弦麻殿の息子がこんなええ奴で、\nわい…むっちゃ嬉しいわ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0016",
+  "kind": "dialog",
+  "first": 42,
+  "last": 42,
+  "speaker": "美里",
+  "text": "劉くん…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0017",
+  "kind": "dialog",
+  "first": 43,
+  "last": 44,
+  "speaker": "美里",
+  "text": "どうして{pr01}の\nお父さんの事を…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0018",
+  "kind": "dialog",
+  "first": 45,
+  "last": 45,
+  "speaker": "劉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0019",
+  "kind": "dialog",
+  "first": 50,
+  "last": 50,
+  "speaker": "劉",
+  "text": "なァ、{pr19}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0020",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "劉",
+  "text": "わいとあんたは、ずーっと昔に\n一度、会《お》うてるんやで？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0021",
+  "kind": "dialog",
+  "first": 53,
+  "last": 53,
+  "speaker": "劉",
+  "text": "１７年前――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0022",
+  "kind": "dialog",
+  "first": 54,
+  "last": 54,
+  "speaker": "劉",
+  "text": "客家《はっか》の村で――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0023",
+  "kind": "dialog",
+  "first": 55,
+  "last": 55,
+  "speaker": "醍醐",
+  "text": "客家…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0024",
+  "kind": "dialog",
+  "first": 56,
+  "last": 57,
+  "speaker": "醍醐",
+  "text": "あの、{pr02}の\n親父さんたちが最後に闘った所か？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0025",
+  "kind": "dialog",
+  "first": 59,
+  "last": 60,
+  "speaker": "劉",
+  "text": "そうや。\n客家は中国の小数民族のひとつで、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0026",
+  "kind": "dialog",
+  "first": 61,
+  "last": 62,
+  "speaker": "劉",
+  "text": "幾多《いくた》の戦乱を潜《くく゛》り抜けてきた、\n剛健弘毅《こ゛うけんこうき》で、誇り高い民族や。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0027",
+  "kind": "dialog",
+  "first": 63,
+  "last": 64,
+  "speaker": "劉",
+  "text": "そして、\n１７年前――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0028",
+  "kind": "dialog",
+  "first": 65,
+  "last": 66,
+  "speaker": "劉",
+  "text": "龍山老師や道心のじいちゃんらと\n同じく、わいのじいちゃんもまた、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0029",
+  "kind": "dialog",
+  "first": 67,
+  "last": 68,
+  "speaker": "劉",
+  "text": "弦麻殿と共に、\n奴《・》と闘ったひとりや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0030",
+  "kind": "dialog",
+  "first": 72,
+  "last": 73,
+  "speaker": "劉",
+  "text": "わいの村は地図にもよう載《の》らんような\n山間の小さな村や。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0031",
+  "kind": "dialog",
+  "first": 74,
+  "last": 75,
+  "speaker": "劉",
+  "text": "せやけど、そこは中国にとって\n重大な意味を持つ場所なんや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0032",
+  "kind": "dialog",
+  "first": 76,
+  "last": 77,
+  "speaker": "劉",
+  "text": "大陸を支配する\n《黄龍の穴》を護るという、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0033",
+  "kind": "dialog",
+  "first": 78,
+  "last": 78,
+  "speaker": "劉",
+  "text": "重大な意味と使命がな―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0034",
+  "kind": "dialog",
+  "first": 79,
+  "last": 79,
+  "speaker": "小蒔",
+  "text": "黄龍の穴……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0035",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "小蒔",
+  "text": "つまり、この日本でいう、\n上野…ってことなんだね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0036",
+  "kind": "dialog",
+  "first": 82,
+  "last": 82,
+  "speaker": "劉",
+  "text": "その通りや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0037",
+  "kind": "dialog",
+  "first": 83,
+  "last": 84,
+  "speaker": "劉",
+  "text": "客家は小さな村やけど、\nその地相を始め、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0038",
+  "kind": "dialog",
+  "first": 85,
+  "last": 86,
+  "speaker": "劉",
+  "text": "祭壇《さいた゛ん》を取り巻くように建てられた、\n八卦碑《はっけひ》を象《かたと゛》った集合住宅、円楼《ユアンロウ》、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0039",
+  "kind": "dialog",
+  "first": 87,
+  "last": 88,
+  "speaker": "劉",
+  "text": "その入り口の数や方向、守護神の祭壇《さいた゛ん》\n村の至る所にあるすべてが、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0040",
+  "kind": "dialog",
+  "first": 89,
+  "last": 90,
+  "speaker": "劉",
+  "text": "風水に基づき、龍穴の護りを\n堅固《けんこ》にするための呪法なんや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0041",
+  "kind": "dialog",
+  "first": 91,
+  "last": 92,
+  "speaker": "劉",
+  "text": "この村に生を受けたものは皆、\n黄龍の眠りを護るために生き―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0042",
+  "kind": "dialog",
+  "first": 93,
+  "last": 94,
+  "speaker": "劉",
+  "text": "そして、\nその目的の為だけに死ぬ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0043",
+  "kind": "dialog",
+  "first": 95,
+  "last": 96,
+  "speaker": "劉",
+  "text": "それがわいら、\n客家封龍《フォンロン》の一族の定めや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0044",
+  "kind": "dialog",
+  "first": 97,
+  "last": 97,
+  "speaker": "劉",
+  "text": "そうはいっても、もう―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0045",
+  "kind": "dialog",
+  "first": 99,
+  "last": 100,
+  "speaker": "劉",
+  "text": "わいが\n最後のひとりやけどな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0046",
+  "kind": "dialog",
+  "first": 101,
+  "last": 102,
+  "speaker": "京一",
+  "text": "最後のひとりって…、\nどういうコトだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0047",
+  "kind": "dialog",
+  "first": 103,
+  "last": 103,
+  "speaker": "京一",
+  "text": "まさか―――？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0048",
+  "kind": "dialog",
+  "first": 105,
+  "last": 105,
+  "speaker": "劉",
+  "text": "一瞬やった…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0049",
+  "kind": "dialog",
+  "first": 107,
+  "last": 108,
+  "speaker": "劉",
+  "text": "蚩尤旗《しゆうき》の出現を予兆する、紅《あか》い彗星《すいせい》が\n空を渡った、あの夜――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0050",
+  "kind": "dialog",
+  "first": 113,
+  "last": 114,
+  "speaker": "劉",
+  "text": "弦麻殿とじいちゃんらが命懸けで\n封じたあの岩戸が開き―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0051",
+  "kind": "dialog",
+  "first": 115,
+  "last": 116,
+  "speaker": "劉",
+  "text": "中から出てきたのは、\nほんまもんの剣鬼やった…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0052",
+  "kind": "dialog",
+  "first": 122,
+  "last": 123,
+  "speaker": "劉",
+  "text": "奴の刀の一振りで、文字通り、\n村は塵《ちり》と化したんや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0053",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "劉",
+  "text": "わいを…ひとり、残してな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0054",
+  "kind": "dialog",
+  "first": 125,
+  "last": 125,
+  "speaker": "劉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0055",
+  "kind": "dialog",
+  "first": 127,
+  "last": 128,
+  "speaker": "劉",
+  "text": "自由を取り戻した奴が、目指すのは\n次に龍脈の活性化を迎える、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0056",
+  "kind": "dialog",
+  "first": 129,
+  "last": 130,
+  "speaker": "劉",
+  "text": "この日本やいうことを知ったわいは、\n迷わずこの地を踏んだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0057",
+  "kind": "dialog",
+  "first": 131,
+  "last": 131,
+  "speaker": "劉",
+  "text": "ただ…復讐《ふくしゅう》のためだけに。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0058",
+  "kind": "dialog",
+  "first": 133,
+  "last": 133,
+  "speaker": "劉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0059",
+  "kind": "dialog",
+  "first": 138,
+  "last": 139,
+  "speaker": "劉",
+  "text": "アンタらと出会《お》うて、\nほんまに楽しかった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0060",
+  "kind": "dialog",
+  "first": 140,
+  "last": 141,
+  "speaker": "劉",
+  "text": "せやけどわい、こっからはもう、\nひとりで行くことに決めたんや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0061",
+  "kind": "dialog",
+  "first": 142,
+  "last": 143,
+  "speaker": "劉",
+  "text": "わいの私怨に、\nあんたらは巻き込めん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0062",
+  "kind": "dialog",
+  "first": 144,
+  "last": 144,
+  "speaker": "小蒔",
+  "text": "そんな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0063",
+  "kind": "dialog",
+  "first": 147,
+  "last": 148,
+  "speaker": "小蒔",
+  "text": "たとえ…、\n劉クンの目的が復讐でも、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0064",
+  "kind": "dialog",
+  "first": 149,
+  "last": 150,
+  "speaker": "小蒔",
+  "text": "ボクたちが、やろうとしている\nことは一緒だよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0065",
+  "kind": "dialog",
+  "first": 153,
+  "last": 153,
+  "speaker": "京一",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0066",
+  "kind": "dialog",
+  "first": 154,
+  "last": 155,
+  "speaker": "京一",
+  "text": "どっちにしろ、そいつを斃《たお》さなきゃ\nならねェことには変わりねェ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0067",
+  "kind": "dialog",
+  "first": 157,
+  "last": 158,
+  "speaker": "京一",
+  "text": "一緒にやっていけねェって理由は\nねェよな、{pr00}？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0068",
+  "kind": "dialog",
+  "first": 160,
+  "last": 161,
+  "speaker": "京一",
+  "text": "くくッ、\nよせよ、{pr00}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0069",
+  "kind": "dialog",
+  "first": 162,
+  "last": 163,
+  "speaker": "京一",
+  "text": "そんなコトいうと、\n劉のヤツ、本気で泣くぜ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0070",
+  "kind": "dialog",
+  "first": 166,
+  "last": 167,
+  "speaker": "醍醐",
+  "text": "ははは、\nどうやら―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0071",
+  "kind": "dialog",
+  "first": 168,
+  "last": 169,
+  "speaker": "醍醐",
+  "text": "もうとっくに\n手遅れみたいだがな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0072",
+  "kind": "dialog",
+  "first": 171,
+  "last": 172,
+  "speaker": "京一",
+  "text": "へェ、お前、随分と\n劉のコトかってるんだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0073",
+  "kind": "dialog",
+  "first": 175,
+  "last": 176,
+  "speaker": "醍醐",
+  "text": "俺も、劉は頼りになる\n奴だとおもうぞ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0074",
+  "kind": "dialog",
+  "first": 177,
+  "last": 178,
+  "speaker": "醍醐",
+  "text": "それに…仲間は多い方が\nいいだろう？なァ、劉。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0075",
+  "kind": "dialog",
+  "first": 180,
+  "last": 180,
+  "speaker": "京一",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0076",
+  "kind": "dialog",
+  "first": 181,
+  "last": 182,
+  "speaker": "京一",
+  "text": "今更、水くせえェこと\nいうなッてんだよな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0077",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "醍醐",
+  "text": "あァ、その通りだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0078",
+  "kind": "dialog",
+  "first": 186,
+  "last": 187,
+  "speaker": "醍醐",
+  "text": "俺たちはもうとっくに、共に闘う\n約束をしたとおもっていたぞ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0079",
+  "kind": "dialog",
+  "first": 189,
+  "last": 189,
+  "speaker": "京一",
+  "text": "あァ、その通りだぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0080",
+  "kind": "dialog",
+  "first": 192,
+  "last": 193,
+  "speaker": "醍醐",
+  "text": "劉も、\n今更、意地を張ることはない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0081",
+  "kind": "dialog",
+  "first": 194,
+  "last": 195,
+  "speaker": "醍醐",
+  "text": "俺たちはもうとっくに\n仲間なんだからな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0082",
+  "kind": "dialog",
+  "first": 197,
+  "last": 198,
+  "speaker": "劉",
+  "text": "{pr19}…、\nアンタら……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0083",
+  "kind": "dialog",
+  "first": 201,
+  "last": 202,
+  "speaker": "劉",
+  "text": "わい、わい…、\nほんまに嬉しいわ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0084",
+  "kind": "dialog",
+  "first": 203,
+  "last": 204,
+  "speaker": "劉",
+  "text": "あァ、もうッ、\nなんていうていいかわからへんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0085",
+  "kind": "dialog",
+  "first": 205,
+  "last": 206,
+  "speaker": "劉",
+  "text": "まだまだ、不便やな、\nわいの日本語は……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0086",
+  "kind": "dialog",
+  "first": 208,
+  "last": 208,
+  "speaker": "劉",
+  "text": "おおきに、{pr19}…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0087",
+  "kind": "dialog",
+  "first": 210,
+  "last": 211,
+  "speaker": "劉",
+  "text": "謝謝《シェシェ》…、\nほんまに…ありがとな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0088",
+  "kind": "dialog",
+  "first": 213,
+  "last": 214,
+  "speaker": "劉",
+  "text": "じいちゃんがいうとったことは\nやっぱ間違いやなかったんやな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0089",
+  "kind": "dialog",
+  "first": 215,
+  "last": 216,
+  "speaker": "劉",
+  "text": "わいと{pr19}は、\n共に闘うために出会う…て。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0090",
+  "kind": "dialog",
+  "first": 217,
+  "last": 218,
+  "speaker": "劉",
+  "text": "わいの名前…弦月の弦は、\n弦麻殿の一字をもろうたものや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0091",
+  "kind": "dialog",
+  "first": 219,
+  "last": 220,
+  "speaker": "劉",
+  "text": "そして月は、その影となり\n共にあることの意―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0092",
+  "kind": "dialog",
+  "first": 221,
+  "last": 221,
+  "speaker": "劉",
+  "text": "この名前はわいの誇りや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0093",
+  "kind": "dialog",
+  "first": 223,
+  "last": 224,
+  "speaker": "劉",
+  "text": "せやけど、わいが今ともに在《あ》るんは\n親父殿やのうて、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0094",
+  "kind": "dialog",
+  "first": 225,
+  "last": 225,
+  "speaker": "劉",
+  "text": "{pr19}―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0095",
+  "kind": "dialog",
+  "first": 226,
+  "last": 227,
+  "speaker": "劉",
+  "text": "アンタやからなッ。\nこれ…もっといてや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0096",
+  "kind": "dialog",
+  "first": 229,
+  "last": 230,
+  "speaker": "劉",
+  "text": "それから、あんたらには\nこれやるわッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0097",
+  "kind": "dialog",
+  "first": 234,
+  "last": 234,
+  "speaker": "小蒔",
+  "text": "わッ、美味しそう…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0098",
+  "kind": "dialog",
+  "first": 238,
+  "last": 239,
+  "speaker": "醍醐",
+  "text": "ほう、\n劉の故郷の肉饅なのか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0099",
+  "kind": "dialog",
+  "first": 243,
+  "last": 244,
+  "speaker": "美里",
+  "text": "うふふ…。\nありがとう、劉くん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0100",
+  "kind": "dialog",
+  "first": 247,
+  "last": 247,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0101",
+  "kind": "dialog",
+  "first": 249,
+  "last": 250,
+  "speaker": "京一",
+  "text": "おいッ、まさか俺のだけ\nねェなんていわねェだろうなッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0102",
+  "kind": "dialog",
+  "first": 251,
+  "last": 252,
+  "speaker": "劉",
+  "text": "ちょっと待ってな。\n確か、あと一個くらい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0103",
+  "kind": "dialog",
+  "first": 253,
+  "last": 253,
+  "speaker": "劉",
+  "text": "あッ―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0104",
+  "kind": "dialog",
+  "first": 258,
+  "last": 258,
+  "speaker": "劉",
+  "text": "あかん、もう打ち止めや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0105",
+  "kind": "dialog",
+  "first": 259,
+  "last": 259,
+  "speaker": "京一",
+  "text": "何ィッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0106",
+  "kind": "dialog",
+  "first": 261,
+  "last": 262,
+  "speaker": "劉",
+  "text": "ちゅーのは、軽～い冗談《シ゛ョーク》や。\nほいッ、あんさんの分。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0107",
+  "kind": "dialog",
+  "first": 266,
+  "last": 267,
+  "speaker": "京一",
+  "text": "くそッ、\n人をおちょくりやがって…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0108",
+  "kind": "dialog",
+  "first": 268,
+  "last": 269,
+  "speaker": "京一",
+  "text": "けど、お前、いつもこんなに肉饅\n持ち歩いてんのかよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0109",
+  "kind": "dialog",
+  "first": 270,
+  "last": 271,
+  "speaker": "劉",
+  "text": "当たり前やろ？\nわいの主食やさかいなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0110",
+  "kind": "dialog",
+  "first": 272,
+  "last": 272,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0111",
+  "kind": "dialog",
+  "first": 275,
+  "last": 276,
+  "speaker": "劉",
+  "text": "ちゅうわけで、\nこれは、{pr19}の分なッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0112",
+  "kind": "dialog",
+  "first": 278,
+  "last": 279,
+  "speaker": "劉",
+  "text": "あらためて…、\nこれからもよろしゅう頼むでッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0113",
+  "kind": "dialog",
+  "first": 281,
+  "last": 282,
+  "speaker": "美里",
+  "text": "うふふ。\nよかったわね、劉くん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0114",
+  "kind": "dialog",
+  "first": 283,
+  "last": 284,
+  "speaker": "小蒔",
+  "text": "ホ～ント、\n泣き上戸だな、劉クンはッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0115",
+  "kind": "dialog",
+  "first": 287,
+  "last": 288,
+  "speaker": "京一",
+  "text": "まァ、一件落着ってトコでよ、\n話の続きをしてくれよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0116",
+  "kind": "dialog",
+  "first": 289,
+  "last": 290,
+  "speaker": "京一",
+  "text": "鬼道衆じゃないってんなら、\nあの鬼共は、一体なんだ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0117",
+  "kind": "dialog",
+  "first": 294,
+  "last": 294,
+  "speaker": "劉",
+  "text": "そうやった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0118",
+  "kind": "dialog",
+  "first": 295,
+  "last": 295,
+  "speaker": "劉",
+  "text": "話の本題がまだやったな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0119",
+  "kind": "dialog",
+  "first": 300,
+  "last": 300,
+  "speaker": "京一",
+  "text": "おい、{pr00}―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0120",
+  "kind": "dialog",
+  "first": 301,
+  "last": 301,
+  "speaker": "劉",
+  "text": "ええんや、京一。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0121",
+  "kind": "dialog",
+  "first": 304,
+  "last": 305,
+  "speaker": "劉",
+  "text": "{pr19}がそういうんなら、\nしゃあないやんか。それに―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0122",
+  "kind": "dialog",
+  "first": 306,
+  "last": 306,
+  "speaker": "劉",
+  "text": "これはわいが自分で決めたことや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0123",
+  "kind": "dialog",
+  "first": 307,
+  "last": 307,
+  "speaker": "美里",
+  "text": "そんな、劉くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0124",
+  "kind": "dialog",
+  "first": 308,
+  "last": 309,
+  "speaker": "小蒔",
+  "text": "{pr03}、\nヒドイよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0125",
+  "kind": "dialog",
+  "first": 310,
+  "last": 310,
+  "speaker": "劉",
+  "text": "もう…気にせんといてや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0126",
+  "kind": "dialog",
+  "first": 311,
+  "last": 312,
+  "speaker": "劉",
+  "text": "わいにはもう何もあらへん。\nひとりが…お似合いや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0127",
+  "kind": "dialog",
+  "first": 313,
+  "last": 314,
+  "speaker": "劉",
+  "text": "せやけど、せめてアンタらに、最低限\n必要なことだけ教えといたる。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0128",
+  "kind": "dialog",
+  "first": 316,
+  "last": 316,
+  "speaker": "劉",
+  "text": "そォか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0129",
+  "kind": "dialog",
+  "first": 317,
+  "last": 318,
+  "speaker": "劉",
+  "text": "それやったら、\n…しゃあないな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0130",
+  "kind": "dialog",
+  "first": 319,
+  "last": 320,
+  "speaker": "劉",
+  "text": "やっぱアンタらとは、\n一緒に行けんちゅうことやな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0131",
+  "kind": "dialog",
+  "first": 321,
+  "last": 321,
+  "speaker": "美里",
+  "text": "そんな、劉くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0132",
+  "kind": "dialog",
+  "first": 322,
+  "last": 322,
+  "speaker": "小蒔",
+  "text": "ヒドイよ、{pr03}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0133",
+  "kind": "dialog",
+  "first": 323,
+  "last": 324,
+  "speaker": "劉",
+  "text": "ええんや。\nわいの話なんて、聞かんでええ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0134",
+  "kind": "dialog",
+  "first": 325,
+  "last": 326,
+  "speaker": "劉",
+  "text": "せやけど、せめてあんたらに、最低限\n必要なことだけ教えといたる。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0135",
+  "kind": "dialog",
+  "first": 328,
+  "last": 329,
+  "speaker": "劉",
+  "text": "せやけど、ここでまた会《お》うたのも\n何かの縁やろ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0136",
+  "kind": "dialog",
+  "first": 330,
+  "last": 331,
+  "speaker": "劉",
+  "text": "アンタらの役に立つこと、\n教えたる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0137",
+  "kind": "dialog",
+  "first": 334,
+  "last": 335,
+  "speaker": "美里",
+  "text": "私たちの…、\n役に立つこと？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0138",
+  "kind": "dialog",
+  "first": 336,
+  "last": 337,
+  "speaker": "美里",
+  "text": "劉くん、\nあなたは、一体……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0139",
+  "kind": "dialog",
+  "first": 340,
+  "last": 341,
+  "speaker": "劉",
+  "text": "わいのことは…、\n気にせんでええ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0140",
+  "kind": "dialog",
+  "first": 342,
+  "last": 343,
+  "speaker": "劉",
+  "text": "それよりも、\nよう聞いとくんやで。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0141",
+  "kind": "dialog",
+  "first": 351,
+  "last": 352,
+  "speaker": "劉",
+  "text": "わいらが今闘《たたこ》うたんは、\n鬼道なんてもんとは次元が違《ちゃ》う。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0142",
+  "kind": "dialog",
+  "first": 353,
+  "last": 354,
+  "speaker": "劉",
+  "text": "もっと本質的な\n《力》の働き…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0143",
+  "kind": "dialog",
+  "first": 355,
+  "last": 356,
+  "speaker": "劉",
+  "text": "魂魄《こんは゜く》を分離させることなく、\nその全てを――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0144",
+  "kind": "dialog",
+  "first": 357,
+  "last": 357,
+  "speaker": "劉",
+  "text": "陰そのものに塗り替える…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0145",
+  "kind": "dialog",
+  "first": 358,
+  "last": 359,
+  "speaker": "劉",
+  "text": "そう、これこそがまさに、\n龍脈の乱れが産んだ鬼なんや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0146",
+  "kind": "dialog",
+  "first": 360,
+  "last": 360,
+  "speaker": "小蒔",
+  "text": "えッ…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0147",
+  "kind": "dialog",
+  "first": 363,
+  "last": 364,
+  "speaker": "小蒔",
+  "text": "それって、ボクたちが\n今まで闘ってきた、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0148",
+  "kind": "dialog",
+  "first": 365,
+  "last": 366,
+  "speaker": "小蒔",
+  "text": "《力》を持った敵のコトじゃ\nなかったのッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0149",
+  "kind": "dialog",
+  "first": 367,
+  "last": 368,
+  "speaker": "劉",
+  "text": "強大すぎる\n能力を持った者を、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0150",
+  "kind": "dialog",
+  "first": 369,
+  "last": 370,
+  "speaker": "劉",
+  "text": "欲望という名の下に\n支配するのは容易いことや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0151",
+  "kind": "dialog",
+  "first": 373,
+  "last": 374,
+  "speaker": "劉",
+  "text": "全ては、騒乱の下に更なる龍脈の\n活性化を促《うなか゛》すのが目的…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0152",
+  "kind": "dialog",
+  "first": 375,
+  "last": 376,
+  "speaker": "劉",
+  "text": "そして、その全ての裏にいるのは\nたったひとりの男や。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0153",
+  "kind": "dialog",
+  "first": 377,
+  "last": 377,
+  "speaker": "小蒔",
+  "text": "そいつが……、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0154",
+  "kind": "dialog",
+  "first": 378,
+  "last": 378,
+  "speaker": "京一",
+  "text": "凶星の者ってわけか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0155",
+  "kind": "dialog",
+  "first": 379,
+  "last": 379,
+  "speaker": "劉",
+  "text": "あァ、そうや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0156",
+  "kind": "dialog",
+  "first": 384,
+  "last": 384,
+  "speaker": "劉",
+  "text": "そいつの名は――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0157",
+  "kind": "dialog",
+  "first": 385,
+  "last": 385,
+  "speaker": "劉",
+  "text": "柳生《やき゛ゅう》――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0158",
+  "kind": "dialog",
+  "first": 386,
+  "last": 386,
+  "speaker": "劉",
+  "text": "柳生　宗崇《むねたか》――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0159",
+  "kind": "dialog",
+  "first": 395,
+  "last": 395,
+  "speaker": "劉",
+  "text": "―――ッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0160",
+  "kind": "dialog",
+  "first": 399,
+  "last": 399,
+  "speaker": "小蒔",
+  "text": "何、この霧…！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0161",
+  "kind": "dialog",
+  "first": 413,
+  "last": 413,
+  "speaker": "美里",
+  "text": "きゃッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0162",
+  "kind": "dialog",
+  "first": 414,
+  "last": 415,
+  "speaker": "醍醐",
+  "text": "くッ、\n一体、何が…！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0163",
+  "kind": "dialog",
+  "first": 426,
+  "last": 427,
+  "speaker": "京一",
+  "text": "ちくしょォッ！！\n―――{pr00}！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0164",
+  "kind": "dialog",
+  "first": 430,
+  "last": 430,
+  "speaker": "美里",
+  "text": "{pr01}――――――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0165",
+  "kind": "dialog",
+  "first": 439,
+  "last": 439,
+  "speaker": "男の声",
+  "text": "ついに―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0166",
+  "kind": "dialog",
+  "first": 440,
+  "last": 440,
+  "speaker": "男の声",
+  "text": "真実へとたどり着いたか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0167",
+  "kind": "dialog",
+  "first": 441,
+  "last": 441,
+  "speaker": "男の声",
+  "text": "{pm}{pn}よ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0168",
+  "kind": "dialog",
+  "first": 448,
+  "last": 448,
+  "speaker": "学生服の男",
+  "text": "ふっふっふっ…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0169",
+  "kind": "dialog",
+  "first": 449,
+  "last": 450,
+  "speaker": "学生服の男",
+  "text": "お前は、この世界の\n新たな時代を担《にな》う者。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0170",
+  "kind": "dialog",
+  "first": 451,
+  "last": 451,
+  "speaker": "学生服の男",
+  "text": "だが、もう遅いのだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0171",
+  "kind": "dialog",
+  "first": 452,
+  "last": 452,
+  "speaker": "学生服の男",
+  "text": "何もかも―――な。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0172",
+  "kind": "dialog",
+  "first": 455,
+  "last": 456,
+  "speaker": "学生服の男",
+  "text": "お前の\n役目は終わったのだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0173",
+  "kind": "dialog",
+  "first": 457,
+  "last": 457,
+  "speaker": "学生服の男",
+  "text": "安心して、眠るがよい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0174",
+  "kind": "dialog",
+  "first": 458,
+  "last": 459,
+  "speaker": "学生服の男",
+  "text": "黄泉《よ　み》の国にて待つ、\n両親の元でな―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0175",
+  "kind": "dialog",
+  "first": 463,
+  "last": 463,
+  "speaker": "学生服の男",
+  "text": "さらばだ――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0176",
+  "kind": "dialog",
+  "first": 471,
+  "last": 471,
+  "speaker": "学生服の男",
+  "text": "ふっふっふっ…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0177",
+  "kind": "dialog",
+  "first": 475,
+  "last": 475,
+  "speaker": "学生服の男",
+  "text": "アーッハッハッハッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0178",
+  "kind": "dialog",
+  "first": 479,
+  "last": 480,
+  "speaker": "劉",
+  "text": "いや、\nそれはないで。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0179",
+  "kind": "dialog",
+  "first": 483,
+  "last": 483,
+  "speaker": "醍醐",
+  "text": "劉…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0180",
+  "kind": "dialog",
+  "first": 484,
+  "last": 485,
+  "speaker": "醍醐",
+  "text": "お前、\n何か知ってるのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0181",
+  "kind": "dialog",
+  "first": 488,
+  "last": 489,
+  "speaker": "劉",
+  "text": "あんたらが斃《たお》した、\nあの鬼道衆ってえ奴らは、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0182",
+  "kind": "dialog",
+  "first": 490,
+  "last": 491,
+  "speaker": "劉",
+  "text": "鬼道ちゅう呪法をつこうて、\n人間を鬼に変えおった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0183",
+  "kind": "dialog",
+  "first": 492,
+  "last": 493,
+  "speaker": "劉",
+  "text": "人間には、陽の象徴である魂《こん》と\n陰の象徴である魄《は゜く》のふたつが、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0184",
+  "kind": "dialog",
+  "first": 494,
+  "last": 495,
+  "speaker": "劉",
+  "text": "均等のバランスを保って\n肉体の中に宿ってるんや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0185",
+  "kind": "dialog",
+  "first": 496,
+  "last": 497,
+  "speaker": "劉",
+  "text": "鬼道っちゅうんは、\nこの魄の部分を肥大化させ、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0186",
+  "kind": "dialog",
+  "first": 498,
+  "last": 499,
+  "speaker": "劉",
+  "text": "魂の部分―――つまり、\n人間の人間らしい部分を追いだし、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0187",
+  "kind": "dialog",
+  "first": 500,
+  "last": 501,
+  "speaker": "劉",
+  "text": "代わりに怨念の固まりの如き悪霊を\nこの部分に植え付ける呪法や。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0188",
+  "kind": "dialog",
+  "first": 502,
+  "last": 503,
+  "speaker": "劉",
+  "text": "怨念の固まりと化したそれは、\n最早人間の姿を留めてはおれんのや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0189",
+  "kind": "dialog",
+  "first": 504,
+  "last": 504,
+  "speaker": "美里",
+  "text": "それが…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0190",
+  "kind": "dialog",
+  "first": 505,
+  "last": 506,
+  "speaker": "美里",
+  "text": "今まで私たちが\n闘ってきた鬼の正体なのね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0191",
+  "kind": "dialog",
+  "first": 508,
+  "last": 509,
+  "speaker": "劉",
+  "text": "そうや。\nせやけど、アンタら―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0192",
+  "kind": "dialog",
+  "first": 510,
+  "last": 510,
+  "speaker": "劉",
+  "text": "五色不動を封印しおったやろ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0193",
+  "kind": "dialog",
+  "first": 511,
+  "last": 512,
+  "speaker": "劉",
+  "text": "五色の鬼の護りによって、\n鬼道の材料となる怨霊共は、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0194",
+  "kind": "dialog",
+  "first": 513,
+  "last": 514,
+  "speaker": "劉",
+  "text": "もうこの地には\n入ってこれんはずなんや。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0195",
+  "kind": "dialog",
+  "first": 515,
+  "last": 515,
+  "speaker": "京一",
+  "text": "劉、お前――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0196",
+  "kind": "dialog",
+  "first": 518,
+  "last": 518,
+  "speaker": "京一",
+  "text": "どうしてそこまで知ってる？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0197",
+  "kind": "dialog",
+  "first": 519,
+  "last": 519,
+  "speaker": "京一",
+  "text": "お前一体…何者なんだよッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0198",
+  "kind": "dialog",
+  "first": 520,
+  "last": 521,
+  "speaker": "劉",
+  "text": "黙っとったことは…、\nすまんとおもうとる。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s114-0199",
+  "kind": "dialog",
+  "first": 522,
+  "last": 522,
+  "speaker": "道心",
+  "text": "いや…それはねェな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0200",
+  "kind": "dialog",
+  "first": 524,
+  "last": 524,
+  "speaker": "醍醐",
+  "text": "道心先生！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0201",
+  "kind": "dialog",
+  "first": 527,
+  "last": 528,
+  "speaker": "道心",
+  "text": "おめェら、\n五色不動を封印《ふういん》したろうが。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0202",
+  "kind": "dialog",
+  "first": 529,
+  "last": 530,
+  "speaker": "道心",
+  "text": "その、五色の鬼の護りによって、\n鬼道の材料となる怨霊共は、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0203",
+  "kind": "dialog",
+  "first": 531,
+  "last": 532,
+  "speaker": "道心",
+  "text": "もうこの地には\n入ってこれねェはずだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0204",
+  "kind": "dialog",
+  "first": 533,
+  "last": 534,
+  "speaker": "美里",
+  "text": "それじゃあ、\n一体、誰がこんな事を…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0205",
+  "kind": "dialog",
+  "first": 535,
+  "last": 536,
+  "speaker": "道心",
+  "text": "この鬼共は、鬼道によって\n生み出されたもんじゃねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0206",
+  "kind": "dialog",
+  "first": 537,
+  "last": 538,
+  "speaker": "道心",
+  "text": "もっと本質的な\n《力》の働き…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0207",
+  "kind": "dialog",
+  "first": 539,
+  "last": 540,
+  "speaker": "道心",
+  "text": "人間の魂魄《こんは゜く》を分離させることなく、\nその全てを――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0208",
+  "kind": "dialog",
+  "first": 541,
+  "last": 541,
+  "speaker": "道心",
+  "text": "陰そのものに塗り替える…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0209",
+  "kind": "dialog",
+  "first": 542,
+  "last": 543,
+  "speaker": "道心",
+  "text": "これこそがまさに、\n龍脈の乱れが産んだ鬼―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0210",
+  "kind": "dialog",
+  "first": 544,
+  "last": 544,
+  "speaker": "小蒔",
+  "text": "えッ…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0211",
+  "kind": "dialog",
+  "first": 547,
+  "last": 548,
+  "speaker": "小蒔",
+  "text": "それって、ボクたちが\n今まで闘ってきた、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0212",
+  "kind": "dialog",
+  "first": 549,
+  "last": 550,
+  "speaker": "小蒔",
+  "text": "《力》を持った敵のコトじゃ\nなかったのッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0213",
+  "kind": "dialog",
+  "first": 551,
+  "last": 552,
+  "speaker": "道心",
+  "text": "強大すぎる\n能力を持った者を、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0214",
+  "kind": "dialog",
+  "first": 553,
+  "last": 554,
+  "speaker": "道心",
+  "text": "欲望という名の下に\n支配するのは容易《たやす》い事だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0215",
+  "kind": "dialog",
+  "first": 557,
+  "last": 558,
+  "speaker": "道心",
+  "text": "全ては、騒乱の下に更なる龍脈の\n活性化を促《うなか゛》すのが目的…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0216",
+  "kind": "dialog",
+  "first": 559,
+  "last": 560,
+  "speaker": "道心",
+  "text": "そして、その全ての裏にいるのは\nたったひとりの男だ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0217",
+  "kind": "dialog",
+  "first": 561,
+  "last": 561,
+  "speaker": "小蒔",
+  "text": "そいつが…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0218",
+  "kind": "dialog",
+  "first": 562,
+  "last": 562,
+  "speaker": "京一",
+  "text": "凶星の者ってわけか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0219",
+  "kind": "dialog",
+  "first": 563,
+  "last": 563,
+  "speaker": "道心",
+  "text": "あァ、そうだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0220",
+  "kind": "dialog",
+  "first": 567,
+  "last": 568,
+  "speaker": "道心",
+  "text": "そして、\nそいつの名は――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0221",
+  "kind": "dialog",
+  "first": 569,
+  "last": 569,
+  "speaker": "道心",
+  "text": "柳生《やき゛ゅう》――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0222",
+  "kind": "dialog",
+  "first": 570,
+  "last": 570,
+  "speaker": "道心",
+  "text": "柳生　宗崇《むねたか》――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s114-0223",
+  "kind": "dialog",
+  "first": 579,
+  "last": 579,
+  "speaker": "道心",
+  "text": "―――！！",
+  "end": "wc_",
+  "eol": ""
+ }
+]

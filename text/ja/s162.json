@@ -1,0 +1,1832 @@
+[
+ {
+  "id": "s162-0001",
+  "kind": "dialog",
+  "first": 1,
+  "last": 2,
+  "speaker": "男Ａ",
+  "text": "うゥ…、\nくそッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0002",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "男Ｂ",
+  "text": "ばッ、化け物だ―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0003",
+  "kind": "dialog",
+  "first": 7,
+  "last": 8,
+  "speaker": "明",
+  "text": "姉ちゃん、強いんだなァ。\nまるで、アイツみたいだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0004",
+  "kind": "dialog",
+  "first": 9,
+  "last": 9,
+  "speaker": "芙蓉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0005",
+  "kind": "dialog",
+  "first": 10,
+  "last": 11,
+  "speaker": "本郷",
+  "text": "う、う～ん。\nあッ、あれェ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0006",
+  "kind": "dialog",
+  "first": 12,
+  "last": 12,
+  "speaker": "本郷",
+  "text": "敵は…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0007",
+  "kind": "dialog",
+  "first": 14,
+  "last": 14,
+  "speaker": "明",
+  "text": "逃げてったよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0008",
+  "kind": "dialog",
+  "first": 15,
+  "last": 16,
+  "speaker": "明",
+  "text": "この姉ちゃんが、\nやっつけたんだぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0009",
+  "kind": "dialog",
+  "first": 17,
+  "last": 17,
+  "speaker": "本郷",
+  "text": "芙蓉さんが…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0010",
+  "kind": "dialog",
+  "first": 20,
+  "last": 20,
+  "speaker": "芙蓉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0011",
+  "kind": "dialog",
+  "first": 21,
+  "last": 21,
+  "speaker": "本郷",
+  "text": "ありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0012",
+  "kind": "dialog",
+  "first": 22,
+  "last": 22,
+  "speaker": "芙蓉",
+  "text": "…いえ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0013",
+  "kind": "dialog",
+  "first": 23,
+  "last": 23,
+  "speaker": "紅井",
+  "text": "う…ん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0014",
+  "kind": "dialog",
+  "first": 24,
+  "last": 25,
+  "speaker": "本郷",
+  "text": "あら、レッドも\n気がついたみたいねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0015",
+  "kind": "dialog",
+  "first": 26,
+  "last": 27,
+  "speaker": "本郷",
+  "text": "レッドッ！！\nほら、しっかりしてッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0016",
+  "kind": "dialog",
+  "first": 28,
+  "last": 29,
+  "speaker": "紅井",
+  "text": "…んん？\nあれ、俺っち…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0017",
+  "kind": "dialog",
+  "first": 30,
+  "last": 31,
+  "speaker": "紅井",
+  "text": "んッ！？そ、そうだッ\n敵はどこだッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0018",
+  "kind": "dialog",
+  "first": 32,
+  "last": 33,
+  "speaker": "本郷",
+  "text": "芙蓉さんが\n斃《たお》してくれたわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0019",
+  "kind": "dialog",
+  "first": 34,
+  "last": 35,
+  "speaker": "紅井",
+  "text": "そっか。ありがとッ！！\nこの恩は忘れないぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0020",
+  "kind": "dialog",
+  "first": 36,
+  "last": 36,
+  "speaker": "芙蓉",
+  "text": "お気になさらずに。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0021",
+  "kind": "dialog",
+  "first": 37,
+  "last": 37,
+  "speaker": "黒崎",
+  "text": "クッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0022",
+  "kind": "dialog",
+  "first": 38,
+  "last": 38,
+  "speaker": "本郷",
+  "text": "ブラックッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0023",
+  "kind": "dialog",
+  "first": 39,
+  "last": 40,
+  "speaker": "紅井",
+  "text": "そうだッ、ブラックッ！！\n脚は―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0024",
+  "kind": "dialog",
+  "first": 41,
+  "last": 42,
+  "speaker": "黒崎",
+  "text": "なァに、これくらい\nどうって事ないさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0025",
+  "kind": "dialog",
+  "first": 43,
+  "last": 43,
+  "speaker": "芙蓉",
+  "text": "失礼します…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0026",
+  "kind": "dialog",
+  "first": 45,
+  "last": 46,
+  "speaker": "黒崎",
+  "text": "――――――ッ！！\nなッ、何を―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0027",
+  "kind": "dialog",
+  "first": 47,
+  "last": 48,
+  "speaker": "芙蓉",
+  "text": "足首に、捻挫と脱臼症状が\n見られまする。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0028",
+  "kind": "dialog",
+  "first": 49,
+  "last": 50,
+  "speaker": "芙蓉",
+  "text": "擦り傷が開き、\n裂傷から出血もございます。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0029",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "芙蓉",
+  "text": "病院での治癒が必要だと\nおもわれます。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0030",
+  "kind": "dialog",
+  "first": 54,
+  "last": 55,
+  "speaker": "明",
+  "text": "そうだな。無理しないで、\n病院行った方がいいぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0031",
+  "kind": "dialog",
+  "first": 56,
+  "last": 57,
+  "speaker": "明",
+  "text": "弱いんだから、無理すんなって\nいったのに…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0032",
+  "kind": "dialog",
+  "first": 58,
+  "last": 58,
+  "speaker": "黒崎",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0033",
+  "kind": "dialog",
+  "first": 60,
+  "last": 61,
+  "speaker": "明",
+  "text": "…でも、まァ…\nその…助かったよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0034",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "明",
+  "text": "ヘンな格好してるけど、\nカッコよかったぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0035",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "紅井",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0036",
+  "kind": "dialog",
+  "first": 66,
+  "last": 67,
+  "speaker": "芙蓉",
+  "text": "では、わたくしも\n病院まで、御一緒します。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0037",
+  "kind": "dialog",
+  "first": 68,
+  "last": 68,
+  "speaker": "黒崎",
+  "text": "あァ。ありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0038",
+  "kind": "dialog",
+  "first": 69,
+  "last": 69,
+  "speaker": "芙蓉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0039",
+  "kind": "dialog",
+  "first": 71,
+  "last": 72,
+  "speaker": "芙蓉",
+  "text": "ひとつ、質問しても、\nよろしいでしょうか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0040",
+  "kind": "dialog",
+  "first": 73,
+  "last": 73,
+  "speaker": "黒崎",
+  "text": "ん…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0041",
+  "kind": "dialog",
+  "first": 76,
+  "last": 76,
+  "speaker": "芙蓉",
+  "text": "先程の闘い―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0042",
+  "kind": "dialog",
+  "first": 77,
+  "last": 78,
+  "speaker": "芙蓉",
+  "text": "あなた方の勝てる確率は、\n０．００００２６％でした。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0043",
+  "kind": "dialog",
+  "first": 79,
+  "last": 79,
+  "speaker": "黒崎",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0044",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "芙蓉",
+  "text": "勝機のない闘いを挑むのは\n愚者の行いに等しいと思われます。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0045",
+  "kind": "dialog",
+  "first": 82,
+  "last": 82,
+  "speaker": "黒崎",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0046",
+  "kind": "dialog",
+  "first": 83,
+  "last": 83,
+  "speaker": "芙蓉",
+  "text": "何故、逃亡しなかったのですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0047",
+  "kind": "dialog",
+  "first": 84,
+  "last": 84,
+  "speaker": "黒崎",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0048",
+  "kind": "dialog",
+  "first": 85,
+  "last": 85,
+  "speaker": "黒崎",
+  "text": "オレたちが、逃げたらどうなる？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0049",
+  "kind": "dialog",
+  "first": 86,
+  "last": 86,
+  "speaker": "芙蓉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0050",
+  "kind": "dialog",
+  "first": 87,
+  "last": 88,
+  "speaker": "黒崎",
+  "text": "そこの子どもは、あいつらに\n連れ去られて、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0051",
+  "kind": "dialog",
+  "first": 89,
+  "last": 90,
+  "speaker": "黒崎",
+  "text": "きっと、酷い目に\n遭っていただろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0052",
+  "kind": "dialog",
+  "first": 91,
+  "last": 91,
+  "speaker": "芙蓉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0053",
+  "kind": "dialog",
+  "first": 92,
+  "last": 93,
+  "speaker": "黒崎",
+  "text": "オレたちは、そんな事を、\n見過ごす訳にはいかない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0054",
+  "kind": "dialog",
+  "first": 94,
+  "last": 94,
+  "speaker": "芙蓉",
+  "text": "わたくしには、理解できませぬ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0055",
+  "kind": "dialog",
+  "first": 95,
+  "last": 96,
+  "speaker": "芙蓉",
+  "text": "あなた方を、そう決意させている\nものは、何なのですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0056",
+  "kind": "dialog",
+  "first": 97,
+  "last": 97,
+  "speaker": "黒崎",
+  "text": "ここさ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0057",
+  "kind": "dialog",
+  "first": 98,
+  "last": 98,
+  "speaker": "芙蓉",
+  "text": "胸…ですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0058",
+  "kind": "dialog",
+  "first": 99,
+  "last": 99,
+  "speaker": "黒崎",
+  "text": "心《ハート》さ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0059",
+  "kind": "dialog",
+  "first": 100,
+  "last": 100,
+  "speaker": "芙蓉",
+  "text": "はぁと…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0060",
+  "kind": "dialog",
+  "first": 101,
+  "last": 101,
+  "speaker": "本郷",
+  "text": "そうよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0061",
+  "kind": "dialog",
+  "first": 102,
+  "last": 103,
+  "speaker": "本郷",
+  "text": "大切な人を護りたいという気持ち、\n何かを護りたいという願い―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0062",
+  "kind": "dialog",
+  "first": 104,
+  "last": 104,
+  "speaker": "本郷",
+  "text": "それが、あたしたちの《力》なの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0063",
+  "kind": "dialog",
+  "first": 105,
+  "last": 105,
+  "speaker": "芙蓉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0064",
+  "kind": "dialog",
+  "first": 106,
+  "last": 107,
+  "speaker": "本郷",
+  "text": "きっと、そういう想いが、\nあなたの中にもあるはずよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0065",
+  "kind": "dialog",
+  "first": 108,
+  "last": 108,
+  "speaker": "芙蓉",
+  "text": "わたくしの中に…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0066",
+  "kind": "dialog",
+  "first": 109,
+  "last": 109,
+  "speaker": "紅井",
+  "text": "勇気と―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0067",
+  "kind": "dialog",
+  "first": 110,
+  "last": 110,
+  "speaker": "黒崎",
+  "text": "友情と―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0068",
+  "kind": "dialog",
+  "first": 111,
+  "last": 111,
+  "speaker": "本郷",
+  "text": "愛と―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0069",
+  "kind": "dialog",
+  "first": 112,
+  "last": 113,
+  "speaker": "本郷",
+  "text": "あたしたちは、そういう想いを\n抱《いた゛》いて闘ってるの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0070",
+  "kind": "dialog",
+  "first": 114,
+  "last": 114,
+  "speaker": "芙蓉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0071",
+  "kind": "dialog",
+  "first": 115,
+  "last": 115,
+  "speaker": "本郷",
+  "text": "仲間と一緒に…ね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0072",
+  "kind": "dialog",
+  "first": 116,
+  "last": 116,
+  "speaker": "芙蓉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0073",
+  "kind": "dialog",
+  "first": 117,
+  "last": 118,
+  "speaker": "紅井",
+  "text": "困った事があったら、\nいつでも、呼んでくれよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0074",
+  "kind": "dialog",
+  "first": 119,
+  "last": 120,
+  "speaker": "紅井",
+  "text": "どこにいたって、\n駆けつけるからなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0075",
+  "kind": "dialog",
+  "first": 121,
+  "last": 122,
+  "speaker": "芙蓉",
+  "text": "そのような行為をして\n頂く謂《いわ》れがありませぬ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0076",
+  "kind": "dialog",
+  "first": 123,
+  "last": 123,
+  "speaker": "芙蓉",
+  "text": "何故、そのような―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0077",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "黒崎",
+  "text": "それが、仲間ってもんさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0078",
+  "kind": "dialog",
+  "first": 125,
+  "last": 125,
+  "speaker": "芙蓉",
+  "text": "仲間…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0079",
+  "kind": "dialog",
+  "first": 126,
+  "last": 127,
+  "speaker": "黒崎",
+  "text": "オレたちは―――、\n仲間だからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0080",
+  "kind": "dialog",
+  "first": 136,
+  "last": 136,
+  "speaker": "男Ａ",
+  "text": "―――ハァハァハァ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0081",
+  "kind": "dialog",
+  "first": 138,
+  "last": 139,
+  "speaker": "男Ｂ",
+  "text": "くそッ、\n何なんだあの女は―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0082",
+  "kind": "dialog",
+  "first": 140,
+  "last": 140,
+  "speaker": "男Ａ",
+  "text": "天后芙蓉とかいってたな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0083",
+  "kind": "dialog",
+  "first": 141,
+  "last": 141,
+  "speaker": "男Ａ",
+  "text": "すぐに、人を集めよう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0084",
+  "kind": "dialog",
+  "first": 142,
+  "last": 143,
+  "speaker": "男Ａ",
+  "text": "このままで済むと\n思うなよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0085",
+  "kind": "dialog",
+  "first": 144,
+  "last": 144,
+  "speaker": "男Ｂ",
+  "text": "へっへっへっへ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0086",
+  "kind": "dialog",
+  "first": 154,
+  "last": 154,
+  "speaker": "男Ｂ",
+  "text": "ぐッ―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0087",
+  "kind": "dialog",
+  "first": 156,
+  "last": 156,
+  "speaker": "男Ａ",
+  "text": "なッ、何だてめェッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0088",
+  "kind": "dialog",
+  "first": 165,
+  "last": 165,
+  "speaker": "男Ａ",
+  "text": "うッ、うげッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0089",
+  "kind": "dialog",
+  "first": 179,
+  "last": 179,
+  "speaker": "村雨",
+  "text": "やれやれ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0090",
+  "kind": "dialog",
+  "first": 183,
+  "last": 184,
+  "speaker": "村雨",
+  "text": "何だよ、不甲斐《ふか゛い》ねェヤツらだな。\n気を失っちまったぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0091",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "御門",
+  "text": "フッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0092",
+  "kind": "dialog",
+  "first": 186,
+  "last": 186,
+  "speaker": "村雨",
+  "text": "しかし、お前も暇人《ひまし゛ん》だねェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0093",
+  "kind": "dialog",
+  "first": 187,
+  "last": 188,
+  "speaker": "村雨",
+  "text": "やっぱり、自分のお気に入りは\n心配かい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0094",
+  "kind": "dialog",
+  "first": 189,
+  "last": 190,
+  "speaker": "村雨",
+  "text": "過保護もここまでいきゃ\n立派だぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0095",
+  "kind": "dialog",
+  "first": 191,
+  "last": 191,
+  "speaker": "御門",
+  "text": "フッ、下《くた゛》らない事を。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0096",
+  "kind": "dialog",
+  "first": 192,
+  "last": 192,
+  "speaker": "村雨",
+  "text": "素直じゃねェな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0097",
+  "kind": "dialog",
+  "first": 193,
+  "last": 194,
+  "speaker": "御門",
+  "text": "そういう自分こそ、何故、\nこんな所にいるのですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0098",
+  "kind": "dialog",
+  "first": 195,
+  "last": 196,
+  "speaker": "村雨",
+  "text": "俺は、ほら―――、\nちょっと、麻雀によ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0099",
+  "kind": "dialog",
+  "first": 197,
+  "last": 198,
+  "speaker": "御門",
+  "text": "麻雀の割には、靴に\n泥が跳ねていますよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0100",
+  "kind": "dialog",
+  "first": 199,
+  "last": 199,
+  "speaker": "村雨",
+  "text": "嫌なヤツだな、お前…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0101",
+  "kind": "dialog",
+  "first": 200,
+  "last": 200,
+  "speaker": "御門",
+  "text": "フッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0102",
+  "kind": "dialog",
+  "first": 203,
+  "last": 204,
+  "speaker": "御門",
+  "text": "…わたしは、\nそろそろ戻ります。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0103",
+  "kind": "dialog",
+  "first": 206,
+  "last": 207,
+  "speaker": "村雨",
+  "text": "んじゃ、\n俺も帰るとすっかな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0104",
+  "kind": "dialog",
+  "first": 208,
+  "last": 209,
+  "speaker": "御門",
+  "text": "賭け事は、\n程々にしておくべきですよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0105",
+  "kind": "dialog",
+  "first": 211,
+  "last": 211,
+  "speaker": "村雨",
+  "text": "へッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0106",
+  "kind": "dialog",
+  "first": 213,
+  "last": 214,
+  "speaker": "御門",
+  "text": "さて…。\nそれじゃ、行きましょうか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0107",
+  "kind": "caption",
+  "first": 222,
+  "last": 222,
+  "speaker": null,
+  "text": "浜離宮―――中庭",
+  "end": "",
+  "eol": ""
+ },
+ {
+  "id": "s162-0108",
+  "kind": "dialog",
+  "first": 223,
+  "last": 223,
+  "speaker": "秋月",
+  "text": "…あッ、芙蓉。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0109",
+  "kind": "dialog",
+  "first": 225,
+  "last": 225,
+  "speaker": "秋月",
+  "text": "何処に行ってたの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0110",
+  "kind": "dialog",
+  "first": 227,
+  "last": 227,
+  "speaker": "秋月",
+  "text": "…そう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0111",
+  "kind": "dialog",
+  "first": 229,
+  "last": 230,
+  "speaker": "秋月",
+  "text": "練馬に…？\n外出なんて、珍しいね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0112",
+  "kind": "dialog",
+  "first": 232,
+  "last": 233,
+  "speaker": "秋月",
+  "text": "今日は、\n御門も祇孔もいなかったんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0113",
+  "kind": "dialog",
+  "first": 234,
+  "last": 234,
+  "speaker": "秋月",
+  "text": "何処にいったんだろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0114",
+  "kind": "dialog",
+  "first": 235,
+  "last": 235,
+  "speaker": "芙蓉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0115",
+  "kind": "dialog",
+  "first": 236,
+  "last": 237,
+  "speaker": "秋月",
+  "text": "…芙蓉？\n何かあったの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0116",
+  "kind": "dialog",
+  "first": 238,
+  "last": 238,
+  "speaker": "芙蓉",
+  "text": "秋月様に、これを―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0117",
+  "kind": "dialog",
+  "first": 240,
+  "last": 240,
+  "speaker": "秋月",
+  "text": "これは…紫苑。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0118",
+  "kind": "dialog",
+  "first": 246,
+  "last": 246,
+  "speaker": "秋月",
+  "text": "どうして、これを？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0119",
+  "kind": "dialog",
+  "first": 247,
+  "last": 247,
+  "speaker": "芙蓉",
+  "text": "咲いておりましたので…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0120",
+  "kind": "dialog",
+  "first": 248,
+  "last": 249,
+  "speaker": "秋月",
+  "text": "ありがとう、芙蓉。\n凄く、嬉しいよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0121",
+  "kind": "dialog",
+  "first": 250,
+  "last": 251,
+  "speaker": "秋月",
+  "text": "…紫苑を見ると、\n兄様を想い出すんだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0122",
+  "kind": "dialog",
+  "first": 252,
+  "last": 253,
+  "speaker": "秋月",
+  "text": "暖かくて、懐かしい、\nそんな気分になる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0123",
+  "kind": "dialog",
+  "first": 254,
+  "last": 255,
+  "speaker": "秋月",
+  "text": "この花を、\n兄様と一緒に見ていて、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0124",
+  "kind": "dialog",
+  "first": 256,
+  "last": 257,
+  "speaker": "秋月",
+  "text": "母様にあげようって、\nそう思ったんだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0125",
+  "kind": "dialog",
+  "first": 258,
+  "last": 258,
+  "speaker": "芙蓉",
+  "text": "秋月様…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0126",
+  "kind": "dialog",
+  "first": 259,
+  "last": 259,
+  "speaker": "秋月",
+  "text": "え？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0127",
+  "kind": "dialog",
+  "first": 260,
+  "last": 261,
+  "speaker": "芙蓉",
+  "text": "秋月様は、紫苑の花言葉を\nご存知ですか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0128",
+  "kind": "dialog",
+  "first": 262,
+  "last": 263,
+  "speaker": "秋月",
+  "text": "…紫苑の？\nううん、知らないよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0129",
+  "kind": "dialog",
+  "first": 264,
+  "last": 264,
+  "speaker": "秋月",
+  "text": "芙蓉…知ってるの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0130",
+  "kind": "dialog",
+  "first": 265,
+  "last": 266,
+  "speaker": "芙蓉",
+  "text": "…紫苑の花言葉は、\n《追憶《ついおく》》に御座います。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0131",
+  "kind": "dialog",
+  "first": 267,
+  "last": 267,
+  "speaker": "秋月",
+  "text": "…追憶？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0132",
+  "kind": "dialog",
+  "first": 268,
+  "last": 269,
+  "speaker": "芙蓉",
+  "text": "由来は―――、\n今昔《こんし゛ゃく》物語に御座います。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0133",
+  "kind": "dialog",
+  "first": 270,
+  "last": 270,
+  "speaker": "秋月",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0134",
+  "kind": "dialog",
+  "first": 271,
+  "last": 272,
+  "speaker": "芙蓉",
+  "text": "追憶―――遠い人を想う、\n貴方を忘れない―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0135",
+  "kind": "dialog",
+  "first": 273,
+  "last": 273,
+  "speaker": "秋月",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0136",
+  "kind": "dialog",
+  "first": 274,
+  "last": 275,
+  "speaker": "芙蓉",
+  "text": "その昔―――母を亡くした\n悲しみを忘れるために、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0137",
+  "kind": "dialog",
+  "first": 276,
+  "last": 277,
+  "speaker": "芙蓉",
+  "text": "紫苑の花を植えた\n兄弟がおられたそうです。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0138",
+  "kind": "dialog",
+  "first": 278,
+  "last": 279,
+  "speaker": "芙蓉",
+  "text": "悲しみを拭《ぬく゛》い去る\nために植え…",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0139",
+  "kind": "dialog",
+  "first": 280,
+  "last": 281,
+  "speaker": "芙蓉",
+  "text": "大切な御方を忘れぬために\n植えた花…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0140",
+  "kind": "dialog",
+  "first": 282,
+  "last": 283,
+  "speaker": "芙蓉",
+  "text": "それが、紫苑に\n御座いまする。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0141",
+  "kind": "dialog",
+  "first": 284,
+  "last": 284,
+  "speaker": "秋月",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0142",
+  "kind": "dialog",
+  "first": 285,
+  "last": 286,
+  "speaker": "芙蓉",
+  "text": "晴明様に、\nそう…教わりました。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0143",
+  "kind": "dialog",
+  "first": 287,
+  "last": 288,
+  "speaker": "秋月",
+  "text": "そう…。\n追憶…なんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0144",
+  "kind": "dialog",
+  "first": 289,
+  "last": 289,
+  "speaker": "秋月",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0145",
+  "kind": "dialog",
+  "first": 290,
+  "last": 290,
+  "speaker": "芙蓉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0146",
+  "kind": "dialog",
+  "first": 294,
+  "last": 294,
+  "speaker": "芙蓉",
+  "text": "想い出は、生き続けます。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0147",
+  "kind": "dialog",
+  "first": 295,
+  "last": 296,
+  "speaker": "芙蓉",
+  "text": "愛や勇気や友情と同じく、\n心の中に生き続けます。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0148",
+  "kind": "dialog",
+  "first": 297,
+  "last": 298,
+  "speaker": "芙蓉",
+  "text": "秋月様にとって、\n大切な方々が、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0149",
+  "kind": "dialog",
+  "first": 299,
+  "last": 300,
+  "speaker": "芙蓉",
+  "text": "秋月様の心の中で、輝かしく\n生き続けていれば、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0150",
+  "kind": "dialog",
+  "first": 301,
+  "last": 302,
+  "speaker": "芙蓉",
+  "text": "いつか星の巡《めく゛》りも\n変わってゆく筈《はす゛》…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0151",
+  "kind": "dialog",
+  "first": 303,
+  "last": 304,
+  "speaker": "芙蓉",
+  "text": "柾希様にとっても、\n薫様にとっても、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0152",
+  "kind": "dialog",
+  "first": 305,
+  "last": 306,
+  "speaker": "芙蓉",
+  "text": "必ず、平和と僥倖《き゛ょうこう》が\n還《かえ》ることでしょう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0153",
+  "kind": "dialog",
+  "first": 307,
+  "last": 308,
+  "speaker": "芙蓉",
+  "text": "瞳を曇らさず、\n心を汚さず…",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0154",
+  "kind": "dialog",
+  "first": 309,
+  "last": 310,
+  "speaker": "芙蓉",
+  "text": "想いを、\n失わなければ…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0155",
+  "kind": "dialog",
+  "first": 311,
+  "last": 312,
+  "speaker": "芙蓉",
+  "text": "想いを、\n忘れなければ…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0156",
+  "kind": "dialog",
+  "first": 313,
+  "last": 313,
+  "speaker": "芙蓉",
+  "text": "必ず、きっと―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0157",
+  "kind": "dialog",
+  "first": 314,
+  "last": 314,
+  "speaker": "秋月",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0158",
+  "kind": "dialog",
+  "first": 315,
+  "last": 315,
+  "speaker": "芙蓉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0159",
+  "kind": "dialog",
+  "first": 320,
+  "last": 320,
+  "speaker": "秋月",
+  "text": "そうだね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0160",
+  "kind": "dialog",
+  "first": 322,
+  "last": 323,
+  "speaker": "秋月",
+  "text": "ありがとう、\n芙蓉…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0161",
+  "kind": "dialog",
+  "first": 324,
+  "last": 324,
+  "speaker": "芙蓉",
+  "text": "いえ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0162",
+  "kind": "dialog",
+  "first": 325,
+  "last": 325,
+  "speaker": "芙蓉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0163",
+  "kind": "dialog",
+  "first": 328,
+  "last": 329,
+  "speaker": "秋月",
+  "text": "…ねェ、芙蓉。\n一緒にお茶を飲もうよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0164",
+  "kind": "dialog",
+  "first": 330,
+  "last": 331,
+  "speaker": "秋月",
+  "text": "タルトを焼いて、\nテーブルに花を飾って、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0165",
+  "kind": "dialog",
+  "first": 332,
+  "last": 333,
+  "speaker": "秋月",
+  "text": "一緒に、\nお茶を飲もう？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0166",
+  "kind": "dialog",
+  "first": 334,
+  "last": 334,
+  "speaker": "芙蓉",
+  "text": "…では、唯今《たた゛いま》。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0167",
+  "kind": "dialog",
+  "first": 335,
+  "last": 336,
+  "speaker": "秋月",
+  "text": "ああ、違う。\n僕がお茶を淹《い》れるよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0168",
+  "kind": "dialog",
+  "first": 337,
+  "last": 338,
+  "speaker": "芙蓉",
+  "text": "…秋月様が？\nしかし―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0169",
+  "kind": "dialog",
+  "first": 339,
+  "last": 340,
+  "speaker": "秋月",
+  "text": "今日は、ボクが\nお茶を淹れたいんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0170",
+  "kind": "dialog",
+  "first": 341,
+  "last": 341,
+  "speaker": "秋月",
+  "text": "一緒にタルトを焼こう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0171",
+  "kind": "dialog",
+  "first": 342,
+  "last": 343,
+  "speaker": "秋月",
+  "text": "僕は、慣れてないから、\n失敗しちゃうかもしれない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0172",
+  "kind": "dialog",
+  "first": 344,
+  "last": 344,
+  "speaker": "秋月",
+  "text": "だから、手伝って欲しいな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0173",
+  "kind": "dialog",
+  "first": 345,
+  "last": 345,
+  "speaker": "芙蓉",
+  "text": "…秋月様。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0174",
+  "kind": "dialog",
+  "first": 346,
+  "last": 347,
+  "speaker": "秋月",
+  "text": "甘いタルトにしよう。\n可愛く仕上げて…",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0175",
+  "kind": "dialog",
+  "first": 348,
+  "last": 349,
+  "speaker": "秋月",
+  "text": "それで…\n一緒に飲もう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0176",
+  "kind": "dialog",
+  "first": 350,
+  "last": 350,
+  "speaker": "芙蓉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0177",
+  "kind": "dialog",
+  "first": 351,
+  "last": 351,
+  "speaker": "芙蓉",
+  "text": "しかし、それは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0178",
+  "kind": "dialog",
+  "first": 353,
+  "last": 354,
+  "speaker": "秋月",
+  "text": "―――ね？\nたまには、いいでしょ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0179",
+  "kind": "dialog",
+  "first": 355,
+  "last": 356,
+  "speaker": "秋月",
+  "text": "一緒に、楽しく\n笑って話しながら…",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0180",
+  "kind": "dialog",
+  "first": 357,
+  "last": 357,
+  "speaker": "秋月",
+  "text": "一緒にお茶を飲もう？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0181",
+  "kind": "dialog",
+  "first": 361,
+  "last": 361,
+  "speaker": "芙蓉",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0182",
+  "kind": "dialog",
+  "first": 362,
+  "last": 363,
+  "speaker": "芙蓉",
+  "text": "…それは、\n嬉しゅう御座います。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s162-0183",
+  "kind": "narration",
+  "first": 379,
+  "last": 380,
+  "speaker": null,
+  "text": "れは、\n嬉しゅう御座います。",
+  "end": "wc",
+  "eol": "\r"
+ }
+]

@@ -1,0 +1,1572 @@
+[
+ {
+  "id": "s042-0001",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "水角",
+  "text": "うぎゃァァァァッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0002",
+  "kind": "dialog",
+  "first": 5,
+  "last": 6,
+  "speaker": "水角",
+  "text": "こ…このような処《ところ》で、\nこのような処《ところ》でェェェッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0003",
+  "kind": "dialog",
+  "first": 9,
+  "last": 9,
+  "speaker": "水角",
+  "text": "こ…、九角《こつ゛ぬ》さまァ―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0004",
+  "kind": "dialog",
+  "first": 24,
+  "last": 24,
+  "speaker": "京一",
+  "text": "なんだ、この珠《たま》は…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0005",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "小蒔",
+  "text": "キレイ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0006",
+  "kind": "dialog",
+  "first": 43,
+  "last": 43,
+  "speaker": "醍醐",
+  "text": "この珠は、いったい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0007",
+  "kind": "dialog",
+  "first": 44,
+  "last": 45,
+  "speaker": "小蒔",
+  "text": "なんか模様があるよ。\n龍のように見えるけど…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0008",
+  "kind": "dialog",
+  "first": 46,
+  "last": 46,
+  "speaker": "醍醐",
+  "text": "ふむ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0009",
+  "kind": "dialog",
+  "first": 47,
+  "last": 48,
+  "speaker": "醍醐",
+  "text": "持ち帰ってみよう。\n何かの役に立つかもしれん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0010",
+  "kind": "dialog",
+  "first": 49,
+  "last": 49,
+  "speaker": "小蒔",
+  "text": "うッ、うん。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0011",
+  "kind": "dialog",
+  "first": 52,
+  "last": 52,
+  "speaker": "如月",
+  "text": "瘴気《しょうき》が薄れていく。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0012",
+  "kind": "dialog",
+  "first": 53,
+  "last": 54,
+  "speaker": "如月",
+  "text": "どうやら、\n間に合ったようだね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0013",
+  "kind": "dialog",
+  "first": 55,
+  "last": 55,
+  "speaker": "醍醐",
+  "text": "ああ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0014",
+  "kind": "dialog",
+  "first": 57,
+  "last": 58,
+  "speaker": "如月",
+  "text": "《鬼門《きもん》》が閉じようと\nしているんだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0015",
+  "kind": "dialog",
+  "first": 62,
+  "last": 62,
+  "speaker": "水岐",
+  "text": "うッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0016",
+  "kind": "dialog",
+  "first": 63,
+  "last": 63,
+  "speaker": "美里",
+  "text": "水岐くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0017",
+  "kind": "dialog",
+  "first": 65,
+  "last": 65,
+  "speaker": "水岐",
+  "text": "ここ…は…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0018",
+  "kind": "dialog",
+  "first": 66,
+  "last": 66,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0019",
+  "kind": "dialog",
+  "first": 67,
+  "last": 68,
+  "speaker": "水岐",
+  "text": "僕は、何でこんなところに\nいるんだ…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0020",
+  "kind": "dialog",
+  "first": 69,
+  "last": 69,
+  "speaker": "醍醐",
+  "text": "何も覚えてないのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0021",
+  "kind": "dialog",
+  "first": 70,
+  "last": 70,
+  "speaker": "水岐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0022",
+  "kind": "dialog",
+  "first": 71,
+  "last": 71,
+  "speaker": "水岐",
+  "text": "うッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0023",
+  "kind": "dialog",
+  "first": 72,
+  "last": 72,
+  "speaker": "美里",
+  "text": "喋《しゃへ゛》らないで…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0024",
+  "kind": "dialog",
+  "first": 73,
+  "last": 73,
+  "speaker": "水岐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0025",
+  "kind": "dialog",
+  "first": 74,
+  "last": 75,
+  "speaker": "水岐",
+  "text": "君とは…、どこかで\n会った気がする…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0026",
+  "kind": "dialog",
+  "first": 76,
+  "last": 76,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0027",
+  "kind": "dialog",
+  "first": 77,
+  "last": 77,
+  "speaker": "水岐",
+  "text": "フフフッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0028",
+  "kind": "dialog",
+  "first": 78,
+  "last": 79,
+  "speaker": "水岐",
+  "text": "かくて、今…。\nうッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0029",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "水岐",
+  "text": "かくて、いま、長き葬列《そうれつ》、\n楽声《か゛くし゛ょう》も読経《と゛きょう》もなく―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0030",
+  "kind": "dialog",
+  "first": 82,
+  "last": 83,
+  "speaker": "水岐",
+  "text": "静かに、我が魂の奥を過ぎ、\n希望、打ち砕かれて忍び泣く。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0031",
+  "kind": "dialog",
+  "first": 84,
+  "last": 84,
+  "speaker": "水岐",
+  "text": "心なき圧制者《あっせいしゃ》の苦悩―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0032",
+  "kind": "dialog",
+  "first": 85,
+  "last": 86,
+  "speaker": "水岐",
+  "text": "うなだれし我が頭上に、黒き旗\n深々と打ち込みたる…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0033",
+  "kind": "dialog",
+  "first": 87,
+  "last": 87,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0034",
+  "kind": "dialog",
+  "first": 88,
+  "last": 88,
+  "speaker": "水岐",
+  "text": "ゴホッ、ゴホッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0035",
+  "kind": "dialog",
+  "first": 89,
+  "last": 90,
+  "speaker": "美里",
+  "text": "喋らないで。\n今、治療を…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0036",
+  "kind": "dialog",
+  "first": 92,
+  "last": 93,
+  "speaker": "水岐",
+  "text": "フフフッ…。\nいいんだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0037",
+  "kind": "dialog",
+  "first": 94,
+  "last": 95,
+  "speaker": "水岐",
+  "text": "僕は…ゴホッ、\nもう、助からない…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0038",
+  "kind": "dialog",
+  "first": 96,
+  "last": 96,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0039",
+  "kind": "dialog",
+  "first": 97,
+  "last": 98,
+  "speaker": "水岐",
+  "text": "うッ…、\n長い夢を…見ていた。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0040",
+  "kind": "dialog",
+  "first": 99,
+  "last": 100,
+  "speaker": "水岐",
+  "text": "深く暗い…海の底を\n漂う夢を…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0041",
+  "kind": "dialog",
+  "first": 101,
+  "last": 102,
+  "speaker": "水岐",
+  "text": "ゆらゆらと…、\n漂い…ながら…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0042",
+  "kind": "dialog",
+  "first": 103,
+  "last": 103,
+  "speaker": "美里",
+  "text": "水岐くん！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0043",
+  "kind": "dialog",
+  "first": 104,
+  "last": 104,
+  "speaker": "水岐",
+  "text": "あァ…、還《かえ》ろう…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0044",
+  "kind": "dialog",
+  "first": 107,
+  "last": 107,
+  "speaker": "水岐",
+  "text": "母なる海…へ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0045",
+  "kind": "dialog",
+  "first": 108,
+  "last": 108,
+  "speaker": "醍醐",
+  "text": "水岐ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0046",
+  "kind": "dialog",
+  "first": 109,
+  "last": 109,
+  "speaker": "醍醐",
+  "text": "しっかりしろッ、水岐ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0047",
+  "kind": "dialog",
+  "first": 111,
+  "last": 111,
+  "speaker": "水岐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0048",
+  "kind": "dialog",
+  "first": 114,
+  "last": 114,
+  "speaker": "京一",
+  "text": "なんだッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0049",
+  "kind": "dialog",
+  "first": 117,
+  "last": 117,
+  "speaker": "如月",
+  "text": "むッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0050",
+  "kind": "dialog",
+  "first": 121,
+  "last": 121,
+  "speaker": "如月",
+  "text": "地鳴《し゛　な》りだッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0051",
+  "kind": "dialog",
+  "first": 122,
+  "last": 122,
+  "speaker": "如月",
+  "text": "洞窟が崩れるぞ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0052",
+  "kind": "dialog",
+  "first": 125,
+  "last": 125,
+  "speaker": "京一",
+  "text": "なんだとォッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0053",
+  "kind": "dialog",
+  "first": 126,
+  "last": 127,
+  "speaker": "京一",
+  "text": "おいッ、\n早く脱出しようぜッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0054",
+  "kind": "dialog",
+  "first": 131,
+  "last": 131,
+  "speaker": "小蒔",
+  "text": "でも…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0055",
+  "kind": "dialog",
+  "first": 132,
+  "last": 132,
+  "speaker": "小蒔",
+  "text": "水岐クンが―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0056",
+  "kind": "dialog",
+  "first": 135,
+  "last": 135,
+  "speaker": "如月",
+  "text": "残念だが、彼はもう…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0057",
+  "kind": "dialog",
+  "first": 136,
+  "last": 136,
+  "speaker": "小蒔",
+  "text": "そんな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0058",
+  "kind": "dialog",
+  "first": 137,
+  "last": 137,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0059",
+  "kind": "dialog",
+  "first": 140,
+  "last": 141,
+  "speaker": "醍醐",
+  "text": "桜井、美里。\n脱出するぞッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0060",
+  "kind": "dialog",
+  "first": 142,
+  "last": 142,
+  "speaker": "小蒔",
+  "text": "醍醐クン…",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0061",
+  "kind": "dialog",
+  "first": 143,
+  "last": 144,
+  "speaker": "醍醐",
+  "text": "今は、俺たちが無事\n脱出することを考えよう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0062",
+  "kind": "dialog",
+  "first": 145,
+  "last": 146,
+  "speaker": "醍醐",
+  "text": "生きていれば、\nいずれ――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0063",
+  "kind": "dialog",
+  "first": 147,
+  "last": 148,
+  "speaker": "醍醐",
+  "text": "犠牲になった者の仇を\n討ってやることもできる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0064",
+  "kind": "dialog",
+  "first": 149,
+  "last": 150,
+  "speaker": "醍醐",
+  "text": "今は、俺たちが\n生き残ることが先決だ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0065",
+  "kind": "dialog",
+  "first": 152,
+  "last": 153,
+  "speaker": "醍醐",
+  "text": "{pr02}も…、\nわかったな？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0066",
+  "kind": "dialog",
+  "first": 156,
+  "last": 157,
+  "speaker": "醍醐",
+  "text": "別に、お前の事だけを心配して\nいるんじゃないが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0067",
+  "kind": "dialog",
+  "first": 158,
+  "last": 159,
+  "speaker": "醍醐",
+  "text": "まあ、お前にいなくなられても\n困るしな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0068",
+  "kind": "dialog",
+  "first": 161,
+  "last": 161,
+  "speaker": "醍醐",
+  "text": "よし…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0069",
+  "kind": "dialog",
+  "first": 163,
+  "last": 163,
+  "speaker": "醍醐",
+  "text": "よし…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0070",
+  "kind": "dialog",
+  "first": 165,
+  "last": 165,
+  "speaker": "醍醐",
+  "text": "{pr02}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0071",
+  "kind": "dialog",
+  "first": 166,
+  "last": 167,
+  "speaker": "醍醐",
+  "text": "お前のいいたい事は\nわかっている…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0072",
+  "kind": "dialog",
+  "first": 168,
+  "last": 169,
+  "speaker": "醍醐",
+  "text": "だが、俺たちには\nどうしようもないんだッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0073",
+  "kind": "dialog",
+  "first": 171,
+  "last": 171,
+  "speaker": "醍醐",
+  "text": "{pr02}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0074",
+  "kind": "dialog",
+  "first": 172,
+  "last": 173,
+  "speaker": "醍醐",
+  "text": "お前のいいたい事は\nわかっている…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0075",
+  "kind": "dialog",
+  "first": 174,
+  "last": 175,
+  "speaker": "醍醐",
+  "text": "だが、俺たちには\nどうしようもないんだッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0076",
+  "kind": "dialog",
+  "first": 176,
+  "last": 176,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0077",
+  "kind": "dialog",
+  "first": 178,
+  "last": 179,
+  "speaker": "醍醐",
+  "text": "俺たちには、\nどうする事もできないんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0078",
+  "kind": "dialog",
+  "first": 180,
+  "last": 180,
+  "speaker": "醍醐",
+  "text": "わかってくれ、{pr02}。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0079",
+  "kind": "dialog",
+  "first": 182,
+  "last": 182,
+  "speaker": "醍醐",
+  "text": "美里ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0080",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "醍醐",
+  "text": "おい、美里ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0081",
+  "kind": "dialog",
+  "first": 189,
+  "last": 189,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0082",
+  "kind": "dialog",
+  "first": 190,
+  "last": 191,
+  "speaker": "美里",
+  "text": "わたしたちの《力》は\n何のためにあるの…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0083",
+  "kind": "dialog",
+  "first": 192,
+  "last": 193,
+  "speaker": "美里",
+  "text": "この街を―――誰かを護る\nためじゃないの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0084",
+  "kind": "dialog",
+  "first": 194,
+  "last": 194,
+  "speaker": "醍醐",
+  "text": "美里…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0085",
+  "kind": "dialog",
+  "first": 195,
+  "last": 195,
+  "speaker": "美里",
+  "text": "なのに、なんで…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0086",
+  "kind": "dialog",
+  "first": 196,
+  "last": 197,
+  "speaker": "美里",
+  "text": "《力》をもっているというだけで\n誰ひとり、救うことができない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0087",
+  "kind": "dialog",
+  "first": 198,
+  "last": 198,
+  "speaker": "美里",
+  "text": "もう、いやなの―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0088",
+  "kind": "dialog",
+  "first": 199,
+  "last": 200,
+  "speaker": "美里",
+  "text": "誰かが死ぬのを\n見るのは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0089",
+  "kind": "dialog",
+  "first": 201,
+  "last": 201,
+  "speaker": "小蒔",
+  "text": "葵…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0090",
+  "kind": "dialog",
+  "first": 207,
+  "last": 207,
+  "speaker": "醍醐",
+  "text": "振動が…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0091",
+  "kind": "dialog",
+  "first": 232,
+  "last": 232,
+  "speaker": "醍醐",
+  "text": "こ…これは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0092",
+  "kind": "dialog",
+  "first": 233,
+  "last": 233,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0093",
+  "kind": "dialog",
+  "first": 234,
+  "last": 234,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0094",
+  "kind": "dialog",
+  "first": 244,
+  "last": 244,
+  "speaker": "小蒔",
+  "text": "見て、水岐クンがッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0095",
+  "kind": "dialog",
+  "first": 245,
+  "last": 245,
+  "speaker": "京一",
+  "text": "こいつは…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0096",
+  "kind": "dialog",
+  "first": 266,
+  "last": 266,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0097",
+  "kind": "dialog",
+  "first": 267,
+  "last": 267,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0098",
+  "kind": "dialog",
+  "first": 268,
+  "last": 268,
+  "speaker": "小蒔",
+  "text": "葵…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0099",
+  "kind": "dialog",
+  "first": 272,
+  "last": 272,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0100",
+  "kind": "dialog",
+  "first": 274,
+  "last": 274,
+  "speaker": "美里",
+  "text": "ごめんね…、みんな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0101",
+  "kind": "dialog",
+  "first": 275,
+  "last": 276,
+  "speaker": "美里",
+  "text": "そういえば、以前、マリア先生も\nいっていたわね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0102",
+  "kind": "dialog",
+  "first": 280,
+  "last": 281,
+  "speaker": "マリア",
+  "text": "力というのはね…、それを\n使う者がいるから存在するの。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0103",
+  "kind": "dialog",
+  "first": 282,
+  "last": 283,
+  "speaker": "マリア",
+  "text": "気をしっかりもって、\n自分を見失わなければ、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0104",
+  "kind": "dialog",
+  "first": 284,
+  "last": 284,
+  "speaker": "マリア",
+  "text": "きっと、道は開けるはず。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0105",
+  "kind": "dialog",
+  "first": 286,
+  "last": 287,
+  "speaker": "マリア",
+  "text": "アナタたちは、自分の信じた道を\n歩みなさい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0106",
+  "kind": "dialog",
+  "first": 293,
+  "last": 293,
+  "speaker": "美里",
+  "text": "自分の信じた道を歩め…か。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0107",
+  "kind": "dialog",
+  "first": 294,
+  "last": 294,
+  "speaker": "小蒔",
+  "text": "葵…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0108",
+  "kind": "dialog",
+  "first": 299,
+  "last": 299,
+  "speaker": "小蒔",
+  "text": "うわッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0109",
+  "kind": "dialog",
+  "first": 302,
+  "last": 302,
+  "speaker": "京一",
+  "text": "今度こそ、やべェぜッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0110",
+  "kind": "dialog",
+  "first": 305,
+  "last": 305,
+  "speaker": "醍醐",
+  "text": "よしッ、脱出するぞッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0111",
+  "kind": "dialog",
+  "first": 315,
+  "last": 315,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0112",
+  "kind": "dialog",
+  "first": 316,
+  "last": 316,
+  "speaker": "小蒔",
+  "text": "崩れちゃったね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0113",
+  "kind": "dialog",
+  "first": 318,
+  "last": 318,
+  "speaker": "醍醐",
+  "text": "ああ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0114",
+  "kind": "dialog",
+  "first": 319,
+  "last": 319,
+  "speaker": "醍醐",
+  "text": "真実は土の中か…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0115",
+  "kind": "dialog",
+  "first": 321,
+  "last": 321,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0116",
+  "kind": "dialog",
+  "first": 326,
+  "last": 326,
+  "speaker": "如月",
+  "text": "{pr09}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0117",
+  "kind": "dialog",
+  "first": 327,
+  "last": 327,
+  "speaker": "如月",
+  "text": "もしよかったら、僕にも、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0118",
+  "kind": "dialog",
+  "first": 329,
+  "last": 330,
+  "speaker": "如月",
+  "text": "あの鬼道衆からこの地を護る\n手伝いをさせてくれないか？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0119",
+  "kind": "dialog",
+  "first": 333,
+  "last": 333,
+  "speaker": "如月",
+  "text": "ありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0120",
+  "kind": "dialog",
+  "first": 334,
+  "last": 335,
+  "speaker": "如月",
+  "text": "君になら、\n僕の命を預けられるよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0121",
+  "kind": "dialog",
+  "first": 338,
+  "last": 338,
+  "speaker": "如月",
+  "text": "ありがとう。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0122",
+  "kind": "dialog",
+  "first": 341,
+  "last": 341,
+  "speaker": "如月",
+  "text": "ありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0123",
+  "kind": "dialog",
+  "first": 343,
+  "last": 343,
+  "speaker": "如月",
+  "text": "本当は―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0124",
+  "kind": "dialog",
+  "first": 344,
+  "last": 345,
+  "speaker": "如月",
+  "text": "初めから、こうなることが\n決まっていたような気がするよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0125",
+  "kind": "dialog",
+  "first": 346,
+  "last": 347,
+  "speaker": "如月",
+  "text": "あの時、あのプールで君たちに\n会ったときからね…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0126",
+  "kind": "dialog",
+  "first": 349,
+  "last": 349,
+  "speaker": "如月",
+  "text": "君は、反対なのかい？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0127",
+  "kind": "dialog",
+  "first": 351,
+  "last": 351,
+  "speaker": "如月",
+  "text": "そうか…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0128",
+  "kind": "dialog",
+  "first": 355,
+  "last": 355,
+  "speaker": "小蒔",
+  "text": "ヘヘヘッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0129",
+  "kind": "dialog",
+  "first": 360,
+  "last": 361,
+  "speaker": "京一",
+  "text": "それにしても、\nあの鬼道衆ッて奴ら…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0130",
+  "kind": "dialog",
+  "first": 364,
+  "last": 364,
+  "speaker": "小蒔",
+  "text": "うん…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0131",
+  "kind": "dialog",
+  "first": 366,
+  "last": 366,
+  "speaker": "小蒔",
+  "text": "絶対に許せない…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0132",
+  "kind": "dialog",
+  "first": 369,
+  "last": 369,
+  "speaker": "小蒔",
+  "text": "そんなッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0133",
+  "kind": "dialog",
+  "first": 370,
+  "last": 371,
+  "speaker": "小蒔",
+  "text": "ボクはただ、当然のことを\nいっただけだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0134",
+  "kind": "dialog",
+  "first": 372,
+  "last": 373,
+  "speaker": "小蒔",
+  "text": "だって、ホントに\n許せないもん…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0135",
+  "kind": "dialog",
+  "first": 375,
+  "last": 375,
+  "speaker": "小蒔",
+  "text": "もうッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0136",
+  "kind": "dialog",
+  "first": 376,
+  "last": 377,
+  "speaker": "小蒔",
+  "text": "真面目に\n答えてよ、{pr03}ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0137",
+  "kind": "dialog",
+  "first": 378,
+  "last": 378,
+  "speaker": "小蒔",
+  "text": "やんなっちゃうなァ…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0138",
+  "kind": "dialog",
+  "first": 381,
+  "last": 381,
+  "speaker": "小蒔",
+  "text": "そうだよねッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0139",
+  "kind": "dialog",
+  "first": 384,
+  "last": 385,
+  "speaker": "小蒔",
+  "text": "なんだよ、{pr03}は\nあいつらの味方するのッ！？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0140",
+  "kind": "dialog",
+  "first": 386,
+  "last": 387,
+  "speaker": "小蒔",
+  "text": "まったくもう、\nなに考えてんのさッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0141",
+  "kind": "dialog",
+  "first": 389,
+  "last": 390,
+  "speaker": "小蒔",
+  "text": "自分には関係ないッて\nいいたそうだね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0142",
+  "kind": "dialog",
+  "first": 392,
+  "last": 393,
+  "speaker": "小蒔",
+  "text": "{pr03}が\nそんな人だったなんて、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0143",
+  "kind": "dialog",
+  "first": 394,
+  "last": 394,
+  "speaker": "小蒔",
+  "text": "知らなかったよッ！！",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0144",
+  "kind": "dialog",
+  "first": 397,
+  "last": 398,
+  "speaker": "京一",
+  "text": "如月、\nお前これからどうすんだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0145",
+  "kind": "dialog",
+  "first": 401,
+  "last": 401,
+  "speaker": "如月",
+  "text": "そうだな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0146",
+  "kind": "dialog",
+  "first": 402,
+  "last": 403,
+  "speaker": "如月",
+  "text": "将軍家の眠りを護るのが\n今の僕の役目だとおもっている。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0147",
+  "kind": "dialog",
+  "first": 405,
+  "last": 406,
+  "speaker": "如月",
+  "text": "その目的も、ひとまずは\n果たせたことだし―――、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0148",
+  "kind": "dialog",
+  "first": 408,
+  "last": 409,
+  "speaker": "如月",
+  "text": "これからは、君たちのためにも\n骨董屋に専念するよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0149",
+  "kind": "dialog",
+  "first": 411,
+  "last": 412,
+  "speaker": "如月",
+  "text": "役に立ちそうなものを\n仕入れておくから、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0150",
+  "kind": "dialog",
+  "first": 413,
+  "last": 413,
+  "speaker": "如月",
+  "text": "気軽に立ち寄ってくれ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0151",
+  "kind": "dialog",
+  "first": 416,
+  "last": 416,
+  "speaker": "小蒔",
+  "text": "そッか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0152",
+  "kind": "dialog",
+  "first": 417,
+  "last": 418,
+  "speaker": "小蒔",
+  "text": "ちょっと\n残念な気もするけど、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0153",
+  "kind": "dialog",
+  "first": 419,
+  "last": 420,
+  "speaker": "小蒔",
+  "text": "人ぞれぞれに、\n事情があるもんね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0154",
+  "kind": "dialog",
+  "first": 421,
+  "last": 422,
+  "speaker": "如月",
+  "text": "ははは。\nまた、すぐに会えるさ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s042-0155",
+  "kind": "dialog",
+  "first": 427,
+  "last": 428,
+  "speaker": "如月",
+  "text": "この東京は、まだまだ\n邪念に満ちている。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0156",
+  "kind": "dialog",
+  "first": 429,
+  "last": 429,
+  "speaker": "醍醐",
+  "text": "ああ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s042-0157",
+  "kind": "dialog",
+  "first": 432,
+  "last": 433,
+  "speaker": "醍醐",
+  "text": "俺たちの闘いは、まだ\n始まったばかりだ…。",
+  "end": "wc_",
+  "eol": ""
+ }
+]

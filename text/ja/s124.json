@@ -1,0 +1,3282 @@
+[
+ {
+  "id": "s124-0001",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "マリア",
+  "text": "{pr27}―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0002",
+  "kind": "dialog",
+  "first": 16,
+  "last": 16,
+  "speaker": "マリア",
+  "text": "ごらんなさい…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0003",
+  "kind": "dialog",
+  "first": 22,
+  "last": 22,
+  "speaker": "マリア",
+  "text": "永《なか゛》き刻《とき》を越えて―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0004",
+  "kind": "dialog",
+  "first": 23,
+  "last": 24,
+  "speaker": "マリア",
+  "text": "《龍命《りゅうめい》の塔》が、今\n産声《うふ゛こ゛え》をあげるわ―――。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0005",
+  "kind": "dialog",
+  "first": 75,
+  "last": 76,
+  "speaker": "マリア",
+  "text": "天龍院《てんりゅういん》高校と\nこの真神学園――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0006",
+  "kind": "dialog",
+  "first": 77,
+  "last": 78,
+  "speaker": "マリア",
+  "text": "ふたつはこの東京の主龍《しゅりゅう》を支える\n重要な氣穴《きけつ》でもあるわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0007",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "マリア",
+  "text": "ふたつの塔、ふたつの高校、\n陽《ひかり》と陰《かけ゛》のふたつの《器》。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0008",
+  "kind": "dialog",
+  "first": 82,
+  "last": 83,
+  "speaker": "マリア",
+  "text": "そして、混沌《カオス》の力と、\nその混沌《カオス》こそを望む者。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0009",
+  "kind": "dialog",
+  "first": 85,
+  "last": 85,
+  "speaker": "マリア",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0010",
+  "kind": "dialog",
+  "first": 86,
+  "last": 87,
+  "speaker": "マリア",
+  "text": "全ては、初めから運命づけられて\nいたのかもしれないわね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0011",
+  "kind": "dialog",
+  "first": 88,
+  "last": 88,
+  "speaker": "マリア",
+  "text": "はじめから…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0012",
+  "kind": "dialog",
+  "first": 90,
+  "last": 90,
+  "speaker": "マリア",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0013",
+  "kind": "dialog",
+  "first": 93,
+  "last": 94,
+  "speaker": "マリア",
+  "text": "ワタシは…、あの男《ひと》の\nようにはなれない…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0014",
+  "kind": "dialog",
+  "first": 95,
+  "last": 96,
+  "speaker": "マリア",
+  "text": "ワタシの中を流れる、\n誇り高い血が、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0015",
+  "kind": "dialog",
+  "first": 97,
+  "last": 98,
+  "speaker": "マリア",
+  "text": "決してそれを\n許してくれはしない…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0016",
+  "kind": "dialog",
+  "first": 99,
+  "last": 99,
+  "speaker": "マリア",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0017",
+  "kind": "dialog",
+  "first": 102,
+  "last": 102,
+  "speaker": "マリア",
+  "text": "アナタにこれをあげるわ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0018",
+  "kind": "dialog",
+  "first": 104,
+  "last": 105,
+  "speaker": "マリア",
+  "text": "ワタシにはもう、\n必要のない物…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0019",
+  "kind": "dialog",
+  "first": 107,
+  "last": 108,
+  "speaker": "マリア",
+  "text": "さァ…、\nお行きなさい、{pr27}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0020",
+  "kind": "dialog",
+  "first": 109,
+  "last": 110,
+  "speaker": "マリア",
+  "text": "もう一度、強い揺れがくれば、\nいずれここも崩れるわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0021",
+  "kind": "dialog",
+  "first": 111,
+  "last": 112,
+  "speaker": "マリア",
+  "text": "アナタにはまだ、やらなければ\nならないコトがあるでしょ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0022",
+  "kind": "dialog",
+  "first": 114,
+  "last": 115,
+  "speaker": "マリア",
+  "text": "ミンナが、アナタを\n待っているわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0023",
+  "kind": "dialog",
+  "first": 129,
+  "last": 129,
+  "speaker": "マリア",
+  "text": "お行きなさい、寛永寺《かんえいし゛》へ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0024",
+  "kind": "dialog",
+  "first": 137,
+  "last": 138,
+  "speaker": "マリア",
+  "text": "アナタには、陽《ひかり》に満ちた場所が\n待っているのだから…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0025",
+  "kind": "dialog",
+  "first": 147,
+  "last": 148,
+  "speaker": "マリア",
+  "text": "ワタシも―――、\nそろそろ逝《い》くわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0026",
+  "kind": "dialog",
+  "first": 149,
+  "last": 149,
+  "speaker": "マリア",
+  "text": "この校舎と一緒に…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0027",
+  "kind": "dialog",
+  "first": 154,
+  "last": 154,
+  "speaker": "マリア",
+  "text": "{pr27}―――、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0028",
+  "kind": "dialog",
+  "first": 160,
+  "last": 160,
+  "speaker": "マリア",
+  "text": "さようなら――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0029",
+  "kind": "dialog",
+  "first": 176,
+  "last": 176,
+  "speaker": "マリア",
+  "text": "{pr27}―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0030",
+  "kind": "dialog",
+  "first": 179,
+  "last": 179,
+  "speaker": "マリア",
+  "text": "{pr27}…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0031",
+  "kind": "dialog",
+  "first": 183,
+  "last": 184,
+  "speaker": "マリア",
+  "text": "どうして…。\nどうしてワタシのコトを…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0032",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "マリア",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0033",
+  "kind": "dialog",
+  "first": 186,
+  "last": 187,
+  "speaker": "マリア",
+  "text": "ワタシを…、\n憐《あわ》れんでいるの？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0034",
+  "kind": "dialog",
+  "first": 189,
+  "last": 189,
+  "speaker": "マリア",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0035",
+  "kind": "dialog",
+  "first": 190,
+  "last": 190,
+  "speaker": "マリア",
+  "text": "だけど、ワタシはワタシ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0036",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "マリア",
+  "text": "今更、自分を変えるには、\n永《なか゛》く生きすぎたわ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0037",
+  "kind": "dialog",
+  "first": 193,
+  "last": 194,
+  "speaker": "マリア",
+  "text": "アナタを受け入れるには、\nもう遅すぎる…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0038",
+  "kind": "dialog",
+  "first": 196,
+  "last": 196,
+  "speaker": "マリア",
+  "text": "{pr27}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0039",
+  "kind": "dialog",
+  "first": 197,
+  "last": 198,
+  "speaker": "マリア",
+  "text": "ワタシ、\n本当はわかっていたのよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0040",
+  "kind": "dialog",
+  "first": 199,
+  "last": 200,
+  "speaker": "マリア",
+  "text": "ワタシはとうの昔に、\n全てを――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0041",
+  "kind": "dialog",
+  "first": 201,
+  "last": 201,
+  "speaker": "マリア",
+  "text": "許していたんだ…って。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0042",
+  "kind": "dialog",
+  "first": 203,
+  "last": 204,
+  "speaker": "マリア",
+  "text": "今のワタシに\n残っているのは、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0043",
+  "kind": "dialog",
+  "first": 205,
+  "last": 206,
+  "speaker": "マリア",
+  "text": "ただ、己の望みのためにだけ\n生きてきたという、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0044",
+  "kind": "dialog",
+  "first": 207,
+  "last": 207,
+  "speaker": "マリア",
+  "text": "この、誇りだけ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0045",
+  "kind": "dialog",
+  "first": 212,
+  "last": 213,
+  "speaker": "マリア",
+  "text": "全てを失ったワタシを\nアナタは憐れむのね…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0046",
+  "kind": "dialog",
+  "first": 215,
+  "last": 216,
+  "speaker": "マリア",
+  "text": "フフフ。\n無理することはないわ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0047",
+  "kind": "dialog",
+  "first": 218,
+  "last": 218,
+  "speaker": "マリア",
+  "text": "いったでしょう？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0048",
+  "kind": "dialog",
+  "first": 219,
+  "last": 220,
+  "speaker": "マリア",
+  "text": "ワタシはワタシの望みのため\nだけに生きてきた。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0049",
+  "kind": "dialog",
+  "first": 221,
+  "last": 222,
+  "speaker": "マリア",
+  "text": "その誇りだけは、\n誰も汚すことはできない…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0050",
+  "kind": "dialog",
+  "first": 228,
+  "last": 228,
+  "speaker": "マリア",
+  "text": "最後くらい…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0051",
+  "kind": "dialog",
+  "first": 229,
+  "last": 230,
+  "speaker": "マリア",
+  "text": "先生のいうことは、\nちゃんときいてちょうだい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0052",
+  "kind": "dialog",
+  "first": 231,
+  "last": 232,
+  "speaker": "マリア",
+  "text": "フフフ。本当の教師に\nなったような気がして、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0053",
+  "kind": "dialog",
+  "first": 233,
+  "last": 233,
+  "speaker": "マリア",
+  "text": "本当に…楽しかったわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0054",
+  "kind": "dialog",
+  "first": 234,
+  "last": 235,
+  "speaker": "マリア",
+  "text": "この学園で、\nアナタたちに会えて、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0055",
+  "kind": "dialog",
+  "first": 236,
+  "last": 236,
+  "speaker": "マリア",
+  "text": "本当によかった…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0056",
+  "kind": "dialog",
+  "first": 237,
+  "last": 237,
+  "speaker": "マリア",
+  "text": "ありがとう…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0057",
+  "kind": "dialog",
+  "first": 242,
+  "last": 242,
+  "speaker": "マリア",
+  "text": "そう…それでいいわ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0058",
+  "kind": "dialog",
+  "first": 244,
+  "last": 244,
+  "speaker": "マリア",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0059",
+  "kind": "dialog",
+  "first": 246,
+  "last": 247,
+  "speaker": "マリア",
+  "text": "最後に…\nひとつだけ聞かせて―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0060",
+  "kind": "dialog",
+  "first": 248,
+  "last": 248,
+  "speaker": "マリア",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0061",
+  "kind": "dialog",
+  "first": 249,
+  "last": 250,
+  "speaker": "マリア",
+  "text": "ワタシ…、\n良い先生だったかしら？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0062",
+  "kind": "dialog",
+  "first": 252,
+  "last": 253,
+  "speaker": "マリア",
+  "text": "フフ、\nありがとう、{pr27}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0063",
+  "kind": "dialog",
+  "first": 254,
+  "last": 255,
+  "speaker": "マリア",
+  "text": "ワタシもアナタたちが\nとても愛おしかったわ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0064",
+  "kind": "dialog",
+  "first": 256,
+  "last": 257,
+  "speaker": "マリア",
+  "text": "ワタシの\n可愛い教え子たち…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0065",
+  "kind": "dialog",
+  "first": 258,
+  "last": 259,
+  "speaker": "マリア",
+  "text": "なんだか、本当に\n教師になったような気がしたわ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0066",
+  "kind": "dialog",
+  "first": 261,
+  "last": 261,
+  "speaker": "マリア",
+  "text": "フフフ…、ありがとう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0067",
+  "kind": "dialog",
+  "first": 262,
+  "last": 263,
+  "speaker": "マリア",
+  "text": "ワタシもね、なんだか本当に\n教師になったような気がしたわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0068",
+  "kind": "dialog",
+  "first": 264,
+  "last": 265,
+  "speaker": "マリア",
+  "text": "本当に…、\n楽しかった…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0069",
+  "kind": "dialog",
+  "first": 267,
+  "last": 267,
+  "speaker": "マリア",
+  "text": "{pr27}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0070",
+  "kind": "dialog",
+  "first": 268,
+  "last": 269,
+  "speaker": "マリア",
+  "text": "フフフ…、\nワタシはとても楽しかったわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0071",
+  "kind": "dialog",
+  "first": 270,
+  "last": 271,
+  "speaker": "マリア",
+  "text": "アナタたちと、\nこの学園で過ごせて…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0072",
+  "kind": "dialog",
+  "first": 273,
+  "last": 273,
+  "speaker": "マリア",
+  "text": "フフフ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0073",
+  "kind": "dialog",
+  "first": 274,
+  "last": 275,
+  "speaker": "マリア",
+  "text": "{pr27}はワタシのこと\n嫌いだったのね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0074",
+  "kind": "dialog",
+  "first": 276,
+  "last": 277,
+  "speaker": "マリア",
+  "text": "それでもワタシは\nとても楽しかったわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0075",
+  "kind": "dialog",
+  "first": 278,
+  "last": 279,
+  "speaker": "マリア",
+  "text": "アナタたちと、\nこの学園で過ごせて…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0076",
+  "kind": "dialog",
+  "first": 281,
+  "last": 281,
+  "speaker": "マリア",
+  "text": "{pr27}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0077",
+  "kind": "dialog",
+  "first": 282,
+  "last": 282,
+  "speaker": "マリア",
+  "text": "アナタは生き残りなさい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0078",
+  "kind": "dialog",
+  "first": 283,
+  "last": 284,
+  "speaker": "マリア",
+  "text": "必ず勝つのよ。\nアナタの――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0079",
+  "kind": "dialog",
+  "first": 285,
+  "last": 285,
+  "speaker": "マリア",
+  "text": "望みを叶えるために…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0080",
+  "kind": "dialog",
+  "first": 291,
+  "last": 291,
+  "speaker": "マリア",
+  "text": "さよなら――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0081",
+  "kind": "dialog",
+  "first": 292,
+  "last": 292,
+  "speaker": "マリア",
+  "text": "{pr27}――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0082",
+  "kind": "dialog",
+  "first": 300,
+  "last": 300,
+  "speaker": "マリア",
+  "text": "さよなら――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0083",
+  "kind": "dialog",
+  "first": 301,
+  "last": 301,
+  "speaker": "マリア",
+  "text": "{pr27}――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0084",
+  "kind": "dialog",
+  "first": 333,
+  "last": 333,
+  "speaker": "男の声",
+  "text": "{pr29}―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0085",
+  "kind": "dialog",
+  "first": 334,
+  "last": 334,
+  "speaker": "男の声",
+  "text": "早く、こっちだッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0086",
+  "kind": "dialog",
+  "first": 365,
+  "last": 365,
+  "speaker": "男の声",
+  "text": "{pr29}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0087",
+  "kind": "dialog",
+  "first": 367,
+  "last": 367,
+  "speaker": "男の声",
+  "text": "お前たちと出会って、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0088",
+  "kind": "dialog",
+  "first": 368,
+  "last": 369,
+  "speaker": "男の声",
+  "text": "彼女の凍てついた心は\n多少なりとも癒《いや》されたはずだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0089",
+  "kind": "dialog",
+  "first": 370,
+  "last": 371,
+  "speaker": "男の声",
+  "text": "彼女の長い長い生の中で\nこれほどに充実した時代は、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0090",
+  "kind": "dialog",
+  "first": 372,
+  "last": 372,
+  "speaker": "男の声",
+  "text": "恐らく、そうはなかっただろう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0091",
+  "kind": "dialog",
+  "first": 373,
+  "last": 374,
+  "speaker": "男の声",
+  "text": "たとえその結果が\nこれだとしても…な。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0092",
+  "kind": "dialog",
+  "first": 375,
+  "last": 375,
+  "speaker": "男の声",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0093",
+  "kind": "dialog",
+  "first": 378,
+  "last": 379,
+  "speaker": "男の声",
+  "text": "無事に、\n戻ってこいよ――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0094",
+  "kind": "dialog",
+  "first": 380,
+  "last": 380,
+  "speaker": "男の声",
+  "text": "じゃあな、{pr29}―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0095",
+  "kind": "dialog",
+  "first": 391,
+  "last": 391,
+  "speaker": "男の声",
+  "text": "{pr29}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0096",
+  "kind": "dialog",
+  "first": 396,
+  "last": 396,
+  "speaker": "犬神",
+  "text": "間一髪、だったな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0097",
+  "kind": "dialog",
+  "first": 397,
+  "last": 398,
+  "speaker": "犬神",
+  "text": "校舎は見事に半壊だが…、\nこっち側は被害も薄い。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0098",
+  "kind": "dialog",
+  "first": 399,
+  "last": 399,
+  "speaker": "犬神",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0099",
+  "kind": "dialog",
+  "first": 402,
+  "last": 403,
+  "speaker": "犬神",
+  "text": "人の《想いの力》が、\nまさかこれほどまでとはな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0100",
+  "kind": "dialog",
+  "first": 404,
+  "last": 404,
+  "speaker": "犬神",
+  "text": "正直…、俺も驚いてるよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0101",
+  "kind": "dialog",
+  "first": 405,
+  "last": 405,
+  "speaker": "犬神",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0102",
+  "kind": "dialog",
+  "first": 407,
+  "last": 408,
+  "speaker": "犬神",
+  "text": "彼女は、\nあまりにも高貴で、そして、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0103",
+  "kind": "dialog",
+  "first": 409,
+  "last": 410,
+  "speaker": "犬神",
+  "text": "あまりにも己の運命に\n忠実すぎた…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0104",
+  "kind": "dialog",
+  "first": 411,
+  "last": 412,
+  "speaker": "犬神",
+  "text": "人間と同化して生きていくことは\n誇りを捨てることとは違う。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0105",
+  "kind": "dialog",
+  "first": 413,
+  "last": 414,
+  "speaker": "犬神",
+  "text": "ただ、\n月明かりの下ではなく―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0106",
+  "kind": "dialog",
+  "first": 415,
+  "last": 416,
+  "speaker": "犬神",
+  "text": "太陽の照らす道を選ぶ。\nただ…それだけのことだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0107",
+  "kind": "dialog",
+  "first": 417,
+  "last": 418,
+  "speaker": "犬神",
+  "text": "お前たちと過ごしたこの数ヶ月が\n彼女を変えてしまった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0108",
+  "kind": "dialog",
+  "first": 419,
+  "last": 419,
+  "speaker": "犬神",
+  "text": "良くも…悪くも、な。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0109",
+  "kind": "dialog",
+  "first": 420,
+  "last": 421,
+  "speaker": "犬神",
+  "text": "だが、人の想いはそれほどまでに\n強い力なのだという事を、",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0110",
+  "kind": "dialog",
+  "first": 423,
+  "last": 424,
+  "speaker": "犬神",
+  "text": "忘れるなよ、\n{pr29}。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0111",
+  "kind": "dialog",
+  "first": 426,
+  "last": 426,
+  "speaker": "犬神",
+  "text": "そうだ。よく覚えておけ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0112",
+  "kind": "dialog",
+  "first": 427,
+  "last": 428,
+  "speaker": "犬神",
+  "text": "何かを強く想うこと、\n何かを切《せつ》に願うことは、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0113",
+  "kind": "dialog",
+  "first": 429,
+  "last": 430,
+  "speaker": "犬神",
+  "text": "それを叶えるための\n重要な力となる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0114",
+  "kind": "dialog",
+  "first": 431,
+  "last": 432,
+  "speaker": "犬神",
+  "text": "特別な力などなくとも、\n人は――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0115",
+  "kind": "dialog",
+  "first": 433,
+  "last": 433,
+  "speaker": "犬神",
+  "text": "限りなく強くなれる。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0116",
+  "kind": "dialog",
+  "first": 435,
+  "last": 435,
+  "speaker": "犬神",
+  "text": "それでいい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0117",
+  "kind": "dialog",
+  "first": 436,
+  "last": 437,
+  "speaker": "犬神",
+  "text": "信じることと願うこと…、\nこのふたつの想いは、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0118",
+  "kind": "dialog",
+  "first": 438,
+  "last": 439,
+  "speaker": "犬神",
+  "text": "人間が持つ、最も強い\n不思議な力だと、俺はおもう。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0119",
+  "kind": "dialog",
+  "first": 441,
+  "last": 441,
+  "speaker": "犬神",
+  "text": "{pr29}…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0120",
+  "kind": "dialog",
+  "first": 442,
+  "last": 443,
+  "speaker": "犬神",
+  "text": "お前は、彼女が\n命がけでお前に伝えたことを、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0121",
+  "kind": "dialog",
+  "first": 444,
+  "last": 444,
+  "speaker": "犬神",
+  "text": "無にするつもりか…？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0122",
+  "kind": "dialog",
+  "first": 445,
+  "last": 446,
+  "speaker": "犬神",
+  "text": "彼女の強い望みを打ち破ったのは\nそれを上回る、お前の強い想いだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0123",
+  "kind": "dialog",
+  "first": 447,
+  "last": 448,
+  "speaker": "犬神",
+  "text": "特別な力などなくとも、\n人は、強くなれる。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0124",
+  "kind": "dialog",
+  "first": 450,
+  "last": 451,
+  "speaker": "犬神",
+  "text": "{pr29}…。\n俺も彼女と…いや、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0125",
+  "kind": "dialog",
+  "first": 452,
+  "last": 453,
+  "speaker": "犬神",
+  "text": "マリア先《・》生《・》と同様に、お前たちを\n可愛い教え子だとおもってきたよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0126",
+  "kind": "dialog",
+  "first": 454,
+  "last": 455,
+  "speaker": "犬神",
+  "text": "分からず屋で、出来が悪くて、\n授業をサボることばかり考えてる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0127",
+  "kind": "dialog",
+  "first": 456,
+  "last": 457,
+  "speaker": "犬神",
+  "text": "どうしようもないくらいに、\n…どうしようもない奴らだ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0128",
+  "kind": "dialog",
+  "first": 459,
+  "last": 460,
+  "speaker": "犬神",
+  "text": "そして、そんな人という\n奇妙な生き物を、俺は―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0129",
+  "kind": "dialog",
+  "first": 461,
+  "last": 461,
+  "speaker": "犬神",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0130",
+  "kind": "dialog",
+  "first": 464,
+  "last": 465,
+  "speaker": "犬神",
+  "text": "それでも所詮《しょせん》、\n闇の者は闇の者。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0131",
+  "kind": "dialog",
+  "first": 466,
+  "last": 467,
+  "speaker": "犬神",
+  "text": "俺とて、未《いま》だに血が騒ぐ夜もある。\nたとえば――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0132",
+  "kind": "dialog",
+  "first": 474,
+  "last": 474,
+  "speaker": "犬神",
+  "text": "こんな紅《あか》い月の夜には…な。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0133",
+  "kind": "dialog",
+  "first": 483,
+  "last": 484,
+  "speaker": "犬神",
+  "text": "{pr29}。\n寛永寺へ行け―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0134",
+  "kind": "dialog",
+  "first": 485,
+  "last": 485,
+  "speaker": "犬神",
+  "text": "運命は変えられるんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0135",
+  "kind": "dialog",
+  "first": 486,
+  "last": 487,
+  "speaker": "犬神",
+  "text": "人の想いの\n強さがあれば――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0136",
+  "kind": "dialog",
+  "first": 488,
+  "last": 489,
+  "speaker": "犬神",
+  "text": "お前た《・》ち《・》の帰る場所は\n俺が護ってやる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0137",
+  "kind": "dialog",
+  "first": 490,
+  "last": 491,
+  "speaker": "犬神",
+  "text": "だから、\n必ず真神学園《こ　　　こ》へ戻ってこい。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0138",
+  "kind": "dialog",
+  "first": 493,
+  "last": 493,
+  "speaker": "犬神",
+  "text": "{pr29}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0139",
+  "kind": "dialog",
+  "first": 494,
+  "last": 494,
+  "speaker": "犬神",
+  "text": "気を付けてな―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0140",
+  "kind": "dialog",
+  "first": 503,
+  "last": 503,
+  "speaker": "京一",
+  "text": "{pr00}―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0141",
+  "kind": "dialog",
+  "first": 507,
+  "last": 507,
+  "speaker": "京一",
+  "text": "お前、無事だったんだな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0142",
+  "kind": "dialog",
+  "first": 508,
+  "last": 509,
+  "speaker": "京一",
+  "text": "あの塔が現れた場所…、\nちょうど、ガッコの辺りだろ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0143",
+  "kind": "dialog",
+  "first": 510,
+  "last": 510,
+  "speaker": "京一",
+  "text": "いったい、何が…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0144",
+  "kind": "dialog",
+  "first": 511,
+  "last": 511,
+  "speaker": "京一",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0145",
+  "kind": "dialog",
+  "first": 514,
+  "last": 515,
+  "speaker": "京一",
+  "text": "どうした？\nなんかあったのか？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0146",
+  "kind": "dialog",
+  "first": 516,
+  "last": 516,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0147",
+  "kind": "dialog",
+  "first": 518,
+  "last": 519,
+  "speaker": "京一",
+  "text": "わかった、後でちゃんと\n聞いてやるよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0148",
+  "kind": "dialog",
+  "first": 520,
+  "last": 521,
+  "speaker": "京一",
+  "text": "全部終わってから、\nゆっくり…なッ？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0149",
+  "kind": "dialog",
+  "first": 523,
+  "last": 524,
+  "speaker": "京一",
+  "text": "なんかいいことでも\nあったのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0150",
+  "kind": "dialog",
+  "first": 525,
+  "last": 525,
+  "speaker": "京一",
+  "text": "…まッ、いいけどよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0151",
+  "kind": "dialog",
+  "first": 526,
+  "last": 526,
+  "speaker": "京一",
+  "text": "そっか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0152",
+  "kind": "dialog",
+  "first": 528,
+  "last": 528,
+  "speaker": "京一",
+  "text": "まァ、後で聞いてやるよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0153",
+  "kind": "dialog",
+  "first": 529,
+  "last": 529,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0154",
+  "kind": "dialog",
+  "first": 531,
+  "last": 532,
+  "speaker": "京一",
+  "text": "まッ、話したくねェなら\nそれでいいさ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0155",
+  "kind": "dialog",
+  "first": 533,
+  "last": 534,
+  "speaker": "京一",
+  "text": "それより今は、\nこの事態をどうにかしねェとな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0156",
+  "kind": "dialog",
+  "first": 535,
+  "last": 535,
+  "speaker": "京一",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0157",
+  "kind": "dialog",
+  "first": 538,
+  "last": 538,
+  "speaker": "京一",
+  "text": "{pr00}―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0158",
+  "kind": "dialog",
+  "first": 539,
+  "last": 540,
+  "speaker": "京一",
+  "text": "ここまで、\nホント、色々あったよな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0159",
+  "kind": "dialog",
+  "first": 541,
+  "last": 542,
+  "speaker": "京一",
+  "text": "お前が俺たちのトコに\n来てからよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0160",
+  "kind": "dialog",
+  "first": 551,
+  "last": 552,
+  "speaker": "京一",
+  "text": "けど、もうわかってんだろ？\nお前は―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0161",
+  "kind": "dialog",
+  "first": 596,
+  "last": 596,
+  "speaker": "京一",
+  "text": "お前は…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0162",
+  "kind": "dialog",
+  "first": 603,
+  "last": 603,
+  "speaker": "京一",
+  "text": "ひとりじゃねェんだぜ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0163",
+  "kind": "dialog",
+  "first": 607,
+  "last": 608,
+  "speaker": "京一",
+  "text": "それに、お前にゃ\nこの俺がついてるんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0164",
+  "kind": "dialog",
+  "first": 609,
+  "last": 609,
+  "speaker": "京一",
+  "text": "何も…心配するこたねェよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0165",
+  "kind": "dialog",
+  "first": 611,
+  "last": 611,
+  "speaker": "京一",
+  "text": "{pr00}…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0166",
+  "kind": "dialog",
+  "first": 616,
+  "last": 616,
+  "speaker": "京一",
+  "text": "おわッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0167",
+  "kind": "dialog",
+  "first": 617,
+  "last": 618,
+  "speaker": "京一",
+  "text": "ちッ、\nまた揺れてきやがったか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0168",
+  "kind": "dialog",
+  "first": 620,
+  "last": 620,
+  "speaker": "美里",
+  "text": "{pr01}―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0169",
+  "kind": "dialog",
+  "first": 624,
+  "last": 625,
+  "speaker": "美里",
+  "text": "よかった…、\n無事だったのね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0170",
+  "kind": "dialog",
+  "first": 629,
+  "last": 629,
+  "speaker": "小蒔",
+  "text": "いったい何の話してたの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0171",
+  "kind": "dialog",
+  "first": 630,
+  "last": 631,
+  "speaker": "小蒔",
+  "text": "こんな時に、\n内緒話なんてナシだぞッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0172",
+  "kind": "dialog",
+  "first": 632,
+  "last": 633,
+  "speaker": "京一",
+  "text": "へへへ、なに、そんな大した\n話じゃねェさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0173",
+  "kind": "dialog",
+  "first": 637,
+  "last": 638,
+  "speaker": "醍醐",
+  "text": "それじゃあ、全員揃ったことだし、\nそろそろ行くとしよう。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0174",
+  "kind": "dialog",
+  "first": 641,
+  "last": 641,
+  "speaker": "美里",
+  "text": "{pr01}―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0175",
+  "kind": "dialog",
+  "first": 644,
+  "last": 645,
+  "speaker": "美里",
+  "text": "よかった、\n無事だったのね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0176",
+  "kind": "dialog",
+  "first": 646,
+  "last": 647,
+  "speaker": "美里",
+  "text": "あの塔が現れた場所…、\nちょうど、学校の辺りでしょう？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0177",
+  "kind": "dialog",
+  "first": 648,
+  "last": 649,
+  "speaker": "美里",
+  "text": "{pr01}の事が心配だったから\n迎えにきたのだけれど、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0178",
+  "kind": "dialog",
+  "first": 650,
+  "last": 650,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0179",
+  "kind": "dialog",
+  "first": 652,
+  "last": 653,
+  "speaker": "美里",
+  "text": "どうしたの？\n何か…あったの？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0180",
+  "kind": "dialog",
+  "first": 654,
+  "last": 654,
+  "speaker": "美里",
+  "text": "{pr01}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0181",
+  "kind": "dialog",
+  "first": 655,
+  "last": 656,
+  "speaker": "美里",
+  "text": "その話は…、\nあとでゆっくりしましょう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0182",
+  "kind": "dialog",
+  "first": 657,
+  "last": 658,
+  "speaker": "美里",
+  "text": "学校のことも、\nマリア先生のことも…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0183",
+  "kind": "dialog",
+  "first": 659,
+  "last": 660,
+  "speaker": "美里",
+  "text": "すべてが\n終わったら……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0184",
+  "kind": "dialog",
+  "first": 661,
+  "last": 662,
+  "speaker": "美里",
+  "text": "何か…、\nいいことでもあったの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0185",
+  "kind": "dialog",
+  "first": 663,
+  "last": 663,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0186",
+  "kind": "dialog",
+  "first": 664,
+  "last": 664,
+  "speaker": "美里",
+  "text": "そう…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0187",
+  "kind": "dialog",
+  "first": 665,
+  "last": 666,
+  "speaker": "美里",
+  "text": "よかったら、\n後で、聞かせてね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0188",
+  "kind": "dialog",
+  "first": 667,
+  "last": 668,
+  "speaker": "美里",
+  "text": "すべてが\n終わったら…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0189",
+  "kind": "dialog",
+  "first": 669,
+  "last": 669,
+  "speaker": "美里",
+  "text": "そう……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0190",
+  "kind": "dialog",
+  "first": 670,
+  "last": 671,
+  "speaker": "美里",
+  "text": "話したくないのなら、\nそれでいいの…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0191",
+  "kind": "dialog",
+  "first": 672,
+  "last": 673,
+  "speaker": "美里",
+  "text": "それより今は、\n上野へ向かわなくては。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0192",
+  "kind": "dialog",
+  "first": 674,
+  "last": 674,
+  "speaker": "美里",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0193",
+  "kind": "dialog",
+  "first": 676,
+  "last": 676,
+  "speaker": "美里",
+  "text": "{pr01}―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0194",
+  "kind": "dialog",
+  "first": 678,
+  "last": 679,
+  "speaker": "美里",
+  "text": "ここまで、本当に、\nいろんなことがあったわね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0195",
+  "kind": "dialog",
+  "first": 680,
+  "last": 681,
+  "speaker": "美里",
+  "text": "あの日から、\nいろんなことが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0196",
+  "kind": "dialog",
+  "first": 690,
+  "last": 691,
+  "speaker": "美里",
+  "text": "でも、あなたはもう\n知っているはず。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0197",
+  "kind": "dialog",
+  "first": 692,
+  "last": 692,
+  "speaker": "美里",
+  "text": "あなたは―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0198",
+  "kind": "dialog",
+  "first": 736,
+  "last": 736,
+  "speaker": "美里",
+  "text": "あなたは…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0199",
+  "kind": "dialog",
+  "first": 743,
+  "last": 743,
+  "speaker": "美里",
+  "text": "ひとりじゃない…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0200",
+  "kind": "dialog",
+  "first": 747,
+  "last": 748,
+  "speaker": "美里",
+  "text": "私たちは、\n最後まで一緒よ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0201",
+  "kind": "dialog",
+  "first": 749,
+  "last": 749,
+  "speaker": "美里",
+  "text": "{pr01}…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0202",
+  "kind": "dialog",
+  "first": 754,
+  "last": 754,
+  "speaker": "美里",
+  "text": "きゃッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0203",
+  "kind": "dialog",
+  "first": 755,
+  "last": 755,
+  "speaker": "美里",
+  "text": "また揺れが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0204",
+  "kind": "dialog",
+  "first": 757,
+  "last": 757,
+  "speaker": "京一",
+  "text": "{pr00}―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0205",
+  "kind": "dialog",
+  "first": 761,
+  "last": 762,
+  "speaker": "京一",
+  "text": "美里も…、\nこんなトコで何やってんだよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0206",
+  "kind": "dialog",
+  "first": 766,
+  "last": 767,
+  "speaker": "小蒔",
+  "text": "こんな時に、\n内緒話なんてナシだぞッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0207",
+  "kind": "dialog",
+  "first": 768,
+  "last": 769,
+  "speaker": "美里",
+  "text": "うふふ、小蒔ったら。\nそんなんじゃないわよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0208",
+  "kind": "dialog",
+  "first": 773,
+  "last": 774,
+  "speaker": "醍醐",
+  "text": "それじゃあ、全員揃ったことだし、\nそろそろ行くとしよう。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0209",
+  "kind": "dialog",
+  "first": 777,
+  "last": 777,
+  "speaker": "小蒔",
+  "text": "{pr03}―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0210",
+  "kind": "dialog",
+  "first": 780,
+  "last": 781,
+  "speaker": "小蒔",
+  "text": "よかった、\n無事だったんだねッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0211",
+  "kind": "dialog",
+  "first": 782,
+  "last": 783,
+  "speaker": "小蒔",
+  "text": "あの塔が現れた場所って、\nちょうど、学校の辺りだろ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0212",
+  "kind": "dialog",
+  "first": 784,
+  "last": 785,
+  "speaker": "小蒔",
+  "text": "ボク、{pr03}のコト\n心配だったから…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0213",
+  "kind": "dialog",
+  "first": 786,
+  "last": 786,
+  "speaker": "小蒔",
+  "text": "迎えにきたんだよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0214",
+  "kind": "dialog",
+  "first": 787,
+  "last": 787,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0215",
+  "kind": "dialog",
+  "first": 790,
+  "last": 791,
+  "speaker": "小蒔",
+  "text": "どしたの？\n何か…あったの？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0216",
+  "kind": "dialog",
+  "first": 793,
+  "last": 793,
+  "speaker": "小蒔",
+  "text": "{pr03}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0217",
+  "kind": "dialog",
+  "first": 794,
+  "last": 795,
+  "speaker": "小蒔",
+  "text": "ねェ、何もかも…、\nぜ～んぶ終わったらさ、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0218",
+  "kind": "dialog",
+  "first": 796,
+  "last": 796,
+  "speaker": "小蒔",
+  "text": "ふたりでどっか行こうよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0219",
+  "kind": "dialog",
+  "first": 798,
+  "last": 799,
+  "speaker": "小蒔",
+  "text": "今の話はその時に、\nゆっくり聞かせてね…。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0220",
+  "kind": "dialog",
+  "first": 801,
+  "last": 802,
+  "speaker": "小蒔",
+  "text": "何か…、\nいいコトでもあったの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0221",
+  "kind": "dialog",
+  "first": 803,
+  "last": 803,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0222",
+  "kind": "dialog",
+  "first": 805,
+  "last": 805,
+  "speaker": "小蒔",
+  "text": "そう…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0223",
+  "kind": "dialog",
+  "first": 806,
+  "last": 807,
+  "speaker": "小蒔",
+  "text": "よかったら、\n後で、聞かせてよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0224",
+  "kind": "dialog",
+  "first": 808,
+  "last": 809,
+  "speaker": "小蒔",
+  "text": "すべてが…、\n終わったらさッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0225",
+  "kind": "dialog",
+  "first": 811,
+  "last": 811,
+  "speaker": "小蒔",
+  "text": "そっか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0226",
+  "kind": "dialog",
+  "first": 812,
+  "last": 813,
+  "speaker": "小蒔",
+  "text": "話したくないのなら、\nそれでいいよ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0227",
+  "kind": "dialog",
+  "first": 814,
+  "last": 815,
+  "speaker": "小蒔",
+  "text": "それより今は、\n上野へ向かわなくちゃね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0228",
+  "kind": "dialog",
+  "first": 816,
+  "last": 816,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0229",
+  "kind": "dialog",
+  "first": 819,
+  "last": 819,
+  "speaker": "小蒔",
+  "text": "{pr03}―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0230",
+  "kind": "dialog",
+  "first": 820,
+  "last": 821,
+  "speaker": "小蒔",
+  "text": "ここまで、本当に、\nいろんなことがあったね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0231",
+  "kind": "dialog",
+  "first": 822,
+  "last": 823,
+  "speaker": "小蒔",
+  "text": "あの日から、\nいろんなことが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0232",
+  "kind": "dialog",
+  "first": 832,
+  "last": 833,
+  "speaker": "小蒔",
+  "text": "でも、{pr03}。\nキミはもう知っているはずだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0233",
+  "kind": "dialog",
+  "first": 834,
+  "last": 834,
+  "speaker": "小蒔",
+  "text": "キミは―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0234",
+  "kind": "dialog",
+  "first": 878,
+  "last": 878,
+  "speaker": "小蒔",
+  "text": "キミは…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0235",
+  "kind": "dialog",
+  "first": 885,
+  "last": 885,
+  "speaker": "小蒔",
+  "text": "ひとりじゃない…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0236",
+  "kind": "dialog",
+  "first": 889,
+  "last": 890,
+  "speaker": "小蒔",
+  "text": "エヘヘ…。ボクたちは、\n最後まで一緒だよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0237",
+  "kind": "dialog",
+  "first": 891,
+  "last": 891,
+  "speaker": "小蒔",
+  "text": "{pr03}…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0238",
+  "kind": "dialog",
+  "first": 896,
+  "last": 896,
+  "speaker": "小蒔",
+  "text": "わッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0239",
+  "kind": "dialog",
+  "first": 897,
+  "last": 897,
+  "speaker": "小蒔",
+  "text": "また揺れが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0240",
+  "kind": "dialog",
+  "first": 899,
+  "last": 899,
+  "speaker": "京一",
+  "text": "{pr00}―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0241",
+  "kind": "dialog",
+  "first": 903,
+  "last": 904,
+  "speaker": "京一",
+  "text": "小蒔も…、\nこんなトコで何やってんだよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0242",
+  "kind": "dialog",
+  "first": 905,
+  "last": 906,
+  "speaker": "小蒔",
+  "text": "エヘヘ…。\nナイショだよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0243",
+  "kind": "dialog",
+  "first": 910,
+  "last": 911,
+  "speaker": "美里",
+  "text": "うふふ…。\n小蒔ったら。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0244",
+  "kind": "dialog",
+  "first": 912,
+  "last": 913,
+  "speaker": "美里",
+  "text": "でも、{pr01}が\n無事でよかったわ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0245",
+  "kind": "dialog",
+  "first": 917,
+  "last": 918,
+  "speaker": "醍醐",
+  "text": "それじゃあ、全員揃ったことだし、\nそろそろ行くとしよう。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0246",
+  "kind": "dialog",
+  "first": 921,
+  "last": 921,
+  "speaker": "醍醐",
+  "text": "{pr02}―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0247",
+  "kind": "dialog",
+  "first": 925,
+  "last": 925,
+  "speaker": "醍醐",
+  "text": "無事だったんだな、{pr02}。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0248",
+  "kind": "dialog",
+  "first": 926,
+  "last": 927,
+  "speaker": "醍醐",
+  "text": "あの塔が現れた場所は、\nちょうど、学校がある辺りだろう？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0249",
+  "kind": "dialog",
+  "first": 928,
+  "last": 929,
+  "speaker": "醍醐",
+  "text": "お前が心配だったんで、\n来てみたんだが…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0250",
+  "kind": "dialog",
+  "first": 931,
+  "last": 931,
+  "speaker": "醍醐",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0251",
+  "kind": "dialog",
+  "first": 933,
+  "last": 934,
+  "speaker": "醍醐",
+  "text": "どうした？\n何かあったのか？",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0252",
+  "kind": "dialog",
+  "first": 935,
+  "last": 935,
+  "speaker": "醍醐",
+  "text": "{pr02}…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0253",
+  "kind": "dialog",
+  "first": 937,
+  "last": 938,
+  "speaker": "醍醐",
+  "text": "何があったのか、\n今は詳しくは聞かない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0254",
+  "kind": "dialog",
+  "first": 939,
+  "last": 940,
+  "speaker": "醍醐",
+  "text": "その代わり、すべて終わったら\n少し俺に付き合わないか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0255",
+  "kind": "dialog",
+  "first": 941,
+  "last": 942,
+  "speaker": "醍醐",
+  "text": "お前とはもう少し、\n話をしたいとおもっていたんだ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0256",
+  "kind": "dialog",
+  "first": 943,
+  "last": 944,
+  "speaker": "醍醐",
+  "text": "何かいいことでも\nあったのか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0257",
+  "kind": "dialog",
+  "first": 946,
+  "last": 946,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0258",
+  "kind": "dialog",
+  "first": 947,
+  "last": 947,
+  "speaker": "醍醐",
+  "text": "そうか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0259",
+  "kind": "dialog",
+  "first": 949,
+  "last": 950,
+  "speaker": "醍醐",
+  "text": "それなら後で\n聞かせてくれないか？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0260",
+  "kind": "dialog",
+  "first": 951,
+  "last": 951,
+  "speaker": "醍醐",
+  "text": "すべて終わったら…な。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0261",
+  "kind": "dialog",
+  "first": 952,
+  "last": 952,
+  "speaker": "醍醐",
+  "text": "そうか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0262",
+  "kind": "dialog",
+  "first": 954,
+  "last": 955,
+  "speaker": "醍醐",
+  "text": "話したくないのなら、\n無理にいうことはないさ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0263",
+  "kind": "dialog",
+  "first": 956,
+  "last": 957,
+  "speaker": "醍醐",
+  "text": "ともかく今は、\nこの事態をどうにかしないとな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0264",
+  "kind": "dialog",
+  "first": 958,
+  "last": 958,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0265",
+  "kind": "dialog",
+  "first": 960,
+  "last": 960,
+  "speaker": "醍醐",
+  "text": "{pr02}―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0266",
+  "kind": "dialog",
+  "first": 961,
+  "last": 962,
+  "speaker": "醍醐",
+  "text": "ここまで、本当に、\n色々な事があったな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0267",
+  "kind": "dialog",
+  "first": 963,
+  "last": 964,
+  "speaker": "醍醐",
+  "text": "お前がこの新宿に来た、\nあの日から…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0268",
+  "kind": "dialog",
+  "first": 973,
+  "last": 974,
+  "speaker": "醍醐",
+  "text": "だが、もうわかっているだろう？\nお前は―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0269",
+  "kind": "dialog",
+  "first": 1018,
+  "last": 1018,
+  "speaker": "醍醐",
+  "text": "お前は…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0270",
+  "kind": "dialog",
+  "first": 1025,
+  "last": 1025,
+  "speaker": "醍醐",
+  "text": "ひとりじゃないんだ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0271",
+  "kind": "dialog",
+  "first": 1029,
+  "last": 1030,
+  "speaker": "醍醐",
+  "text": "お前ひとりが何もかもを\n背負い込む必要はないんだぞ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0272",
+  "kind": "dialog",
+  "first": 1031,
+  "last": 1032,
+  "speaker": "醍醐",
+  "text": "お前には俺たちが―――、\n俺がついているからな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0273",
+  "kind": "dialog",
+  "first": 1034,
+  "last": 1034,
+  "speaker": "醍醐",
+  "text": "{pr02}…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0274",
+  "kind": "dialog",
+  "first": 1039,
+  "last": 1039,
+  "speaker": "醍醐",
+  "text": "うッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0275",
+  "kind": "dialog",
+  "first": 1040,
+  "last": 1040,
+  "speaker": "醍醐",
+  "text": "また揺れてきたな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0276",
+  "kind": "dialog",
+  "first": 1042,
+  "last": 1042,
+  "speaker": "美里",
+  "text": "{pr01}―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0277",
+  "kind": "dialog",
+  "first": 1046,
+  "last": 1047,
+  "speaker": "美里",
+  "text": "よかった…、\n無事だったのね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0278",
+  "kind": "dialog",
+  "first": 1051,
+  "last": 1051,
+  "speaker": "小蒔",
+  "text": "いったい何の話してたの？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0279",
+  "kind": "dialog",
+  "first": 1052,
+  "last": 1053,
+  "speaker": "小蒔",
+  "text": "こんな時に、\n内緒話なんてナシだぞッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0280",
+  "kind": "dialog",
+  "first": 1054,
+  "last": 1055,
+  "speaker": "醍醐",
+  "text": "はは、なに、そんな大した\n話じゃないさ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0281",
+  "kind": "dialog",
+  "first": 1059,
+  "last": 1060,
+  "speaker": "京一",
+  "text": "ッたく、こんな時に\nかてェ話、してんじゃねェよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0282",
+  "kind": "dialog",
+  "first": 1061,
+  "last": 1062,
+  "speaker": "京一",
+  "text": "まッ、{pr00}も\n無事だったみてェだし、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0283",
+  "kind": "dialog",
+  "first": 1063,
+  "last": 1063,
+  "speaker": "京一",
+  "text": "そろそろ…行くか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0284",
+  "kind": "dialog",
+  "first": 1066,
+  "last": 1066,
+  "speaker": "醍醐",
+  "text": "あァ、そうだな。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0285",
+  "kind": "dialog",
+  "first": 1069,
+  "last": 1069,
+  "speaker": "美里",
+  "text": "{pr01}―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0286",
+  "kind": "dialog",
+  "first": 1072,
+  "last": 1073,
+  "speaker": "美里",
+  "text": "よかった、\n無事だったのね…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0287",
+  "kind": "dialog",
+  "first": 1076,
+  "last": 1077,
+  "speaker": "小蒔",
+  "text": "あの塔が出てきたトコって\nちょうど学校の辺りだろ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0288",
+  "kind": "dialog",
+  "first": 1078,
+  "last": 1079,
+  "speaker": "小蒔",
+  "text": "心配だったから\n迎えにきたんだよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0289",
+  "kind": "dialog",
+  "first": 1082,
+  "last": 1083,
+  "speaker": "京一",
+  "text": "まッ、{pr00}も\nなんともねェみてェだし、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0290",
+  "kind": "dialog",
+  "first": 1084,
+  "last": 1085,
+  "speaker": "京一",
+  "text": "そろそろ急がねェと、\nやべェかもな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0291",
+  "kind": "dialog",
+  "first": 1088,
+  "last": 1088,
+  "speaker": "醍醐",
+  "text": "あァ、そうだな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0292",
+  "kind": "dialog",
+  "first": 1090,
+  "last": 1091,
+  "speaker": "醍醐",
+  "text": "ここまで色々あったが、\n本当に…これが最後だな。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0293",
+  "kind": "dialog",
+  "first": 1094,
+  "last": 1095,
+  "speaker": "美里",
+  "text": "えェ…。\n本当に、色々あったわね。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0294",
+  "kind": "dialog",
+  "first": 1096,
+  "last": 1097,
+  "speaker": "美里",
+  "text": "あの日から、\nいろんなことが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0295",
+  "kind": "dialog",
+  "first": 1106,
+  "last": 1107,
+  "speaker": "小蒔",
+  "text": "でも、{pr03}はもう\n知っているはずだよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0296",
+  "kind": "dialog",
+  "first": 1108,
+  "last": 1108,
+  "speaker": "小蒔",
+  "text": "キミは―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0297",
+  "kind": "dialog",
+  "first": 1150,
+  "last": 1150,
+  "speaker": "小蒔",
+  "text": "ひとりじゃないんだよ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0298",
+  "kind": "dialog",
+  "first": 1154,
+  "last": 1155,
+  "speaker": "小蒔",
+  "text": "えへへ…、\nボクたちは最後まで一緒だよッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0299",
+  "kind": "dialog",
+  "first": 1158,
+  "last": 1159,
+  "speaker": "京一",
+  "text": "へへッ、\nまァ、そういうこった。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0300",
+  "kind": "dialog",
+  "first": 1160,
+  "last": 1161,
+  "speaker": "京一",
+  "text": "それじゃあ、\nそろそろ――――――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0301",
+  "kind": "dialog",
+  "first": 1166,
+  "last": 1166,
+  "speaker": "京一",
+  "text": "おわッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0302",
+  "kind": "dialog",
+  "first": 1167,
+  "last": 1168,
+  "speaker": "京一",
+  "text": "ちッ、\nまた揺れてきやがったか…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0303",
+  "kind": "dialog",
+  "first": 1169,
+  "last": 1170,
+  "speaker": "小蒔",
+  "text": "ホントにそろそろ\n急いだ方がいいねッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0304",
+  "kind": "dialog",
+  "first": 1172,
+  "last": 1172,
+  "speaker": "醍醐",
+  "text": "そうだな―――。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s124-0305",
+  "kind": "dialog",
+  "first": 1173,
+  "last": 1173,
+  "speaker": "醍醐",
+  "text": "みんな…、用意はいいな？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0306",
+  "kind": "dialog",
+  "first": 1175,
+  "last": 1175,
+  "speaker": "京一",
+  "text": "おうッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0307",
+  "kind": "dialog",
+  "first": 1176,
+  "last": 1176,
+  "speaker": "小蒔",
+  "text": "もっちろんッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0308",
+  "kind": "dialog",
+  "first": 1177,
+  "last": 1177,
+  "speaker": "美里",
+  "text": "えェ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0309",
+  "kind": "dialog",
+  "first": 1178,
+  "last": 1178,
+  "speaker": "醍醐",
+  "text": "よし―――出発するぞ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0310",
+  "kind": "dialog",
+  "first": 1183,
+  "last": 1183,
+  "speaker": "京一",
+  "text": "よっしゃッ―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0311",
+  "kind": "dialog",
+  "first": 1188,
+  "last": 1188,
+  "speaker": "京一",
+  "text": "行くぜ、寛永寺へッ―――！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0312",
+  "kind": "dialog",
+  "first": 1217,
+  "last": 1217,
+  "speaker": "マリア",
+  "text": "{pr27}――――――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0313",
+  "kind": "dialog",
+  "first": 1221,
+  "last": 1221,
+  "speaker": "マリア",
+  "text": "アナタを―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0314",
+  "kind": "dialog",
+  "first": 1222,
+  "last": 1222,
+  "speaker": "マリア",
+  "text": "愛していたわ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s124-0315",
+  "kind": "dialog",
+  "first": 1229,
+  "last": 1230,
+  "speaker": "小蒔",
+  "text": "えへへ…、\nボクたちは最後まで一緒だよッ。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s124-0316",
+  "kind": "dialog",
+  "first": 1234,
+  "last": 1235,
+  "speaker": "京一",
+  "text": "へへッ、\nまァ、そういうこった。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s124-0317",
+  "kind": "dialog",
+  "first": 1237,
+  "last": 1238,
+  "speaker": "京一",
+  "text": "それじゃあ、\nそろそろ――――――、",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s124-0318",
+  "kind": "dialog",
+  "first": 1245,
+  "last": 1245,
+  "speaker": "京一",
+  "text": "おわッ―――。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s124-0319",
+  "kind": "dialog",
+  "first": 1247,
+  "last": 1248,
+  "speaker": "京一",
+  "text": "ちッ、\nまた揺れてきやがったか…。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s124-0320",
+  "kind": "dialog",
+  "first": 1250,
+  "last": 1251,
+  "speaker": "小蒔",
+  "text": "ホントにそろそろ\n急いだ方がいいねッ。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s124-0321",
+  "kind": "dialog",
+  "first": 1255,
+  "last": 1255,
+  "speaker": "醍醐",
+  "text": "そうだな―――。",
+  "end": "wc_",
+  "eol": "\r"
+ },
+ {
+  "id": "s124-0322",
+  "kind": "dialog",
+  "first": 1259,
+  "last": 1259,
+  "speaker": "醍醐",
+  "text": "みんな…、用意はいいな？",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s124-0323",
+  "kind": "dialog",
+  "first": 1262,
+  "last": 1262,
+  "speaker": "京一",
+  "text": "おうッ。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s124-0324",
+  "kind": "dialog",
+  "first": 1264,
+  "last": 1264,
+  "speaker": "小蒔",
+  "text": "もっちろんッ。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s124-0325",
+  "kind": "dialog",
+  "first": 1266,
+  "last": 1266,
+  "speaker": "美里",
+  "text": "えェ…。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s124-0326",
+  "kind": "dialog",
+  "first": 1268,
+  "last": 1268,
+  "speaker": "醍醐",
+  "text": "よし―――出発するぞ。",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s124-0327",
+  "kind": "dialog",
+  "first": 1275,
+  "last": 1275,
+  "speaker": "京一",
+  "text": "よっしゃッ―――！！",
+  "end": "wc",
+  "eol": "\r"
+ },
+ {
+  "id": "s124-0328",
+  "kind": "dialog",
+  "first": 1282,
+  "last": 1282,
+  "speaker": "京一",
+  "text": "行くぜ、寛永寺へッ―――！！",
+  "end": "wc",
+  "eol": "\r"
+ }
+]

@@ -1,0 +1,792 @@
+[
+ {
+  "id": "s056-0001",
+  "kind": "dialog",
+  "first": 2,
+  "last": 2,
+  "speaker": "炎角",
+  "text": "うぉぉぉぉッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0002",
+  "kind": "dialog",
+  "first": 4,
+  "last": 5,
+  "speaker": "炎角",
+  "text": "そんな馬鹿な…、\n人間ごときが俺様を―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0003",
+  "kind": "dialog",
+  "first": 6,
+  "last": 6,
+  "speaker": "炎角",
+  "text": "たかが、人間が…、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0004",
+  "kind": "dialog",
+  "first": 7,
+  "last": 7,
+  "speaker": "炎角",
+  "text": "うぉぉぉぉ―――ッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0005",
+  "kind": "dialog",
+  "first": 37,
+  "last": 37,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0006",
+  "kind": "dialog",
+  "first": 40,
+  "last": 40,
+  "speaker": "小蒔",
+  "text": "醍醐クン…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0007",
+  "kind": "dialog",
+  "first": 43,
+  "last": 43,
+  "speaker": "醍醐",
+  "text": "桜井…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0008",
+  "kind": "dialog",
+  "first": 44,
+  "last": 44,
+  "speaker": "醍醐",
+  "text": "心配をかけたな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0009",
+  "kind": "dialog",
+  "first": 47,
+  "last": 47,
+  "speaker": "小蒔",
+  "text": "ホントだよッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0010",
+  "kind": "dialog",
+  "first": 49,
+  "last": 50,
+  "speaker": "小蒔",
+  "text": "すごく…すっごく\n心配したんだから…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0011",
+  "kind": "dialog",
+  "first": 51,
+  "last": 51,
+  "speaker": "醍醐",
+  "text": "すまん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0012",
+  "kind": "dialog",
+  "first": 52,
+  "last": 52,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0013",
+  "kind": "dialog",
+  "first": 54,
+  "last": 54,
+  "speaker": "小蒔",
+  "text": "えへへッ―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0014",
+  "kind": "dialog",
+  "first": 55,
+  "last": 56,
+  "speaker": "小蒔",
+  "text": "ホントによかった…。\nいつもの醍醐クンに戻って。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0015",
+  "kind": "dialog",
+  "first": 57,
+  "last": 57,
+  "speaker": "醍醐",
+  "text": "桜井…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0016",
+  "kind": "dialog",
+  "first": 60,
+  "last": 60,
+  "speaker": "龍山",
+  "text": "まったく、未熟者めが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0017",
+  "kind": "dialog",
+  "first": 61,
+  "last": 61,
+  "speaker": "醍醐",
+  "text": "先生…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0018",
+  "kind": "dialog",
+  "first": 62,
+  "last": 62,
+  "speaker": "醍醐",
+  "text": "すいません、いろいろ―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0019",
+  "kind": "dialog",
+  "first": 64,
+  "last": 65,
+  "speaker": "龍山",
+  "text": "そんな事はいい。\nそれより、早く行かんかッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s056-0020",
+  "kind": "dialog",
+  "first": 67,
+  "last": 68,
+  "speaker": "小蒔",
+  "text": "こうして、戻ってきて\nくれたんだもん。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s056-0021",
+  "kind": "dialog",
+  "first": 73,
+  "last": 73,
+  "speaker": "小蒔",
+  "text": "そうだッ―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0022",
+  "kind": "dialog",
+  "first": 74,
+  "last": 75,
+  "speaker": "小蒔",
+  "text": "急がないと、\nみんなが…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0023",
+  "kind": "dialog",
+  "first": 76,
+  "last": 76,
+  "speaker": "醍醐",
+  "text": "……？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0024",
+  "kind": "dialog",
+  "first": 78,
+  "last": 79,
+  "speaker": "小蒔",
+  "text": "今頃、中央公園で、岩角って\nヤツと闘ってるッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0025",
+  "kind": "dialog",
+  "first": 80,
+  "last": 80,
+  "speaker": "小蒔",
+  "text": "醍醐クンッ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0026",
+  "kind": "dialog",
+  "first": 81,
+  "last": 81,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0027",
+  "kind": "dialog",
+  "first": 83,
+  "last": 83,
+  "speaker": "小蒔",
+  "text": "醍醐クンッ！！",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0028",
+  "kind": "dialog",
+  "first": 84,
+  "last": 84,
+  "speaker": "醍醐",
+  "text": "あ、ああ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0029",
+  "kind": "dialog",
+  "first": 86,
+  "last": 86,
+  "speaker": "小蒔",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0030",
+  "kind": "dialog",
+  "first": 87,
+  "last": 87,
+  "speaker": "小蒔",
+  "text": "醍醐クン…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0031",
+  "kind": "dialog",
+  "first": 88,
+  "last": 89,
+  "speaker": "小蒔",
+  "text": "もう、ひとりで苦しむのは\nやめてよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0032",
+  "kind": "dialog",
+  "first": 90,
+  "last": 91,
+  "speaker": "小蒔",
+  "text": "醍醐クンは、ボクたちの\n大切な仲間じゃないか。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0033",
+  "kind": "dialog",
+  "first": 93,
+  "last": 93,
+  "speaker": "小蒔",
+  "text": "醍醐クンは、ひとりじゃない。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0034",
+  "kind": "dialog",
+  "first": 94,
+  "last": 95,
+  "speaker": "小蒔",
+  "text": "ボクが―――、ボクたちが\n一緒にいるッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s056-0035",
+  "kind": "dialog",
+  "first": 100,
+  "last": 100,
+  "speaker": "小蒔",
+  "text": "ボクたちが、一緒に闘うッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0036",
+  "kind": "dialog",
+  "first": 101,
+  "last": 101,
+  "speaker": "小蒔",
+  "text": "ねッ、そうでしょ？",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0037",
+  "kind": "dialog",
+  "first": 102,
+  "last": 102,
+  "speaker": "醍醐",
+  "text": "桜井……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0038",
+  "kind": "dialog",
+  "first": 105,
+  "last": 105,
+  "speaker": "龍山",
+  "text": "雄矢―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0039",
+  "kind": "dialog",
+  "first": 106,
+  "last": 107,
+  "speaker": "龍山",
+  "text": "お主、嬢ちゃんにここまでいわせて\nまだ、腑《ふ》抜けてるつもりかッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0040",
+  "kind": "dialog",
+  "first": 108,
+  "last": 108,
+  "speaker": "醍醐",
+  "text": "先生…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0041",
+  "kind": "dialog",
+  "first": 109,
+  "last": 110,
+  "speaker": "龍山",
+  "text": "わしは、そんな情けない弟子を\nもった覚えはないぞ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0042",
+  "kind": "dialog",
+  "first": 111,
+  "last": 111,
+  "speaker": "醍醐",
+  "text": "……。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0043",
+  "kind": "dialog",
+  "first": 114,
+  "last": 114,
+  "speaker": "醍醐",
+  "text": "行こう、桜井ッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0044",
+  "kind": "dialog",
+  "first": 116,
+  "last": 116,
+  "speaker": "小蒔",
+  "text": "え…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0045",
+  "kind": "dialog",
+  "first": 118,
+  "last": 119,
+  "speaker": "醍醐",
+  "text": "俺の力を必要としてる\n仲間がいる―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0046",
+  "kind": "dialog",
+  "first": 120,
+  "last": 121,
+  "speaker": "醍醐",
+  "text": "俺を待っている大切な\n友がいる―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0047",
+  "kind": "dialog",
+  "first": 122,
+  "last": 123,
+  "speaker": "醍醐",
+  "text": "今の俺には、それだけで\n十分だ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0048",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "醍醐",
+  "text": "ありがとう、桜井。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0049",
+  "kind": "dialog",
+  "first": 125,
+  "last": 125,
+  "speaker": "小蒔",
+  "text": "醍醐クン…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0050",
+  "kind": "dialog",
+  "first": 126,
+  "last": 126,
+  "speaker": "醍醐",
+  "text": "ああ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0051",
+  "kind": "dialog",
+  "first": 127,
+  "last": 128,
+  "speaker": "醍醐",
+  "text": "行こうッ。\nみんなの所へ―――。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0052",
+  "kind": "dialog",
+  "first": 134,
+  "last": 134,
+  "speaker": "京一",
+  "text": "ハァ、ハァ、ハァッ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0053",
+  "kind": "dialog",
+  "first": 135,
+  "last": 136,
+  "speaker": "京一",
+  "text": "ハァ…ハァッ…。\n岩角とかいったか―――、",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0054",
+  "kind": "dialog",
+  "first": 138,
+  "last": 139,
+  "speaker": "京一",
+  "text": "こんな雑魚《さ゛　こ》じゃ…、\n俺たちは斃《たお》せねェぜッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0055",
+  "kind": "dialog",
+  "first": 141,
+  "last": 141,
+  "speaker": "岩角",
+  "text": "ながなが…やる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0056",
+  "kind": "dialog",
+  "first": 142,
+  "last": 143,
+  "speaker": "岩角",
+  "text": "水角と風角を斃《た゛お》じただげの\n事《こ゛と゛》はある…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0057",
+  "kind": "dialog",
+  "first": 144,
+  "last": 144,
+  "speaker": "京一",
+  "text": "へッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0058",
+  "kind": "dialog",
+  "first": 145,
+  "last": 145,
+  "speaker": "岩角",
+  "text": "だども、息《いき゛》が上がっでる。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0059",
+  "kind": "dialog",
+  "first": 146,
+  "last": 146,
+  "speaker": "京一",
+  "text": "けッ、うるせェ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0060",
+  "kind": "dialog",
+  "first": 147,
+  "last": 147,
+  "speaker": "美里",
+  "text": "京一くん…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0061",
+  "kind": "dialog",
+  "first": 148,
+  "last": 148,
+  "speaker": "京一",
+  "text": "もうすぐだ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0062",
+  "kind": "dialog",
+  "first": 149,
+  "last": 150,
+  "speaker": "京一",
+  "text": "もうすぐ、醍醐《あいつ》らが\n戻って来る…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0063",
+  "kind": "dialog",
+  "first": 151,
+  "last": 151,
+  "speaker": "岩角",
+  "text": "ぐへぐへぐへ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0064",
+  "kind": "dialog",
+  "first": 152,
+  "last": 152,
+  "speaker": "岩角",
+  "text": "おで、闘《た゛た゛か゛》う…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0065",
+  "kind": "dialog",
+  "first": 153,
+  "last": 154,
+  "speaker": "岩角",
+  "text": "お前だぢを、斃《た゛お》じで、\n九角様に褒《ほ》めでもらう。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0066",
+  "kind": "dialog",
+  "first": 155,
+  "last": 155,
+  "speaker": "岩角",
+  "text": "ぐへぐへぐへ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0067",
+  "kind": "dialog",
+  "first": 156,
+  "last": 156,
+  "speaker": "京一",
+  "text": "クソッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0068",
+  "kind": "dialog",
+  "first": 158,
+  "last": 159,
+  "speaker": "京一",
+  "text": "醍醐《あいつ》らが戻って来るまで待ってる\nってワケには、行かねェらしいぜ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s056-0069",
+  "kind": "dialog",
+  "first": 162,
+  "last": 163,
+  "speaker": "京一",
+  "text": "{pr00}―――。\nお前も、覚悟決めろよッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s056-0070",
+  "kind": "dialog",
+  "first": 166,
+  "last": 166,
+  "speaker": "京一",
+  "text": "緊張感のない奴だな…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0071",
+  "kind": "dialog",
+  "first": 167,
+  "last": 167,
+  "speaker": "京一",
+  "text": "頼りにしてるぜッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s056-0072",
+  "kind": "dialog",
+  "first": 169,
+  "last": 169,
+  "speaker": "京一",
+  "text": "嬉しそうな顔しやがって…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0073",
+  "kind": "dialog",
+  "first": 170,
+  "last": 170,
+  "speaker": "京一",
+  "text": "頼りにしてるぜッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s056-0074",
+  "kind": "dialog",
+  "first": 172,
+  "last": 172,
+  "speaker": "京一",
+  "text": "あァ、気合い入れてけよッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s056-0075",
+  "kind": "dialog",
+  "first": 175,
+  "last": 175,
+  "speaker": "京一",
+  "text": "しっかりしろよ…。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0076",
+  "kind": "dialog",
+  "first": 176,
+  "last": 176,
+  "speaker": "京一",
+  "text": "頼りにしてるぜッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s056-0077",
+  "kind": "dialog",
+  "first": 179,
+  "last": 180,
+  "speaker": "京一",
+  "text": "ここまで来て、ウダウダ\nいってんじゃねェッ。",
+  "end": "wc",
+  "eol": ""
+ },
+ {
+  "id": "s056-0078",
+  "kind": "dialog",
+  "first": 181,
+  "last": 182,
+  "speaker": "京一",
+  "text": "死にたくなけりゃ、\n気合い入れてけよッ。",
+  "end": "wc_",
+  "eol": ""
+ },
+ {
+  "id": "s056-0079",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "京一",
+  "text": "行くぜッ！！",
+  "end": "wc",
+  "eol": ""
+ }
+]

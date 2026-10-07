@@ -1,0 +1,892 @@
+[
+ {
+  "id": "s210-0001",
+  "kind": "dialog",
+  "first": 12,
+  "last": 12,
+  "speaker": "美里",
+  "text": "{pr01}…。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0002",
+  "kind": "dialog",
+  "first": 13,
+  "last": 14,
+  "speaker": "美里",
+  "text": "ありがとう。\n心配してくれて…。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0003",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "美里",
+  "text": "やさしいのね…。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0004",
+  "kind": "dialog",
+  "first": 17,
+  "last": 17,
+  "speaker": "美里",
+  "text": "うふふふ。だからかな―――。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0005",
+  "kind": "dialog",
+  "first": 23,
+  "last": 24,
+  "speaker": "小蒔",
+  "text": "へへへッ、\n転校生クン、はじめまして。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0006",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "小蒔",
+  "text": "ボク、桜井《さくらい》　小蒔《こまき》。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0007",
+  "kind": "dialog",
+  "first": 26,
+  "last": 27,
+  "speaker": "小蒔",
+  "text": "花の桜に、井戸の井。\n小さいに、種蒔き《たねま》の蒔。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0008",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "小蒔",
+  "text": "弓道部《きゅうと゛うふ゛》の主将をやってんだ。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0009",
+  "kind": "dialog",
+  "first": 34,
+  "last": 35,
+  "speaker": "京一",
+  "text": "ん…？\nよォ、転校生。",
+  "end": "w15c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0010",
+  "kind": "dialog",
+  "first": 36,
+  "last": 36,
+  "speaker": "京一",
+  "text": "俺は、蓬莱寺《ほうらいし゛》　京一《きょういち》。",
+  "end": "w15c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0011",
+  "kind": "dialog",
+  "first": 38,
+  "last": 39,
+  "speaker": "京一",
+  "text": "まァ、縁《えん》あって同じクラスに\nなったんだ、仲良くしようぜ。",
+  "end": "w15c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0012",
+  "kind": "dialog",
+  "first": 45,
+  "last": 45,
+  "speaker": "杏子",
+  "text": "あたし、遠野《とうの》　杏子《きょうこ》。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0013",
+  "kind": "dialog",
+  "first": 46,
+  "last": 47,
+  "speaker": "杏子",
+  "text": "みんなからは、アン子って\n呼ばれてんだ。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0014",
+  "kind": "dialog",
+  "first": 48,
+  "last": 48,
+  "speaker": "杏子",
+  "text": "新聞部の部長をやってるの。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0015",
+  "kind": "dialog",
+  "first": 49,
+  "last": 49,
+  "speaker": "杏子",
+  "text": "―――といっても部員は",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0016",
+  "kind": "dialog",
+  "first": 55,
+  "last": 56,
+  "speaker": "裏密",
+  "text": "あァ～、この人。もしかして～、\n今日きた転校生～？",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0017",
+  "kind": "dialog",
+  "first": 58,
+  "last": 58,
+  "speaker": "裏密",
+  "text": "うふふふふ～。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0018",
+  "kind": "dialog",
+  "first": 60,
+  "last": 61,
+  "speaker": "裏密",
+  "text": "あたし～、魔界の愛の伝導師《て゛んと゛うし》～\nミサちゃんです～。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0019",
+  "kind": "dialog",
+  "first": 67,
+  "last": 67,
+  "speaker": "醍醐",
+  "text": "俺は、醍醐《た゛いこ゛》　雄矢《ゆうや》。",
+  "end": "w5c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0020",
+  "kind": "dialog",
+  "first": 68,
+  "last": 69,
+  "speaker": "醍醐",
+  "text": "お前と同じＣ組の生徒だ。\nレスリング部の部長をしている。",
+  "end": "w5c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0021",
+  "kind": "dialog",
+  "first": 70,
+  "last": 70,
+  "speaker": "醍醐",
+  "text": "それにしても、凄《すこ゛》い技だな。",
+  "end": "w5c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0022",
+  "kind": "dialog",
+  "first": 71,
+  "last": 72,
+  "speaker": "醍醐",
+  "text": "昔、古武道《こふ゛と゛う》で似たような技を\n見たことがあるが…。",
+  "end": "w5c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0023",
+  "kind": "dialog",
+  "first": 78,
+  "last": 78,
+  "speaker": "雨紋",
+  "text": "オレ様はただ―――",
+  "end": "w15c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0024",
+  "kind": "dialog",
+  "first": 79,
+  "last": 80,
+  "speaker": "雨紋",
+  "text": "自分の生まれ育ったこの街を\nこの手で守りたかった―――。",
+  "end": "w15c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0025",
+  "kind": "dialog",
+  "first": 82,
+  "last": 82,
+  "speaker": "雨紋",
+  "text": "ただ、それだけさ。",
+  "end": "w15c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0026",
+  "kind": "dialog",
+  "first": 88,
+  "last": 88,
+  "speaker": "高見沢",
+  "text": "いらっしゃいませーッ。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0027",
+  "kind": "dialog",
+  "first": 89,
+  "last": 89,
+  "speaker": "高見沢",
+  "text": "は～い、ご用はなんですか～？",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0028",
+  "kind": "dialog",
+  "first": 91,
+  "last": 92,
+  "speaker": "高見沢",
+  "text": "あはァ、お友達がたくさん。\n舞子、うッれしい～",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0029",
+  "kind": "dialog",
+  "first": 98,
+  "last": 99,
+  "speaker": "藤咲",
+  "text": "ねェ…あたしもさ\nあの…",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0030",
+  "kind": "dialog",
+  "first": 101,
+  "last": 102,
+  "speaker": "藤咲",
+  "text": "あんたたちの仲間に\n入れてくれない？",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0031",
+  "kind": "dialog",
+  "first": 103,
+  "last": 104,
+  "speaker": "藤咲",
+  "text": "あんたたちといると\nなんだか、楽しそうだし…。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0032",
+  "kind": "dialog",
+  "first": 105,
+  "last": 105,
+  "speaker": "藤咲",
+  "text": "ねッ、いいでしょ？",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0033",
+  "kind": "dialog",
+  "first": 111,
+  "last": 112,
+  "speaker": "紫暮",
+  "text": "俺の名は、鎧扇寺《か゛いせんし゛》学園３年、\n紫暮《しく゛れ》　兵庫《ひょうこ゛》。",
+  "end": "w5c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0034",
+  "kind": "dialog",
+  "first": 113,
+  "last": 113,
+  "speaker": "紫暮",
+  "text": "空手部《こ　　こ》の主将をしている…。",
+  "end": "w5c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0035",
+  "kind": "dialog",
+  "first": 115,
+  "last": 115,
+  "speaker": "紫暮",
+  "text": "俺も、武道家の端くれだ。",
+  "end": "w5c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0036",
+  "kind": "dialog",
+  "first": 116,
+  "last": 117,
+  "speaker": "紫暮",
+  "text": "拳を交える事で\n無実を証明してみせよう。",
+  "end": "w5c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0037",
+  "kind": "dialog",
+  "first": 123,
+  "last": 123,
+  "speaker": "比良坂",
+  "text": "わたし…、夢があるの。",
+  "end": "w25c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0038",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "比良坂",
+  "text": "あのね、何だとおもう？",
+  "end": "w25c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0039",
+  "kind": "dialog",
+  "first": 126,
+  "last": 127,
+  "speaker": "比良坂",
+  "text": "へへへ…。\n笑わないでね。",
+  "end": "w25c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0040",
+  "kind": "dialog",
+  "first": 133,
+  "last": 134,
+  "speaker": "如月",
+  "text": "これは僕が決着をつけなければ\nならない事件だ。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0041",
+  "kind": "dialog",
+  "first": 136,
+  "last": 137,
+  "speaker": "如月",
+  "text": "僕の中を流れる飛水《ひすい》の血が、\n命じるんだよ。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0042",
+  "kind": "dialog",
+  "first": 138,
+  "last": 139,
+  "speaker": "如月",
+  "text": "主《あるし゛》の眠りと、この地の清流《せいりゅう》を\n汚《けか゛》す者を斃《たお》せ…とね。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0043",
+  "kind": "dialog",
+  "first": 145,
+  "last": 145,
+  "speaker": "アラン",
+  "text": "ユーたちは、誰デースか？",
+  "end": "w20c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0044",
+  "kind": "dialog",
+  "first": 146,
+  "last": 147,
+  "speaker": "アラン",
+  "text": "どーしてボクとハニーの\n邪魔するデースか？",
+  "end": "w15c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0045",
+  "kind": "dialog",
+  "first": 149,
+  "last": 150,
+  "speaker": "アラン",
+  "text": "オーッ、そんなコワーイ顔\nしないでくださーいネ。",
+  "end": "w15c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0046",
+  "kind": "dialog",
+  "first": 156,
+  "last": 157,
+  "speaker": "雛乃",
+  "text": "皆様のことは、小蒔様から\n伺っております。",
+  "end": "w15c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0047",
+  "kind": "dialog",
+  "first": 158,
+  "last": 159,
+  "speaker": "雛乃",
+  "text": "また後ほど、あらためて\nご挨拶に参りますので―――、",
+  "end": "w15c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0048",
+  "kind": "dialog",
+  "first": 160,
+  "last": 160,
+  "speaker": "雛乃",
+  "text": "失礼いたします。",
+  "end": "w15c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0049",
+  "kind": "dialog",
+  "first": 166,
+  "last": 167,
+  "speaker": "雪乃",
+  "text": "オレは…、\nお前が気にいったんだ。",
+  "end": "w15c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0050",
+  "kind": "dialog",
+  "first": 169,
+  "last": 169,
+  "speaker": "雪乃",
+  "text": "オレも連れてきな。",
+  "end": "w15c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0051",
+  "kind": "dialog",
+  "first": 171,
+  "last": 172,
+  "speaker": "雪乃",
+  "text": "こんな木刀野郎より、\nオレの薙刀のほうが、",
+  "end": "w15c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0052",
+  "kind": "dialog",
+  "first": 178,
+  "last": 178,
+  "speaker": "マリィ",
+  "text": "マリィモ…。",
+  "end": "w20c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0053",
+  "kind": "dialog",
+  "first": 180,
+  "last": 180,
+  "speaker": "マリィ",
+  "text": "マリィモ一緒ニ行ク。",
+  "end": "w20c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0054",
+  "kind": "dialog",
+  "first": 182,
+  "last": 183,
+  "speaker": "マリィ",
+  "text": "オ願イッ！！\nマリィモ連レテッテッ。",
+  "end": "w20c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0055",
+  "kind": "dialog",
+  "first": 189,
+  "last": 190,
+  "speaker": "紅井",
+  "text": "こうして日夜、正義のために闘い\n続けても、なかなか理解されない…",
+  "end": "w30c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0056",
+  "kind": "dialog",
+  "first": 192,
+  "last": 192,
+  "speaker": "紅井",
+  "text": "正義の味方もツライぜッ。",
+  "end": "w30c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0057",
+  "kind": "dialog",
+  "first": 198,
+  "last": 199,
+  "speaker": "本郷",
+  "text": "ショーは、子どもたちに\n愛と勇気と友情――――――、",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0058",
+  "kind": "dialog",
+  "first": 200,
+  "last": 201,
+  "speaker": "本郷",
+  "text": "そして、正義を教えるための\nものなのよッ。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0059",
+  "kind": "dialog",
+  "first": 203,
+  "last": 204,
+  "speaker": "本郷",
+  "text": "わたしたちは、\n本物のヒーローなのッ！！",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0060",
+  "kind": "dialog",
+  "first": 210,
+  "last": 210,
+  "speaker": "黒崎",
+  "text": "そうだ―――。",
+  "end": "w1c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0061",
+  "kind": "dialog",
+  "first": 211,
+  "last": 212,
+  "speaker": "黒崎",
+  "text": "人々の笑顔は\nこのオレたちが護るんだ。",
+  "end": "w1c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0062",
+  "kind": "dialog",
+  "first": 213,
+  "last": 214,
+  "speaker": "黒崎",
+  "text": "世のため人のため、命を懸けて闘う\nオレたちコスモレンジャー…。",
+  "end": "w1c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0063",
+  "kind": "dialog",
+  "first": 216,
+  "last": 217,
+  "speaker": "黒崎",
+  "text": "ふっ…。\nやっぱ、格好いいよな、オレって。",
+  "end": "w1c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0064",
+  "kind": "dialog",
+  "first": 223,
+  "last": 223,
+  "speaker": "霧島",
+  "text": "僕も自分の街が、好きです。",
+  "end": "w5c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0065",
+  "kind": "dialog",
+  "first": 225,
+  "last": 225,
+  "speaker": "霧島",
+  "text": "だから――――、",
+  "end": "w5c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0066",
+  "kind": "dialog",
+  "first": 226,
+  "last": 227,
+  "speaker": "霧島",
+  "text": "僕も自分の力で\n自分の街を―――――。",
+  "end": "w5c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0067",
+  "kind": "dialog",
+  "first": 229,
+  "last": 230,
+  "speaker": "霧島",
+  "text": "自分の大切なものを護れるように、\n強くなりたいんです。だから、",
+  "end": "w5c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0068",
+  "kind": "dialog",
+  "first": 236,
+  "last": 237,
+  "speaker": "舞園",
+  "text": "頂いたファンレターや、\nスタッフの方々から、",
+  "end": "w1c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0069",
+  "kind": "dialog",
+  "first": 238,
+  "last": 239,
+  "speaker": "舞園",
+  "text": "私の歌を聴いて病気が治ったとか、\n勇気が湧いてきたとか…。",
+  "end": "w1c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0070",
+  "kind": "dialog",
+  "first": 240,
+  "last": 241,
+  "speaker": "舞園",
+  "text": "それを聞いて\n始めて気づいたんです。",
+  "end": "w1c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0071",
+  "kind": "dialog",
+  "first": 243,
+  "last": 244,
+  "speaker": "舞園",
+  "text": "自分の歌には、\n不思議な《力》があるって…。",
+  "end": "w1c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0072",
+  "kind": "dialog",
+  "first": 250,
+  "last": 251,
+  "speaker": "劉",
+  "text": "そうやッ。自己紹介が\nまだやったなッ！！",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0073",
+  "kind": "dialog",
+  "first": 253,
+  "last": 254,
+  "speaker": "劉",
+  "text": "わいの名は\n劉《リュウ》　弦月《シェンユエ》。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0074",
+  "kind": "dialog",
+  "first": 255,
+  "last": 256,
+  "speaker": "劉",
+  "text": "今年の春に、知り合いを頼って\n中国から留学してきたんや。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0075",
+  "kind": "dialog",
+  "first": 262,
+  "last": 262,
+  "speaker": "壬生",
+  "text": "僕は、拳武館《けんふ゛かん》の壬生《みふ゛》　紅葉《くれは》",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0076",
+  "kind": "dialog",
+  "first": 263,
+  "last": 264,
+  "speaker": "壬生",
+  "text": "人を殺すことしか、\n―――能のない男さ。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0077",
+  "kind": "dialog",
+  "first": 266,
+  "last": 266,
+  "speaker": "壬生",
+  "text": "もう一度だけいう。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0078",
+  "kind": "dialog",
+  "first": 267,
+  "last": 267,
+  "speaker": "壬生",
+  "text": "これが、僕の望んだ…、",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0079",
+  "kind": "dialog",
+  "first": 273,
+  "last": 274,
+  "speaker": "村雨",
+  "text": "おいおい、てめえの\n運のなさを棚に上げて、",
+  "end": "w15c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0080",
+  "kind": "dialog",
+  "first": 275,
+  "last": 276,
+  "speaker": "村雨",
+  "text": "こともあろうに\nイカサマ呼ばわりかい？",
+  "end": "w15c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0081",
+  "kind": "dialog",
+  "first": 278,
+  "last": 279,
+  "speaker": "村雨",
+  "text": "…へッ、この千代田《ちよた゛》\n皇神《すめか゛み》の、村雨《むらさめ》　祇孔《しこう》―――、",
+  "end": "w20c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0082",
+  "kind": "dialog",
+  "first": 285,
+  "last": 285,
+  "speaker": "御門",
+  "text": "申し遅れましたか…。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0083",
+  "kind": "dialog",
+  "first": 286,
+  "last": 287,
+  "speaker": "御門",
+  "text": "わたしは村雨と同じく、皇神《すめか゛み》高３年\n所属の、御門《みかと゛》　晴明《はるあき》と申します。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0084",
+  "kind": "dialog",
+  "first": 288,
+  "last": 289,
+  "speaker": "御門",
+  "text": "我が御門家《みかと゛け》は、代々、東方に散る\n陰陽師《おんみょうし゛》を束ねる、東の棟梁《とうりょう》。",
+  "end": "w10c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0085",
+  "kind": "dialog",
+  "first": 295,
+  "last": 296,
+  "speaker": "芙蓉",
+  "text": "十二神将がひとり―――、\n天后《てんこう》、芙蓉《ふよう》にございます。",
+  "end": "w45c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0086",
+  "kind": "dialog",
+  "first": 298,
+  "last": 298,
+  "speaker": "芙蓉",
+  "text": "以後、お見知り置きを…。",
+  "end": "w45c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0087",
+  "kind": "dialog",
+  "first": 304,
+  "last": 304,
+  "speaker": "美里",
+  "text": "私、美里《みさと》　葵《あおい》っていいます。",
+  "end": "w60c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0088",
+  "kind": "dialog",
+  "first": 307,
+  "last": 308,
+  "speaker": "美里",
+  "text": "美里は、美しいにふる里の里。\n葵は、葵草《あおいそう》の葵―――。",
+  "end": "w60c",
+  "eol": ""
+ },
+ {
+  "id": "s210-0089",
+  "kind": "dialog",
+  "first": 309,
+  "last": 309,
+  "speaker": "美里",
+  "text": "これからよろしくね。",
+  "end": "w60c",
+  "eol": ""
+ }
+]

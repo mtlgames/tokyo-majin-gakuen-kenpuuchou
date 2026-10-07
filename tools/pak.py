@@ -58,10 +58,14 @@ def build(p: Pak, path=()) -> bytes:
     limit = 0xFFFF if p.flags & 0x10 else 0xFFFFFFFF
     table = bytearray()
     end = start
-    for i, (e, blob) in enumerate(zip(p.entries, blobs)):
+    for e, blob in zip(p.entries, blobs):
         end += len(blob)
         if end > limit:
-            raise ValueError(f'compact PAK at {path} overflows 16-bit offset at entry {i}')
+            # A compact PAK that outgrew 16-bit offsets is rewritten in the normal layout;
+            # the engine reads the flags per PAK (boot-tested on (2,14) in DeSmuME).
+            p.flags &= ~0x10
+            p.pad = bytes(-(16 + 9 * len(p.entries)) % 4)
+            return build(p, path)
         table += struct.pack(fmt, e.flag, e.hash, end)
     return b''.join([MAGIC, struct.pack('<HHI', p.flags, len(p.entries), p.hash),
                      struct.pack(start_fmt, start), table, p.pad, *blobs, p.tail])

@@ -27,13 +27,12 @@ def test_write_grows_and_keeps_flag():
     assert len(pak.entry(q, (1,)).data) % 4 == 0
 
 
-def test_compact_overflow_raises():
-    inner = Pak(0x10, 0, b'', [Entry(0, 1, b'x' * 0x10000)], b'')
-    try:
-        pak.build(Pak(0, 0, b'', [Entry(0, 0, inner)], b''))
-        assert False
-    except ValueError as e:
-        assert '(0,)' in str(e)
+def test_compact_overflow_falls_back_to_normal_layout():
+    inner = Pak(0x10, 0, b'', [Entry(0, 1, b'x' * 0x10000), Entry(1, 2, lz11.compress(b'hi'))], b'')
+    q = pak.parse(pak.build(Pak(0, 0, b'', [Entry(0, 0, inner)], b'')))
+    sub = pak.entry(q, (0,)).data
+    assert not sub.flags & 0x10                       # engine accepts the normal layout (boot-tested)
+    assert pak.read(q, (0, 0)) == b'x' * 0x10000 and pak.read(q, (0, 1)) == b'hi'
 
 
 def test_rom_roundtrip():

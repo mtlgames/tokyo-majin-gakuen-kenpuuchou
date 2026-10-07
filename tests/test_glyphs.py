@@ -30,8 +30,10 @@ def test_reserved_codes_are_skipped():
 
 
 def test_pool_is_two_byte_kanji():
-    assert len(glyphs.POOL) > 3000
-    assert all(len(c.encode('cp932')) == 2 for c in glyphs.POOL)
+    assert len(glyphs.POOL) > 5000
+    assert glyphs.POOL[0] == chr(0xE000)                 # private-use (SJIS 0xF040) first: no font uses it
+    assert len(set(glyphs.POOL)) == len(glyphs.POOL)
+    assert all(len(c) == 1 and len(c.encode('cp932')) == 2 for c in glyphs.POOL)
 
 
 def test_normalize_typography():

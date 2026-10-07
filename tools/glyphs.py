@@ -44,14 +44,22 @@ def load_latin(path=LATIN_TXT) -> dict:
 
 
 def _kanji_pool():
+    """Two-byte codes the game's SJIS->Unicode table (full cp932, arm9 0x1695C0) converts:
+    user-defined area first (private use, no font has it), then IBM/NEC extension kanji,
+    then JIS level-2 kanji. RESERVED filters out codes the fonts already use."""
+    ranges = [(0xF040, 0xF9FC), (0xED40, 0xEEFC), (0xFA40, 0xFC4B), (0x989F, 0xEAA4)]
     pool = []
-    for lead in range(0x98, 0xEB):
-        for trail in [*range(0x40, 0x7F), *range(0x80, 0xFD)]:
-            if 0x989F <= lead << 8 | trail <= 0xEAA4:
-                try:
-                    pool.append(bytes([lead, trail]).decode('cp932'))
-                except UnicodeDecodeError:
-                    pass
+    for lo, hi in ranges:
+        for code in range(lo, hi + 1):
+            lead, trail = code >> 8, code & 0xFF
+            if 0xA0 <= lead <= 0xDF or not (0x40 <= trail <= 0xFC) or trail == 0x7F:
+                continue                                  # 1-byte katakana leads / invalid trails
+            try:
+                ch = bytes([lead, trail]).decode('cp932')
+            except UnicodeDecodeError:
+                continue
+            if len(ch) == 1 and ch not in pool:
+                pool.append(ch)
     return pool
 
 

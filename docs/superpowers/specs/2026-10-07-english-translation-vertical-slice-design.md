@@ -28,12 +28,32 @@ This spec covers the first milestone only: the prologue, playable in English fro
     - `end_offset` is relative to the start of this PAK.
     - Entry *i* starts at the previous entry's end. Entry 0 starts at `data_start`.
   - Entry `flag == 1`: the payload is LZ11-compressed (first byte `0x11`).
-  - PAK header `flags & 0x10`: the entry table is stored in a different (compressed) form. Not decoded yet. Those PAKs stay opaque blobs unless they turn out to hold text.
-  - 22,823 leaves. Graphics are standard Nitro formats (NCGR/NCLR/NCER/NANR).
-- Script text is Shift-JIS inside LZ11 leaves. The tag `【名前】` marks the speaker.
-  - About 10k `京一` hits, mostly in subtree `0/3/14/*` (small files of about 400–500 bytes, likely schedule chatter).
-  - Larger script files are in `0/17/*` and `0/26/*`.
-  - arm9 holds a few name strings.
+  - PAK header `flags & 0x10` marks the compact form:
+    - `u16 data_start` at 0x0C.
+    - Entries start at 0x0E. Each is 7 bytes: `u8 flag`, `u32 name_hash`, `u16 end_offset`.
+    - A file that grows past 0xFFFF inside a compact PAK cannot be stored.
+  - Verified on the whole archive: 19,597 PAKs and 61,397 leaves, with every offset in range.
+    - Every leaf starts 4-byte aligned.
+    - `flag == 1` always means LZ11.
+  - Graphics are standard Nitro formats (NCGR/NCLR/NCER/NANR).
+- **Scenario scripts** are PAK `(1,10)`, the leaves without NUL bytes (106 files, about 4 MB, LZ11; matches the Korean notes).
+  - Plain-text script with CRLF lines. ASCII lines are commands (`ef01x+000…`, `w90`, `si0se001`). `/N` lines are labels; text after the number is a developer comment.
+  - Dialogue: `[ speaker ]row1r` then `<full-width-space indent>row2wc`.
+    - A row ending in `r` continues on the next line.
+    - A message ends with `wc`, `wc_` or `wNc`.
+    - 1–2 rows per message (3 is rare). Rows are up to about 21 full-width columns, including the inline speaker tag. The indent equals the tag's width.
+  - Narration: a line starting with a Shift-JIS character and no tag. Location captions: `fi<text>foc`.
+  - Inline codes inside text:
+    - `l<base>(<reading>)`: ruby (furigana).
+    - `pm` and `pn`: protagonist family and given name. `pa`: nickname.
+    - `prNN`: a character-name variable.
+    - **Lowercase ASCII inside a text line is always a code**, so English cannot be stored as plain ASCII.
+  - Totals: about 39k dialogue lines plus 21k continuation lines.
+  - Leaf `(1,10,0)` is a debug file. Leaf `(1,10,2)` (1,504 messages) opens with the intro movie and the opening fight, so it is the presumed prologue.
+  - The odd-numbered leaves are compiled flow bytecode keyed by label number, not by text byte offset. Editing text is expected not to break them, provided labels are kept.
+- **Schedule chatter:** `0/3/14/*` (302 small files). It uses `【名前】` tags and CRLF. Not part of the slice.
+- **Fonts:** 55 standard `NFTR` fonts plus one in arm9. The dialogue-size fonts are 12×12 (or 12×14), 2bpp, Shift-JIS encoded, and carry a per-glyph width table.
+  - They are **subsetted**: 1,122–6,293 glyphs, with almost no Latin letters.
 - From the Korean patch notes (github.com/aabb0423/TokyoMajinGakuen_Korean):
   - The script is about 88.7k scenario lines, 4.5k schedule lines and 1,275 choices.
   - Some script files have corrupted or duplicate data after the end marker. A naive parser drops lines; episode 5 lost 2,447.
@@ -61,8 +81,9 @@ Each unit is one file in `tools/`. All are Python 3.12 plus `ndspy`.
 - **`pak.py`**: unpacks and repacks the nested PAKs.
   - `manifest.json` keeps entry order, hashes, flags and opaque blobs.
   - Untouched leaves are copied byte for byte, never recompressed.
-  - Changed leaves are written uncompressed (`flag 0`).
-  - Write an LZ11 compressor only if the engine rejects uncompressed leaves or the ROM runs out of space.
+  - Changed leaves keep their original flag and are padded to 4 bytes.
+  - `flag 1` leaves are re-stored as literal-only LZ11: valid LZ11 and trivial to write, about 12.5% larger than raw. The ROM has about 11 MB free.
+  - Write a real LZ11 matcher only if space runs out.
 - **`script.py`**: parses a script leaf into lines and encodes it back.
   - Each line has: id, speaker, text, and control codes kept as inline tokens such as `{wait}` or `{br}`.
   - Bytes after the end marker are kept verbatim.
@@ -80,11 +101,17 @@ Not committed (`.gitignore`): `rom/`, `work/`, `out/`, `*.nds`, `*.pak`.
 
 ## Font
 
-The game's font is full-width Japanese. Try these in order and stop at the first that looks acceptable:
+Single-byte ASCII is ruled out, because lowercase ASCII inside a text line is a control code. English is stored as double-byte codes and drawn from added glyphs. Try these in order and stop at the first that works:
 
-- **A. Native half-width ASCII.** Put single-byte ASCII into a line. If the engine renders it at half width, encode English directly. No font work.
-- **B. Digraph font.** Redraw unused kanji slots as 2-letter glyphs (6 px per letter). The encoder maps English to pair codes, and `font.py` generates the glyphs. No assembly needed.
-- **C. Variable-width font.** An armips patch to the arm9 text renderer so each glyph advances by its own width. Only if B looks bad or wastes too much space.
+- **A. Add Latin glyphs to the NFTR fonts.**
+  - Map ASCII 0x20–0x7E to custom codes `0x8540`+, a block unused in cp932.
+  - Add proportional glyphs with their own advance widths to every dialogue-size NFTR (cell width 12, at least 1,000 glyphs).
+  - If the renderer honors NFTR advance widths, this is real variable-width text with no assembly.
+  - Glyphs come from `font/latin.txt` (ASCII-art glyphs, hand-editable), generated once from a TTF.
+- **B. Digraph glyphs.** If the renderer ignores advance widths (monospace 12 px), add 2-letter glyphs instead.
+- **C. armips VWF.** Patch the renderer in arm9.
+
+The slice's font spike decides between them. If A fails, stop and write a follow-up plan for B or C.
 
 ## Vertical slice steps
 

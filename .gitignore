@@ -1,0 +1,7 @@
+rom/
+work/
+out/
+*.nds
+*.pak
+.venv/
+__pycache__/

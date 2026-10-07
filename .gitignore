@@ -5,3 +5,4 @@ out/
 *.pak
 .venv/
 __pycache__/
+.superpowers/

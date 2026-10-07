@@ -161,3 +161,14 @@ Plain `assert` scripts, no framework:
 6. Release packaging.
 
 Each gets its own spec and plan once the slice proves the pipeline.
+
+## Spike result (2026-10-08)
+
+Tested in DeSmuME. The `--play-movie` input script reaches the first dialogue at about 100 s; window screenshots taken from that run.
+
+- The game boots after the CMAP fix. The engine stops at the first CMAP block whose range holds a code, so new codes must be merged into the block that owns them.
+- The opening dialogue font is `(2,14,1)`, inside a compact PAK. It is patched using the real LZ11 compressor.
+- The engine renders the speaker tag `[ name ]` as `【name】`.
+- **Path A fails.** The dialogue renderer uses a fixed 12 px pitch and ignores NFTR advance widths. It centers each glyph in its 12 px cell using the glyph width.
+- Fixed: space and `_` both mapped to U+FF3F. `_` is now unsupported.
+- Next: path B (digraph glyphs) or path C (armips VWF). This needs the user's decision and a follow-up plan.

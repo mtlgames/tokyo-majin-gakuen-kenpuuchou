@@ -15,7 +15,7 @@ _SPLIT = re.compile(r'(\{(?:pr\d+|pm|pn|pa)\})')
 NAME_PX = {'pm': 4 * FW_PX, 'pn': 4 * FW_PX, 'pa': 4 * FW_PX}  # ponytail: assumes names <= 4 chars
 PR_PX = 7 * FW_PX                                              # ponytail: longest cast name is 7 chars
 SPECIAL = {' ': '＿', '-': '‐', "'": '’', '"': '”'}
-UNSUPPORTED = set('~\\')        # their SJIS<->Unicode mapping differs between tables
+UNSUPPORTED = set('~\\_')       # ~ \ map differently between SJIS tables; _ shares U+FF3F with space
 NORMALIZE = str.maketrans({'‘': "'", '’': "'", '“': '"', '”': '"', '—': '--', '–': '-',
                            '…': '...', ' ': ' '})
 
@@ -38,7 +38,8 @@ def load_latin(path=LATIN_TXT) -> dict:
         rows = lines[i + 1:i + 13]
         if len(rows) != 12 or len({len(r) for r in rows}) != 1 or len(rows[0]) > 11:
             raise ValueError(f'latin.txt: bad glyph {code}')
-        out[chr(int(code, 16))] = Glyph(rows, int(adv))
+        if chr(int(code, 16)) not in UNSUPPORTED:
+            out[chr(int(code, 16))] = Glyph(rows, int(adv))
         i += 13
     return out
 

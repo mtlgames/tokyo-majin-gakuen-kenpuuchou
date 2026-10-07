@@ -18,12 +18,17 @@ def test_normalize_typography():
 
 
 def test_unsupported_raises():
-    for bad in ['a~b', 'back\\slash', 'あ']:
+    for bad in ['a~b', 'back\\slash', 'あ', 'snake_case']:
         try:
             glyphs.encode(bad)
             assert False, bad
         except ValueError:
             pass
+
+
+def test_space_and_underscore_do_not_share_a_code():
+    codes = [glyphs.game_char(c) for c in glyphs.LATIN]
+    assert len(codes) == len(set(codes))
 
 
 def test_width_and_tokens():
@@ -46,7 +51,7 @@ def test_wrap_word_too_wide():
 
 
 def test_latin_file_complete():
-    expected = {chr(c) for c in range(0x20, 0x7E)} - {'\\'}
+    expected = {chr(c) for c in range(0x20, 0x7E)} - {'\\', '_'}
     assert set(glyphs.LATIN) == expected
     assert all(len(g.rows) == 12 for g in glyphs.LATIN.values())
 

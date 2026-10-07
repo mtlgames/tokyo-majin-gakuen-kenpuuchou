@@ -1529,3 +1529,28 @@ git commit -m "Vertical slice: s002 playable in English
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
 ```
 `out/tmgk-en.xdelta` is the distributable patch for the slice. It is not committed.
+
+---
+
+## Amendment (2026-10-08): path B, digraph glyphs
+
+The spike showed the dialogue renderer uses a fixed 12 px pitch, so path A fails. The user chose path B. These tasks replace the per-letter Latin glyphs. Tasks 8–10 stay as written.
+
+### Task 7B-1: 6 px letter source and pair encoder (`glyphs.py`)
+- `make_latin.py default` renders Pillow's built-in 6 px bitmap font into `font/latin.txt`: ink at most 5 px wide, baseline at row 9, all printable ASCII 0x20–0x7E. The file stays hand-editable.
+- Text is laid out in letter pairs. Each segment between name tokens is padded to an even length with a space. One pair maps to one code point.
+- Code points come from `POOL`: the JIS level-2 kanji in cp932 order, minus `RESERVED` (codes that any patched font already maps). They are assigned on first use into `PAIRS` (pair → char).
+- `width(text)` is 12 px × ceil(len/2) per segment, plus the token widths. `wrap` and `encode` keep their signatures.
+- Tests: pair packing and padding around tokens; the same pair always gets the same code; reserved codes are skipped; every printable ASCII character is encodable; widths are exact.
+
+### Task 7B-2: pair glyphs in the fonts (`font.py`) and build order
+- `font.codes(x) -> set[int]` returns every code a font maps.
+- `font.used_codes(p)` is the union of those codes across the dialogue fonts. The build sets `glyphs.RESERVED` from it **before** inserting text.
+- `patch_all(p)` adds one 12×12 glyph per `PAIRS` entry: left letter in columns 0–5, right letter in columns 6–11, the game's drop shadow, widths `(0, 12, 12)`. It no longer adds per-letter glyphs.
+- Build order: reserve codes, insert text (this assigns the pairs), then patch the fonts.
+- If the compact PAK `(2,14)` overflows, convert it to the normal PAK layout, after a boot test.
+- Tests: a pair glyph is rendered and looked up in a real font; Japanese lookups are unchanged; pair codes never collide with codes a font already maps.
+
+### Task 7B-3: spike re-check (automated)
+- DeSmuME `--play-movie` reaches the first dialogue at about 100 s; take a screenshot there. It should show readable pairs at a 6 px letter pitch, `【Student A】`, row 2 aligned under row 1, and nothing past the right edge.
+- Then set `MAX_ROWS` from the result: 2, or 3 if the 3-row probe fits.

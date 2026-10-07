@@ -4,6 +4,7 @@ from pathlib import Path
 
 import ndspy.rom
 
+import font
 import pak
 import scenario
 
@@ -28,6 +29,7 @@ import subprocess
 
 def main():
     rom, p = load()
+    print('patched fonts:', font.patch_all(p))
     glossary = json.loads((ROOT / 'glossary.json').read_text('utf-8'))
     scenario.insert_all(p, ROOT / 'text', glossary['speakers'])
     rom.setFileByName('main.pak', pak.build(p))

@@ -1,0 +1,30 @@
+import util
+import font
+
+
+def test_render_shadow():
+    # stroke=1, shadow right/below=2, diagonal-only=3; 2bpp MSB-first
+    assert font.render(['#.', '..'], 4, 2) == bytes([0x60, 0xB0])
+
+
+def test_add_glyphs_real_font():
+    if not util.has_rom():
+        print('skip'); return
+    import pak
+    p = pak.parse(util.main_pak())
+    x = pak.read(p, (0, 6, 216))
+    w, h, n = font.info(x)
+    assert (w, h, n) == (12, 12, 3664)
+    bm = font.render(['###'] * 12, w, h)
+    y = font.add_glyphs(x, {0xFF21: (bm, 0, 4, 5), 0x2010: (bm, 0, 4, 5)})
+    assert font.info(y)[2] == n + 2
+    assert font.lookup(y, 0x2010) == n and font.lookup(y, 0xFF21) == n + 1
+    assert font.glyph(y, n + 1) == bm and font.widths(y, n + 1) == (0, 4, 5)
+    for c in (0x3042, ord('京'), 0x3000):                 # existing glyphs untouched
+        assert font.lookup(y, c) == font.lookup(x, c) is not None
+        assert font.glyph(y, font.lookup(y, c)) == font.glyph(x, font.lookup(x, c))
+    assert int.from_bytes(y[8:12], 'little') == len(y)
+
+
+if __name__ == '__main__':
+    util.run(globals())

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.nds binary
+*.bin binary
+*.pak binary
+*.png binary
+*.xdelta binary

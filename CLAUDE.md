@@ -9,14 +9,10 @@ Skill: translate-retro-game (H:/translation/.claude/skills/translate-retro-game/
 - Extract:  `.venv/Scripts/python -X utf8 tools/scenario.py extract` (writes text/ja, 106 scripts)
 - Release:  not built yet; never publish without the user.
 
-## Emulator QA (no emu.py smoke for NDS; harness is tools/qa/)
-- DeSmuME: `tools/desmume/DeSmuME-VS2022-x64-Release.exe` (gitignored). desmume.ini must keep `BackgroundPause=0` or it freezes unfocused.
-- Claude CAN see the game: script input as a .dsm movie, play it, capture the window.
-  - `python tools/qa/movie.py work/qa/x.dsm "idle:1300,A:2,touch@128-96:2,..."` (keys RLDUTSBAYXWE, `+`-joined; touch uses `x-y`)
-  - `pwsh tools/qa/dsboot.ps1 -Rom out/tmgk-en.nds -Movie work/qa/x.dsm -Prefix p1 -At 100,110` -> PNGs at those seconds (written beside the script: move to work/qa/)
-  - `tools/qa/shot.ps1 -Out f.png -Name <process>` window grab; `montage.py out.png a.png b.png` side by side.
-  - `boot.ps1`/`keys.ps1` are older melonDS variants (user still playtests in melonDS).
-- First prologue dialogue comes about 100 s into the movie; advance it by touch. Cold-boot after font/code changes.
+## Emulator QA
+- Smoke: `python -X utf8 H:/translation/.claude/skills/translate-retro-game/scripts/emu.py out/tmgk-en.nds --out work/qa/smoke --route-str "300 -;6 a;300 -" --smoke` (DeSmuME + lua51.dll in tools/desmume, gitignored; ~10 s per 600 frames). Routes: keys `a+start`, touch `t128,96`.
+- Older `.dsm` movie harness in tools/qa/ (movie.py, dsboot.ps1) is superseded by emu.py; user still playtests in melonDS.
+- First prologue dialogue comes about 100 s (~6000 frames) in; advance it by touch. Cold-boot after font/code changes.
 
 ## Paths
 - Original ROM: `rom/*.nds` (gitignored). Output: `out/`. Scratch/savestates: `work/`.

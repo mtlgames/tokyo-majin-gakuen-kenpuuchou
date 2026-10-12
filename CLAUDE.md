@@ -11,7 +11,7 @@ Skill: translate-retro-game (H:/translation/.claude/skills/translate-retro-game/
 
 ## Emulator QA
 - Smoke: `python -X utf8 H:/translation/.claude/skills/translate-retro-game/scripts/emu.py out/tmgk-en.nds --out work/qa/smoke --route-str "300 -;6 a;300 -" --smoke` (DeSmuME + lua51.dll in tools/desmume, gitignored; ~10 s per 600 frames). Routes: keys `a+start`, touch `t128,96`.
-- Older `.dsm` movie harness in tools/qa/ (movie.py, dsboot.ps1) is superseded by emu.py; user still playtests in melonDS.
+- User playtests in melonDS.
 - First prologue dialogue comes about 100 s (~6000 frames) in; advance it by touch. Cold-boot after font/code changes.
 
 ## Paths

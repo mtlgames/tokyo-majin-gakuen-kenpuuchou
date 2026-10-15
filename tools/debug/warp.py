@@ -21,19 +21,22 @@ import pak
 import scenario
 
 START = 2       # New Game's script slot in PAK (1,10)
-WAIT = re.compile(rb'ws?\d+|o[nrapb]')     # waits; o* = player profile prompts (name, nickname...)
+TAP = 180       # frames per tap in --run; 120 cut long lines off mid-typing
+WAIT = re.compile(rb'ws?\d+')
+PROMPT = re.compile(rb'o[nrapb]')     # player profile prompts (name, nickname...); defaults are prefilled
 
 
-def skip_to(data: bytes, sid: str, mid: str) -> bytes:
-    """Earlier dialogue, waits and profile prompts become 'w1'; labels, effects and line count stay."""
+def skip_to(data: bytes, sid: str, mid: str | None) -> bytes:
+    """Profile prompts, and before mid every message and wait, become 'w1'; labels, effects and
+    line count stay."""
     msgs = scenario.parse(data, sid)
-    first = next(m.first for m in msgs if m.id == mid)
+    first = next(m.first for m in msgs if m.id == mid) if mid else 0
     lines = data.split(b'\r\n')
     dead = {i for m in msgs if m.first < first for i in range(m.first, m.last + 1)}
-    for i in range(first):
-        body = lines[i].rstrip(b'\r')
-        if i in dead or WAIT.fullmatch(body):
-            lines[i] = b'w1' + lines[i][len(body):]
+    for i, line in enumerate(lines):
+        body = line.rstrip(b'\r')
+        if PROMPT.fullmatch(body) or i < first and (i in dead or WAIT.fullmatch(body)):
+            lines[i] = b'w1' + line[len(body):]
     return b'\r\n'.join(lines)
 
 
@@ -44,9 +47,8 @@ def warp(p, sid: str, mid: str | None = None):
         src = pak.entry(p, scenario.SCRIPTS + (n + k,))
         dst = pak.entry(p, scenario.SCRIPTS + (START + k,))
         dst.flag, dst.data = src.flag, src.data
-    if mid:
-        path = scenario.SCRIPTS + (START,)
-        pak.write(p, path, skip_to(pak.read(p, path), sid, mid))
+    path = scenario.SCRIPTS + (START,)
+    pak.write(p, path, skip_to(pak.read(p, path), sid, mid))
 
 
 def scene_list(p):
@@ -62,10 +64,12 @@ def run(rom: str, name: str, frames: int):
     out = build.ROOT / 'work' / 'qa' / 'warp' / name
     out.mkdir(parents=True, exist_ok=True)
     route = out / 'route.txt'
-    route.write_text('600 -\n' + '6 t128,93\n114 -\n' * (frames // 120))
+    # alternate tap heights: y=93 starts the title and advances text, y=55 hits the top item of floor menus
+    route.write_text(f'{3 * TAP} -\n' + f'6 t128,93\n{TAP - 6} -\n6 t128,55\n{TAP - 6} -\n' * (frames // TAP // 2))
     emu = build.ROOT / '.claude' / 'skills' / 'translate-retro-game' / 'scripts' / 'emu.py'
     subprocess.run([sys.executable, '-X', 'utf8', str(emu), rom, '--out', str(out), '--route', str(route),
-                    '--shot-every', '60', '--sheet'], check=True, cwd=build.ROOT)
+                    '--shot-every', str(TAP), '--sheet', '--timeout', str(max(300, frames // 20))],
+                   check=True, cwd=build.ROOT)   # one shot per box, just before its tap
 
 
 def main():

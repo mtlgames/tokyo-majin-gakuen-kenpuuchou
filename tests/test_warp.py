@@ -21,6 +21,12 @@ def test_skip_to_noops_earlier_lines_only():
     assert out[5:] == src[5:]                                   # effect, target, later lines untouched
 
 
+def test_prompts_always_skipped():
+    out = warp.skip_to(SAMPLE, 's999', None).split(b'\r\n')
+    src = SAMPLE.split(b'\r\n')
+    assert out[4] == b'w1' and out[:4] == src[:4] and out[5:] == src[5:]
+
+
 def test_skip_to_keeps_crcr_eol():
     out = warp.skip_to(SAMPLE + '\r\n[ 京一 ]よし。wc'.encode('cp932'), 's999', 's999-0003')
     assert out.split(b'\r\n')[6] == b'w1\r'

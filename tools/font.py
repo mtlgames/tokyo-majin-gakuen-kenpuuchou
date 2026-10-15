@@ -169,27 +169,40 @@ def pair_rows(pair):
     return [ra.ljust(6, '.') + rb.ljust(6, '.') for ra, rb in zip(a, b)]
 
 
-def _dialogue_fonts(p):
-    """(path, font bytes) of every dialogue-size font (cell width 12, >= 1000 glyphs)."""
+def rotate_cw(rows):
+    """Quarter turn clockwise: vertical text then reads top to bottom, head tilted right."""
+    return [''.join(r[x] for r in reversed(rows)) for x in range(len(rows[0]))]
+
+
+CAPTION = (1, 8, 17)    # location captions (fi..foc), drawn as a vertical column; 325 glyphs
+
+
+def _text_fonts(p):
+    """(path, font bytes) of every dialogue-size font (cell width 12, >= 1000 glyphs) and CAPTION."""
     for path, e in pak.leaves(p):
         head = lz11.decompress(e.data, 4) if e.flag == 1 else e.data[:4]
         if head == b'RTFN':
             x = pak.read(p, path)
             w, _, n = info(x)
-            if w == 12 and n >= 1000:
+            if w == 12 and n >= 1000 or path == CAPTION:
                 yield path, x
 
 
 def used_codes(p) -> set:
-    return set().union(*(codes(x) for _, x in _dialogue_fonts(p)))
+    return set().union(*(codes(x) for _, x in _text_fonts(p)))
+
+
+def pair_glyph(path, pair, h):
+    rows = pair_rows(pair)
+    return render(rotate_cw(rows) if path == CAPTION else rows, 12, h)
 
 
 def patch_all(p):
-    """Add a glyph for every letter pair in glyphs.PAIRS to every dialogue-size font."""
+    """Add a glyph for every letter pair in glyphs.PAIRS to every text font (rotated in CAPTION)."""
     done = []
-    for path, x in list(_dialogue_fonts(p)):
+    for path, x in list(_text_fonts(p)):
         h = info(x)[1]
-        new = {ord(ch): (render(pair_rows(pair), 12, h), 0, 12, 12) for pair, ch in glyphs.PAIRS.items()}
+        new = {ord(ch): (pair_glyph(path, pair, h), 0, 12, 12) for pair, ch in glyphs.PAIRS.items()}
         pak.write(p, path, add_glyphs(x, new))
         done.append(path)
     return done

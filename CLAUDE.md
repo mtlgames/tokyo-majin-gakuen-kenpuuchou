@@ -11,7 +11,9 @@ Skill: translate-retro-game (.claude/skills/translate-retro-game/SKILL.md). Read
 
 ## Emulator QA
 - Smoke: `python -X utf8 .claude/skills/translate-retro-game/scripts/emu.py out/tmgk-en.nds --out work/qa/smoke --route-str "300 -;6 a;300 -" --smoke` (DeSmuME QA fork in tools/desmume-qa, headless, picked before stock tools/desmume; both gitignored; fetch with `fetch_emu.py desmume`). Routes: keys `a+start`, touch `t128,96`.
-- Warp (debug tool, no save or playthrough): `.venv/Scripts/python -X utf8 tools/debug/warp.py s004 [--at s004-0020] --run 6000` -> out/debug.nds + work/qa/warp/<id>/sheet.png. `--list` lists scripts. New Game plays slot s002/003; warp copies the target pair there and no-ops earlier lines (dialogue, waits, profile prompts `on/or/oa/op/ob`). Flow bytecode still picks branches: a target in an untaken branch shows the next taken one. Never ship debug.nds.
+- Warp (debug tool, no save or playthrough): `.venv/Scripts/python -X utf8 tools/debug/warp.py s004 [--at s004-0020] --run 6000` -> out/debug.nds + work/qa/warp/<id>/sheet.png. `--list` lists scripts. New Game plays slot s002/003; warp copies the target pair there and no-ops earlier lines (dialogue, waits, profile prompts `on/or/oa/op/ob`). Flow bytecode still picks branches: a target in an untaken branch shows the next taken one. `--at` can freeze later on a half-drawn yin-yang screen (untranslated control too); a tour without `--at` runs s002 to the Sakuma battle (~110k frames). Never ship debug.nds.
+- Review a run: `.venv/Scripts/python -X utf8 tools/debug/boxes.py work/qa/warp/<id>` -> pages of deduped text-box crops labelled by frame.
+- Native, not bugs: gap before `】` in speaker tags; `※` after the text in later scenes (both in the Japanese too).
 - User playtests in melonDS.
 - Unwarped, first prologue dialogue comes about 100 s (~6000 frames) in; advance it by touch. Cold-boot after font/code changes.
 
@@ -32,4 +34,5 @@ Skill: translate-retro-game (.claude/skills/translate-retro-game/SKILL.md). Read
 
 ## Status
 - Done: PAK/LZ11 round-trip, extract, digraph font, s002 prologue fully translated (1526 msgs, validate clean), boot-tested in DeSmuME.
-- Next: user playtests the prologue. Then specs for the remaining 105 scripts, menus, videos, release packaging. Open: an odd-length speaker name pads a space before `】`.
+- QA 2026-10-15: s002 toured in DeSmuME (~880 boxes), no overflow. Fixed: vertical captions (font (1,8,17), rotated pairs; max 14 cells), tilde glyph.
+- Next: user playtests the prologue. Then specs for the remaining 105 scripts, menus, videos, release packaging. Open: opening vertical red narration is Japanese (not in scenario scripts); player-name variables ({pm}, {pr01}...) show the Japanese default name.

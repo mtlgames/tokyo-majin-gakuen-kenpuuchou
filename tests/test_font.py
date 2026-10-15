@@ -47,7 +47,7 @@ def test_patch_all_adds_pairs_and_keeps_japanese():
         done = font.patch_all(after)
     finally:
         glyphs.RESERVED = set()
-    assert len(done) == 12 and (2, 14, 1) in done
+    assert len(done) == 13 and (2, 14, 1) in done and font.CAPTION in done
     pak.build(after)                                  # compact PAK (2,14) must still fit
     sample = list(range(0x3041, 0x3100)) + [ord(c) for c in '京一醍醐美里葵学園新宿']
     for path in done:
@@ -59,8 +59,16 @@ def test_patch_all_adds_pairs_and_keeps_japanese():
                 assert font.lookup(y, c) == font.lookup(x, c), (path, hex(c))
         for pair, ch in glyphs.PAIRS.items():
             g = font.lookup(y, ord(ch))
-            assert g >= n and font.glyph(y, g) == font.render(font.pair_rows(pair), 12, font.info(y)[1])
+            assert g >= n and font.glyph(y, g) == font.pair_glyph(path, pair, font.info(y)[1])
     glyphs.reset()
+
+
+def test_rotate_cw_puts_first_letter_on_top():
+    rows = ['ab', 'cd', 'ef']
+    assert font.rotate_cw(rows) == ['eca', 'fdb']
+    import glyphs
+    rot = font.rotate_cw(font.pair_rows('Hi'))
+    assert '#' in ''.join(rot[:6]) and rot[:6] == font.rotate_cw(font.pair_rows('H.'.replace('.', ' ')))[:6]
 
 
 if __name__ == '__main__':

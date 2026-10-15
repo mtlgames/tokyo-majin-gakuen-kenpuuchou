@@ -19,6 +19,7 @@ import pak
 SCRIPTS = (1, 10)
 ROW_PX = 21 * glyphs.FW_PX     # widest Japanese row is 21 full-width columns, tag included
 MAX_ROWS = 2                   # box shows 2 rows; a 3rd scrolls the first away (spike, 2026-10-08)
+CAPTION_PX = 14 * glyphs.FW_PX # vertical caption column: longest Japanese caption is 14 cells
 TAG_EXTRA_PX = 24              # '[ ' and ' ]' as half-width ASCII; confirmed in the Task 7 spike
 FW_SPACE = '　'
 TAG = re.compile(r'\[ (.*?) \]')
@@ -83,6 +84,9 @@ def parse(data: bytes, sid: str) -> list:
 
 def encode(m: Message, en: str, speakers: dict) -> list:
     if m.kind == 'caption':
+        if glyphs.width(en) > CAPTION_PX:
+            raise ValueError(f'{m.id}: caption is {glyphs.width(en) // glyphs.FW_PX} cells, column holds '
+                             f'{CAPTION_PX // glyphs.FW_PX}')
         return [b'fi' + glyphs.encode(en) + b'foc' + m.eol.encode()]
     tag, indent = b'', 0
     if m.kind == 'dialog':

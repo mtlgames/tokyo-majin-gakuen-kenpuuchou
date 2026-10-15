@@ -1,6 +1,6 @@
 # Tokyo Majin Gakuen Kenpuuchou (NDS) English translation
 
-Skill: translate-retro-game (H:/translation/.claude/skills/translate-retro-game/SKILL.md). Read it before ROM, text or QA work.
+Skill: translate-retro-game (.claude/skills/translate-retro-game/SKILL.md). Read it before ROM, text or QA work.
 
 ## Commands (run from repo root; venv has ndspy + Pillow, no pytest)
 - Build:    `.venv/Scripts/python -X utf8 tools/build.py` -> out/tmgk-en.nds + out/tmgk-en.xdelta (needs xdelta3 on PATH, scoop)
@@ -10,15 +10,17 @@ Skill: translate-retro-game (H:/translation/.claude/skills/translate-retro-game/
 - Release:  not built yet; never publish without the user.
 
 ## Emulator QA
-- Smoke: `python -X utf8 H:/translation/.claude/skills/translate-retro-game/scripts/emu.py out/tmgk-en.nds --out work/qa/smoke --route-str "300 -;6 a;300 -" --smoke` (DeSmuME + lua51.dll in tools/desmume, gitignored; ~10 s per 600 frames). Routes: keys `a+start`, touch `t128,96`.
+- Smoke: `python -X utf8 .claude/skills/translate-retro-game/scripts/emu.py out/tmgk-en.nds --out work/qa/smoke --route-str "300 -;6 a;300 -" --smoke` (DeSmuME QA fork in tools/desmume-qa, headless, picked before stock tools/desmume; both gitignored; fetch with `fetch_emu.py desmume`). Routes: keys `a+start`, touch `t128,96`.
+- Warp (debug tool, no save or playthrough): `.venv/Scripts/python -X utf8 tools/debug/warp.py s004 [--at s004-0020] --run 6000` -> out/debug.nds + work/qa/warp/<id>/sheet.png. `--list` lists scripts. New Game plays slot s002/003; warp copies the target pair there and no-ops earlier lines (dialogue, waits, profile prompts `on/or/oa/op/ob`). Flow bytecode still picks branches: a target in an untaken branch shows the next taken one. Never ship debug.nds.
 - User playtests in melonDS.
-- First prologue dialogue comes about 100 s (~6000 frames) in; advance it by touch. Cold-boot after font/code changes.
+- Unwarped, first prologue dialogue comes about 100 s (~6000 frames) in; advance it by touch. Cold-boot after font/code changes.
 
 ## Paths
 - Original ROM: `rom/*.nds` (gitignored). Output: `out/`. Scratch/savestates: `work/`.
 - Text: `text/ja/sNNN.json` (extracted), `text/en/sNNN.json` (id -> English). Font letters: `font/latin.txt`.
 - Glossary + style rulings: `glossary.json` (speakers, terms, notes). Spec/plan: `docs/superpowers/specs|plans/2026-10-07-*`.
-- Code: `tools/` (pak.py nested PAK, lz11.py, scenario.py, glyphs.py digraphs, font.py NFTR, build.py).
+- Code: `tools/` (pak.py nested PAK, lz11.py, scenario.py, glyphs.py digraphs, font.py NFTR, build.py, debug/warp.py).
+- Scenario scripts: PAK (1,10) even = text, odd = flow bytecode; `/N` lines are branch labels (`/12・愛` = emotion choice).
 
 ## Rulings
 - English target. Claude translates in-session (no API script); the user reviews.

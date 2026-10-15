@@ -28,12 +28,16 @@ def load():
 import subprocess
 
 
-def main():
-    rom, p = load()
+def patch(p):
     glyphs.RESERVED = font.used_codes(p)          # pair codes must not collide with real glyphs
     glossary = json.loads((ROOT / 'glossary.json').read_text('utf-8'))
     scenario.insert_all(p, ROOT / 'text', glossary['speakers'])   # assigns glyphs.PAIRS
     print(f'{len(glyphs.PAIRS)} letter pairs; patched fonts:', font.patch_all(p))
+
+
+def main():
+    rom, p = load()
+    patch(p)
     rom.setFileByName('main.pak', pak.build(p))
     OUT.mkdir(exist_ok=True)
     out = OUT / 'tmgk-en.nds'

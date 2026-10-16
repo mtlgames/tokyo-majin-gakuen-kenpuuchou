@@ -42,7 +42,7 @@ prologue tour (work/qa/gfx/tour5) is for those.
 | Popup dialogs | 000/024/010…330 | dungeon multiplier popups (5), 37 方陣技 No.N「…」の発動条件を会得しました！, 19 警告 dialogs (shop, save, data link), はい いいえ | 65 |
 | Sakura grove | 000/025/011 | 桜之杜 戻る | 2 |
 | Save init / corrupt | 000/028/000 | データを初期化中です…, セーブデータが壊れていましたので… | 8 |
-| Name plates, profile entry, config, ADV buttons, kana index | 001/001/* | 26 character name plates (041); bag-full dialogs (045); 日付が存在しません (061); profile form 苗字 名前 あだ名 出身地 月 日生まれ 型 (069); keyboard bars 削除 取消 決定 切替 終了 (077-085); これでいいですか？ (089); tabs 漢字 ひらがな カタカナ 英数記号 終了 出身地 誕生月 誕生日 血液型 はい いいえ (099, 103); config 決定 自動送り 取消 音声 自動メッセージ送り (111); 自動 ログ 戻る (115, 119); kana-row headers (139, 152); 選択 取消 (144) | 126 |
+| Name plates, profile entry, config, ADV buttons, kana index | 001/001/* | 26 character name plates (041); bag-full dialogs (045); 日付が存在しません (061); profile form 苗字 名前 あだ名 出身地 月 日生まれ 型 (069); keyboard bars 削除 取消 決定 切替 終了 (077-085); これでいいですか？ (089); tabs 漢字 ひらがな カタカナ 英数記号 終了 出身地 誕生月 誕生日 血液型 はい いいえ (099, 103); config 決定 自動送り 取消 音声 自動メッセージ送り (111); 自動 ログ 戻る (115, 119); kana-row headers (139, 152); 選択 取消 (144). **Done:** 069 #1 label, 077-089, 099, 103 (`tools/redraw.py`, see name-entry.md) | 126 |
 | Battle UI | 002/004/* | 残り, キャンセル, unit panel 射界 弱点 耐性, 20 terrain names, 戻る, victory 勝鬨之祝詠 + verse + 獲得金 報奨金 合計, 勝利條件達成!!, 鬪戦之間, stats 生命力 攻撃力 防御力 精神力, map banner 真神学園高校 体育館裏, 勝利条件 全ての敵を倒せ, 戦闘開始, 味方之行動 敵方之行動, 第 ターン, unit list tabs and help bars, 18 status labels x2, defeat 黄泉国行之詠 + verse | 82 |
 | Battle menus | 002/009/* | キャンセル コンフィグ ギブアップ 操作説明 条件確認 やり直し 集合 ターン終了 ユニット一覧, 設定 戻る, キャラクターウインドウ 技ウインドウ キャラクターの状態, 決定, 【勝利条件】, 道具 方陣技 移動 状態 待機 技, 警告 はい いいえ | 69 |
 | Event CGs | 000/026/* | pictures, no text | 0 |

@@ -55,7 +55,30 @@ the old-school-building dialogs in 000/017/024 #0-2 (same text as 000/024 #270/#
 002/004/016/008 #0-1; quiz stamp 優 is 000/019/015 (011 = 可, 007 = 不可); activity chips are 000/004/019.
 Pairing note: an NCER uses the NCGR right after it, else the one right before it (`cellsheet.sets`).
 
-## Font-drawn text outside the scenario scripts (not extracted yet)
-- Keyboard pages: `001/008/022`-`026` (Shift-JIS grids, rows separated by newlines).
-- Birthplace picker: 47 prefectures (data file to locate; likely `001/008/027`-`036`).
-- Birthday/blood-type screen: numbers 1-12, 1-31, A/B/O/AB.
+## Status 2026-10-16: sprite text redrawn
+`gfx/*.json` (one spec per screen, applied by `tools/redraw.py` at build; `redraw.py SPEC OUT.png` previews
+before/after of every cell in the touched files): ~700 cells. Checked in game: title menu, field command menu,
+party screen buttons, battle start banner, battle command menu, Left counter, Warning titles, Yes/No.
+Not redrawn (need art or a decision):
+- Chapter cards 000/009/026-278 (32 + side stories): lettering painted over the art in the art's colours;
+  no English chapter titles yet.
+- Destination signboards 000/007/007-075: vertical calligraphy on photo art.
+- Quiz grade seals 000/019/007, 011, 015 (不可 可 優); activity chips 000/004/019 (13 px: Cb St Re Py Tk).
+- Vertical text: battle victory/defeat titles and verses, 鬪戦之間, map banners (002/004), status-panel 射界 /
+  耐性 and the 強/弱 icons (000/008/006/105), epilogue and gallery name plates, chapter-title kanji sheet
+  000/012/021.
+- Kana index 001/001/139, 152 (kanji picker, unreachable in the English build); calligraphy strokes 000/010.
+- Logos (title, 剣風帖 plaques, 朧綺譚), CGs and thumbnails.
+- 12 terrain names in 16-px slots (002/004), battle list tabs 全て 仲間 敵.
+Known layout limits: turn counter reads "1 Turn"; status panel name order is surname first; staff roll uses
+"G. Family" where a name doesn't fit the Japanese cell width; shop tabs hold ~5 letters.
+
+## Font-drawn text outside the scenario scripts
+Done: keyboard pages, birthplace grid (tools/birthplace.py), system dialogs (2,9,6,36) (tools/sysmsg.py,
+text/sysmsg_en.txt; their new pairs live only in font (2,14,1): the same 50 glyphs in all fonts crashed the game).
+Not done (each needs extraction + translation; fonts are at their RAM ceiling, see name-entry.md):
+- arm9 data strings around 0x02173B00.. (`POPUP00` + text: 強制参加ユニットです！ etc.) and other UI strings in
+  0x0216xxxx-0x0217xxxx.
+- Character data (3,3,0) / (3,3,1): names, readings, nicknames (the party card shows 京一).
+- Encyclopedia (1,7,*) ~360 entries; battle text (2,13,0) 127 KB; chat (0,3,14,*); Old School stories
+  (0,17,96/97); voice captions (0,18,*); (0,26,25).

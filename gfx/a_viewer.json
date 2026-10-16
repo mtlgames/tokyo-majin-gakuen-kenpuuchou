@@ -1,0 +1,7 @@
+{
+  "screen": "Viewer menu 021: big labels 観る 戻る",
+  "files": [
+    {"ncer": "0/21/9", "ncgr": "0/21/10", "nclr": "0/21/11", "style": {"ink": 15, "outline": 1, "bold": true, "erase": "all"},
+     "cells": {"0": [{"box": [0, 0, 86, 25], "text": "Watch"}], "1": [{"box": [0, 0, 86, 25], "text": "Back"}]}}
+  ]
+}

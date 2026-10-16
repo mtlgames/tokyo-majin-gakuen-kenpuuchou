@@ -1,0 +1,9 @@
+{
+  "screen": "Settings: big labels 022 (#0 設定, #1 戻る), Back button 027 (normal) / 032 (selected)",
+  "files": [
+    {"ncer": "0/13/22", "ncgr": "0/13/23", "nclr": "0/13/24", "style": {"ink": 15, "outline": 1, "bold": true, "erase": "all"},
+     "cells": {"0": [{"box": [0, 0, 86, 25], "text": "Config"}], "1": [{"box": [0, 0, 86, 25], "text": "Back"}]}},
+    {"ncer": "0/13/27", "ncgr": "0/13/28", "nclr": "0/13/29", "style": {"ink": 5, "outline": 15, "bold": false, "erase": [5, 13, 15]}, "cells": {"0": [{"box": [1, 1, 63, 15], "text": "Back"}]}},
+    {"ncer": "0/13/32", "ncgr": "0/13/33", "nclr": "0/13/34", "style": {"ink": 1, "outline": 15, "bold": false, "erase": [1, 15]}, "cells": {"0": [{"box": [1, 1, 63, 15], "text": "Back"}]}}
+  ]
+}

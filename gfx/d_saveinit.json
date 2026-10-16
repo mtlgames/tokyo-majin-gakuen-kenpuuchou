@@ -1,0 +1,17 @@
+{
+  "screen": "Save init / corrupt (000/028/000); the animated dots are separate OBJs right of the text",
+  "files": [
+    {"ncer": "0/28/0/1", "ncgr": "0/28/0/2", "nclr": "0/28/0/3",
+     "style": {"ink": 15, "shadow": 14, "erase": "all"},
+     "cells": {"0": [{"box": [-64, -8, 61, 7], "text": "Initializing data", "align": "r"}],
+               "1": [{"box": [-64, -8, 61, 7], "text": "Initializing data", "align": "r"}],
+               "2": [{"box": [-64, -8, 61, 7], "text": "Initializing data", "align": "r"}],
+               "3": [{"box": [-64, -8, 61, 7], "text": "Initializing data", "align": "r"}]}},
+    {"ncer": "0/28/0/5", "ncgr": "0/28/0/6", "nclr": "0/28/0/7",
+     "style": {"ink": 15, "shadow": 14, "erase": "all"},
+     "cells": {"0": [{"box": [-88, -16, 87, -1], "text": "The save data was corrupted."}, {"box": [-88, 0, 39, 15], "text": ""}, {"box": [-88, 0, 37, 15], "text": "Initializing data", "align": "r"}],
+               "1": [{"box": [-88, -16, 87, -1], "text": "The save data was corrupted."}, {"box": [-88, 0, 39, 15], "text": ""}, {"box": [-88, 0, 37, 15], "text": "Initializing data", "align": "r"}],
+               "2": [{"box": [-88, -16, 87, -1], "text": "The save data was corrupted."}, {"box": [-88, 0, 39, 15], "text": ""}, {"box": [-88, 0, 37, 15], "text": "Initializing data", "align": "r"}],
+               "3": [{"box": [-88, -16, 87, -1], "text": "The save data was corrupted."}, {"box": [-88, 0, 39, 15], "text": ""}, {"box": [-88, 0, 37, 15], "text": "Initializing data", "align": "r"}]}}
+  ]
+}

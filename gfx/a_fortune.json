@@ -1,0 +1,7 @@
+{
+  "screen": "Fortune menu 022: big labels 占う 戻る",
+  "files": [
+    {"ncer": "0/22/9", "ncgr": "0/22/10", "nclr": "0/22/11", "style": {"ink": 15, "outline": 1, "bold": true, "erase": "all"},
+     "cells": {"0": [{"box": [0, 0, 86, 25], "text": "Fortune"}], "1": [{"box": [0, 0, 86, 25], "text": "Back"}]}}
+  ]
+}

@@ -9,6 +9,7 @@ import glyphs
 import namehack
 import pak
 import scenario
+import sysmsg
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'out'
@@ -33,9 +34,11 @@ def patch(p):
     glyphs.RESERVED = font.used_codes(p)          # pair codes must not collide with real glyphs
     glossary = json.loads((ROOT / 'glossary.json').read_text('utf-8'))
     scenario.insert_all(p, ROOT / 'text', glossary['speakers'])   # assigns glyphs.PAIRS
-    name_only, scratch = namehack.reserve_pairs()                    # player-name pairs: drawn at run time
+    name_only, scratch = namehack.reserve_pairs()                  # player-name pairs: drawn at run time
     namehack.patch_pak(p)                                            # keyboard pages, profile sprites, birthplace
-    fonts = font.patch_all(p, name_only, scratch, namehack.font_extra())
+    taken = set(scratch) | set(namehack.MARKERS.values()) | set(namehack.birthplace.TRIPLES.values())
+    sysmsg.patch(p, name_only, taken)                                # system dialogs
+    fonts = font.patch_all(p, name_only, scratch, {**namehack.font_extra(), **sysmsg.font_extra(p)})
     print(f'{len(glyphs.PAIRS)} letter pairs; patched fonts:', fonts)
 
 

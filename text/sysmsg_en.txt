@@ -1,0 +1,90 @@
+# System dialogs, (2,9,6,36): "N | line1 | line2 | line3" (empty = blank line). Max 42 letters a line.
+# %s is replaced by the game (a number). tools/sysmsg.py centres each line.
+0 | | Is this position OK? |
+1 | | End your turn? |
+2 | | Discard the equipment you picked up? |
+3 | | Discard this equipment? |
+4 | | Restart this map? |
+5 | | Try again? |
+6 | | Give up on this problem? |
+7 | | Restart this problem? |
+8 | | Not enough AP! |
+9 | | Nowhere to move! |
+10 | | This skill needs | %s AP!
+11 | | Using an item | needs 5 AP!
+12 | | No usable items! |
+13 | | Counter skills can't attack! |
+14 | | There are several routes. | Choose a route.
+15 | | Not enough AP | to change facing!
+16 | | Enemy units can't use skills! |
+17 | | Enemy units can't use items! |
+18 | | Paralyzed units | can't be controlled.
+19 | | Charmed units | can't be controlled!
+20 | | Sleeping units | can't be controlled!
+21 | | Petrified units | can't be controlled!
+22 | | Confused units | can't be controlled!
+23 | | Cursed units | can't use skills!
+24 | | Knocked-out units | can't be controlled!
+25 | | This Combo was already used | and can't be used again!
+26 | | Place your reinforcements. |
+27 | Equipment bag full! Discard this | item or something in the bag. |
+28 | Choose where to move. | Skills usable from there are | shown top left, lower screen.
+29 | | Choose a facing. |
+30 | | Choose where to use it. |
+31 | | Choose the rally point. |
+33 | | Already transformed! |
+34 | All data will be erased. | Is that OK? |
+35 | All data will be erased. | Are you really sure? |
+36 | | Show a hint? |
+37 | Even turning costs 2 AP. Kyouichi can | hit enemies behind him just by turning | sideways, so make good use of it.
+38 | Some skills hit far-off enemies, others | hit many enemies at once. | Use each skill's strengths.
+39 | Some skills knock the target flying. | Use them to push enemies to spots | where they're easier to defeat.
+40 | Hit enemies' weak points. While the move | range shows, press Y to check a skill's | effect (R and L choose the skill).
+41 | Put the cursor on an enemy and press A | to test-move it. It shows enemy ranges | too, so find a safe zone.
+42 | Surround enemies with certain units to | use a Combo. Only once per battle, but | it costs no AP, so use it!
+43 | Break the encirclement from outside. | Press R + L + SELECT + START | together to reset.
+44 | The enemies' weak spot is in the middle, | so Komaki's arrow works well. Aoi's | Cherub Blue raises allies' attack.
+45 | Use skills that disable enemies, like | Charm or Confuse. Test-move enemies to | stay out of their reach.
+46 | The side hurts more than the front, the | back more than the side. Water attacks | work well on the Fire Dragon.
+47 | Look closely for the clue: one of them | must differ from the rest. Y shows the | turn limit and the map.
+48 | Units knocked into walls take 25% more | damage. Enemies that don't move will | come closer once you hurt them.
+49 | Taking hits from several enemies at once | is dangerous. Back off, then defeat | them one at a time.
+50 | Master Urami's special skills. Skills | with a rectangular range change shape | when you change facing.
+51 | Use Aoi's Dominion Black to raise | Mary's Spirit. Mary's attacks | will do more damage too.
+52 | Against high-defense enemies, knock | another unit into them: it deals 25% | damage regardless of defense.
+53 | Like normal skills, a Combo's range | turns with the user's facing. |
+54 | Use the terrain, and mind the enemies' | reach: while test-moving an enemy with | its range shown, press Y to check.
+55 | If the orb goes into a corner, it can't | be moved. Use a unit as a wall to stop | the orb when it's knocked flying.
+56 | The Cosmo Rangers alone | can't handle this. | Get help from your other units.
+57 | Attack from safe spots with obstacles | between you and the enemy. | Dancing Cat works well on Tony.
+58 | You won't finish this unscathed. | Be ready to take some damage | and push through.
+59 | Watch the enemies' range and advance | carefully. A on an enemy test-moves it. | Try knocking enemies into the tar.
+60 | Use Amon and Yukino to move enemies | around. The key to destroying the evil | spirit in the end is Aran.
+61 | Turning also turns your skills' range, | which matters for rectangular ranges. | Time your Combos well.
+62 | Knocking a unit into another deals 25% | damage regardless of defense. | Work together and slam them.
+63 | The two routes must be taken by | separate groups. The Fire Dragon can't | move, so knock it aside to clear the way.
+64 | Liu's Katsukei cures paralysis. | Make healing Hinano | your top priority.
+65 | Keep your distance at first, | then strike when the enemy charges. | Make good use of Combos.
+66 | Knock the dolls aside to open a path. | Defeating the two upper wisps first | saves wasted moves.
+67 | Keep your distance with knockback | skills and use disabling skills. | Combos are powerful too.
+68 | Don't step into enemy range. | When you attack, close in fast | and finish them off.
+69 | You have very little AP to spare. | If you have a lot left over, | the hint may lie there.
+70 | Knock the Hyousube away and | slam them into the Hangonki. | Face the Gyuuki with Kusanagi's power.
+71 | Set up chances to use the two Combos | this team can use. | The order you act in is key.
+72 | Normal skills don't work on vampires. | Use the knockback of Hinano's | "Shinansha" to defeat them.
+73 | Teamwork among the three is the key | to victory. Sometimes you must | take the hits and hold on.
+74 | The order you defeat them in matters. | If four enemies remain when turn 3 | ends, victory is near.
+75 | Combos using the Four Gods are the key. | Combos also deal more damage | from behind the target.
+76 | Defeat the enemies you can, and a way | out should open. Believe in | the Nerima Spirits!
+77 | Find safe spots and advance surely. | Put the cursor on an enemy and press | A to test-move it.
+78 | Think about how to make up for | damage that falls a little short. | Then a way should open...
+79 | Think of ways to deal damage other | than skills. | Look at your equipment, too.
+80 | Normal skills don't work on wisps. | Keep knocking other units | into them.
+81 | Find the skill that works on each | dragon. Keep your distance with | knockback and make your chance.
+82 | Bring out Misato's power. | Stacking support effects like Kongou | or Rasetsu gives no EXP.
+83 | First open the way with Liu, then | send Kirishima running in. The Combo | usable twice is useful too.
+84 | Move as close as you can without | being attacked. Save the Shiryuu | Reikou Houjin as your trump card.
+85 | Make full use of the three Big Bang | Attacks. Where and when you use them | is key. Nerima Spirits, full power!!
+86 | Move without waste, and gather | the three in one place | as quickly as you can.
+87 | | Carry some data over and | play the next round?
+88 | The Epilogue Flag can now be | changed in the Occult Club! |

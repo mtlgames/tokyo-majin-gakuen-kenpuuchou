@@ -1,0 +1,14 @@
+{
+  "screen": "Quiz menu 023: part panel 009 (第壱部〈陽〉 第弐部〈陰〉 総合之部〈櫻之杜〉), big labels 014 (問題 セーブ 戻る), Back button 024 / 029",
+  "files": [
+    {"ncer": "0/23/9", "ncgr": "0/23/10", "nclr": "0/23/11",
+     "style": {"ink": 6, "shadow": 15, "bold": false, "erase": [6, 15]},
+     "cells": {"0": [{"box": [2, 7, 85, 20], "text": "Part 1", "align": "r"}, {"box": [86, 7, 173, 20], "text": "<Yang>"},
+                     {"box": [2, 21, 85, 34], "text": "Part 2", "align": "r"}, {"box": [86, 21, 173, 34], "text": "<Yin>"},
+                     {"box": [2, 35, 85, 48], "text": "Overall", "align": "r"}, {"box": [86, 35, 173, 48], "text": "<Sakura Grove>"}]}},
+    {"ncer": "0/23/14", "ncgr": "0/23/15", "nclr": "0/23/16", "style": {"ink": 15, "outline": 1, "bold": true, "erase": "all"},
+     "cells": {"0": [{"box": [0, 0, 86, 25], "text": "Quiz"}], "1": [{"box": [0, 0, 86, 25], "text": "Save"}], "2": [{"box": [0, 0, 86, 25], "text": "Back"}]}},
+    {"ncer": "0/23/24", "ncgr": "0/23/25", "nclr": "0/23/26", "style": {"ink": 5, "outline": 15, "bold": false, "erase": [5, 13, 15]}, "cells": {"0": [{"box": [1, 1, 63, 15], "text": "Back"}]}},
+    {"ncer": "0/23/29", "ncgr": "0/23/30", "nclr": "0/23/31", "style": {"ink": 1, "outline": 15, "bold": false, "erase": [1, 15]}, "cells": {"0": [{"box": [1, 1, 63, 15], "text": "Back"}]}}
+  ]
+}

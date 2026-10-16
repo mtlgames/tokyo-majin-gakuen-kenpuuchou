@@ -1,0 +1,15 @@
+{"screen": "Epilogue-flag screen (000/014, debug)",
+ "files": [
+  {"ncer": "0/14/4", "ncgr": "0/14/5", "nclr": "0/14/6",
+   "style": {"ink": 1, "outline": 15, "erase": [1, 15]},
+   "cells": {"0": [{"box": [2, 1, 45, 14], "text": "Back", "align": "c"}]}},
+  {"ncer": "0/14/13", "ncgr": "0/14/14", "nclr": "0/14/15",
+   "style": {"ink": 2, "outline": 1, "erase": "all"},
+   "cells": {"0": [{"box": [0, 0, 71, 9], "text": "Epilogue Flag", "align": "c"}],
+             "1": [{"box": [0, 0, 23, 10], "text": "Off", "align": "c"}]}},
+  {"ncer": "0/14/21", "ncgr": "0/14/22", "nclr": "0/14/23",
+   "style": {"ink": 7, "shadow": 1, "erase": "all"},
+   "cells": {"1": [{"box": [0, 1, 62, 10], "text": "Emotion+", "align": "l"},
+                   {"box": [83, 1, 113, 10], "text": "Save", "align": "l"},
+                   {"box": [126, 1, 188, 10], "text": "Toggle Flag", "align": "l"}]}}
+ ]}

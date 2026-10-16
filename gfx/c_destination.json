@@ -1,0 +1,14 @@
+{
+  "screen": "Destination select (000/007): Back buttons and prompt; signboards and title logo skipped (vertical calligraphy / artwork)",
+  "files": [
+    {"ncer": "0/7/151", "ncgr": "0/7/152", "nclr": "0/7/153",
+     "style": {"ink": 5, "outline": 15, "erase": [5, 15]},
+     "cells": {"0": [{"box": [2, 2, 62, 14], "text": "Back"}]}},
+    {"ncer": "0/7/155", "ncgr": "0/7/156", "nclr": "0/7/157",
+     "style": {"ink": 5, "outline": 15, "erase": [5, 15]},
+     "cells": {"0": [{"box": [2, 2, 62, 14], "text": "Back"}]}},
+    {"ncer": "0/7/159", "ncgr": "0/7/160", "nclr": "0/7/161",
+     "style": {"ink": 6, "shadow": 15, "erase": [6, 15]},
+     "cells": {"0": [{"box": [5, 3, 153, 18], "text": "Select a destination"}]}}
+  ]
+}

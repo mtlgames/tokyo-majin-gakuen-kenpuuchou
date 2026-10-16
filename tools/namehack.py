@@ -952,6 +952,10 @@ def patch_arm9(rom):
         _word(data, addr, SUR_R, SUR)
     for addr in (0x0209B6D8, 0x0206B47C, 0x0214D9C4):
         _word(data, addr, GIV_R, GIV)
+    # 0x020B2838 (status, save list...) copies the readings for furigana; English has none: point both at the
+    # NUL that ends the 13-byte surname field (a name is at most 12 bytes)
+    _word(data, 0x020B2A34, SUR_R + 12, SUR_R)
+    _word(data, 0x020B2A38, SUR_R + 12, GIV_R)
     birthplace.patch_arm9(data)
     # kanji name fields: markers instead of 緋勇 / 龍麻; the converter expands them
     assert not set(MARKERS.values()) & set(glyphs.PAIRS.values()), 'a later pair took a marker code'

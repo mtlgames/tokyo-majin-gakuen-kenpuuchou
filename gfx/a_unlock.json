@@ -1,0 +1,10 @@
+{
+  "screen": "Unlock dialog 019/003 (警告 + 講堂で閲覧できる画像が追加されました。). Quiz grade stamps 007/011/015 (不可 可 優) are brush seals, not redrawn.",
+  "files": [
+    {"ncer": "0/19/3", "ncgr": "0/19/4", "nclr": "0/19/5",
+     "style": {"ink": 1, "shadow": 15, "bold": false, "erase": [1, 15]},
+     "cells": {"0": [{"box": [40, 2, 200, 15], "text": "Warning", "style": {"ink": 2, "shadow": 5, "bold": true, "erase": [2, 5]}},
+                     {"box": [39, 17, 234, 32], "text": "New pictures can now be viewed", "align": "l"},
+                     {"box": [39, 33, 234, 47], "text": "in the Auditorium.", "align": "l"}]}}
+  ]
+}

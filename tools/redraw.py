@@ -234,10 +234,11 @@ def preview(spec_file: str, out: str, zoom: int = 3):
         nclr = nitro.NCLR(pak.read(p, _path(f['nclr']))) if f.get('nclr') else None
         ncer, ncgr0 = before[f['ncer']]
         ncgr1 = nitro.NCGR(pak.read(p, _path(f['ncgr'])))
-        for c in f['cells']:
-            a = nitro.render_cell(ncer.cells[int(c)], ncer, ncgr0, nclr)[0]
-            b = nitro.render_cell(ncer.cells[int(c)], ncer, ncgr1, nclr)[0]
-            rows.append((f"{f['ncer']} #{c}", a, b))
+        for c in range(len(ncer.cells)):           # every cell: shared tiles can change cells not in the spec
+            a = nitro.render_cell(ncer.cells[c], ncer, ncgr0, nclr)[0]
+            b = nitro.render_cell(ncer.cells[c], ncer, ncgr1, nclr)[0]
+            mark = '' if str(c) in f['cells'] else '  (not in spec: must be unchanged)'
+            rows.append((f"{f['ncer']} #{c}{mark}", a, b))
     W = max(a.width for _, a, _ in rows) * zoom
     H = sum(a.height * zoom + 14 for _, a, _ in rows)
     sheet = Image.new('RGBA', (2 * W + 12, H), (60, 60, 90, 255))

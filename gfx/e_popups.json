@@ -1,0 +1,641 @@
+{
+  "screen": "Popup dialogs (000/024): floor multipliers 010-030, Combo (houjin) unlocks 040-220, Old School end 225, Warning dialogs 230-325, Yes/No 330",
+  "files": [
+    {"ncer": "0/24/10", "ncgr": "0/24/11", "nclr": "0/24/12",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [2, 12, 237, 51], "text": ""},
+         {"box": [33, 18, 200, 19], "text": "If you keep going, money and EXP", "align": "l"},
+         {"box": [33, 32, 189, 33], "text": "earned from the next floor on", "align": "l"},
+         {"box": [33, 46, 94, 47], "text": "will be x1.00.", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/15", "ncgr": "0/24/16", "nclr": "0/24/17",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [2, 12, 237, 51], "text": ""},
+         {"box": [33, 18, 200, 19], "text": "If you keep going, money and EXP", "align": "l"},
+         {"box": [33, 32, 189, 33], "text": "earned from the next floor on", "align": "l"},
+         {"box": [33, 46, 96, 47], "text": "will be x1.25.", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/20", "ncgr": "0/24/21", "nclr": "0/24/22",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [2, 12, 237, 51], "text": ""},
+         {"box": [33, 18, 200, 19], "text": "If you keep going, money and EXP", "align": "l"},
+         {"box": [33, 32, 189, 33], "text": "earned from the next floor on", "align": "l"},
+         {"box": [33, 46, 95, 47], "text": "will be x1.50.", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/25", "ncgr": "0/24/26", "nclr": "0/24/27",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [2, 12, 237, 51], "text": ""},
+         {"box": [33, 18, 200, 19], "text": "If you keep going, money and EXP", "align": "l"},
+         {"box": [33, 32, 189, 33], "text": "earned from the next floor on", "align": "l"},
+         {"box": [33, 46, 96, 47], "text": "will be x1.75.", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/30", "ncgr": "0/24/31", "nclr": "0/24/32",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [2, 12, 237, 51], "text": ""},
+         {"box": [33, 18, 200, 19], "text": "If you keep going, money and EXP", "align": "l"},
+         {"box": [33, 32, 189, 33], "text": "earned from the next floor on", "align": "l"},
+         {"box": [33, 46, 96, 47], "text": "will be x2.00.", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/40", "ncgr": "0/24/41", "nclr": "0/24/42",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 93, 19], "text": "Combo No. 1", "align": "l"},
+         {"box": [39, 32, 111, 33], "text": "\"Shijin Houjin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/45", "ncgr": "0/24/46", "nclr": "0/24/47",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 95, 19], "text": "Combo No. 2", "align": "l"},
+         {"box": [39, 32, 167, 33], "text": "\"Youma Shakubuku Houjin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/50", "ncgr": "0/24/51", "nclr": "0/24/52",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 95, 19], "text": "Combo No. 3", "align": "l"},
+         {"box": [39, 32, 132, 33], "text": "\"Satomi Happoujin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/55", "ncgr": "0/24/56", "nclr": "0/24/57",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 95, 19], "text": "Combo No. 4", "align": "l"},
+         {"box": [39, 32, 128, 33], "text": "\"Youka Sanpoujin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/60", "ncgr": "0/24/61", "nclr": "0/24/62",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 95, 19], "text": "Combo No. 5", "align": "l"},
+         {"box": [39, 32, 162, 33], "text": "\"Kusanagi Ryuusatsujin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/65", "ncgr": "0/24/66", "nclr": "0/24/67",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 95, 19], "text": "Combo No. 6", "align": "l"},
+         {"box": [39, 32, 146, 33], "text": "\"Ashura Kassatsujin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/70", "ncgr": "0/24/71", "nclr": "0/24/72",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 95, 19], "text": "Combo No. 7", "align": "l"},
+         {"box": [39, 32, 153, 33], "text": "\"Kasen: Sakura Fubuki\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/75", "ncgr": "0/24/76", "nclr": "0/24/77",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 95, 19], "text": "Combo No. 8", "align": "l"},
+         {"box": [39, 32, 147, 33], "text": "\"Fudou Kinjinkyuujin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/80", "ncgr": "0/24/81", "nclr": "0/24/82",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 95, 19], "text": "Combo No. 9", "align": "l"},
+         {"box": [39, 32, 126, 33], "text": "\"Big Bang Attack\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/85", "ncgr": "0/24/86", "nclr": "0/24/87",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 98, 19], "text": "Combo No. 10", "align": "l"},
+         {"box": [39, 32, 126, 33], "text": "\"Onmyou Reifujin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/90", "ncgr": "0/24/91", "nclr": "0/24/92",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 97, 19], "text": "Combo No. 11", "align": "l"},
+         {"box": [39, 32, 98, 33], "text": "\"Sahasrara\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/95", "ncgr": "0/24/96", "nclr": "0/24/97",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 99, 19], "text": "Combo No. 12", "align": "l"},
+         {"box": [39, 32, 152, 33], "text": "\"Reika: Tsurugi no Mai\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/100", "ncgr": "0/24/101", "nclr": "0/24/102",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 99, 19], "text": "Combo No. 13", "align": "l"},
+         {"box": [39, 32, 155, 33], "text": "\"Reihou Goshiki Houjin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/105", "ncgr": "0/24/106", "nclr": "0/24/107",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 99, 19], "text": "Combo No. 14", "align": "l"},
+         {"box": [39, 32, 95, 33], "text": "\"Ash Storm\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/110", "ncgr": "0/24/111", "nclr": "0/24/112",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 99, 19], "text": "Combo No. 15", "align": "l"},
+         {"box": [39, 32, 171, 33], "text": "\"Shin Ashura Kassatsujin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/115", "ncgr": "0/24/116", "nclr": "0/24/117",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 99, 19], "text": "Combo No. 16", "align": "l"},
+         {"box": [39, 32, 127, 33], "text": "\"Dragon Platinas\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/120", "ncgr": "0/24/121", "nclr": "0/24/122",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 99, 19], "text": "Combo No. 17", "align": "l"},
+         {"box": [39, 32, 120, 33], "text": "\"Hisen Mahoujin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/125", "ncgr": "0/24/126", "nclr": "0/24/127",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 99, 19], "text": "Combo No. 18", "align": "l"},
+         {"box": [39, 32, 141, 33], "text": "\"Ura Hisen Mahoujin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/130", "ncgr": "0/24/131", "nclr": "0/24/132",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 99, 19], "text": "Combo No. 19", "align": "l"},
+         {"box": [39, 32, 142, 33], "text": "\"Bushin Ryuugekijin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/135", "ncgr": "0/24/136", "nclr": "0/24/137",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 100, 19], "text": "Combo No. 20", "align": "l"},
+         {"box": [39, 32, 146, 33], "text": "\"Tougen Gokurakujin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/140", "ncgr": "0/24/141", "nclr": "0/24/142",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 99, 19], "text": "Combo No. 21", "align": "l"},
+         {"box": [39, 32, 167, 33], "text": "\"Youma Shakubuku Houjin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/145", "ncgr": "0/24/146", "nclr": "0/24/147",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 101, 19], "text": "Combo No. 22", "align": "l"},
+         {"box": [39, 32, 155, 33], "text": "\"Reihou Goshiki Houjin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/150", "ncgr": "0/24/151", "nclr": "0/24/152",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 101, 19], "text": "Combo No. 23", "align": "l"},
+         {"box": [39, 32, 146, 33], "text": "\"Tougen Gokurakujin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/155", "ncgr": "0/24/156", "nclr": "0/24/157",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 101, 19], "text": "Combo No. 24", "align": "l"},
+         {"box": [39, 32, 146, 33], "text": "\"Kouryuu Bosatsujin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/160", "ncgr": "0/24/161", "nclr": "0/24/162",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 101, 19], "text": "Combo No. 25", "align": "l"},
+         {"box": [39, 32, 138, 33], "text": "\"M. Big Bang Attack\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/165", "ncgr": "0/24/166", "nclr": "0/24/167",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 101, 19], "text": "Combo No. 26", "align": "l"},
+         {"box": [39, 32, 149, 33], "text": "\"Souryuu Rasenkyaku\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/170", "ncgr": "0/24/171", "nclr": "0/24/172",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 101, 19], "text": "Combo No. 27", "align": "l"},
+         {"box": [39, 32, 141, 33], "text": "\"Apocalypse Cherub\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/175", "ncgr": "0/24/176", "nclr": "0/24/177",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 101, 19], "text": "Combo No. 28", "align": "l"},
+         {"box": [39, 32, 223, 33], "text": "\"Onmyou Reifujutsu: Juuni Shinshou\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/180", "ncgr": "0/24/181", "nclr": "0/24/182",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 101, 19], "text": "Combo No. 29", "align": "l"},
+         {"box": [39, 32, 134, 33], "text": "\"Rokubou Mahoujin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/185", "ncgr": "0/24/186", "nclr": "0/24/187",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 100, 19], "text": "Combo No. 30", "align": "l"},
+         {"box": [39, 32, 118, 33], "text": "\"Shunrai no Mai\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/190", "ncgr": "0/24/191", "nclr": "0/24/192",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 99, 19], "text": "Combo No. 31", "align": "l"},
+         {"box": [39, 32, 157, 33], "text": "\"Shiryuu Reikou Houjin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/195", "ncgr": "0/24/196", "nclr": "0/24/197",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 101, 19], "text": "Combo No. 32", "align": "l"},
+         {"box": [39, 32, 126, 33], "text": "\"Jugon Koureijin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/200", "ncgr": "0/24/201", "nclr": "0/24/202",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 101, 19], "text": "Combo No. 33", "align": "l"},
+         {"box": [39, 32, 132, 33], "text": "\"Honoo no Tsurugi\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/205", "ncgr": "0/24/206", "nclr": "0/24/207",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 101, 19], "text": "Combo No. 34", "align": "l"},
+         {"box": [39, 32, 112, 33], "text": "\"Yomi Meifujin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/210", "ncgr": "0/24/211", "nclr": "0/24/212",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 101, 19], "text": "Combo No. 35", "align": "l"},
+         {"box": [39, 32, 109, 33], "text": "\"Flame Sniper\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/215", "ncgr": "0/24/216", "nclr": "0/24/217",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 101, 19], "text": "Combo No. 36", "align": "l"},
+         {"box": [39, 32, 133, 33], "text": "\"Big Bang Attack I\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/220", "ncgr": "0/24/221", "nclr": "0/24/222",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [33, 12, 237, 51], "text": ""},
+         {"box": [39, 18, 101, 19], "text": "Combo No. 37", "align": "l"},
+         {"box": [39, 32, 143, 33], "text": "\"Rouou Yuuka Houjin\"", "align": "l"},
+         {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/225", "ncgr": "0/24/226", "nclr": "0/24/227",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [2, 19, 237, 44], "text": ""},
+         {"box": [17, 25, 211, 26], "text": "That's all for the Old School Building.", "align": "l"},
+         {"box": [17, 39, 150, 40], "text": "Please leave the building.", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/230", "ncgr": "0/24/231", "nclr": "0/24/232",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}}
+       ]
+     }},
+    {"ncer": "0/24/235", "ncgr": "0/24/236", "nclr": "0/24/237",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 18, 237, 57], "text": ""},
+         {"box": [39, 24, 176, 25], "text": "Your equipment bag is full!", "align": "l"},
+         {"box": [39, 38, 181, 39], "text": "Buy with a trade-in, or sell", "align": "l"},
+         {"box": [39, 52, 165, 53], "text": "some items from the bag.", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/240", "ncgr": "0/24/241", "nclr": "0/24/242",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 26, 237, 37], "text": ""},
+         {"box": [39, 32, 177, 33], "text": "Once you clear Chapter 2...", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/245", "ncgr": "0/24/246", "nclr": "0/24/247",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 26, 237, 37], "text": ""},
+         {"box": [39, 32, 130, 33], "text": "Not enough money!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/250", "ncgr": "0/24/251", "nclr": "0/24/252",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 20, 237, 31], "text": ""},
+         {"box": [39, 26, 161, 27], "text": "Sell this. Are you sure?", "align": "l"},
+         {"box": [79, 33, 103, 46], "text": "Yes"},
+         {"box": [130, 33, 163, 46], "text": "No"}
+       ]
+     }},
+    {"ncer": "0/24/255", "ncgr": "0/24/256", "nclr": "0/24/257",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 26, 237, 37], "text": ""},
+         {"box": [39, 32, 166, 33], "text": "You have nothing to sell!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/260", "ncgr": "0/24/261", "nclr": "0/24/262",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 26, 237, 37], "text": ""},
+         {"box": [40, 32, 157, 33], "text": "You can't buy any more!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/265", "ncgr": "0/24/266", "nclr": "0/24/267",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 20, 237, 45], "text": ""},
+         {"box": [39, 26, 153, 27], "text": "Use Left/Right to set", "align": "l"},
+         {"box": [39, 40, 123, 41], "text": "how many to sell!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/270", "ncgr": "0/24/271", "nclr": "0/24/272",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 20, 237, 31], "text": ""},
+         {"box": [40, 26, 158, 27], "text": "Start from this floor?", "align": "l"},
+         {"box": [79, 33, 103, 46], "text": "Yes"},
+         {"box": [130, 33, 164, 46], "text": "No"}
+       ]
+     }},
+    {"ncer": "0/24/275", "ncgr": "0/24/276", "nclr": "0/24/277",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 26, 237, 37], "text": ""},
+         {"box": [39, 32, 177, 33], "text": "Once you clear Chapter 2...", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/280", "ncgr": "0/24/281", "nclr": "0/24/282",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 20, 237, 45], "text": ""},
+         {"box": [39, 26, 201, 27], "text": "You can't escape the Old School", "align": "l"},
+         {"box": [39, 40, 209, 41], "text": "Building until you clear 5 floors!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/285", "ncgr": "0/24/286", "nclr": "0/24/287",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 20, 237, 31], "text": ""},
+         {"box": [39, 26, 196, 27], "text": "Enter the Old School Building?", "align": "l"},
+         {"box": [79, 33, 103, 46], "text": "Yes"},
+         {"box": [130, 33, 164, 46], "text": "No"}
+       ]
+     }},
+    {"ncer": "0/24/290", "ncgr": "0/24/291", "nclr": "0/24/292",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 20, 237, 32], "text": ""},
+         {"box": [39, 26, 148, 27], "text": "Overwrite this save?", "align": "l"},
+         {"box": [79, 33, 103, 46], "text": "Yes"},
+         {"box": [130, 33, 163, 46], "text": "No"}
+       ]
+     }},
+    {"ncer": "0/24/295", "ncgr": "0/24/296", "nclr": "0/24/297",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 26, 237, 37], "text": ""},
+         {"box": [39, 32, 152, 33], "text": "There is no save data!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/300", "ncgr": "0/24/301", "nclr": "0/24/302",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 20, 237, 45], "text": ""},
+         {"box": [39, 26, 152, 27], "text": "No Tokyo Majin Gakuen", "align": "l"},
+         {"box": [39, 40, 160, 41], "text": "Kenpuuchou data found!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/305", "ncgr": "0/24/306", "nclr": "0/24/307",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 20, 237, 45], "text": ""},
+         {"box": [39, 26, 152, 27], "text": "No Tokyo Majin Gakuen", "align": "l"},
+         {"box": [39, 40, 209, 41], "text": "Kenpuuchou scenario data found!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/310", "ncgr": "0/24/311", "nclr": "0/24/312",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 20, 237, 45], "text": ""},
+         {"box": [39, 26, 185, 27], "text": "No Tokyo Majin Gakuen Oboro", "align": "l"},
+         {"box": [39, 40, 186, 41], "text": "Kitan side story data found!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/315", "ncgr": "0/24/316", "nclr": "0/24/317",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 20, 237, 31], "text": ""},
+         {"box": [39, 26, 198, 27], "text": "Are you sure you want to quit?", "align": "l"},
+         {"box": [79, 33, 103, 46], "text": "Yes"},
+         {"box": [130, 33, 163, 46], "text": "No"}
+       ]
+     }},
+    {"ncer": "0/24/320", "ncgr": "0/24/321", "nclr": "0/24/322",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 20, 237, 45], "text": ""},
+         {"box": [39, 26, 153, 27], "text": "Use Left/Right to set", "align": "l"},
+         {"box": [39, 40, 121, 41], "text": "how many to buy!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/325", "ncgr": "0/24/326", "nclr": "0/24/327",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [
+         {"box": [100, 1, 136, 14], "text": "Warning", "style": {"ink": 4, "shadow": 6, "erase": [4, 6]}},
+         {"box": [33, 20, 237, 45], "text": ""},
+         {"box": [39, 26, 190, 27], "text": "The Old School Building needs", "align": "l"},
+         {"box": [39, 40, 196, 41], "text": "Kenpuuchou data from Ch. 3 on!", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/24/330", "ncgr": "0/24/331", "nclr": "0/24/332",
+     "style": {"ink": 15, "shadow": 1, "erase": [15, 1]},
+     "cells": {
+       "0": [
+         {"box": [1, 1, 38, 14], "text": "Yes"}
+       ],
+       "1": [
+         {"box": [1, 1, 38, 14], "text": "No"}
+       ]
+     }}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "screen": "Sakura grove 025: big labels 桜之杜 戻る",
+  "files": [
+    {"ncer": "0/25/11", "ncgr": "0/25/12", "nclr": "0/25/13", "style": {"ink": 15, "outline": 1, "bold": true, "erase": "all"},
+     "cells": {"0": [{"box": [0, 0, 86, 25], "text": "Sakura Grove"}], "1": [{"box": [0, 0, 86, 25], "text": "Back"}]}}
+  ]
+}

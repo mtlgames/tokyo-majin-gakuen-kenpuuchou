@@ -1,0 +1,9 @@
+{"screen": "Gallery (000/020): Back buttons only",
+ "files": [
+  {"ncer": "0/20/2", "ncgr": "0/20/1", "nclr": "0/20/3",
+   "style": {"ink": 5, "outline": 15, "erase": [5, 15]},
+   "cells": {"0": [{"box": [1, 1, 63, 15], "text": "Back", "align": "c"}]}},
+  {"ncer": "0/20/6", "ncgr": "0/20/5", "nclr": "0/20/7",
+   "style": {"ink": 5, "outline": 15, "erase": [5, 15]},
+   "cells": {"0": [{"box": [1, 1, 63, 15], "text": "Back", "align": "c"}]}}
+ ]}

@@ -1,0 +1,16 @@
+{
+  "screen": "Music player: big labels 017 (聴く 戻る), button hints 027 (X 自動演奏, A 演奏, A 再生, B 戻る, Y 停止), Back button 037 / 042",
+  "files": [
+    {"ncer": "0/18/17", "ncgr": "0/18/18", "nclr": "0/18/19", "style": {"ink": 15, "outline": 1, "bold": true, "erase": "all"},
+     "cells": {"0": [{"box": [0, 0, 86, 25], "text": "Listen"}], "1": [{"box": [0, 0, 86, 25], "text": "Back"}]}},
+    {"ncer": "0/18/27", "ncgr": "0/18/28", "nclr": "0/18/29",
+     "style": {"ink": 7, "shadow": 1, "bold": false, "erase": [1, 7]},
+     "cells": {"0": [{"box": [13, 0, 63, 11], "text": "Auto Play", "align": "l"}],
+               "1": [{"box": [13, 0, 39, 11], "text": "Play", "align": "l"}],
+               "2": [{"box": [13, 0, 39, 11], "text": "Play", "align": "l"}],
+               "3": [{"box": [13, 0, 39, 11], "text": "Back", "align": "l"}],
+               "4": [{"box": [13, 0, 39, 11], "text": "Stop", "align": "l"}]}},
+    {"ncer": "0/18/37", "ncgr": "0/18/38", "nclr": "0/18/39", "style": {"ink": 5, "outline": 15, "bold": false, "erase": [5, 13, 15]}, "cells": {"0": [{"box": [1, 1, 63, 15], "text": "Back"}]}},
+    {"ncer": "0/18/42", "ncgr": "0/18/43", "nclr": "0/18/44", "style": {"ink": 1, "outline": 15, "bold": false, "erase": [1, 15]}, "cells": {"0": [{"box": [1, 1, 63, 15], "text": "Back"}]}}
+  ]
+}

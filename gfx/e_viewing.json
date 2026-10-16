@@ -1,0 +1,59 @@
+{
+  "screen": "Viewing room (videos): title 012, controls 020, room names 024",
+  "files": [
+    {"ncer": "0/11/12", "ncgr": "0/11/11", "nclr": "0/11/13",
+     "style": {"ink": 15, "outline": 9, "bold": true, "erase": [8, 9, 10, 11, 12, 13, 14, 15]},
+     "cells": {
+       "0": [
+         {"box": [-100, -88, 100, -73], "text": "Magami Academy Viewing Room"}
+       ]
+     }},
+    {"ncer": "0/11/20", "ncgr": "0/11/19", "nclr": "0/11/21",
+     "style": {"ink": 15, "shadow": 1, "erase": "all"},
+     "cells": {
+       "0": [
+         {"box": [0, 0, 39, 9], "text": "Demo On", "align": "l"}
+       ],
+       "1": [
+         {"box": [0, 0, 39, 9], "text": "No Demo", "align": "l"}
+       ],
+       "2": [
+         {"box": [17, 0, 191, 11], "text": "Demo on/off (Oboro Kitan title)", "align": "l"}
+       ],
+       "3": [
+         {"box": [17, 0, 47, 11], "text": "Play", "align": "l"}
+       ],
+       "4": [
+         {"box": [16, 0, 39, 11], "text": "Back", "align": "l"}
+       ]
+     }},
+    {"ncer": "0/11/24", "ncgr": "0/11/23", "nclr": "0/11/25",
+     "style": {"ink": 15, "outline": 1, "bold": true, "erase": "all"},
+     "cells": {
+       "0": [
+         {"box": [0, 0, 71, 8], "text": "3-C"}
+       ],
+       "1": [
+         {"box": [0, 0, 71, 13], "text": "Biology Lab"}
+       ],
+       "2": [
+         {"box": [0, 0, 79, 16], "text": "Auditorium"}
+       ],
+       "3": [
+         {"box": [0, 0, 71, 14], "text": "Music Room"}
+       ],
+       "4": [
+         {"box": [0, 0, 79, 13], "text": "Archery Hall"}
+       ],
+       "5": [
+         {"box": [0, 0, 79, 14], "text": "Old School"}
+       ],
+       "6": [
+         {"box": [0, 0, 71, 9], "text": "Occult Club"}
+       ],
+       "7": [
+         {"box": [0, 0, 79, 13], "text": "Staff Room"}
+       ]
+     }}
+  ]
+}

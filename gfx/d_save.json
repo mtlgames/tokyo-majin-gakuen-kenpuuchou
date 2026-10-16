@@ -1,0 +1,26 @@
+{
+  "screen": "Save / load (000/009): Save/Load buttons, saving warning, overwrite dialog, Warning Yes/No, Back",
+  "files": [
+    {"ncer": "0/9/10", "ncgr": "0/9/11", "nclr": "0/9/12",
+     "style": {"ink": 1, "shadow": 15, "erase": [1, 15]},
+     "cells": {
+       "0": [{"box": [2, 2, 45, 13], "text": "Save"}],
+       "1": [{"box": [2, 2, 45, 13], "text": "Load"}],
+       "5": [{"box": [0, 0, 127, 39], "text": ""},
+             {"box": [1, 0, 127, 12], "text": "Now saving...", "align": "l"},
+             {"box": [1, 13, 127, 26], "text": "Do not insert or", "align": "l"},
+             {"box": [1, 27, 127, 39], "text": "remove the card!", "align": "l"}],
+       "6": [{"box": [2, 2, 157, 15], "text": "Overwrite this save?"},
+             {"box": [28, 17, 60, 30], "text": "Yes"},
+             {"box": [80, 17, 120, 30], "text": "No"}],
+       "9": [{"box": [1, 1, 38, 14], "text": "Yes", "style": {"ink": 15, "shadow": 1, "erase": [15, 1]}}],
+       "10": [{"box": [1, 1, 38, 14], "text": "No", "style": {"ink": 15, "shadow": 1, "erase": [15, 1]}}],
+       "11": [{"box": [0, 2, 47, 15], "text": "Warning", "style": {"ink": 2, "shadow": 5, "erase": [2, 5]}}]}},
+    {"ncer": "0/9/282", "ncgr": "0/9/283", "nclr": "0/9/284",
+     "style": {"ink": 5, "outline": 15, "erase": [5, 13, 15]},
+     "cells": {"0": [{"box": [1, 1, 63, 15], "text": "Back"}]}},
+    {"ncer": "0/9/286", "ncgr": "0/9/287", "nclr": "0/9/288",
+     "style": {"ink": 5, "outline": 15, "erase": [5, 13, 15]},
+     "cells": {"0": [{"box": [1, 1, 63, 15], "text": "Back"}]}}
+  ]
+}

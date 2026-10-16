@@ -1,0 +1,1891 @@
+{
+ "screen": "Staff roll (000/016)",
+ "files": [
+  {
+   "ncer": "0/16/3",
+   "ncgr": "0/16/4",
+   "nclr": "0/16/5",
+   "style": {
+    "ink": 15,
+    "shadow": 14,
+    "bold": false,
+    "erase": "all"
+   },
+   "cells": {
+    "0": [
+     {
+      "box": [
+       32,
+       0,
+       63,
+       15
+      ],
+      "text": "Cast",
+      "align": "l"
+     }
+    ],
+    "4": [
+     {
+      "box": [
+       32,
+       0,
+       87,
+       15
+      ],
+      "text": "Aoi Misato",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       239,
+       15
+      ],
+      "text": "Yui Horie",
+      "align": "l"
+     }
+    ],
+    "6": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Kyouichi Houraiji",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Masaki Kawanabe",
+      "align": "l"
+     }
+    ],
+    "8": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Komaki Sakurai",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       239,
+       15
+      ],
+      "text": "Yu Asakawa",
+      "align": "l"
+     }
+    ],
+    "10": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Yuuya Daigo",
+      "align": "l"
+     },
+     {
+      "box": [
+       163,
+       0,
+       255,
+       15
+      ],
+      "text": "Takayuki Ishiguro",
+      "align": "l"
+     }
+    ],
+    "14": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Raito Amon",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Eiji Sekiguchi",
+      "align": "l"
+     }
+    ],
+    "16": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Maiko Takamizawa",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       239,
+       15
+      ],
+      "text": "Mai Nagasako",
+      "align": "l"
+     }
+    ],
+    "18": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Arisa Fujisaki",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Yuki Masuda",
+      "align": "l"
+     }
+    ],
+    "20": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Misa Urami",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Makoto Tsumura",
+      "align": "l"
+     }
+    ],
+    "22": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Hyougo Shigure",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Uko Takase",
+      "align": "l"
+     }
+    ],
+    "24": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Hisui Kisaragi",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Eiji Sekiguchi",
+      "align": "l"
+     }
+    ],
+    "26": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Aran Claude",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Yasuyuki Kase",
+      "align": "l"
+     }
+    ],
+    "28": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Yukino Oribe",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Makoto Tsumura",
+      "align": "l"
+     }
+    ],
+    "30": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Hinano Oribe",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Makoto Tsumura",
+      "align": "l"
+     }
+    ],
+    "32": [
+     {
+      "box": [
+       32,
+       0,
+       150,
+       15
+      ],
+      "text": "Mary Crea",
+      "align": "l"
+     },
+     {
+      "box": [
+       157,
+       0,
+       223,
+       15
+      ],
+      "text": "Mai Nagasako",
+      "align": "l"
+     }
+    ],
+    "34": [
+     {
+      "box": [
+       32,
+       0,
+       95,
+       15
+      ],
+      "text": "T. Akai",
+      "align": "l",
+      "full": "Takeshi Akai"
+     },
+     {
+      "box": [
+       168,
+       0,
+       239,
+       15
+      ],
+      "text": "Shu Saito",
+      "align": "l"
+     }
+    ],
+    "36": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Hayato Kurosaki",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Eiji Sekiguchi",
+      "align": "l"
+     }
+    ],
+    "38": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Momoka Hongou",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Makoto Tsumura",
+      "align": "l"
+     }
+    ],
+    "40": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Moroha Kirishima",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       239,
+       15
+      ],
+      "text": "Shu Saito",
+      "align": "l"
+     }
+    ],
+    "42": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Sayaka Maizono",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       239,
+       15
+      ],
+      "text": "Mai Nagasako",
+      "align": "l"
+     }
+    ],
+    "44": [
+     {
+      "box": [
+       32,
+       0,
+       95,
+       15
+      ],
+      "text": "Liu Xianyue",
+      "align": "l"
+     },
+     {
+      "box": [
+       161,
+       0,
+       239,
+       15
+      ],
+      "text": "Akira Sasanuma",
+      "align": "l"
+     }
+    ],
+    "46": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Kureha Mibu",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Yasuyuki Kase",
+      "align": "l"
+     }
+    ],
+    "48": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Shikou Murasame",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Uko Takase",
+      "align": "l"
+     }
+    ],
+    "50": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Haruaki Mikado",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Tomohiro Tsuboi",
+      "align": "l"
+     }
+    ],
+    "52": [
+     {
+      "box": [
+       32,
+       0,
+       63,
+       15
+      ],
+      "text": "Fuyou",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Makoto Tsumura",
+      "align": "l"
+     }
+    ],
+    "54": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Sayo Hirasaka",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       239,
+       15
+      ],
+      "text": "K. Yoshizumi",
+      "align": "l",
+      "full": "Kozue Yoshizumi"
+     }
+    ],
+    "58": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Kyouko Tohno",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Yukari Tamura",
+      "align": "l"
+     }
+    ],
+    "60": [
+     {
+      "box": [
+       32,
+       0,
+       150,
+       15
+      ],
+      "text": "Maria Alucard",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Yuki Masuda",
+      "align": "l"
+     }
+    ],
+    "62": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Morihito Inugami",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Tomohiro Tsuboi",
+      "align": "l"
+     }
+    ],
+    "64": [
+     {
+      "box": [
+       32,
+       0,
+       127,
+       15
+      ],
+      "text": "Eri Amano",
+      "align": "l"
+     },
+     {
+      "box": [
+       168,
+       0,
+       255,
+       15
+      ],
+      "text": "Yuki Masuda",
+      "align": "l"
+     }
+    ],
+    "70": [
+     {
+      "box": [
+       32,
+       0,
+       119,
+       15
+      ],
+      "text": "Development",
+      "align": "l"
+     }
+    ],
+    "74": [
+     {
+      "box": [
+       32,
+       0,
+       119,
+       15
+      ],
+      "text": "Director",
+      "align": "l"
+     }
+    ],
+    "76": [
+     {
+      "box": [
+       32,
+       0,
+       111,
+       15
+      ],
+      "text": "Yoichi Arakawa",
+      "align": "l"
+     }
+    ],
+    "80": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Script/Dir.",
+      "align": "l",
+      "full": "Script/Direction"
+     }
+    ],
+    "82": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Akiyoshi Imai",
+      "align": "l"
+     }
+    ],
+    "86": [
+     {
+      "box": [
+       32,
+       0,
+       175,
+       15
+      ],
+      "text": "Programming",
+      "align": "l"
+     }
+    ],
+    "90": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Naoki Miyabe",
+      "align": "l"
+     }
+    ],
+    "92": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "T. Kadoguchi",
+      "align": "l",
+      "full": "Tomoya Kadoguchi"
+     }
+    ],
+    "94": [
+     {
+      "box": [
+       32,
+       0,
+       87,
+       15
+      ],
+      "text": "T. Nagai",
+      "align": "l",
+      "full": "Takashi Nagai"
+     }
+    ],
+    "96": [
+     {
+      "box": [
+       32,
+       0,
+       95,
+       15
+      ],
+      "text": "T. Matsui",
+      "align": "l",
+      "full": "Takeshi Matsui"
+     }
+    ],
+    "98": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "T. Nakamoto",
+      "align": "l",
+      "full": "Takafumi Nakamoto"
+     }
+    ],
+    "100": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Yuji Tanabe",
+      "align": "l"
+     }
+    ]
+   }
+  },
+  {
+   "ncer": "0/16/7",
+   "ncgr": "0/16/8",
+   "nclr": "0/16/9",
+   "style": {
+    "ink": 15,
+    "shadow": 14,
+    "bold": false,
+    "erase": "all"
+   },
+   "cells": {
+    "0": [
+     {
+      "box": [
+       32,
+       0,
+       191,
+       15
+      ],
+      "text": "Graphics",
+      "align": "l"
+     }
+    ],
+    "6": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "S. Tsubokawa",
+      "align": "l",
+      "full": "Shoko Tsubokawa"
+     }
+    ],
+    "8": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "A. Yamashiro",
+      "align": "l",
+      "full": "Akemi Yamashiro"
+     }
+    ],
+    "10": [
+     {
+      "box": [
+       32,
+       0,
+       119,
+       15
+      ],
+      "text": "Yukari Kojima",
+      "align": "l"
+     }
+    ],
+    "12": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Yayoi Kikko",
+      "align": "l"
+     }
+    ],
+    "14": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Yuka Maesaki",
+      "align": "l"
+     }
+    ],
+    "16": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Nami Okuda",
+      "align": "l"
+     }
+    ],
+    "18": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "H. Kawabata",
+      "align": "l",
+      "full": "Hidefumi Kawabata"
+     }
+    ],
+    "24": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "T. Hamuro",
+      "align": "l",
+      "full": "Tomoki Hamuro"
+     }
+    ],
+    "26": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "S. Kyogoku",
+      "align": "l",
+      "full": "Shinji Kyogoku"
+     }
+    ],
+    "28": [
+     {
+      "box": [
+       32,
+       0,
+       87,
+       15
+      ],
+      "text": "S. Ueda",
+      "align": "l",
+      "full": "Satoshi Ueda"
+     }
+    ],
+    "30": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "A. Fukushima",
+      "align": "l",
+      "full": "Atsushi Fukushima"
+     }
+    ],
+    "32": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Y. Takemoto",
+      "align": "l",
+      "full": "Yoshimi Takemoto"
+     }
+    ],
+    "34": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "M. Arayama",
+      "align": "l",
+      "full": "Munekazu Arayama"
+     }
+    ],
+    "36": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Miki Hase",
+      "align": "l"
+     }
+    ],
+    "38": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Yuka Daito",
+      "align": "l"
+     }
+    ],
+    "40": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Y. Arakawa",
+      "align": "l",
+      "full": "Yoichi Arakawa"
+     }
+    ],
+    "44": [
+     {
+      "box": [
+       32,
+       0,
+       159,
+       15
+      ],
+      "text": "Sound",
+      "align": "l"
+     }
+    ],
+    "48": [
+     {
+      "box": [
+       32,
+       0,
+       119,
+       15
+      ],
+      "text": "Composer",
+      "align": "l"
+     }
+    ],
+    "50": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Takashi Nitta",
+      "align": "l"
+     }
+    ],
+    "54": [
+     {
+      "box": [
+       32,
+       0,
+       143,
+       15
+      ],
+      "text": "Arrangement",
+      "align": "l"
+     }
+    ],
+    "56": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "T. Watanabe",
+      "align": "l",
+      "full": "Tetsuari Watanabe"
+     }
+    ],
+    "58": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "T. Nitta",
+      "align": "l",
+      "full": "Takafumi Nitta"
+     }
+    ],
+    "62": [
+     {
+      "box": [
+       32,
+       0,
+       159,
+       15
+      ],
+      "text": "Sound Effects",
+      "align": "l"
+     }
+    ],
+    "64": [
+     {
+      "box": [
+       32,
+       0,
+       125,
+       15
+      ],
+      "text": "Norihiko Hibino",
+      "align": "l"
+     }
+    ],
+    "66": [
+     {
+      "box": [
+       32,
+       0,
+       125,
+       15
+      ],
+      "text": "Katsutaka Suzuki",
+      "align": "l"
+     }
+    ],
+    "72": [
+     {
+      "box": [
+       32,
+       0,
+       175,
+       15
+      ],
+      "text": "Production",
+      "align": "l"
+     }
+    ],
+    "76": [
+     {
+      "box": [
+       32,
+       0,
+       223,
+       15
+      ],
+      "text": "Executive Producer",
+      "align": "l"
+     }
+    ],
+    "78": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Y. Wada",
+      "align": "l",
+      "full": "Yasuhiro Wada"
+     }
+    ]
+   }
+  },
+  {
+   "ncer": "0/16/11",
+   "ncgr": "0/16/12",
+   "nclr": "0/16/13",
+   "style": {
+    "ink": 15,
+    "shadow": 14,
+    "bold": false,
+    "erase": "all"
+   },
+   "cells": {
+    "0": [
+     {
+      "box": [
+       32,
+       0,
+       135,
+       15
+      ],
+      "text": "Producers",
+      "align": "l"
+     }
+    ],
+    "2": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Y. Obuchi",
+      "align": "l",
+      "full": "Yoshihisa Obuchi"
+     }
+    ],
+    "4": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Y. Onishi",
+      "align": "l",
+      "full": "Yoshifumi Onishi"
+     }
+    ],
+    "8": [
+     {
+      "box": [
+       32,
+       0,
+       215,
+       15
+      ],
+      "text": "Assistant Producer",
+      "align": "l"
+     }
+    ],
+    "10": [
+     {
+      "box": [
+       32,
+       0,
+       119,
+       15
+      ],
+      "text": "Kenichiro Takaki",
+      "align": "l"
+     }
+    ],
+    "16": [
+     {
+      "box": [
+       32,
+       0,
+       199,
+       15
+      ],
+      "text": "Marketing",
+      "align": "l"
+     }
+    ],
+    "18": [
+     {
+      "box": [
+       32,
+       0,
+       175,
+       15
+      ],
+      "text": "PR Manager",
+      "align": "l"
+     }
+    ],
+    "20": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "T. Takashima",
+      "align": "l",
+      "full": "Toshihiro Takashima"
+     }
+    ],
+    "24": [
+     {
+      "box": [
+       32,
+       0,
+       87,
+       15
+      ],
+      "text": "Tachibana",
+      "align": "l",
+      "full": "Yoshitaka Tachibana"
+     }
+    ],
+    "26": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Mizue Suzuki",
+      "align": "l"
+     }
+    ],
+    "28": [
+     {
+      "box": [
+       32,
+       0,
+       87,
+       15
+      ],
+      "text": "H. Takita",
+      "align": "l",
+      "full": "Hiroshi Takita"
+     }
+    ],
+    "30": [
+     {
+      "box": [
+       32,
+       0,
+       119,
+       15
+      ],
+      "text": "Kumiko Kinoshita",
+      "align": "l"
+     }
+    ],
+    "34": [
+     {
+      "box": [
+       32,
+       0,
+       175,
+       15
+      ],
+      "text": "Sales Manager",
+      "align": "l"
+     }
+    ],
+    "36": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "S. Sato",
+      "align": "l",
+      "full": "Suminobu Sato"
+     }
+    ],
+    "40": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "T. Kaneko",
+      "align": "l",
+      "full": "Tomotaka Kaneko"
+     }
+    ],
+    "42": [
+     {
+      "box": [
+       32,
+       0,
+       87,
+       15
+      ],
+      "text": "Toru Mase",
+      "align": "l"
+     }
+    ],
+    "44": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Hiroki Ando",
+      "align": "l"
+     }
+    ],
+    "48": [
+     {
+      "box": [
+       32,
+       0,
+       191,
+       15
+      ],
+      "text": "Artwork",
+      "align": "l"
+     }
+    ],
+    "50": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Hiroko Sekine",
+      "align": "l"
+     }
+    ],
+    "52": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "H. Baba",
+      "align": "l",
+      "full": "Hiromichi Baba"
+     }
+    ],
+    "56": [
+     {
+      "box": [
+       32,
+       0,
+       159,
+       15
+      ],
+      "text": "Manual Design",
+      "align": "l"
+     }
+    ],
+    "58": [
+     {
+      "box": [
+       32,
+       0,
+       183,
+       15
+      ],
+      "text": "Tetsuo Suzuki (Intac)",
+      "align": "l"
+     }
+    ],
+    "60": [
+     {
+      "box": [
+       32,
+       0,
+       183,
+       15
+      ],
+      "text": "Maimi Akimoto (Intac)",
+      "align": "l"
+     }
+    ],
+    "66": [
+     {
+      "box": [
+       32,
+       0,
+       119,
+       15
+      ],
+      "text": "Main Theme",
+      "align": "l"
+     }
+    ],
+    "68": [
+     {
+      "box": [
+       32,
+       0,
+       183,
+       15
+      ],
+      "text": "\"City of Wind and Water\"",
+      "align": "l",
+      "full": "\"Kaze Yomite Mizu Nagareshi Miyako\""
+     }
+    ],
+    "70": [
+     {
+      "box": [
+       32,
+       0,
+       135,
+       15
+      ],
+      "text": "Music Takashi Nitta",
+      "align": "l",
+      "full": "Music: Takashi Nitta"
+     }
+    ],
+    "74": [
+     {
+      "box": [
+       32,
+       0,
+       159,
+       15
+      ],
+      "text": "Ending Theme",
+      "align": "l"
+     }
+    ],
+    "76": [
+     {
+      "box": [
+       32,
+       0,
+       79,
+       15
+      ],
+      "text": "Tanabata",
+      "align": "l",
+      "full": "\"Tanabata\""
+     }
+    ],
+    "78": [
+     {
+      "box": [
+       32,
+       0,
+       191,
+       15
+      ],
+      "text": "Lyrics/Music: Nana Yanase",
+      "align": "l"
+     }
+    ],
+    "84": [
+     {
+      "box": [
+       32,
+       0,
+       159,
+       15
+      ],
+      "text": "Special Thanks",
+      "align": "l"
+     }
+    ],
+    "86": [
+     {
+      "box": [
+       32,
+       0,
+       191,
+       15
+      ],
+      "text": "Yukifumi Makino (delfi SOUND)",
+      "align": "l"
+     }
+    ],
+    "88": [
+     {
+      "box": [
+       32,
+       0,
+       87,
+       15
+      ],
+      "text": "Tobizuka",
+      "align": "l",
+      "full": "Tsuyoshi Tobizuka"
+     }
+    ],
+    "90": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Keiichi Ajiro",
+      "align": "l"
+     }
+    ],
+    "92": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "T. Fujinaga",
+      "align": "l",
+      "full": "Takeo Fujinaga"
+     }
+    ],
+    "94": [
+     {
+      "box": [
+       32,
+       0,
+       87,
+       15
+      ],
+      "text": "S. Kishi",
+      "align": "l",
+      "full": "Shigekatsu Kishi"
+     }
+    ],
+    "98": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "H. Kato",
+      "align": "l",
+      "full": "Hidetoshi Kato"
+     }
+    ],
+    "100": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "H. Kanbara",
+      "align": "l",
+      "full": "Hideki Kanbara"
+     }
+    ],
+    "102": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "M. Hamaguchi",
+      "align": "l",
+      "full": "Masaya Hamaguchi"
+     }
+    ],
+    "104": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "M. Takemoto",
+      "align": "l",
+      "full": "Miyako Takemoto"
+     }
+    ],
+    "106": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Sakimi Morita",
+      "align": "l"
+     }
+    ],
+    "108": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Tomoya Ishii",
+      "align": "l"
+     }
+    ],
+    "110": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Yuki Kitamura",
+      "align": "l"
+     }
+    ],
+    "112": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "A. Mitani",
+      "align": "l",
+      "full": "Akihiko Mitani"
+     }
+    ],
+    "114": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Makoto Naito",
+      "align": "l"
+     }
+    ],
+    "116": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Y. Nishiyama",
+      "align": "l",
+      "full": "Yoshiko Nishiyama"
+     }
+    ],
+    "118": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "M. Otani",
+      "align": "l",
+      "full": "Masayoshi Otani"
+     }
+    ],
+    "124": [
+     {
+      "box": [
+       32,
+       0,
+       95,
+       15
+      ],
+      "text": "Kankara",
+      "align": "l",
+      "full": "Menya Kankara"
+     }
+    ],
+    "126": [
+     {
+      "box": [
+       32,
+       0,
+       175,
+       15
+      ],
+      "text": "From One Co., Ltd.",
+      "align": "l"
+     }
+    ],
+    "132": [
+     {
+      "box": [
+       32,
+       0,
+       63,
+       15
+      ],
+      "text": "Dev.",
+      "align": "l",
+      "full": "Development"
+     }
+    ],
+    "136": [
+     {
+      "box": [
+       32,
+       0,
+       143,
+       15
+      ],
+      "text": "Natsume Inc.",
+      "align": "l"
+     }
+    ],
+    "142": [
+     {
+      "box": [
+       32,
+       0,
+       63,
+       15
+      ],
+      "text": "Prod.",
+      "align": "l",
+      "full": "Produced by"
+     }
+    ],
+    "144": [
+     {
+      "box": [
+       32,
+       0,
+       255,
+       15
+      ],
+      "text": "Marvelous Entertainment Inc.",
+      "align": "l"
+     }
+    ],
+    "150": [
+     {
+      "box": [
+       32,
+       0,
+       63,
+       15
+      ],
+      "text": "Dir.",
+      "align": "l",
+      "full": "Directed by"
+     }
+    ],
+    "152": [
+     {
+      "box": [
+       32,
+       0,
+       103,
+       15
+      ],
+      "text": "Akiyoshi Imai",
+      "align": "l"
+     }
+    ],
+    "134": [
+     {
+      "box": [
+       186,
+       0,
+       247,
+       15
+      ],
+      "text": "Inc.",
+      "align": "l"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -6,6 +6,7 @@ import ndspy.rom
 
 import font
 import glyphs
+import namehack
 import pak
 import scenario
 
@@ -32,12 +33,15 @@ def patch(p):
     glyphs.RESERVED = font.used_codes(p)          # pair codes must not collide with real glyphs
     glossary = json.loads((ROOT / 'glossary.json').read_text('utf-8'))
     scenario.insert_all(p, ROOT / 'text', glossary['speakers'])   # assigns glyphs.PAIRS
-    print(f'{len(glyphs.PAIRS)} letter pairs; patched fonts:', font.patch_all(p))
+    name_only, scratch = namehack.reserve_pairs()                    # player-name pairs: drawn at run time
+    namehack.patch_pak(p)                                            # English keyboard pages
+    print(f'{len(glyphs.PAIRS)} letter pairs; patched fonts:', font.patch_all(p, name_only, scratch))
 
 
 def main():
     rom, p = load()
     patch(p)
+    namehack.patch_arm9(rom)
     rom.setFileByName('main.pak', pak.build(p))
     OUT.mkdir(exist_ok=True)
     out = OUT / 'tmgk-en.nds'

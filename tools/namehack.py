@@ -1,0 +1,694 @@
+"""English player names (docs/re/name-entry.md): ARM9 patches, ITCM code, keyboard pages.
+
+All three profile prompts (name `on`, reading `or`, nickname `oa`) run the game's 6-cell nickname screen; a
+`target` word in ITCM says which 13-byte profile field it edits: surname, given name (the old reading fields)
+or nickname. Each cell holds a letter pair, so a field holds 12 letters; dialogue `{pm}`/`{pn}` and the other
+name displays read those fields.
+
+Typing: the keyboard pages hold full-width letters (Ａ-Ｚ), ・ (space) and －. The game stores the key in the
+next cell as usual; `norm` (run every frame from the screen's is-done check) folds it into the previous cell when
+that cell holds one letter, else turns it into a one-letter cell. Capitals are automatic: first letter and the
+letter after a space; lowercase after a letter, `-` or `'`. Backspace (`del_hook`) removes one letter.
+"""
+import struct
+
+from keystone import KS_ARCH_ARM, KS_MODE_ARM, Ks
+
+SAVE = 0x02188614
+SUR, GIV = SAVE + 0x33E1, SAVE + 0x33E8          # 7-byte kanji fields (no longer shown)
+SUR_R, GIV_R, NICK = SAVE + 0x33EF, SAVE + 0x33FC, SAVE + 0x3409   # 13-byte fields: the English names
+ITCM_LO = 0x01FF8000
+NICK_CTOR, NICK_INIT, NICK_DONE, NICK_UPDATE, NICK_DTOR = 0x020EBE60, 0x020EF07C, 0x020EBEA4, 0x020EF52C, 0x020EBE84
+MBS_TO_WCS = 0x0209D200        # (dst u16*, src sjis*) -> converts until NUL
+NAME_ENTRY, READ_ENTRY, NICK_ENTRY = 0x0206D888, 0x0206DA0C, 0x0206DAE4   # request branches of the profile manager
+DEFAULTS = {'sur': 'Hiyuu', 'giv': 'Tatsuma', 'nick': 'Hi-chan'}
+
+BLANK = ' '               # empty second half of a one-letter cell (own code, drawn like a space)
+UPPER = [chr(c) for c in range(65, 91)]
+LOWER = [chr(c) for c in range(97, 123)]
+FIRST = UPPER + LOWER + [' ', '-', "'"]                     # 55: index = first letter of a cell
+SECOND = LOWER + [' ', '-', "'", BLANK] + UPPER              # 56: index 29 = BLANK, 30.. = capitals after a space
+KEYS = {0x30FB: ' ', 0xFF0D: '-'}            # ・ (space) －; Ａ-Ｚ and ａ-ｚ are letters (every font has these)
+
+_ks = Ks(KS_ARCH_ARM, KS_MODE_ARM)
+
+
+def asm(code: str, addr: int) -> bytes:
+    enc, _ = _ks.asm(code, addr)
+    return bytes(enc)
+
+
+def bl(src: int, dst: int) -> bytes:
+    return asm(f'bl {dst:#x}', src)
+
+
+def valid(a: str, b: str) -> bool:
+    """Pairs the auto-capital rules can produce."""
+    if b == BLANK:
+        return True
+    return b in UPPER if a == ' ' else b not in UPPER
+
+
+def _latin():
+    import glyphs
+    glyphs.LATIN.setdefault(BLANK, glyphs.LATIN[' '])
+
+
+def encode_name(text: str) -> bytes:
+    """Name -> Shift-JIS pair codes + NUL; an odd last letter gets the BLANK half, as typed names do."""
+    import glyphs
+    _latin()
+    t = text + BLANK * (len(text) % 2)
+    return b''.join(glyphs.pair_code(t[i:i + 2]).encode('cp932') for i in range(0, len(t), 2)) + b'\0'
+
+
+SCRATCH = 16                   # blank glyphs per text font that the find hook draws name pairs into
+NAME_ONLY = {}                 # pair -> code: pairs only names use; drawn at run time, not stored in fonts
+SCRATCH_CODES = []
+
+
+def reserve_pairs() -> tuple[dict, list]:
+    """Assign a pair code to every pair a typed name can contain, plus SCRATCH codes. Returns (only, blank) for
+    font.patch_all: pairs only names use get no font glyph (fonts live in RAM; adding ~1,100 glyphs crashed the
+    game at New Game), the scratch codes get blank glyphs in every text font."""
+    import glyphs
+    _latin()
+    before = set(glyphs.PAIRS)
+    for a in FIRST:
+        for b in SECOND:
+            if valid(a, b):
+                glyphs.pair_code(a + b)
+    for v in DEFAULTS.values():
+        encode_name(v)
+    NAME_ONLY.clear()
+    NAME_ONLY.update({pair: glyphs.PAIRS[pair] for pair in set(glyphs.PAIRS) - before})
+    used = set(glyphs.PAIRS.values())
+    SCRATCH_CODES[:] = [c for c in glyphs.POOL if ord(c) not in glyphs.RESERVED and c not in used][:SCRATCH]
+    assert len(SCRATCH_CODES) == SCRATCH, 'pair code pool exhausted'
+    return {pair: set() for pair in NAME_ONLY}, SCRATCH_CODES
+
+
+def letter_rows(ch: str) -> bytes:
+    """12 row masks of a Latin letter (bit x = column x, columns 0-5)."""
+    import glyphs
+    rows = glyphs.LATIN[ch].rows
+    assert all('#' not in r[6:] for r in rows), f'{ch!r} is wider than 6 px'
+    return bytes(sum(1 << x for x, c in enumerate(r[:6]) if c == '#') for r in rows)
+
+
+def name_tables() -> bytes:
+    """Sorted u16 codes of name-only pairs, then u16 (first index << 8 | second index) for each."""
+    items = sorted((ord(code), FIRST.index(pair[0]) << 8 | SECOND.index(pair[1])) for pair, code in NAME_ONLY.items())
+    return b''.join(struct.pack('<H', c) for c, _ in items) + b''.join(struct.pack('<H', i) for _, i in items)
+
+
+def pair_table() -> bytes:
+    """u16[55][56]: UTF-16 code of pair (FIRST[i], SECOND[j]), 0 where invalid."""
+    import glyphs
+    out = bytearray()
+    for a in FIRST:
+        for b in SECOND:
+            out += struct.pack('<H', ord(glyphs.PAIRS[a + b]) if valid(a, b) else 0)
+    return bytes(out)
+
+
+ROUTINES = """
+    keychar:
+        ldr     r1, k_ff41
+        sub     r2, r0, r1
+        cmp     r2, #26
+        addlo   r0, r2, #0x61
+        bxlo    lr
+        ldr     r1, k_ff21
+        sub     r2, r0, r1
+        cmp     r2, #26
+        addlo   r0, r2, #0x61
+        bxlo    lr
+        ldr     r1, k_ff3f
+        cmp     r0, r1
+        moveq   r0, #0x20
+        bxeq    lr
+        ldr     r1, k_ff0d
+        cmp     r0, r1
+        moveq   r0, #0x2d
+        bxeq    lr
+        ldr     r1, k_2019
+        cmp     r0, r1
+        moveq   r0, #0x27
+        bxeq    lr
+        mov     r0, #0
+        bx      lr
+    decode:
+        cmp     r0, #0
+        mvneq   r0, #0
+        bxeq    lr
+        ldr     r2, p_tab
+        mov     r3, #0
+    dec_loop:
+        ldr     r12, k_ntab
+        cmp     r3, r12
+        mvnhs   r0, #0
+        bxhs    lr
+        lsl     r12, r3, #1
+        ldrh    r12, [r2, r12]
+        cmp     r12, r0
+        addne   r3, r3, #1
+        bne     dec_loop
+        mov     r0, #0
+    dec_div:
+        cmp     r3, #56
+        subhs   r3, r3, #56
+        addhs   r0, r0, #1
+        bhs     dec_div
+        mov     r1, r3
+        bx      lr
+    first_idx:
+        cmp     r0, #0x20
+        moveq   r0, #52
+        bxeq    lr
+        cmp     r0, #0x2d
+        moveq   r0, #53
+        bxeq    lr
+        cmp     r0, #0x27
+        moveq   r0, #54
+        bxeq    lr
+        sub     r0, r0, #0x61
+        cmp     r1, #0
+        beq     fi_done
+        cmp     r1, #0x20
+        addne   r0, r0, #26
+    fi_done:
+        bx      lr
+    second_idx:
+        cmp     r0, #0x20
+        moveq   r0, #26
+        bxeq    lr
+        cmp     r0, #0x2d
+        moveq   r0, #27
+        bxeq    lr
+        cmp     r0, #0x27
+        moveq   r0, #28
+        bxeq    lr
+        sub     r0, r0, #0x61
+        cmp     r1, #0x20
+        addeq   r0, r0, #30
+        bx      lr
+    norm:
+        push    {r4-r11, lr}
+        add     r4, r0, #0xb4
+        add     r5, r0, #0xac
+        mov     r10, r0
+        mov     r11, #0
+        mov     r6, #0
+    n_loop:
+        cmp     r6, #6
+        bge     n_done
+        lsl     r0, r6, #1
+        ldrh    r0, [r4, r0]
+        ldr     r1, k_3000
+        cmp     r0, #0
+        cmpne   r0, r1
+        bne     n_key
+        cmp     r6, #5
+        bge     n_next
+        add     r1, r6, #1
+        lsl     r1, r1, #1
+        ldrh    r1, [r4, r1]
+        ldr     r2, k_3000
+        cmp     r1, #0
+        cmpne   r1, r2
+        beq     n_next
+        mov     r11, #1
+        b       n_drop
+    n_key:
+        bl      keychar
+        movs    r7, r0
+        beq     n_next
+        mov     r11, #1
+        mov     r8, #0
+        cmp     r6, #0
+        beq     n_new
+        sub     r0, r6, #1
+        lsl     r0, r0, #1
+        ldrh    r0, [r4, r0]
+        bl      decode
+        cmp     r0, #0
+        blt     n_new
+        mov     r9, r0
+        cmp     r1, #29
+        bne     n_prevfull
+        ldr     r2, p_firstch
+        ldrb    r1, [r2, r9]
+        mov     r0, r7
+        bl      second_idx
+        mov     r2, #56
+        mla     r1, r9, r2, r0
+        ldr     r2, p_tab
+        lsl     r1, r1, #1
+        ldrh    r1, [r2, r1]
+        cmp     r1, #0
+        beq     n_drop
+        sub     r0, r6, #1
+        lsl     r0, r0, #1
+        strh    r1, [r4, r0]
+        b       n_drop
+    n_prevfull:
+        ldr     r2, p_secondch
+        ldrb    r8, [r2, r1]
+    n_new:
+        mov     r0, r7
+        mov     r1, r8
+        bl      first_idx
+        mov     r2, #56
+        mul     r1, r0, r2
+        add     r1, r1, #29
+        ldr     r2, p_tab
+        lsl     r1, r1, #1
+        ldrh    r1, [r2, r1]
+        cmp     r1, #0
+        beq     n_drop
+        lsl     r0, r6, #1
+        strh    r1, [r4, r0]
+    n_next:
+        add     r6, r6, #1
+        b       n_loop
+    n_drop:
+        mov     r0, r6
+    n_shift:
+        cmp     r0, #5
+        bge     n_shift_end
+        add     r1, r0, #1
+        lsl     r1, r1, #1
+        ldrh    r2, [r4, r1]
+        lsl     r3, r0, #1
+        strh    r2, [r4, r3]
+        add     r0, r0, #1
+        b       n_shift
+    n_shift_end:
+        mov     r2, #0
+        strh    r2, [r4, #10]
+        ldrb    r0, [r5]
+        cmp     r0, r6
+        subhi   r0, r0, #1
+        strb    r0, [r5]
+        b       n_loop
+    n_done:
+        cmp     r11, #0
+        ldrbne  r0, [r10]
+        orrne   r0, r0, #0x1a
+        strbne  r0, [r10]
+        pop     {r4-r11, pc}
+    done_wrap:
+        push    {r0, lr}
+        bl      norm
+        pop     {r0, lr}
+        ldr     r12, p_done
+        bx      r12
+    del_hook:
+        push    {r4-r6, lr}
+        mov     r4, r0
+        add     r5, r4, #0xb4
+        ldrb    r6, [r4, #0xac]
+        lsl     r0, r6, #1
+        ldrh    r0, [r5, r0]
+        ldr     r1, k_3000
+        cmp     r0, #0
+        beq     d_back
+        cmp     r0, r1
+        bne     d_have
+    d_back:
+        cmp     r6, #0
+        beq     d_out
+        sub     r6, r6, #1
+    d_have:
+        lsl     r0, r6, #1
+        ldrh    r0, [r5, r0]
+        bl      decode
+        cmp     r0, #0
+        blt     d_clear
+        cmp     r1, #29
+        beq     d_clear
+        mov     r2, #56
+        mul     r1, r0, r2
+        add     r1, r1, #29
+        ldr     r2, p_tab
+        lsl     r1, r1, #1
+        ldrh    r1, [r2, r1]
+        lsl     r0, r6, #1
+        strh    r1, [r5, r0]
+        add     r6, r6, #1
+        cmp     r6, #5
+        movhi   r6, #5
+        b       d_out
+    d_clear:
+        ldr     r1, k_3000
+        lsl     r0, r6, #1
+        strh    r1, [r5, r0]
+    d_out:
+        strb    r6, [r4, #0xac]
+        pop     {r4-r6, pc}
+"""
+
+# NNS_G2dFontFindGlyphIndex (0x0201060C, font*, code) -> glyph index. For a name-only pair code, draw the pair
+# into the next scratch glyph of that font (same stroke/shadow/corner rules as font.render) and return its index.
+FIND_ROUTINES = """
+    find_hook:
+        push    {r4-r8, lr}
+        mov     r4, r0
+        mov     r5, r1
+        mov     r0, r1
+        bl      name_lookup
+        cmp     r0, #0
+        blt     fh_orig
+        mov     r6, r0
+        ldr     r1, slot_ctr
+        add     r1, r1, #1
+        and     r1, r1, #15
+        str     r1, slot_ctr
+        ldr     r2, p_scratch
+        lsl     r1, r1, #1
+        ldrh    r1, [r2, r1]
+        mov     r0, r4
+        bl      orig_find
+        ldr     r2, k_ffff
+        cmp     r0, r2
+        beq     fh_orig
+        mov     r7, r0
+        ldr     r0, [r4]
+        ldr     r0, [r0, #8]
+        mov     r1, r6
+        mov     r2, r7
+        bl      compose
+        mov     r0, r7
+        pop     {r4-r8, pc}
+    fh_orig:
+        mov     r0, r4
+        mov     r1, r5
+        pop     {r4-r8, lr}
+    orig_find:
+        push    {r3, lr}
+        ldr     pc, p_find_body
+    name_lookup:
+        push    {r4, lr}
+        ldr     r1, p_ncodes
+        mov     r2, #0
+        ldr     r3, k_ncount
+    nl_loop:
+        cmp     r2, r3
+        mvnhs   r0, #0
+        pophs   {r4, pc}
+        add     r12, r2, r3
+        lsr     r12, r12, #1
+        lsl     r4, r12, #1
+        ldrh    r4, [r1, r4]
+        cmp     r4, r0
+        addlo   r2, r12, #1
+        blo     nl_loop
+        movhi   r3, r12
+        bhi     nl_loop
+        ldr     r1, p_npidx
+        lsl     r12, r12, #1
+        ldrh    r0, [r1, r12]
+        pop     {r4, pc}
+    compose:
+        push    {r4-r11, lr}
+        ldrb    r4, [r0]
+        ldrb    r5, [r0, #1]
+        ldrh    r6, [r0, #2]
+        cmp     r4, #12
+        bne     c_out
+        add     r7, r0, #8
+        mla     r7, r2, r6, r7
+        lsr     r8, r1, #8
+        and     r9, r1, #0xff
+        ldr     r0, p_letf
+        add     r8, r8, r8, lsl #1
+        add     r8, r0, r8, lsl #2
+        ldr     r0, p_lets
+        add     r9, r9, r9, lsl #1
+        add     r9, r0, r9, lsl #2
+        mov     r0, #0
+        mov     r1, #0
+    c_zero:
+        cmp     r1, r6
+        strblo  r0, [r7, r1]
+        addlo   r1, r1, #1
+        blo     c_zero
+        mov     r10, #0
+        mov     r11, #0
+    c_row:
+        cmp     r10, r5
+        bhs     c_out
+        mov     r0, #0
+        cmp     r10, #12
+        bhs     c_mask
+        ldrb    r0, [r8, r10]
+        ldrb    r1, [r9, r10]
+        orr     r0, r0, r1, lsl #6
+    c_mask:
+        orr     r1, r11, r0, lsl #1
+        bic     r1, r1, r0
+        lsl     r2, r11, #1
+        bic     r2, r2, r0
+        bic     r2, r2, r1
+        mov     r3, #0
+        mov     r12, #0
+    c_px:
+        lsl     r3, r3, #2
+        mov     lr, #1
+        lsl     lr, lr, r12
+        tst     r0, lr
+        orrne   r3, r3, #1
+        bne     c_pxn
+        tst     r1, lr
+        orrne   r3, r3, #2
+        bne     c_pxn
+        tst     r2, lr
+        orrne   r3, r3, #3
+    c_pxn:
+        add     r12, r12, #1
+        cmp     r12, #12
+        blo     c_px
+        add     lr, r10, r10, lsl #1
+        add     lr, r7, lr
+        lsr     r12, r3, #16
+        strb    r12, [lr]
+        lsr     r12, r3, #8
+        strb    r12, [lr, #1]
+        strb    r3, [lr, #2]
+        mov     r11, r0
+        add     r10, r10, #1
+        b       c_row
+    c_out:
+        pop     {r4-r11, pc}
+"""
+FIND_GLYPH = 0x0201060C
+
+
+def itcm_block(base: int) -> tuple[bytes, dict]:
+    """ITCM code + data at `base`; returns (bytes, symbol addresses)."""
+    defaults = {k: encode_name(v) for k, v in DEFAULTS.items()}
+    for k, v in defaults.items():
+        assert len(v) <= 13, (k, v)
+    ntab = name_tables()
+    data = {                                    # label -> bytes, placed after the code
+        'p_tab': pair_table(),
+        'p_firstch': bytes(ord(c) for c in FIRST),
+        'p_secondch': bytes(0 if c == BLANK else ord(c) for c in SECOND),
+        'p_ncodes': ntab[:len(ntab) // 2],
+        'p_npidx': ntab[len(ntab) // 2:],
+        'p_letf': b''.join(letter_rows(c) for c in FIRST),
+        'p_lets': b''.join(letter_rows(' ' if c == BLANK else c) for c in SECOND),
+        'p_scratch': b''.join(struct.pack('<H', ord(c)) for c in SCRATCH_CODES),
+    }
+    # keystone: no `ldr rX, =imm` pools and no `@` comments, so literals are labelled words. Data whose
+    # address the code needs sits after the code at offsets computed in a first pass.
+    entries = ('enter_sur', 'enter_giv', 'enter_nick', 'get_target', 'prefill', 'done_wrap', 'del_hook',
+               'find_hook')
+
+    def source(addr):
+        lits = '\n'.join(f'    {k}: .word {addr.get(k, 0):#x}' for k in data)
+        return '\n'.join(f'b {e}' for e in entries) + f"""
+    enter_sur:
+        ldr     r12, lit_sur
+        str     r12, target
+        ldr     r0, [sp, #8]
+        bx      lr
+    enter_nick:
+        ldr     r12, lit_nick
+        str     r12, target
+        ldr     r0, [sp, #8]
+        bx      lr
+    enter_giv:
+        ldr     r12, lit_giv
+        str     r12, target
+        ldr     r0, [sp, #8]
+        ldr     r12, lit_namebody
+        bx      r12
+    get_target:
+        ldr     r0, target
+        bx      lr
+    prefill:
+        push    {{r4, lr}}
+        mov     r4, r0
+        mov     r1, #3
+        strb    r1, [r4, #0x8c]
+        add     r0, r4, #0xb4
+        ldr     r1, target
+        ldr     r12, lit_mbs
+        blx     r12
+        mov     r0, #0
+    pf_count:
+        cmp     r0, #5
+        bhs     pf_done
+        add     r1, r4, r0, lsl #1
+        ldrh    r1, [r1, #0xb4]
+        cmp     r1, #0
+        addne   r0, r0, #1
+        bne     pf_count
+    pf_done:
+        strb    r0, [r4, #0xac]
+        pop     {{r4, pc}}
+    {ROUTINES}
+    {FIND_ROUTINES}
+    target:       .word {NICK:#x}
+    slot_ctr:     .word 0
+    lit_sur:      .word {SUR_R:#x}
+    lit_giv:      .word {GIV_R:#x}
+    lit_nick:     .word {NICK:#x}
+    lit_namebody: .word {NAME_ENTRY + 4:#x}
+    lit_mbs:      .word {MBS_TO_WCS:#x}
+    p_done:       .word {NICK_DONE:#x}
+    p_find_body:  .word {FIND_GLYPH + 4:#x}
+{lits}
+    k_ntab:       .word {len(FIRST) * len(SECOND)}
+    k_ncount:     .word {len(ntab) // 4}
+    k_ffff:       .word 0xffff
+    k_ff41:       .word 0xff41
+    k_ff21:       .word 0xff21
+    k_ff3f:       .word 0x30fb
+    k_ff0d:       .word 0xff0d
+    k_2019:       .word 0xffff
+    k_3000:       .word 0x3000
+    """
+
+    n = len(asm(source({}), base))
+    addr, at = {}, base + n
+    for k, v in data.items():
+        addr[k] = at
+        at += len(v) + (-len(v) % 4)
+    code = asm(source(addr), base)
+    assert len(code) == n
+    blob = bytearray(code)
+    for v in data.values():
+        blob += v + b'\0' * (-len(v) % 4)
+    syms = {e: base + 4 * i for i, e in enumerate(entries)}
+    for k in ('sur', 'giv', 'nick'):
+        syms['def_' + k] = base + len(blob)
+        blob += defaults[k] + b'\0' * (-len(defaults[k]) % 4)
+    return bytes(blob), syms
+
+
+def _word(data: bytearray, addr: int, value: int, expect: int):
+    o = addr - 0x02000000
+    old = struct.unpack_from('<I', data, o)[0]
+    assert old == expect, f'{addr:#x}: {old:#x} != {expect:#x}'
+    struct.pack_into('<I', data, o, value)
+
+
+def _code(data: bytearray, addr: int, new: bytes, expect: bytes):
+    o = addr - 0x02000000
+    assert bytes(data[o:o + len(expect)]) == expect, f'{addr:#x}: unexpected code'
+    data[o:o + len(new)] = new
+
+
+def patch_arm9(rom):
+    a9 = rom.loadArm9()
+    main = next(s for s in a9.sections if s.ramAddress == 0x02000000)
+    itcm = next(s for s in a9.sections if s.ramAddress == ITCM_LO)
+    data = bytearray(main.data)
+    idata = bytearray(itcm.data)
+    while len(idata) % 32:
+        idata += b'\0'
+    base = ITCM_LO + len(idata)
+    blob, s = itcm_block(base)
+    assert base + len(blob) <= 0x02000000, 'ITCM full'
+    idata += blob
+
+    def call(addr, old_target, new_target):
+        _code(data, addr, bl(addr, new_target), bl(addr, old_target))
+
+    # profile manager: the name branch builds the nickname screen; the reading request (given name) runs the
+    # name branch too (the reading branch would pass the nickname init its name banner); each branch entry
+    # (`ldr r0, [sp, #8]`) sets `target`
+    ldr_r0_sp8 = asm('ldr r0, [sp, #8]', 0)
+    _code(data, NAME_ENTRY, bl(NAME_ENTRY, s['enter_sur']), ldr_r0_sp8)
+    _code(data, READ_ENTRY, asm(f'b {s["enter_giv"]:#x}', READ_ENTRY), ldr_r0_sp8)
+    _code(data, NICK_ENTRY, bl(NICK_ENTRY, s['enter_nick']), ldr_r0_sp8)
+    call(0x0206D998, 0x020E347C, NICK_CTOR)
+    call(0x0206D9CC, 0x020E6A20, NICK_INIT)
+    call(0x0206AE70, 0x020E34C0, s['done_wrap'])     # per-frame is-done check: pack typed letters first
+    call(0x0206AE84, 0x020E6EF4, NICK_UPDATE)
+    call(0x0206AE9C, 0x020E34A0, NICK_DTOR)
+    call(0x0206B080, NICK_DONE, s['done_wrap'])
+    # keyboard mode byte obj+0x8C (0 kanji picker, 1 hiragana, 2 katakana, 3 alphanumeric, 4 the Done tab):
+    # every tab shows the English page, but mode 0 opens the kanji picker, so it is never entered. The screen
+    # starts in mode 3 (prefill), the kanji tab selects mode 1, and the up/down cycles skip 0.
+    def seq(addr, old, new):
+        _code(data, addr, asm(new, addr), asm(old, addr))
+    seq(0x020EC124, 'strb r1, [r4, #0x8c]\nmov r0, #1\nstr r0, [r4, #0x88]',
+        'mov r0, #1\nstrb r0, [r4, #0x8c]\nstr r0, [r4, #0x88]')
+    seq(0x020EC998, 'cmp r0, #0', 'cmp r0, #1')
+    seq(0x020EE4C8, 'cmp r0, #0', 'cmp r0, #1')
+    seq(0x020EC9E4, 'cmp r0, #4\nstrbeq r1, [r4, #0x8c]\naddne r0, r0, #1\nstrbne r0, [r4, #0x8c]',
+        'cmp r0, #4\nmoveq r0, #1\naddne r0, r0, #1\nstrb r0, [r4, #0x8c]')
+    seq(0x020EE588, 'cmp r0, #3\nstrbeq r1, [r4, #0x8c]\naddne r0, r0, #1\nstrbne r0, [r4, #0x8c]',
+        'cmp r0, #3\nmoveq r0, #1\naddne r0, r0, #1\nstrb r0, [r4, #0x8c]')
+    # glyph lookup: name-only pairs are drawn into scratch glyphs at run time
+    _code(data, FIND_GLYPH, asm(f'b {s["find_hook"]:#x}', FIND_GLYPH), asm('push {r3, lr}', 0))
+    # nickname screen: confirm writes *target; pre-fill reads *target (replaces the hard-coded ひーちゃん)
+    for addr in (0x020EC354, 0x020EE348):          # ldr r0, =NICK -> bl get_target
+        ins = struct.unpack_from('<I', data, addr - 0x02000000)[0]
+        assert ins & 0xFFFFF000 == 0xE59F0000, f'{addr:#x}: not ldr r0, [pc, #x]'
+        assert struct.unpack_from('<I', data, addr + 8 + (ins & 0xFFF) - 0x02000000)[0] == NICK
+        _code(data, addr, bl(addr, s['get_target']), struct.pack('<I', ins))
+    nop = asm('nop', 0)
+    pre = asm(f'mov r0, r7\nbl {s["prefill"]:#x}', 0x020EF144) + nop * 10
+    _code(data, 0x020EF144, pre, bytes(data[0xEF144:0xEF144 + 48]))
+    # backspace body (0x020EE460..0x020EE47C: clear cell, cursor--) -> one letter at a time
+    old = asm('ldrb r0, [r4, #0xac]\nmov r1, #0x3000\nadd r0, r4, r0, lsl #1\nstrh r1, [r0, #0xb4]\n'
+              'ldrb r0, [r4, #0xac]\ncmp r0, #0\nsubne r0, r0, #1\nstrbne r0, [r4, #0xac]', 0x020EE460)
+    _code(data, 0x020EE460, asm(f'mov r0, r4\nbl {s["del_hook"]:#x}', 0x020EE460) + nop * 6, old)
+    # defaults (copied into the profile at New Game by 0x0205CA30.. from the literal table 0x0205CB68)
+    _word(data, 0x0205CB70, s['def_sur'], 0x02170D80)
+    _word(data, 0x0205CB74, s['def_giv'], 0x02170D88)
+    _word(data, 0x0205CB78, s['def_nick'], 0x02170D90)
+    # name displays: kanji fields -> English fields
+    for addr in (0x0209B6D4, 0x0206B478, 0x0207ABE0, 0x020AF7A0, 0x0214D9CC):
+        _word(data, addr, SUR_R, SUR)
+    for addr in (0x0209B6D8, 0x0206B47C, 0x0207ABE8, 0x0214D9C4):
+        _word(data, addr, GIV_R, GIV)
+
+    main.data = bytes(data)
+    itcm.data = bytes(idata)
+    rom.arm9 = a9.save(compress=False)
+    return s
+
+
+# Keyboard pages (001/008): Shift-JIS rows, '\n' after each row, NUL at the end. 17-column pages serve the
+# hiragana / katakana / alphanumeric tabs, 11-column ones the kanji tab and the old reading screen.
+KEYBOARD = {
+    17: ['ＡＢＣＤＥ　ＦＧＨＩＪ　ＫＬＭＮＯ', 'ＰＱＲＳＴ　ＵＶＷＸＹ　Ｚ・－　　'] + ['　' * 17] * 4,
+    11: ['ＡＢＣＤＥ　ＦＧＨＩＪ', 'ＫＬＭＮＯ　ＰＱＲＳＴ', 'ＵＶＷＸＹ　Ｚ・－　　'] + ['　' * 11] * 3,
+}
+KEYBOARD_FILES = {(1, 8, 22): 11, (1, 8, 23): 17, (1, 8, 24): 11, (1, 8, 25): 17, (1, 8, 26): 17}
+
+
+def patch_pak(p):
+    import pak
+    for path, cols in KEYBOARD_FILES.items():
+        rows = KEYBOARD[cols]
+        assert all(len(r) == cols for r in rows), cols
+        old = pak.read(p, path)
+        assert old.count(b'\n') == len(rows), path
+        pak.write(p, path, ''.join(r + '\n' for r in rows).encode('cp932') + b'\0')

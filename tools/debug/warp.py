@@ -84,6 +84,7 @@ def main():
     if a.list or not a.script:
         return scene_list(p)
     build.patch(p)
+    build.namehack.patch_arm9(rom)
     warp(p, a.script, a.at)
     rom.setFileByName('main.pak', pak.build(p))
     rom.saveToFile(a.out)

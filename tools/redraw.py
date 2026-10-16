@@ -1,18 +1,30 @@
 """English text drawn into sprite cells (NCER/NCGR in the PAK), using the font/latin.txt letters.
 
-Each REDRAWS row names a cell, the box of one Japanese word in cell coordinates (x0, y0, x1, y1, inclusive),
-and the English text. The word's ink is erased (each erased pixel takes the nearest kept pixel in its row, so
-stone textures and gradients survive), then the text is drawn in the original's ink colour with its drop shadow at
-(+1, +1).
+A redraw names a cell, a box in cell coordinates (x0, y0, x1, y1, inclusive) and the English text. Inside the
+box the Japanese ink is erased: each erased pixel takes the nearest kept pixel in its row, so stone textures and
+gradients survive, or, with erase "all", every pixel becomes transparent (text-only cells). Then the text is
+drawn with the style's ink, optional drop shadow at (+1, +1), optional 1-px outline, optionally bold.
+
+Two sources: REDRAWS below (profile screens, hand-placed boxes) and the screen specs in gfx/*.json:
+  {"files": [{"ncer": "000/001/001/001", "ncgr": "000/001/001/002",
+              "style": {"ink": 15, "outline": 1, "bold": true, "erase": "all"},
+              "cells": {"0": "New Game", "3": [{"box": [x0, y0, x1, y1], "text": "...", "align": "l"}]}}]}
+A plain string gets an automatic box: the bounding box of the erasable pixels, text centred on it.
 """
+import json
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import nitro  # noqa: E402
 
-# (ink, shadow, indices to erase): stone panels, form labels (light outline 14 too), tabs
-STYLES = {'stone': (1, 15, {1, 15}), 'form': (1, 15, {1, 14, 15}), 'tab': (15, 5, {15, 5})}
+ROOT = Path(__file__).resolve().parent.parent
+SPECS = ROOT / 'gfx'
+
+# ink / shadow / outline colour indices; erase = indices to remove, or 'all'
+STYLES = {'stone': {'ink': 1, 'shadow': 15, 'erase': {1, 15}},
+          'form': {'ink': 1, 'shadow': 15, 'erase': {1, 14, 15}},       # form labels: light outline 14 too
+          'tab': {'ink': 15, 'shadow': 5, 'erase': {15, 5}}}
 SPACE = 3
 
 # (ncer, ncgr) leaf numbers in PAK (1, 1, n) -> list of (cell, box, text, align, style)
@@ -49,15 +61,16 @@ def _glyph_cols(ch):
     return g.rows, cols
 
 
-def text_width(text):
+def text_width(text, bold=False):
     w = 0
     for ch in text:
-        w += SPACE if ch == ' ' else len(_glyph_cols(ch)[1]) + 1
+        w += SPACE if ch == ' ' else len(_glyph_cols(ch)[1]) + 1 + bold
     return w - 1
 
 
-def text_pixels(text, x, y):
-    """{(x, y)} of letter strokes; latin.txt rows are 12 tall with caps on rows 3-9."""
+def text_pixels(text, x, y, bold=False):
+    """{(x, y)} of letter strokes; latin.txt rows are 12 tall with caps on rows 3-9. Bold doubles each
+    stroke one pixel to the right."""
     out = set()
     for ch in text:
         if ch == ' ':
@@ -68,7 +81,9 @@ def text_pixels(text, x, y):
             for ry, r in enumerate(rows):
                 if r[cx] == '#':
                     out.add((x + i, y + ry))
-        x += len(cols) + 1
+                    if bold:
+                        out.add((x + i + 1, y + ry))
+        x += len(cols) + 1 + bold
     return out
 
 
@@ -81,43 +96,98 @@ def cell_pixels(ncer, ncgr, cell):
             Y = o.h - 1 - y if o.vflip else y
             k = (o.x + X, o.y + Y)
             if k not in px:
-                v = ncgr.raw[a]
+                v = ncgr.raw[a] if a < len(ncgr.raw) else 0
                 px[k] = (v >> 4 if nib else v & 15) if nib is not None else v, [(a, nib)]
     return px
 
 
+def erasable(px, style, box=None):
+    erase = style['erase']
+    return {k for k, (v, _) in px.items() if v and (erase == 'all' or v in erase)
+            and (box is None or box[0] <= k[0] <= box[2] and box[1] <= k[1] <= box[3])}
+
+
 def draw(ncer, ncgr, cell, box, text, align, style):
+    style = STYLES[style] if isinstance(style, str) else style
     px = cell_pixels(ncer, ncgr, cell)
     x0, y0, x1, y1 = box
-    ink, shadow, erase = STYLES[style]
     val = {k: v for k, (v, _) in px.items()}
-    old = {(x, y) for (x, y), v in val.items() if x0 <= x <= x1 and y0 <= y <= y1 and v in erase}
+    old = erasable(px, style, box)
     for y in range(y0, y1 + 1):
         keep = [x for x in range(x0, x1 + 1) if (x, y) in val and (x, y) not in old]   # not the frame outside
         for x in range(x0, x1 + 1):
             if (x, y) in old:
-                val[x, y] = val[min(keep, key=lambda k: abs(k - x)), y]
-    w = text_width(text)
-    tx = x0 if align == 'l' else x0 + (x1 - x0 + 1 - w) // 2
+                val[x, y] = 0 if style['erase'] == 'all' else val[min(keep, key=lambda k: abs(k - x)), y]
+    bold = style.get('bold', False)
+    w = text_width(text, bold)
+    tx = x0 if align == 'l' else x1 + 1 - w if align == 'r' else x0 + (x1 - x0 + 1 - w) // 2
     ty = (y0 + y1) // 2 - 6                        # caps (rows 3-9) centred in the box
-    pts = text_pixels(text, tx, ty)
-    assert all(x0 <= x <= x1 - 1 and y0 <= y <= y1 for x, y in pts), (text, box, w)
-    for x, y in pts:
-        val[x + 1, y + 1] = shadow
+    pts = text_pixels(text, tx, ty, bold)
+    deco = set()
+    if style.get('outline') is not None:
+        deco = {(x + dx, y + dy) for x, y in pts for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - pts
+        for p in deco:
+            val[p] = style['outline']
+    if style.get('shadow') is not None:
+        shade = {(x + 1, y + 1) for x, y in pts} - pts - deco
+        deco |= shade
+        for p in shade:
+            val[p] = style['shadow']
     for p in pts:
-        val[p] = ink
+        val[p] = style['ink']
+    outside = [p for p in pts | deco if p not in px]
+    assert not outside, f'{text!r} does not fit box {box} (width {w}): {outside[:3]}'
+    written = {}
     for k, (v, addrs) in px.items():
         if val[k] != v:
             for a, nib in addrs:
+                assert written.setdefault((a, nib), val[k]) == val[k], f'{text!r}: tile shared within the cell'
                 if nib is None:
                     ncgr.raw[a] = val[k]
                 else:
                     ncgr.raw[a] = ncgr.raw[a] & (0x0F if nib else 0xF0) | val[k] << (4 if nib else 0)
 
 
+def auto_box(ncer, ncgr, cell, style):
+    """Bounding box of the erasable pixels (the Japanese text), 1 px wider for its shadow/outline."""
+    pts = erasable(cell_pixels(ncer, ncgr, cell), style)
+    assert pts, 'nothing to erase'
+    return (min(x for x, _ in pts), min(y for _, y in pts), max(x for x, _ in pts), max(y for _, y in pts))
+
+
 def _load(p, e, g):
     import pak
     return nitro.NCER(pak.read(p, (1, 1, e))), nitro.NCGR(pak.read(p, (1, 1, g)))
+
+
+def _path(leaf: str) -> tuple:
+    return tuple(int(x) for x in leaf.split('/'))
+
+
+def apply_spec(p, spec: dict):
+    import pak
+    for f in spec['files']:
+        ncer = nitro.NCER(pak.read(p, _path(f['ncer'])))
+        ncgr = nitro.NCGR(pak.read(p, _path(f['ncgr'])))
+        for c, rows in f['cells'].items():
+            cell = ncer.cells[int(c)]
+            if isinstance(rows, str):
+                style = _style(f['style'])
+                rows = [{'box': auto_box(ncer, ncgr, cell, style), 'text': rows}]
+            for r in rows:
+                style = _style({**f['style'], **r.get('style', {})})
+                try:
+                    draw(ncer, ncgr, cell, tuple(r['box']), r['text'], r.get('align', 'c'), style)
+                except AssertionError as ex:
+                    raise AssertionError(f"{f['ncer']} #{c}: {ex}") from None
+        pak.write(p, _path(f['ncgr']), bytes(ncgr.raw))
+
+
+def _style(s: dict) -> dict:
+    s = dict(s)
+    if s.get('erase') != 'all':
+        s['erase'] = set(s.get('erase') or {s['ink']} | ({s['shadow']} if s.get('shadow') is not None else set()))
+    return s
 
 
 def label_tiles(p) -> dict:
@@ -144,3 +214,44 @@ def patch_pak(p):
     ncer, ncgr = _load(p, e, g)
     draw(ncer, ncgr, ncer.cells[c], box, LABELS['nick'], 'l', 'stone')
     pak.write(p, (1, 1, g), bytes(ncgr.raw))
+    for f in sorted(SPECS.glob('*.json')):
+        apply_spec(p, json.loads(f.read_text('utf-8')))
+
+
+def preview(spec_file: str, out: str, zoom: int = 3):
+    """Render every cell a spec touches, before (left) and after (right), into one PNG."""
+    import build
+    import pak
+    from PIL import Image, ImageDraw
+    spec = json.loads(Path(spec_file).read_text('utf-8'))
+    _, p = build.load()
+    before = {}
+    for f in spec['files']:
+        before[f['ncer']] = (nitro.NCER(pak.read(p, _path(f['ncer']))), nitro.NCGR(pak.read(p, _path(f['ncgr']))))
+    apply_spec(p, spec)
+    rows = []
+    for f in spec['files']:
+        nclr = nitro.NCLR(pak.read(p, _path(f['nclr']))) if f.get('nclr') else None
+        ncer, ncgr0 = before[f['ncer']]
+        ncgr1 = nitro.NCGR(pak.read(p, _path(f['ncgr'])))
+        for c in f['cells']:
+            a = nitro.render_cell(ncer.cells[int(c)], ncer, ncgr0, nclr)[0]
+            b = nitro.render_cell(ncer.cells[int(c)], ncer, ncgr1, nclr)[0]
+            rows.append((f"{f['ncer']} #{c}", a, b))
+    W = max(a.width for _, a, _ in rows) * zoom
+    H = sum(a.height * zoom + 14 for _, a, _ in rows)
+    sheet = Image.new('RGBA', (2 * W + 12, H), (60, 60, 90, 255))
+    dr = ImageDraw.Draw(sheet)
+    y = 0
+    for name, a, b in rows:
+        dr.text((0, y), name, fill=(255, 255, 0, 255))
+        sheet.alpha_composite(a.resize((a.width * zoom, a.height * zoom), Image.NEAREST), (0, y + 12))
+        sheet.alpha_composite(b.resize((b.width * zoom, b.height * zoom), Image.NEAREST), (W + 12, y + 12))
+        y += a.height * zoom + 14
+    sheet.convert('RGB').save(out)
+    print(len(rows), 'cells ->', out)
+
+
+if __name__ == '__main__':
+    # python tools/redraw.py gfx/title.json OUT.png : before/after sheet of one spec
+    preview(sys.argv[1], sys.argv[2])

@@ -1,0 +1,11 @@
+{
+  "screen": "Title menu (normal 001, selected 005)",
+  "files": [
+    {"ncer": "0/1/1/1", "ncgr": "0/1/1/2", "nclr": "0/1/1/3",
+     "style": {"ink": 14, "outline": 1, "bold": true, "erase": "all"},
+     "cells": {"0": "New Game", "1": "Continue", "2": "Delete Data", "3": "Oboro Kitan"}},
+    {"ncer": "0/1/1/5", "ncgr": "0/1/1/6", "nclr": "0/1/1/7",
+     "style": {"ink": 15, "outline": 1, "bold": true, "erase": "all"},
+     "cells": {"0": "New Game", "1": "Continue", "2": "Delete Data", "3": "Oboro Kitan"}}
+  ]
+}

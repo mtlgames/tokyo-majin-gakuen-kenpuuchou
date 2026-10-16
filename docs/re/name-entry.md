@@ -89,10 +89,17 @@ screen ("Tatsuma"), nickname screen ("Hi-chan"); typing "Kyouichi" packs to `Ky 
   will hit dialogue pairs as more scripts are translated; the run-time compositor can take those over too.
 - `{pm}` / `{pn}` and 7 other name readers point at the 13-byte fields. ITCM block: ~15.8 KB of 32 KB.
 - Savestates keep the old code in RAM: test hacks from a cold boot.
+- Sprites (`tools/redraw.py`, 2026-10-16): help bars 077/081/085 (Delete Cancel OK Tab End), confirm box 089
+  (Is this OK? Yes No), tabs 099/103 (A-Z x4, End, Home, Month, Day, Blood, Yes, No). Field label 069 #1 is
+  "Nick" in the ROM; `label` (namehack, every frame) copies Last / First / Nick tiles for the current `target`
+  to OBJ VRAM 0x06409400, only while that slot holds one of the three. No call sets the label's cell (the NANR
+  is a one-frame dummy), so the label is swapped in VRAM instead. Checked in cold-boot shots on all three screens.
+- QA: right after the names, Maria's lines end in an R icon and ignore A/touch (also in the Japanese game);
+  mash R (`--mash-key r`) to reach the nickname screen. States: `m14_sur.dst`, `m14_after_names.dst`.
 
-Still to do: labels and tabs (sprites, still Japanese: あだ名, 漢字/ひらがな/..., help bar, confirm box) with a
-per-target label; check the other name displays (status, save list, 0x0206066C full name); birthplace list and
-birthday/blood-type screen; odd-length names leave a half-cell gap before the next text ("Hiyuu -kun").
+Still to do: check the other name displays (status, save list, 0x0206066C full name); birthplace list and
+birthday/blood-type screen (their tabs and help bars 081/085 are drawn but not seen in game yet; 069 #2/#3
+出身地 / 月 日生まれ 型 not done); odd-length names leave a half-cell gap before the next text ("Hiyuu -kun").
 
 ## Plan (option A)
 1. Names live in the 13-byte reading fields (12 letters as 6 pair codes); repoint `{pm}`/`{pn}` and the other

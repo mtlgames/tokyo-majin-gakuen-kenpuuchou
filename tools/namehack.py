@@ -9,6 +9,7 @@ Typing: the keyboard pages hold full-width letters (Ａ-Ｚ), ・ (space) and �
 next cell as usual; `norm` (run every frame from the screen's is-done check) folds it into the previous cell when
 that cell holds one letter, else turns it into a one-letter cell. Capitals are automatic: first letter and the
 letter after a space; lowercase after a letter, `-` or `'`. Backspace (`del_hook`) removes one letter.
+The field label (Last / First / Nick) is swapped in OBJ VRAM by `label`, also every frame.
 """
 import struct
 
@@ -22,6 +23,10 @@ NICK_CTOR, NICK_INIT, NICK_DONE, NICK_UPDATE, NICK_DTOR = 0x020EBE60, 0x020EF07C
 MBS_TO_WCS = 0x0209D200        # (dst u16*, src sjis*) -> converts until NUL
 NAME_ENTRY, READ_ENTRY, NICK_ENTRY = 0x0206D888, 0x0206DA0C, 0x0206DAE4   # request branches of the profile manager
 DEFAULTS = {'sur': 'Hiyuu', 'giv': 'Tatsuma', 'nick': 'Hi-chan'}
+# Field label (001/001/069 cell 1, 32x16 OBJ): `label` copies the target's tiles here every frame, but only while
+# the slot holds one of the three labels (OBJ VRAM is reallocated per screen; found in a nickname-screen dump).
+LABEL_VRAM = 0x06409400
+LABEL_TILES = {}               # 'sur'|'giv'|'nick' -> 256 bytes, set by patch_pak (redraw.label_tiles)
 
 BLANK = ' '               # empty second half of a one-letter cell (own code, drawn like a space)
 UPPER = [chr(c) for c in range(65, 91)]
@@ -301,6 +306,7 @@ ROUTINES = """
     done_wrap:
         push    {r0, lr}
         bl      norm
+        bl      label
         pop     {r0, lr}
         ldr     r12, p_done
         bx      r12
@@ -500,6 +506,7 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
         'p_letf': b''.join(letter_rows(c) for c in FIRST),
         'p_lets': b''.join(letter_rows(' ' if c == BLANK else c) for c in SECOND),
         'p_scratch': b''.join(struct.pack('<H', ord(c)) for c in SCRATCH_CODES),
+        'p_labels': b''.join(LABEL_TILES[k] for k in ('sur', 'giv', 'nick')),
     }
     # keystone: no `ldr rX, =imm` pools and no `@` comments, so literals are labelled words. Data whose
     # address the code needs sits after the code at offsets computed in a first pass.
@@ -549,6 +556,42 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
     pf_done:
         strb    r0, [r4, #0xac]
         pop     {{r4, pc}}
+    label:
+        push    {{r4-r6, lr}}
+        ldr     r4, k_label_vram
+        ldr     r5, p_labels
+        mov     r6, #0
+    lb_find:
+        cmp     r6, #3
+        popeq   {{r4-r6, pc}}
+        add     r0, r5, r6, lsl #8
+        mov     r1, #0
+    lb_cmp:
+        ldr     r2, [r0, r1]
+        ldr     r3, [r4, r1]
+        cmp     r2, r3
+        addne   r6, r6, #1
+        bne     lb_find
+        add     r1, r1, #4
+        cmp     r1, #0x100
+        blo     lb_cmp
+        ldr     r0, target
+        ldr     r1, lit_sur
+        mov     r6, #0
+        cmp     r0, r1
+        ldrne   r1, lit_giv
+        movne   r6, #1
+        cmpne   r0, r1
+        movne   r6, #2
+        add     r0, r5, r6, lsl #8
+        mov     r1, #0
+    lb_copy:
+        ldr     r2, [r0, r1]
+        str     r2, [r4, r1]
+        add     r1, r1, #4
+        cmp     r1, #0x100
+        blo     lb_copy
+        pop     {{r4-r6, pc}}
     {ROUTINES}
     {FIND_ROUTINES}
     target:       .word {NICK:#x}
@@ -570,6 +613,7 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
     k_ff0d:       .word 0xff0d
     k_2019:       .word 0xffff
     k_3000:       .word 0x3000
+    k_label_vram: .word {LABEL_VRAM:#x}
     """
 
     n = len(asm(source({}), base))
@@ -686,6 +730,10 @@ KEYBOARD_FILES = {(1, 8, 22): 11, (1, 8, 23): 17, (1, 8, 24): 11, (1, 8, 25): 17
 
 def patch_pak(p):
     import pak
+    import redraw
+    global LABEL_TILES
+    LABEL_TILES = redraw.label_tiles(p)
+    redraw.patch_pak(p)
     for path, cols in KEYBOARD_FILES.items():
         rows = KEYBOARD[cols]
         assert all(len(r) == cols for r in rows), cols

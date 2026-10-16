@@ -1,0 +1,61 @@
+# Graphics-text survey
+
+Survey 2026-10-16 (none was done before; the vertical-slice spec deferred menus and graphics). Sources:
+- Static: every NCER cell in `main.pak`, rendered with `tools/debug/cellsheet.py` (4,293 cells) and read page by
+  page. Sheets: `work/qa/gfx/cells2/*.png` (regenerate: see below).
+- In game: cold boot -> title -> New Game -> all five profile screens -> prologue tour
+  (`work/states/*.dst`, `work/qa/gfx/*`). The debug warp no-ops the profile prompts, which is why the name entry
+  was never seen before.
+
+Regenerate the sheets: `.venv/Scripts/python -X utf8 tools/debug/cellsheet.py work/leaves/000/006 OUT.png`
+after dumping the PAK leaves to `work/leaves/` (decompressed, `<pak path>/<index>.<ext>`).
+Nitro formats: `tools/nitro.py` (NCGR tiled or linear, 4/8 bpp; NCER 1D/2D mapping; NCLR). Groups in a folder come
+as ncer/ncgr/nclr or ncgr/ncer/nclr; `cellsheet.sets()` picks the neighbouring NCGR that fits the cell's tiles.
+
+Not covered yet: BG-layer text (raw `.bin` tiles/maps, e.g. the opening red vertical narration, location
+banners) and font-drawn menu text from data files (keyboard pages `001/008/022-026`, prefecture list); the
+prologue tour (work/qa/gfx/tour5) is for those.
+
+## Sprite text by screen (paths under work/leaves; `#n` = cell index)
+
+| Screen | Where | Text (examples) | Cells |
+|---|---|---|---|
+| Title menu | 000/001/001, /005 (normal, selected) | 始めから 続きから データ初期化 朧綺譚 | 8 |
+| Field command menu | 000/002/123, /127 | 編成 あらすじ セーブ ロード 戦闘開始 予定入力 コンフィグ 寄り道 ゲームを続ける 終了 状態/装備 如月骨董品店 旧校舎を脱出 地下に潜る | 28 |
+| Formation / schedule | 000/004/013, 019, 154/006 | 編成 状態 戻る 予定 決定 地下; activity chips 部 勉 休 遊 話 未; help sentence | 27 |
+| Newspaper viewer | 000/005/022, 026, 030, 034 | 新聞を見る 戻る, issues 壱…拾伍 (3 states), viewer controls | 58 |
+| Kisaragi shop / equipment | 000/006/020, 039, 043, 047, 059, 073, 077, 081, 084, 088 | 28 filter tabs (装備 道具 + 26 names) x2 styles, buy/sell panels, shop strings, 如月骨董品店 | ~77 |
+| Destination select | 000/007/007…159 | signboards 真神学園新聞部 / 如月骨董品店 / 真神学園旧校舎 (3 cells each, bright+dim), title logo pieces, 戻る, 移動先を選んでください | 27 |
+| Status / equipment / techniques / chapter results | 000/008/* | 成長グラフ 装飾品をはずす 説明 装備説明 装備変更 方陣技 技一覧 取消し 決定; chapter results 第 話 やり直し 合計獲得金額 倒した数 倒れた回数; panels 属性 種別 使用 発動条件, 射界 弱点 耐性 | 37 |
+| Save / load, chapter select | 000/009/010…286 | セーブ ロード, saving warning, overwrite dialog, 警告 はい いいえ, 剣風帖 plaque, 32 chapter cards (number + furigana + title baked into art, bright+dim) | 75 |
+| Brush-stroke calligraphy | 000/010/014…183 | 57 stroke pieces assembled at run time; check in game what they spell | 57? |
+| Viewing room (videos) | 000/011/012, 020, 024 | 真神學園視聴覚室; デモ有/無; デモ有無(朧綺譚タイトルでデモ再生) 再生 戻る; room names 3-C 生物室 講堂 音楽室 弓道場 旧校舎 オカルト研 職員室, 朧綺譚 logo | ~14 |
+| Side stories (外伝) menu | 000/012/009, 013, 017, 021 | 秘剣行 血脈 真心 雨月 月下之花 厄日 痕 戻る, 龍之刻, 綺譚 ロード 戻る; chapter-title glyph sheet 021#0 | ~15 |
+| Settings | 000/013/022, 027, 032 | 設定 戻る | 4 |
+| Epilogue-flag screen (debug?) | 000/014/* | 29 vertical name plates, エピローグフラグ なし, 感情変更+ セーブ フラグ切替 | 33 |
+| Staff roll | 000/016/003, 007, 011 | cast (character / voice actor), staff roles and names, songs, companies | 126 |
+| Old school building (dungeon) | 000/017/* | 旧校舎 真旧校舎 螺旋洞 セーブ 戻る; dialogs; 【勝利条件】; 履歴表示; history screen | 17 |
+| Music player | 000/018/017, 027, 037, 042 | 聴く 戻る; 自動演奏 演奏 再生 戻る 停止 | 9 |
+| Unlock dialog, quiz grades | 000/019/003…015 | 講堂で閲覧できる画像が追加されました; 不可 可 優 | 4 |
+| Gallery (auditorium) | 000/020/* | 戻る x2, 朧綺譚 logo (114); one vertical name plate per subfolder `132`-`166/002` (29 characters with romaji already on the plate, plus 鬼道編 / 東京魔人學園編 / 朧綺譚 chapter plates); text baked into CGs: graduation chalkboard (6 copies), festival stalls 氷 ソース, 商売繁盛 sign, magazine cover 150/078, Eri Amano's business card 159/086, 新聞 armband, title logo 162/234, letter 164/266, Ikebukuro Station signs, school plates, culture-festival notice 166/282. Each CG also has a thumbnail copy (45 cells, same text). Decide with the user which CG text is worth redrawing. | 83 + 45 thumbs |
+| Viewer / fortune / quiz menus | 000/021, 022, 023 | 観る 占う 戻る; 第壱部〈陽〉 第弐部〈陰〉 総合之部〈櫻之杜〉; 問題 セーブ 戻る | 10 |
+| Popup dialogs | 000/024/010…330 | dungeon multiplier popups (5), 37 方陣技 No.N「…」の発動条件を会得しました！, 19 警告 dialogs (shop, save, data link), はい いいえ | 65 |
+| Sakura grove | 000/025/011 | 桜之杜 戻る | 2 |
+| Save init / corrupt | 000/028/000 | データを初期化中です…, セーブデータが壊れていましたので… | 8 |
+| Name plates, profile entry, config, ADV buttons, kana index | 001/001/* | 26 character name plates (041); bag-full dialogs (045); 日付が存在しません (061); profile form 苗字 名前 あだ名 出身地 月 日生まれ 型 (069); keyboard bars 削除 取消 決定 切替 終了 (077-085); これでいいですか？ (089); tabs 漢字 ひらがな カタカナ 英数記号 終了 出身地 誕生月 誕生日 血液型 はい いいえ (099, 103); config 決定 自動送り 取消 音声 自動メッセージ送り (111); 自動 ログ 戻る (115, 119); kana-row headers (139, 152); 選択 取消 (144) | 126 |
+| Battle UI | 002/004/* | 残り, キャンセル, unit panel 射界 弱点 耐性, 20 terrain names, 戻る, victory 勝鬨之祝詠 + verse + 獲得金 報奨金 合計, 勝利條件達成!!, 鬪戦之間, stats 生命力 攻撃力 防御力 精神力, map banner 真神学園高校 体育館裏, 勝利条件 全ての敵を倒せ, 戦闘開始, 味方之行動 敵方之行動, 第 ターン, unit list tabs and help bars, 18 status labels x2, defeat 黄泉国行之詠 + verse | 82 |
+| Battle menus | 002/009/* | キャンセル コンフィグ ギブアップ 操作説明 条件確認 やり直し 集合 ターン終了 ユニット一覧, 設定 戻る, キャラクターウインドウ 技ウインドウ キャラクターの状態, 決定, 【勝利条件】, 道具 方陣技 移動 状態 待機 技, 警告 はい いいえ | 69 |
+| Event CGs | 000/026/* | pictures, no text | 0 |
+
+About 900 cells in total (many are normal/selected pairs of the same label).
+
+Recheck additions (correct tile pairing): 装備変更 button (000/008 000/041, 007/011, 3 styles); separate copies of
+the old-school-building dialogs in 000/017/024 #0-2 (same text as 000/024 #270/#280/#285, separate graphics);
+【勝利条件】 also in 000/017/044 and 002/009/004/005; 警告 battle frame 002/009/006/002; unit-list control strips
+002/004/016/008 #0-1; quiz stamp 優 is 000/019/015 (011 = 可, 007 = 不可); activity chips are 000/004/019.
+Pairing note: an NCER uses the NCGR right after it, else the one right before it (`cellsheet.sets`).
+
+## Font-drawn text outside the scenario scripts (not extracted yet)
+- Keyboard pages: `001/008/022`-`026` (Shift-JIS grids, rows separated by newlines).
+- Birthplace picker: 47 prefectures (data file to locate; likely `001/008/027`-`036`).
+- Birthday/blood-type screen: numbers 1-12, 1-31, A/B/O/AB.

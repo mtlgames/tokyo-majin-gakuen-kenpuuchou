@@ -197,16 +197,19 @@ def pair_glyph(path, pair, h):
     return render(rotate_cw(rows) if path == CAPTION else rows, 12, h)
 
 
-def patch_all(p, only=None, blank=()):
+def patch_all(p, only=None, blank=(), extra=None):
     """Add a glyph for every letter pair in glyphs.PAIRS to every text font (rotated in CAPTION).
     only: {pair: font paths} limits a pair to those fonts (fonts sit in RAM; too many glyphs crash the game).
-    blank: extra codes that get an empty 12-wide glyph (scratch cells the name hook draws into at run time)."""
+    blank: extra codes that get an empty 12-wide glyph (scratch cells the name hook draws into at run time).
+    extra: {code char: 12x12 stroke rows}, more hand-made cells (birthplace: condensed shi / chi)."""
     only = only or {}
     done = []
     for path, x in list(_text_fonts(p)):
         h = info(x)[1]
         new = {ord(ch): (pair_glyph(path, pair, h), 0, 12, 12) for pair, ch in glyphs.PAIRS.items()
                if pair not in only or path in only[pair]}
+        new.update({ord(ch): (render(rotate_cw(rows) if path == CAPTION else rows, 12, h), 0, 12, 12)
+                    for ch, rows in (extra or {}).items()})
         new.update({ord(ch): (render(['.' * 12] * 12, 12, h), 0, 12, 12) for ch in blank})
         pak.write(p, path, add_glyphs(x, new))
         done.append(path)

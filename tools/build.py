@@ -34,8 +34,9 @@ def patch(p):
     glossary = json.loads((ROOT / 'glossary.json').read_text('utf-8'))
     scenario.insert_all(p, ROOT / 'text', glossary['speakers'])   # assigns glyphs.PAIRS
     name_only, scratch = namehack.reserve_pairs()                    # player-name pairs: drawn at run time
-    namehack.patch_pak(p)                                            # English keyboard pages
-    print(f'{len(glyphs.PAIRS)} letter pairs; patched fonts:', font.patch_all(p, name_only, scratch))
+    namehack.patch_pak(p)                                            # keyboard pages, profile sprites, birthplace
+    fonts = font.patch_all(p, name_only, scratch, namehack.birthplace.font_extra())
+    print(f'{len(glyphs.PAIRS)} letter pairs; patched fonts:', fonts)
 
 
 def main():

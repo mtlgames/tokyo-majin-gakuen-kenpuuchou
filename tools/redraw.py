@@ -11,7 +11,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import nitro  # noqa: E402
 
-STYLES = {'stone': (1, 15), 'tab': (15, 5)}    # (ink, shadow) colour indices: stone panels, tabs
+# (ink, shadow, indices to erase): stone panels, form labels (light outline 14 too), tabs
+STYLES = {'stone': (1, 15, {1, 15}), 'form': (1, 15, {1, 14, 15}), 'tab': (15, 5, {15, 5})}
 SPACE = 3
 
 # (ncer, ncgr) leaf numbers in PAK (1, 1, n) -> list of (cell, box, text, align, style)
@@ -19,6 +20,9 @@ SPACE = 3
 TAB = (2, 2, 45, 13)
 TABS = ['A-Z', 'A-Z', 'A-Z', 'A-Z', 'End', 'Home', 'Month', 'Day', 'Blood']   # 終了 = End, as on the help bar
 REDRAWS = {
+    # profile form: #2 出身地 [box]; #3 [mm]月 [dd]日生まれ [blood]型 -> [mm] / [dd] Blood [blood]
+    (69, 70): [(2, (0, 0, 31, 15), 'Home', 'l', 'form'), (3, (32, 0, 47, 15), '/', 'c', 'form'),
+               (3, (80, 0, 127, 15), 'Blood', 'c', 'form'), (3, (160, 0, 176, 15), '', 'l', 'form')],
     (77, 78): [(0, (14, 5, 50, 17), 'Delete', 'l', 'stone'), (0, (62, 5, 98, 17), 'Cancel', 'l', 'stone'),
                (0, (110, 5, 145, 17), 'OK', 'l', 'stone'), (0, (157, 5, 186, 17), 'Tab', 'l', 'stone'),
                (0, (216, 5, 237, 17), 'End', 'l', 'stone')],
@@ -85,12 +89,11 @@ def cell_pixels(ncer, ncgr, cell):
 def draw(ncer, ncgr, cell, box, text, align, style):
     px = cell_pixels(ncer, ncgr, cell)
     x0, y0, x1, y1 = box
-    ink, shadow = STYLES[style]
-    erase = {ink, shadow}
+    ink, shadow, erase = STYLES[style]
     val = {k: v for k, (v, _) in px.items()}
     old = {(x, y) for (x, y), v in val.items() if x0 <= x <= x1 and y0 <= y <= y1 and v in erase}
     for y in range(y0, y1 + 1):
-        keep = [x for x in range(x0 - 8, x1 + 9) if (x, y) in val and (x, y) not in old]
+        keep = [x for x in range(x0, x1 + 1) if (x, y) in val and (x, y) not in old]   # not the frame outside
         for x in range(x0, x1 + 1):
             if (x, y) in old:
                 val[x, y] = val[min(keep, key=lambda k: abs(k - x)), y]

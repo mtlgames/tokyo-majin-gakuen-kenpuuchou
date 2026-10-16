@@ -15,6 +15,8 @@ import struct
 
 from keystone import KS_ARCH_ARM, KS_MODE_ARM, Ks
 
+import birthplace
+
 SAVE = 0x02188614
 SUR, GIV = SAVE + 0x33E1, SAVE + 0x33E8          # 7-byte kanji fields (no longer shown)
 SUR_R, GIV_R, NICK = SAVE + 0x33EF, SAVE + 0x33FC, SAVE + 0x3409   # 13-byte fields: the English names
@@ -69,6 +71,7 @@ def encode_name(text: str) -> bytes:
 
 SCRATCH = 16                   # blank glyphs per text font that the find hook draws name pairs into
 NAME_ONLY = {}                 # pair -> code: pairs only names use; drawn at run time, not stored in fonts
+ONLY = {}                      # NAME_ONLY as font.patch_all's `only` (pair -> no fonts); birthplace takes some out
 SCRATCH_CODES = []
 
 
@@ -90,7 +93,9 @@ def reserve_pairs() -> tuple[dict, list]:
     used = set(glyphs.PAIRS.values())
     SCRATCH_CODES[:] = [c for c in glyphs.POOL if ord(c) not in glyphs.RESERVED and c not in used][:SCRATCH]
     assert len(SCRATCH_CODES) == SCRATCH, 'pair code pool exhausted'
-    return {pair: set() for pair in NAME_ONLY}, SCRATCH_CODES
+    ONLY.clear()
+    ONLY.update({pair: set() for pair in NAME_ONLY})
+    return ONLY, SCRATCH_CODES
 
 
 def letter_rows(ch: str) -> bytes:
@@ -712,6 +717,7 @@ def patch_arm9(rom):
         _word(data, addr, SUR_R, SUR)
     for addr in (0x0209B6D8, 0x0206B47C, 0x0207ABE8, 0x0214D9C4):
         _word(data, addr, GIV_R, GIV)
+    birthplace.patch_arm9(data)
 
     main.data = bytes(data)
     itcm.data = bytes(idata)
@@ -734,6 +740,7 @@ def patch_pak(p):
     global LABEL_TILES
     LABEL_TILES = redraw.label_tiles(p)
     redraw.patch_pak(p)
+    birthplace.patch_pak(p, ONLY)
     for path, cols in KEYBOARD_FILES.items():
         rows = KEYBOARD[cols]
         assert all(len(r) == cols for r in rows), cols

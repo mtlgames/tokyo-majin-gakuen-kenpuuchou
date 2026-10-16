@@ -97,9 +97,20 @@ screen ("Tatsuma"), nickname screen ("Hi-chan"); typing "Kyouichi" packs to `Ky 
 - QA: right after the names, Maria's lines end in an R icon and ignore A/touch (also in the Japanese game);
   mash R (`--mash-key r`) to reach the nickname screen. States: `m14_sur.dst`, `m14_after_names.dst`.
 
-Still to do: check the other name displays (status, save list, 0x0206066C full name); birthplace list and
-birthday/blood-type screen (their tabs and help bars 081/085 are drawn but not seen in game yet; 069 #2/#3
-出身地 / 月 日生まれ 型 not done); odd-length names leave a half-cell gap before the next text ("Hiyuu -kun").
+- Birthplace (`tools/birthplace.py`, 2026-10-16): grid page (1,8,72) and arm9 table 0x02167398 in English,
+  default literals 0x020E1E98.. = Tokyo, form label "Home". The screen stores grid cells 5*col..+3 (leading `~`
+  dropped) at SAVE+0x3416; 0x02060A84 memcmp(9)s it against the table for the stat bonus, so entries are
+  <= 4 codes; six 9-letter names use a condensed shi/chi cell. Checked in game: Fukushima, Kagoshima, Mie,
+  Yamaguchi store bytes equal to their own table record. Value box draws cells 14 px apart (font spacing 2;
+  the spacing arg is unsigned, -2 broke it), so "Ka go shi ma" shows small gaps.
+- Birthday line: `[mm] / [dd] Blood [type]`; Month/Day/Blood tabs; digits are the game's full-width ones.
+- QA: after the nickname, R through the dialogue reaches the birthplace screen (A enters the grid, D-pad
+  moves, A picks, LEFT+A = Yes); R again reaches the birthday screen. States `m15_bp.dst`, `m15_bd.dst`.
+
+Still to do: the 7-byte kanji name fields (SAVE+0x33E1/+0x33E8) still hold 緋勇/龍麻 and feed 0x020B2838
+(status 0x0213D018, five 0x020B2AAC callers with 7-byte buffers incl. the save header 0x021885F8): those screens
+will show the Japanese name. Full name 0x0206066C not repointed. Odd-length names leave a half-cell gap before
+the next text ("Hiyuu -kun").
 
 ## Plan (option A)
 1. Names live in the 13-byte reading fields (12 letters as 6 pair codes); repoint `{pm}`/`{pn}` and the other

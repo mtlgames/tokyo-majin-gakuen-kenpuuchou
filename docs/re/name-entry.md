@@ -107,10 +107,21 @@ screen ("Tatsuma"), nickname screen ("Hi-chan"); typing "Kyouichi" packs to `Ky 
 - QA: after the nickname, R through the dialogue reaches the birthplace screen (A enters the grid, D-pad
   moves, A picks, LEFT+A = Yes); R again reaches the birthday screen. States `m15_bp.dst`, `m15_bd.dst`.
 
-Still to do: the 7-byte kanji name fields (SAVE+0x33E1/+0x33E8) still hold 緋勇/龍麻 and feed 0x020B2838
-(status 0x0213D018, five 0x020B2AAC callers with 7-byte buffers incl. the save header 0x021885F8): those screens
-will show the Japanese name. Full name 0x0206066C not repointed. Odd-length names leave a half-cell gap before
-the next text ("Hiyuu -kun").
+- Name markers (2026-10-16): the 7-byte kanji fields (SAVE+0x33E1/+0x33E8) feed 0x020B2838 (status
+  0x0213D018, five 0x020B2AAC callers with 7-byte buffers incl. the save header 0x021885F8). Their New Game
+  defaults (0x02170D70/78) are now one marker code each; `conv_hook` on the SJIS->UTF-16 converter 0x0201A848
+  (7 callers, all with src len* = 0) swaps a marker for the 13-byte English field. Checked: a debug build whose
+  surname default was the given-name marker prefilled "Tatsuma".
+- Honorific forms ({prNN}: 26 characters x 4 affinity levels, sprintf'd by 0x0207A0EC from 46 format strings
+  at 0x02171A34..): now from the marker fields, with ASCII formats in ITCM ("%s\x7f-kun", "\x7fSenpai"...).
+  After 0x7f, conv_hook folds ASCII letters into pair codes together with a half-filled last name cell, so
+  {pr26} shows "Hiyuu-kun" with no gap (checked in the s002-1480 warp tour). Game text uses ASCII letters as
+  control codes, so folding without the 0x7f start byte froze the game after New Game.
+
+Still to do: see the status screen and save list in game (needs a save past the prologue); the save list
+expands markers with the loaded profile's name, not the save's own. Full name 0x0206066C not checked. Dialogue
+{pm}/{pn} with an odd-length name still leaves a half-cell gap before the next text ("Hiyuu -kun" in script
+lines, which don't go through conv_hook).
 
 ## Plan (option A)
 1. Names live in the 13-byte reading fields (12 letters as 6 pair codes); repoint `{pm}`/`{pn}` and the other

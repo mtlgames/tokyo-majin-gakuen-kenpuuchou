@@ -29,6 +29,12 @@ DEFAULTS = {'sur': 'Hiyuu', 'giv': 'Tatsuma', 'nick': 'Hi-chan'}
 # the slot holds one of the three labels (OBJ VRAM is reallocated per screen; found in a nickname-screen dump).
 LABEL_VRAM = 0x06409400
 LABEL_TILES = {}               # 'sur'|'giv'|'nick' -> 256 bytes, set by patch_pak (redraw.label_tiles)
+# The 7-byte kanji fields (status, save header, ...: copied through 7-byte buffers) hold one marker code each;
+# `conv_hook` on the SJIS -> UTF-16 converter swaps a marker for the 13-byte English field.
+MARKERS = {}                   # 'sur'|'giv' -> code char, set by patch_pak
+CBUF = 160                     # expanded-string buffer (bytes) for conv_hook
+CONVERT = 0x0201A848          # (dst u16*, dst len*, src sjis*, src len*, ...); every caller passes src len* = 0
+KANJI_DEFAULTS = {0x02170D70: '緋勇', 0x02170D78: '龍麻'}   # 8-byte slots copied into SUR / GIV at New Game
 
 BLANK = ' '               # empty second half of a one-letter cell (own code, drawn like a space)
 UPPER = [chr(c) for c in range(65, 91)]
@@ -493,6 +499,223 @@ FIND_ROUTINES = """
     c_out:
         pop     {r4-r11, pc}
 """
+# SJIS -> UTF-16 converter hook (CONVERT entry). Copies a NUL-terminated SJIS source into p_cbuf when it holds
+# a name marker or a 0x7f: a marker becomes the 13-byte English field; 0x7f (only in FORMS strings; game text
+# uses ASCII letters as control codes) starts a run of ASCII letters folded into letter-pair codes, taking in
+# the half-filled last cell before it ("Hiyuu" + "-kun" -> Hi yu u- ku n). Registers: r4 src, r5 dst, r6 changed, r7 room, r8 in a letter run,
+# r9 original src, r10 pending FIRST index (-1 none), r11 last 2-byte code written (0 none).
+CONV_ROUTINES = """
+    conv_hook:
+        cmp     r3, #0
+        bne     ch_orig
+        cmp     r2, #0
+        beq     ch_orig
+        push    {r0, r1, r3-r11, lr}
+        mov     r9, r2
+        ldr     r5, p_cbuf
+        cmp     r2, r5
+        beq     ch_keep
+        mov     r4, r2
+        mov     r6, #0
+        ldr     r7, k_cmax
+        mov     r8, #0
+        mvn     r10, #0
+        mov     r11, #0
+    ch_loop:
+        ldrb    r0, [r4], #1
+        cmp     r0, #0
+        beq     ch_end
+        cmp     r0, #0x7f
+        beq     ch_start
+        cmp     r8, #0
+        beq     ch_byte
+        sub     r1, r0, #0x41
+        cmp     r1, #26
+        blo     ch_up
+        sub     r1, r0, #0x61
+        cmp     r1, #26
+        blo     ch_low
+        cmp     r0, #0x20
+        moveq   r2, #52
+        moveq   r3, #26
+        beq     ch_let
+        cmp     r0, #0x2d
+        moveq   r2, #53
+        moveq   r3, #27
+        beq     ch_let
+        cmp     r0, #0x27
+        moveq   r2, #54
+        moveq   r3, #28
+        beq     ch_let
+        b       ch_byte
+    ch_up:
+        mov     r2, r1
+        add     r3, r1, #30
+        b       ch_let
+    ch_low:
+        add     r2, r1, #26
+        mov     r3, r1
+        b       ch_let
+    ch_start:
+        mov     r8, #1
+        mov     r6, #1
+        cmp     r11, #0
+        beq     ch_loop
+        ldrb    r0, [r11]
+        ldrb    r1, [r11, #1]
+        orr     r0, r1, r0, lsl #8
+        bl      ch_findblank
+        cmp     r0, #0
+        blt     ch_loop
+        mov     r10, r0
+        mov     r5, r11
+        add     r7, r7, #2
+        mov     r11, #0
+        b       ch_loop
+    ch_let:
+        cmp     r10, #0
+        movlt   r10, r2
+        blt     ch_loop
+        mov     r0, #56
+        mul     r1, r10, r0
+        add     r1, r1, r3
+        bl      ch_sjget
+        cmp     r0, #0
+        beq     ch_bad
+        bl      ch_emit2
+        mvn     r10, #0
+        b       ch_loop
+    ch_bad:
+        bl      ch_flush
+        mov     r10, r2
+        b       ch_loop
+    ch_byte:
+        push    {r0}
+        bl      ch_flush
+        pop     {r0}
+        mov     r8, #0
+        sub     r1, r0, #0x81
+        cmp     r1, #0x1f
+        blo     ch_two
+        sub     r1, r0, #0xe0
+        cmp     r1, #0x1d
+        blo     ch_two
+        cmp     r7, #0
+        beq     ch_end
+        strb    r0, [r5], #1
+        sub     r7, r7, #1
+        mov     r11, #0
+        b       ch_loop
+    ch_two:
+        ldrb    r1, [r4], #1
+        cmp     r1, #0
+        beq     ch_end
+        orr     r0, r1, r0, lsl #8
+        ldr     r3, k_msur
+        cmp     r0, r3
+        ldreq   r12, lit_sur
+        beq     ch_name
+        ldr     r3, k_mgiv
+        cmp     r0, r3
+        ldreq   r12, lit_giv
+        beq     ch_name
+        bl      ch_emit2
+        b       ch_loop
+    ch_name:
+        mov     r6, #1
+    ch_nl:
+        ldrb    r0, [r12], #1
+        cmp     r0, #0
+        beq     ch_loop
+        ldrb    r1, [r12], #1
+        cmp     r1, #0
+        beq     ch_loop
+        orr     r0, r1, r0, lsl #8
+        bl      ch_emit2
+        b       ch_nl
+    ch_end:
+        bl      ch_flush
+        mov     r0, #0
+        strb    r0, [r5]
+        cmp     r6, #0
+        ldrne   r9, p_cbuf
+    ch_keep:
+        mov     r2, r9
+        pop     {r0, r1, r3-r11, lr}
+    ch_orig:
+        push    {r4-r11, lr}
+        ldr     pc, p_conv_body
+    ch_emit2:
+        cmp     r7, #2
+        bxlo    lr
+        lsr     r1, r0, #8
+        strb    r1, [r5], #1
+        strb    r0, [r5], #1
+        sub     r11, r5, #2
+        sub     r7, r7, #2
+        bx      lr
+    ch_flush:
+        cmp     r10, #0
+        bxlt    lr
+        push    {lr}
+        mov     r1, #56
+        mul     r0, r10, r1
+        add     r1, r0, #29
+        bl      ch_sjget
+        mvn     r10, #0
+        pop     {lr}
+        b       ch_emit2
+    ch_sjget:
+        ldr     r0, p_sjis
+        add     r0, r0, r1, lsl #1
+        ldrb    r1, [r0]
+        ldrb    r0, [r0, #1]
+        orr     r0, r0, r1, lsl #8
+        bx      lr
+    ch_findblank:
+        ldr     r1, p_sjis
+        add     r1, r1, #58
+        mov     r2, #0
+    fb_loop:
+        ldrb    r3, [r1]
+        ldrb    r12, [r1, #1]
+        orr     r3, r12, r3, lsl #8
+        cmp     r3, r0
+        moveq   r0, r2
+        bxeq    lr
+        add     r1, r1, #112
+        add     r2, r2, #1
+        cmp     r2, #55
+        blo     fb_loop
+        mvn     r0, #0
+        bx      lr
+"""
+# Honorific forms (sprintf formats of the address-form builder 0x0207A0EC; %s = a name field). ASCII letters:
+# conv_hook folds them into pairs at draw time.
+FORMS = {'%sくん': '%s-kun', '%sクン': '%s-kun', '%s君': '%s-kun', '%sく～ん': '%s-kuuun', '%sさん': '%s-san',
+         '%sサン': '%s-san', '%s様': '%s-sama', '%s先輩': '%s-senpai', '%sッち': '%s-cchi',
+         'センパイ': 'Senpai', 'ダーリン': 'Darling', 'アミーゴ': 'Amigo', 'お兄チャン': 'Onii-chan',
+         '師匠': 'Master', 'アニキ': 'Aniki', '先生': 'Sensei', 'ご主人様': 'Master'}
+FORM_POOL = (0x0207A0EC, 0x0207AD64)   # builder code + literal pools
+FORM_STRINGS = (0x02171A34, 0x02171C70)
+
+
+def sjis_pairs() -> bytes:
+    """[55][56] SJIS pair codes, big-endian (lead byte first), 0 where the pair is invalid."""
+    import glyphs
+    return b''.join(glyphs.PAIRS[a + b].encode('cp932') if valid(a, b) else b'\0\0' for a in FIRST for b in SECOND)
+
+
+def forms_blob() -> tuple[bytes, dict]:
+    """(NUL-terminated ASCII forms, {english: offset})."""
+    blob, off = b'', {}
+    for en in dict.fromkeys(FORMS.values()):
+        off[en] = len(blob)
+        text = en.replace('%s', '%s\x7f') if '%s' in en else '\x7f' + en     # 0x7f starts conv_hook folding
+        blob += text.encode('ascii') + b'\0'
+    return blob, off
+
+
 FIND_GLYPH = 0x0201060C
 
 
@@ -512,11 +735,15 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
         'p_lets': b''.join(letter_rows(' ' if c == BLANK else c) for c in SECOND),
         'p_scratch': b''.join(struct.pack('<H', ord(c)) for c in SCRATCH_CODES),
         'p_labels': b''.join(LABEL_TILES[k] for k in ('sur', 'giv', 'nick')),
+        'p_cbuf': bytes(CBUF),
+        'p_sjis': sjis_pairs(),
+        'p_forms': forms_blob()[0],
     }
+    msur, mgiv = (int.from_bytes(MARKERS[k].encode('cp932'), 'big') for k in ('sur', 'giv'))
     # keystone: no `ldr rX, =imm` pools and no `@` comments, so literals are labelled words. Data whose
     # address the code needs sits after the code at offsets computed in a first pass.
     entries = ('enter_sur', 'enter_giv', 'enter_nick', 'get_target', 'prefill', 'done_wrap', 'del_hook',
-               'find_hook')
+               'find_hook', 'conv_hook')
 
     def source(addr):
         lits = '\n'.join(f'    {k}: .word {addr.get(k, 0):#x}' for k in data)
@@ -597,6 +824,7 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
         cmp     r1, #0x100
         blo     lb_copy
         pop     {{r4-r6, pc}}
+    {CONV_ROUTINES}
     {ROUTINES}
     {FIND_ROUTINES}
     target:       .word {NICK:#x}
@@ -619,6 +847,10 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
     k_2019:       .word 0xffff
     k_3000:       .word 0x3000
     k_label_vram: .word {LABEL_VRAM:#x}
+    k_msur:       .word {msur:#x}
+    k_mgiv:       .word {mgiv:#x}
+    k_cmax:       .word {CBUF - 1}
+    p_conv_body:  .word {CONVERT + 4:#x}
     """
 
     n = len(asm(source({}), base))
@@ -632,6 +864,7 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
     for v in data.values():
         blob += v + b'\0' * (-len(v) % 4)
     syms = {e: base + 4 * i for i, e in enumerate(entries)}
+    syms['forms'] = addr['p_forms']
     for k in ('sur', 'giv', 'nick'):
         syms['def_' + k] = base + len(blob)
         blob += defaults[k] + b'\0' * (-len(defaults[k]) % 4)
@@ -652,6 +885,7 @@ def _code(data: bytearray, addr: int, new: bytes, expect: bytes):
 
 
 def patch_arm9(rom):
+    import glyphs
     a9 = rom.loadArm9()
     main = next(s for s in a9.sections if s.ramAddress == 0x02000000)
     itcm = next(s for s in a9.sections if s.ramAddress == ITCM_LO)
@@ -712,12 +946,33 @@ def patch_arm9(rom):
     _word(data, 0x0205CB70, s['def_sur'], 0x02170D80)
     _word(data, 0x0205CB74, s['def_giv'], 0x02170D88)
     _word(data, 0x0205CB78, s['def_nick'], 0x02170D90)
-    # name displays: kanji fields -> English fields
-    for addr in (0x0209B6D4, 0x0206B478, 0x0207ABE0, 0x020AF7A0, 0x0214D9CC):
+    # name displays: kanji fields -> English fields (the address-form builder 0x0207ABE0/E8 keeps the
+    # marker fields: its 13-byte forms are name + honorific)
+    for addr in (0x0209B6D4, 0x0206B478, 0x020AF7A0, 0x0214D9CC):
         _word(data, addr, SUR_R, SUR)
-    for addr in (0x0209B6D8, 0x0206B47C, 0x0207ABE8, 0x0214D9C4):
+    for addr in (0x0209B6D8, 0x0206B47C, 0x0214D9C4):
         _word(data, addr, GIV_R, GIV)
     birthplace.patch_arm9(data)
+    # kanji name fields: markers instead of 緋勇 / 龍麻; the converter expands them
+    assert not set(MARKERS.values()) & set(glyphs.PAIRS.values()), 'a later pair took a marker code'
+    _code(data, CONVERT, asm(f'b {s["conv_hook"]:#x}', CONVERT), asm('push {r4-r11, lr}', CONVERT))
+    for (addr, old), k in zip(KANJI_DEFAULTS.items(), ('sur', 'giv')):
+        _code(data, addr, MARKERS[k].encode('cp932').ljust(8, b'\0'), old.encode('cp932').ljust(8, b'\0'))
+    # honorific forms -> ASCII copies in ITCM
+    _, off = forms_blob()
+    lo, hi = FORM_STRINGS
+    n = 0
+    for o in range(FORM_POOL[0] - 0x02000000, FORM_POOL[1] - 0x02000000, 4):
+        ptr = struct.unpack_from('<I', data, o)[0]
+        if lo <= ptr < hi:
+            p = ptr - 0x02000000
+            ja = bytes(data[p:data.index(b'\0', p)]).decode('cp932')
+            if ja in FORMS:
+                struct.pack_into('<I', data, o, s['forms'] + off[FORMS[ja]])
+                n += 1
+            else:
+                assert ja == '%s', ja
+    assert n == 46, n          # every non-%s format in 0x02171A34.. is referenced once from these pools
 
     main.data = bytes(data)
     itcm.data = bytes(idata)
@@ -734,13 +989,22 @@ KEYBOARD = {
 KEYBOARD_FILES = {(1, 8, 22): 11, (1, 8, 23): 17, (1, 8, 24): 11, (1, 8, 25): 17, (1, 8, 26): 17}
 
 
+def font_extra() -> dict:
+    """Hand-made font cells: birthplace shi/chi, blank name markers (drawn only if a path skips the hook)."""
+    return {**birthplace.font_extra(), **{c: ['.' * 12] * 12 for c in MARKERS.values()}}
+
+
 def patch_pak(p):
+    import glyphs
     import pak
     import redraw
     global LABEL_TILES
     LABEL_TILES = redraw.label_tiles(p)
     redraw.patch_pak(p)
     birthplace.patch_pak(p, ONLY)
+    used = set(glyphs.PAIRS.values()) | set(SCRATCH_CODES) | set(birthplace.TRIPLES.values())
+    free = (c for c in glyphs.POOL if ord(c) not in glyphs.RESERVED and c not in used)
+    MARKERS.update({k: next(free) for k in ('sur', 'giv')})
     for path, cols in KEYBOARD_FILES.items():
         rows = KEYBOARD[cols]
         assert all(len(r) == cols for r in rows), cols

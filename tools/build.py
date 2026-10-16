@@ -35,7 +35,7 @@ def patch(p):
     scenario.insert_all(p, ROOT / 'text', glossary['speakers'])   # assigns glyphs.PAIRS
     name_only, scratch = namehack.reserve_pairs()                    # player-name pairs: drawn at run time
     namehack.patch_pak(p)                                            # keyboard pages, profile sprites, birthplace
-    fonts = font.patch_all(p, name_only, scratch, namehack.birthplace.font_extra())
+    fonts = font.patch_all(p, name_only, scratch, namehack.font_extra())
     print(f'{len(glyphs.PAIRS)} letter pairs; patched fonts:', fonts)
 
 

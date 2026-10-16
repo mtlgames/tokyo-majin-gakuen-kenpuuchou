@@ -35,4 +35,5 @@ Skill: translate-retro-game (.claude/skills/translate-retro-game/SKILL.md). Read
 ## Status
 - Done: PAK/LZ11 round-trip, extract, digraph font, s002 prologue fully translated (1526 msgs, validate clean), boot-tested in DeSmuME.
 - QA 2026-10-15: s002 toured in DeSmuME (~880 boxes), no overflow. Fixed: vertical captions (font (1,8,17), rotated pairs; max 14 cells), tilde glyph.
-- Next: user playtests the prologue. Then specs for the remaining 105 scripts, menus, videos, release packaging. Open: opening vertical red narration is Japanese (not in scenario scripts); player-name variables ({pm}, {pr01}...) show the Japanese default name.
+- Next: user playtests the prologue. Then specs for the remaining 105 scripts, menus, videos, release packaging. Open: opening vertical red narration is Japanese (not in scenario scripts).
+- Done 2026-10-16: English name entry, profile screens, birthplace/birthday, name markers + honorific forms ({pm}, {prNN}); details and remaining checks in docs/re/name-entry.md.

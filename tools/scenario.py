@@ -138,7 +138,7 @@ def _cli():
     import build
     _, p = build.load()
     if sys.argv[1] == 'extract':
-        out = build.ROOT / 'text' / 'ja'
+        out = build.ROOT / 'script' / 'ja'
         out.mkdir(parents=True, exist_ok=True)
         for _, sid, data in scripts(p):
             msgs = [asdict(m) for m in parse(data, sid)]

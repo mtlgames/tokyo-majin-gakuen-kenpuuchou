@@ -1,7 +1,7 @@
 """Debug build that warps New Game to any scenario script, optionally to a message inside it.
 
     .venv/Scripts/python -X utf8 tools/debug/warp.py --list
-    .venv/Scripts/python -X utf8 tools/debug/warp.py s004 [--at s004-0020] [--run 6000] [-o out/debug.nds]
+    .venv/Scripts/python -X utf8 tools/debug/warp.py s004 [--at s004-0020] [--run 6000] [-o build/debug.nds]
 
 New Game plays script pair (s002 text, 003 flow). This copies the chosen pair (translated
 text included) over that slot. --at turns every earlier message and wait into a 'w1' no-op,
@@ -54,7 +54,7 @@ def warp(p, sid: str, mid: str | None = None):
 def scene_list(p):
     for _, sid, data in scenario.scripts(p):
         msgs = scenario.parse(data, sid)
-        en = (build.ROOT / 'text' / 'en' / f'{sid}.json').exists()
+        en = (build.ROOT / 'script' / 'en' / f'{sid}.json').exists()
         first = msgs[0].text.split('\n')[0] if msgs else ''
         print(sid, f'{len(msgs):5d} msgs', 'EN' if en else 'ja', msgs[0].speaker if msgs else '', first)
 

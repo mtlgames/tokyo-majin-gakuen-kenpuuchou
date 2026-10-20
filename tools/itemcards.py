@@ -8,8 +8,8 @@ Each card is a grey plate with a repeating texture, black letters with a white (
 the per-pixel most common colour over all cards; the name (up to the stats) and the description are wiped
 repainted with it and the English is drawn with font/latin.txt.
 
-    .venv/Scripts/python -X utf8 tools/itemcards.py extract   -> text/ja/items.json
-    .venv/Scripts/python -X utf8 tools/itemcards.py check [FILE] -> text/en/items.json (or FILE's items) fit
+    .venv/Scripts/python -X utf8 tools/itemcards.py extract   -> script/ja/items.json
+    .venv/Scripts/python -X utf8 tools/itemcards.py check [FILE] -> script/en/items.json (or FILE's items) fit
     .venv/Scripts/python -X utf8 tools/itemcards.py [OUT_DIR] -> before/after PNG sheets for review
 """
 import json
@@ -25,7 +25,7 @@ import pak  # noqa: E402
 import redraw  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-JA, EN = ROOT / 'text' / 'ja' / 'items.json', ROOT / 'text' / 'en' / 'items.json'
+JA, EN = ROOT / 'script' / 'ja' / 'items.json', ROOT / 'script' / 'en' / 'items.json'
 GROUPS = ((1, 3), (1, 4))
 FIRST_4 = 148                      # first item in (1, 4)
 COUNT = 283

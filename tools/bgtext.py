@@ -1,5 +1,5 @@
 """English text in full-screen pictures: chapter title cards and transition screens (dates, times, poems,
-the opening feng-shui narration, end-of-part credits). Text: text/bgtext.json.
+the opening feng-shui narration, end-of-part credits). Text: script/bgtext.json.
 
 Pictures are 256x192 8bpp linear, stored as a palette file (u32 count + BGR555 colours), a 256x128 top half
 and a 256x64 bottom half (each with a 12-byte header). Transition screens are triplets in PAK (1, 5, group):
@@ -22,7 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pak  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-SPEC = ROOT / 'text' / 'bgtext.json'
+SPEC = ROOT / 'script' / 'bgtext.json'
 FONTS = str(ROOT / 'font') + '/'
 SCREENS = (1, 5)
 CARDS = (1, 6, 90)

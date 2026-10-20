@@ -76,8 +76,8 @@ Known layout limits: turn counter reads "1 Turn"; status panel name order is sur
 
 ## Font-drawn text outside the scenario scripts
 Done: keyboard pages, birthplace grid (tools/birthplace.py), system dialogs (2,9,6,36) (tools/sysmsg.py,
-text/sysmsg_en.txt). Letter pairs are drawn at run time (name-entry.md), so new text no longer grows the fonts.
-Done 2026-10-21: encyclopedia (1,7,*), 276 articles + index lists (tools/encyclopedia.py, text/en/encyclopedia.json);
+script/sysmsg_en.txt). Letter pairs are drawn at run time (name-entry.md), so new text no longer grows the fonts.
+Done 2026-10-21: encyclopedia (1,7,*), 276 articles + index lists (tools/encyclopedia.py, script/en/encyclopedia.json);
 romaji kana tabs/row buttons 001/001/139, 152 (gfx/a_encyclopedia.json). Opened from the cloud icon in the dialogue
 touch menu (3D, invisible headless). Per-article max scroll is counted at run time; 80 rows tested.
 Not done (each needs extraction + translation):
@@ -88,7 +88,7 @@ Not done (each needs extraction + translation):
   (0,17,96/97); voice captions (0,18,*); (0,26,25).
 
 ## Full-screen pictures: chapter cards and transition screens (done 2026-10-21)
-`tools/bgtext.py` + `text/bgtext.json` (English titles, poems, dates; the `ja` fields are the transcription).
+`tools/bgtext.py` + `script/bgtext.json` (English titles, poems, dates; the `ja` fields are the transcription).
 Preview: `.venv/Scripts/python -X utf8 tools/bgtext.py` -> before/after sheets in work/qa/bgtext.
 - Format: 256x192 8bpp linear = palette file (u32 count + BGR555) + 256x128 top + 256x64 bottom (12-byte
   headers). Script `bgNNNN` pictures sit in (1, 5, group) as triplets; `chNNNNN` images in (1, 6, group) with
@@ -106,7 +106,7 @@ Not surveyed: text over bright pictures in (1,5,*) (the scan picked mostly-black
 ## Item cards (done 2026-10-21)
 (1,3) items 0-147 and (1,4) items 148-282: 256x128 8bpp pictures (rows 0-75 show) + 32-colour palettes.
 Name (with ruby) and description are baked in; the same Japanese is text in the item table (3,4,0) and in
-(0,6,230,item,4). `tools/itemcards.py`: extract -> text/ja/items.json, English in text/en/items.json, `check`
+(0,6,230,item,4). `tools/itemcards.py`: extract -> script/ja/items.json, English in script/en/items.json, `check`
 lints widths (name up to the stats, description 4 rows of 202 px). Not checked in-game yet: the shop and
 equipment screens need the field menu, which warp.py doesn't reach. The talisman art on 符 items keeps its kanji.
 The item table names (3,4,0) and the text descriptions (0,6,230) are still Japanese wherever the game prints them.

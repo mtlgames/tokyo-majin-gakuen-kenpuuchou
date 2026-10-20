@@ -1,4 +1,4 @@
-"""Check text/en/*.json against text/ja and glossary.json. Usage: .venv/Scripts/python tools/validate.py"""
+"""Check script/en/*.json against script/ja and glossary.md. Usage: .venv/Scripts/python tools/validate.py"""
 import json
 import sys
 from pathlib import Path
@@ -7,6 +7,13 @@ import glyphs
 import scenario
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def speakers(path=ROOT / 'glossary.md') -> dict:
+    """JP -> EN speaker tags: the first two columns of the glossary's Speakers table."""
+    sec = path.read_text('utf-8').split('\n## Speakers\n', 1)[1].split('\n## ', 1)[0]
+    rows = [[c.strip() for c in line.strip('|').split('|')] for line in sec.splitlines() if line.startswith('|')]
+    return {r[0]: r[1] for r in rows[2:]}             # skip header and |---| rows
 
 
 def check(ja: list, en: dict, speakers: dict) -> list:
@@ -21,7 +28,7 @@ def check(ja: list, en: dict, speakers: dict) -> list:
             problems.append(f'{mid}: name tokens differ from Japanese: {glyphs.TOKEN.findall(m["text"])}')
             continue
         if m['speaker'] and m['speaker'] not in speakers:
-            problems.append(f'{mid}: speaker {m["speaker"]} missing from glossary.json')
+            problems.append(f'{mid}: speaker {m["speaker"]} missing from glossary.md')
             continue
         try:
             scenario.encode(scenario.Message(**m), text, speakers)
@@ -31,12 +38,12 @@ def check(ja: list, en: dict, speakers: dict) -> list:
 
 
 def main():
-    speakers = json.loads((ROOT / 'glossary.json').read_text('utf-8'))['speakers']
+    tags = speakers()
     problems, total = [], 0
-    for f in sorted((ROOT / 'text' / 'en').glob('s*.json')):
+    for f in sorted((ROOT / 'script' / 'en').glob('s*.json')):
         en = json.loads(f.read_text('utf-8'))
-        ja = json.loads((ROOT / 'text' / 'ja' / f.name).read_text('utf-8'))
-        problems += check(ja, en, speakers)
+        ja = json.loads((ROOT / 'script' / 'ja' / f.name).read_text('utf-8'))
+        problems += check(ja, en, tags)
         total += len(en)
     import encyclopedia
     for k, v in json.loads(encyclopedia.EN.read_text('utf-8')).items():

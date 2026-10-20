@@ -1,10 +1,10 @@
 """ROM -> patched ROM -> xdelta.  Usage: .venv/Scripts/python tools/build.py"""
-import json
 from pathlib import Path
 
 import ndspy.rom
 
 import bgtext
+import check_rom
 import emotions
 import encyclopedia
 import itemcards
@@ -14,9 +14,10 @@ import namehack
 import pak
 import scenario
 import sysmsg
+import validate
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / 'out'
+OUT = ROOT / 'build'
 
 
 def rom_path() -> Path:
@@ -36,8 +37,7 @@ import subprocess
 
 def patch(p):
     glyphs.RESERVED = font.used_codes(p)          # pair codes must not collide with real glyphs
-    glossary = json.loads((ROOT / 'glossary.json').read_text('utf-8'))
-    scenario.insert_all(p, ROOT / 'text', glossary['speakers'])   # assigns glyphs.PAIRS
+    scenario.insert_all(p, ROOT / 'script', validate.speakers())     # assigns glyphs.PAIRS
     sysmsg.patch(p)                                                  # system dialogs
     encyclopedia.patch(p)                                            # dictionary (bottom screen)
     emotions.patch(p)                                                # emotion-cube icons
@@ -51,6 +51,7 @@ def patch(p):
 
 
 def main():
+    check_rom.check()
     rom, p = load()
     patch(p)
     namehack.patch_arm9(rom)

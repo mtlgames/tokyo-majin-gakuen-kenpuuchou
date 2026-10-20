@@ -25,5 +25,10 @@ def test_bad_char():
     assert 'unsupported' in validate.check(JA, {'s999-0001': '{pm} あ'}, SP)[0]
 
 
+def test_glossary_speakers():
+    sp = validate.speakers()
+    assert sp['京一'] == 'Kyouichi' and sp['杏子・小蒔'] == 'Kyouko & Komaki' and 'JP' not in sp and '---' not in sp
+
+
 if __name__ == '__main__':
     util.run(globals())

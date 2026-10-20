@@ -1,6 +1,6 @@
 """System dialogs (battle confirmations, warnings, hints): PAK (2,9,6,36), 267 slots of 80 bytes, one
 Shift-JIS line each (NUL padded), three slots per dialog, each line centred in 21 cells with U+3000.
-English comes from text/sysmsg_en.txt ("N | line1 | line2 | line3"), letter pairs as in dialogue; `%s` is
+English comes from script/sysmsg_en.txt ("N | line1 | line2 | line3"), letter pairs as in dialogue; `%s` is
 filled in by the game (a number, one cell).
 """
 from pathlib import Path
@@ -9,7 +9,7 @@ import glyphs
 
 PATH = (2, 9, 6, 36)
 SLOT, CELLS, ICON = 80, 21, 3
-SRC = Path(__file__).resolve().parent.parent / 'text' / 'sysmsg_en.txt'
+SRC = Path(__file__).resolve().parent.parent / 'script' / 'sysmsg_en.txt'
 
 
 def load() -> dict:

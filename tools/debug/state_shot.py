@@ -1,6 +1,6 @@
 """Screenshots from a user's DeSmuME savestate, headless (QA fork).
 
-Usage: .venv/Scripts/python -X utf8 tools/debug/state_shot.py STATE.dst OUTDIR "6 t18,23;60 - list;6 t150,41;90 - page" [--rom out/tmgk-en.nds]
+Usage: .venv/Scripts/python -X utf8 tools/debug/state_shot.py STATE.dst OUTDIR "6 t18,23;60 - list;6 t150,41;90 - page" [--rom build/tmgk-en.nds]
 Each step: frames, then `tX,Y` (touch the bottom screen for those frames), `kA` (hold a key) or `-`, then an
 optional shot name. The screen stays grey after the load until the first input.
 The ROM may be newer than the state: files read after the load come from it, but RAM/ITCM code stays the state's.
@@ -29,7 +29,7 @@ def main():
     ap.add_argument('state')
     ap.add_argument('out')
     ap.add_argument('steps')
-    ap.add_argument('--rom', default=str(ROOT / 'out' / 'tmgk-en.nds'))
+    ap.add_argument('--rom', default=str(ROOT / 'build' / 'tmgk-en.nds'))
     a = ap.parse_args()
     out = Path(a.out).resolve()
     out.mkdir(parents=True, exist_ok=True)

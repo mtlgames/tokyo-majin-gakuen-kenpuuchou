@@ -6,7 +6,7 @@ Per kana row (あ行, い行, ...): two index lists, then that row's articles. A
 Article: '【title】　reading' row, then body rows of 18 cells, U+3000 padded, '\n' between rows.
 Extract joins wrapped rows into paragraphs (a padded row ends a paragraph).
 
-English: text/en/encyclopedia.json {"NNN": {"title", "reading", "body", "list"?}}, NNN = leaf index.
+English: script/en/encyclopedia.json {"NNN": {"title", "reading", "body", "list"?}}, NNN = leaf index.
 `list` is the index-list name when the title is wider than 10 cells; paragraphs in body are split by '\n'.
 """
 import json
@@ -30,7 +30,7 @@ FILL, FILL_END, VIEW_ROWS = 0x020F6C90, 0x020F7244, 7
 SCROLL = bytearray(1500)               # set by patch(), written by patch_arm9()
 FW = '　'
 ROOT = glyphs.LATIN_TXT.parent.parent
-JA, EN = ROOT / 'text' / 'ja' / 'encyclopedia.json', ROOT / 'text' / 'en' / 'encyclopedia.json'
+JA, EN = ROOT / 'script' / 'ja' / 'encyclopedia.json', ROOT / 'script' / 'en' / 'encyclopedia.json'
 
 
 def leaves(p) -> list:

@@ -50,8 +50,9 @@
   "《力》": "<Power>",
   "鬼道": "Kidou (Demon Path)",
   "龍脈": "Dragon Vein",
+  "先生": "-sensei (マリア先生 / マリアせんせ = Maria-sensei; bare せんせ = sensei; never Ms./Mr./teach)",
   "愛": "Love", "喜": "Joy", "悲": "Sorrow", "怒": "Anger",
   "友": "Friendship", "冷": "Cold", "悩": "Worry", "同": "Sympathy"
  },
- "notes": "Keep Japanese flavor: honorifics (-kun/-san/-senpai/-sensei), given name first (Tatsuma Hiyuu), anime romanization (Kyouichi, Daigo). Characters address each other as in Japanese (Misato is called by surname, Komaki by given name). Technique names romanized, English gloss when helpful. Speaker tags keep the name the Japanese tag uses."
+ "notes": "Anime-fansub style (user ruling 2026-10-20): keep address terms as romaji: nee-chan, onee-san, onii-chan, -chan, Senpai, sensei, honorifics on nicknames (転校生クン = Transfer-kun); family nouns stay English (お姉さんか妹 = older or younger sister). Keep Japanese flavor: honorifics (-kun/-san/-senpai/-sensei), given name first (Tatsuma Hiyuu), anime romanization (Kyouichi, Daigo). Characters address each other as in Japanese (Misato is called by surname, Komaki by given name). Technique names romanized, English gloss when helpful. Speaker tags keep the name the Japanese tag uses."
 }

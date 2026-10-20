@@ -66,7 +66,9 @@ def run(rom: str, name: str, frames: int):
     route = out / 'route.txt'
     # alternate tap heights: y=93 starts the title and advances text, y=55 hits the top item of floor menus
     route.write_text(f'{3 * TAP} -\n' + f'6 t128,93\n{TAP - 6} -\n6 t128,55\n{TAP - 6} -\n' * (frames // TAP // 2))
-    emu = build.ROOT / '.claude' / 'skills' / 'translate-retro-game' / 'scripts' / 'emu.py'
+    # skill now ships as the translate-retro-game plugin (marketplace checkout auto-updates)
+    emu = (Path.home() / '.claude' / 'plugins' / 'marketplaces' / 'retro-translation' / 'skills'
+           / 'translate-retro-game' / 'scripts' / 'emu.py')
     subprocess.run([sys.executable, '-X', 'utf8', str(emu), rom, '--out', str(out), '--route', str(route),
                     '--shot-every', str(TAP), '--sheet', '--timeout', str(max(300, frames // 20))],
                    check=True, cwd=build.ROOT)   # one shot per box, just before its tap

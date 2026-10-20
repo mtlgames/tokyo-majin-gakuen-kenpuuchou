@@ -83,11 +83,13 @@ screen ("Tatsuma"), nickname screen ("Hi-chan"); typing "Kyouichi" packs to `Ky 
 - Keyboard pages 001/008/022-026 hold Ａ-Ｚ, ・ (space), －. Mode 0 (kanji picker) is never entered.
 - `norm` (every frame, via the is-done wrapper) folds typed letters into pair cells with automatic capitals and
   squeezes out empty cells; `del_hook` (backspace body 0x020EE460) removes one letter.
-- Name-only pairs (~1,080) have codes but no font glyphs: `find_hook` on NNS_G2dFontFindGlyphIndex (0x0201060C)
-  draws them into 16 rotating blank scratch glyphs per text font. Adding them to the fonts instead crashed the game
-  at New Game: the dialogue font (1,8,12) is resident and the heap has no room for ~46 KB more. The same ceiling
-  will hit dialogue pairs as more scripts are translated; the run-time compositor can take those over too.
-- `{pm}` / `{pn}` and 7 other name readers point at the 13-byte fields. ITCM block: ~15.8 KB of 32 KB.
+- No letter pair has a font glyph (since 2026-10-16, second session): `find_hook` on NNS_G2dFontFindGlyphIndex
+  (0x0201060C) binary-searches every pair code (`pair_tables`) and draws the pair into the next of 64 rotating
+  blank scratch glyphs of that font, turned 90 degrees when CGLP flags bit 0 is set (caption font (1,8,17), also
+  (0,26,24)). Fonts in RAM crashed the game when they grew: ~1,080 name pairs at New Game (the dialogue font
+  (1,8,12) is resident), later 50 system-dialog pairs. Each font now grows by 64 glyphs (~2.8 KB) instead of one
+  glyph per pair. Checked from cold boot: name screen, s002 dialogue tour, vertical caption.
+- `{pm}` / `{pn}` and 7 other name readers point at the 13-byte fields. ITCM block: ~24.8 KB of 30 KB free.
 - Savestates keep the old code in RAM: test hacks from a cold boot.
 - Sprites (`tools/redraw.py`, 2026-10-16): help bars 077/081/085 (Delete Cancel OK Tab End), confirm box 089
   (Is this OK? Yes No), tabs 099/103 (A-Z x4, End, Home, Month, Day, Blood, Yes, No). Field label 069 #1 is
@@ -119,9 +121,15 @@ screen ("Tatsuma"), nickname screen ("Hi-chan"); typing "Kyouichi" packs to `Ky 
   control codes, so folding without the 0x7f start byte froze the game after New Game.
 
 Still to do: see the status screen and save list in game (needs a save past the prologue); the save list
-expands markers with the loaded profile's name, not the save's own. Full name 0x0206066C not checked. Dialogue
-{pm}/{pn} with an odd-length name still leaves a half-cell gap before the next text ("Hiyuu -kun" in script
-lines, which don't go through conv_hook).
+expands markers with the loaded profile's name, not the save's own. Full name 0x0206066C not checked.
+
+Half cells (2026-10-20): an odd name or odd text segment ends on a BLANK-half cell (BLANK = glyphs.PAD, U+2002;
+dialogue used to pad with a real space). `find_hook` sets that scratch glyph's CWDH advance to 6 (else 12), which
+NNS DrawString (0x02011F70, instant draw after a tap) steps by; the typewriter places character `col` at
+`col * 12` (0x0209E11C row 1 buffer box+0x2E, 0x0209E360 row 2 buffer box+0x88), now `tw_x1`/`tw_x2` = the sum
+of advances before it. Row 2's indent under an odd speaker tag ends with a ' '+PAD cell (scenario.encode).
+Checked in warp tours: "Hey, Hiyuu!", "Hiyuu-kun moved", "Ooh, Hi-chan, huh?", row 2 aligned, typewriter and
+instant draw alike.
 
 ## Plan (option A)
 1. Names live in the 13-byte reading fields (12 letters as 6 pair codes); repoint `{pm}`/`{pn}` and the other

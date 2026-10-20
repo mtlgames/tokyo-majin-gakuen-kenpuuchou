@@ -7,7 +7,6 @@ Inline codes: l<base>(<reading>) ruby; pm / pn / pa / prNN name variables.
 Some lines end in '\r\r\n'; that extra '\r' is kept as Message.eol.
 """
 import json
-import math
 import re
 import sys
 from dataclasses import asdict, dataclass
@@ -88,20 +87,25 @@ def encode(m: Message, en: str, speakers: dict) -> list:
             raise ValueError(f'{m.id}: caption is {glyphs.width(en) // glyphs.FW_PX} cells, column holds '
                              f'{CAPTION_PX // glyphs.FW_PX}')
         return [b'fi' + glyphs.encode(en) + b'foc' + m.eol.encode()]
-    tag, indent = b'', 0
+    tag, indent = b'', b''
+    tag_px = 0
     if m.kind == 'dialog':
         name = speakers[m.speaker]
         tag = b'[ ' + glyphs.encode(name) + b' ]'
-        indent = math.ceil((glyphs.width(name) + TAG_EXTRA_PX) / glyphs.FW_PX)
+        # an odd name ends on a 6 px PAD cell: row 2 gets the same half cell (' ' + PAD) to stay aligned
+        tag_px = TAG_EXTRA_PX + glyphs.FW_PX // 2 * len(glyphs.normalize(name))
+        indent = (FW_SPACE * (tag_px // glyphs.FW_PX)).encode('cp932')
+        if tag_px % glyphs.FW_PX:
+            indent += glyphs.pair_code(' ' + glyphs.PAD).encode('cp932')
     try:
-        rows = glyphs.wrap(en, ROW_PX - indent * glyphs.FW_PX)
+        rows = glyphs.wrap(en, ROW_PX - tag_px)
     except ValueError as e:
         raise ValueError(f'{m.id}: {e}') from None
     if len(rows) > MAX_ROWS:
         raise ValueError(f'{m.id}: needs {len(rows)} rows, box holds {MAX_ROWS}')
     out = []
     for k, row in enumerate(rows):
-        head = tag if k == 0 else (FW_SPACE * indent).encode('cp932')
+        head = tag if k == 0 else indent
         tail = b'r' if k < len(rows) - 1 else (m.end + m.eol).encode()
         out.append(head + glyphs.encode(row) + tail)
     return out

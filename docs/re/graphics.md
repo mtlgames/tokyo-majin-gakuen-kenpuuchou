@@ -70,13 +70,16 @@ Not redrawn (need art or a decision):
 - Kana index 001/001/139, 152 (kanji picker, unreachable in the English build); calligraphy strokes 000/010.
 - Logos (title, 剣風帖 plaques, 朧綺譚), CGs and thumbnails.
 - 12 terrain names in 16-px slots (002/004), battle list tabs 全て 仲間 敵.
+Done 2026-10-20: emotion-input cubes (3D, bottom screen during choices) show icons instead of 愛 同 怒 悲 悩 冷 友 喜
+(user ruling: icons). Faces are 16x16 2bpp textures (1, 9, 097-122, 1, 5 or 6), three copies each; tools/emotions.py
+draws heart, rings, flame, drop, spiral, snowflake, two figures, smiley.
 Known layout limits: turn counter reads "1 Turn"; status panel name order is surname first; staff roll uses
 "G. Family" where a name doesn't fit the Japanese cell width; shop tabs hold ~5 letters.
 
 ## Font-drawn text outside the scenario scripts
 Done: keyboard pages, birthplace grid (tools/birthplace.py), system dialogs (2,9,6,36) (tools/sysmsg.py,
-text/sysmsg_en.txt; their new pairs live only in font (2,14,1): the same 50 glyphs in all fonts crashed the game).
-Not done (each needs extraction + translation; fonts are at their RAM ceiling, see name-entry.md):
+text/sysmsg_en.txt). Letter pairs are drawn at run time (name-entry.md), so new text no longer grows the fonts.
+Not done (each needs extraction + translation):
 - arm9 data strings around 0x02173B00.. (`POPUP00` + text: 強制参加ユニットです！ etc.) and other UI strings in
   0x0216xxxx-0x0217xxxx.
 - Character data (3,3,0) / (3,3,1): names, readings, nicknames (the party card shows 京一).

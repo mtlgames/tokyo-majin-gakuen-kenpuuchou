@@ -4,6 +4,7 @@ from pathlib import Path
 
 import ndspy.rom
 
+import emotions
 import font
 import glyphs
 import namehack
@@ -34,11 +35,12 @@ def patch(p):
     glyphs.RESERVED = font.used_codes(p)          # pair codes must not collide with real glyphs
     glossary = json.loads((ROOT / 'glossary.json').read_text('utf-8'))
     scenario.insert_all(p, ROOT / 'text', glossary['speakers'])   # assigns glyphs.PAIRS
-    name_only, scratch = namehack.reserve_pairs()                  # player-name pairs: drawn at run time
+    sysmsg.patch(p)                                                  # system dialogs
+    emotions.patch(p)                                                # emotion-cube icons
+    scratch = namehack.reserve_pairs()                               # player-name pairs, scratch glyph codes
     namehack.patch_pak(p)                                            # keyboard pages, profile sprites, birthplace
-    taken = set(scratch) | set(namehack.MARKERS.values()) | set(namehack.birthplace.TRIPLES.values())
-    sysmsg.patch(p, name_only, taken)                                # system dialogs
-    fonts = font.patch_all(p, name_only, scratch, {**namehack.font_extra(), **sysmsg.font_extra(p)})
+    # letter pairs get no font glyphs (fonts sit in RAM): namehack's find hook draws them at run time
+    fonts = font.patch_all(p, dict.fromkeys(glyphs.PAIRS, ()), scratch, namehack.font_extra())
     print(f'{len(glyphs.PAIRS)} letter pairs; patched fonts:', fonts)
 
 

@@ -67,7 +67,7 @@ LATIN = load_latin() if LATIN_TXT.exists() else {}
 POOL = _kanji_pool()            # JIS level-2 kanji, rarely used by this game's text
 RESERVED = set()                # code points the ROM's fonts already map; never reused
 PAIRS = {}                      # 'ab' -> borrowed kanji char, in order of first use
-
+PAD = ' '                  # empty half of a one-letter cell (= namehack.BLANK): the find hook gives it 6 px advance
 
 def reset():
     PAIRS.clear()
@@ -103,7 +103,7 @@ def encode(text: str) -> bytes:
         if tok:
             out += tok.encode('ascii')
             continue
-        lit += ' ' * (len(lit) % 2)
+        lit += PAD * (len(lit) % 2)
         for i in range(0, len(lit), 2):
             out += pair_code(lit[i:i + 2]).encode('cp932')
     return bytes(out)

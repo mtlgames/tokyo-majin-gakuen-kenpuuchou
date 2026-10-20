@@ -73,14 +73,11 @@ def table() -> bytes:
     return out
 
 
-def patch_pak(p, only: dict):
-    """Writes the grid. Its pairs must be real font glyphs (the run-time name compositor has only 16 scratch
-    cells), so they leave `only` (namehack's name-only list); the triples get two free codes."""
+def patch_pak(p):
+    """Writes the grid (its pairs are drawn at run time like all pairs); the triples get two free codes."""
     import namehack
     import pak
     for pr in pairs():
-        only.pop(pr, None)
-        namehack.NAME_ONLY.pop(pr, None)
         glyphs.pair_code(pr)
     used = set(glyphs.PAIRS.values()) | set(namehack.SCRATCH_CODES)
     free = (c for c in glyphs.POOL if ord(c) not in glyphs.RESERVED and c not in used)

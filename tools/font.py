@@ -165,7 +165,7 @@ def codes(x) -> set:
 
 def pair_rows(pair):
     """12x12 stroke rows: first letter in columns 0-5, second in 6-11."""
-    a, b = (glyphs.LATIN[c].rows for c in pair)
+    a, b = (glyphs.LATIN[' ' if c == glyphs.PAD else c].rows for c in pair)
     return [ra.ljust(6, '.') + rb.ljust(6, '.') for ra, rb in zip(a, b)]
 
 

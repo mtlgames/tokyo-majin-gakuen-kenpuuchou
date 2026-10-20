@@ -8,8 +8,9 @@ def code(pair):
 
 def test_pairs_pack_and_pad_around_tokens():
     glyphs.reset()
-    assert glyphs.encode('Hi {pm}!') == code('Hi') + code('  ') + b'pm' + code('! ')
-    assert glyphs.encode('abc') == code('ab') + code('c ')
+    pad = glyphs.PAD
+    assert glyphs.encode('Hi {pm}!') == code('Hi') + code(' ' + pad) + b'pm' + code('!' + pad)
+    assert glyphs.encode('abc') == code('ab') + code('c' + pad)
 
 
 def test_same_pair_same_code():

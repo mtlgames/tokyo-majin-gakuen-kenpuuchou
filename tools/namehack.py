@@ -64,6 +64,7 @@ def valid(a: str, b: str) -> bool:
 
 def _latin():
     import glyphs
+    assert glyphs.PAD == BLANK
     glyphs.LATIN.setdefault(BLANK, glyphs.LATIN[' '])
 
 
@@ -75,33 +76,28 @@ def encode_name(text: str) -> bytes:
     return b''.join(glyphs.pair_code(t[i:i + 2]).encode('cp932') for i in range(0, len(t), 2)) + b'\0'
 
 
-SCRATCH = 16                   # blank glyphs per text font that the find hook draws name pairs into
-NAME_ONLY = {}                 # pair -> code: pairs only names use; drawn at run time, not stored in fonts
-ONLY = {}                      # NAME_ONLY as font.patch_all's `only` (pair -> no fonts); birthplace takes some out
+SCRATCH = 64                   # blank glyphs per text font that the find hook draws letter pairs into
 SCRATCH_CODES = []
 
 
-def reserve_pairs() -> tuple[dict, list]:
-    """Assign a pair code to every pair a typed name can contain, plus SCRATCH codes. Returns (only, blank) for
-    font.patch_all: pairs only names use get no font glyph (fonts live in RAM; adding ~1,100 glyphs crashed the
-    game at New Game), the scratch codes get blank glyphs in every text font."""
+def reserve_pairs() -> list:
+    """Assign a pair code to every pair a typed name can contain, plus SCRATCH codes (returned: font.patch_all
+    gives them blank glyphs in every text font). No letter pair gets a font glyph: fonts live in RAM and ~800
+    more glyphs per font crashed the game, so `find_hook` draws every pair into a scratch glyph at run time."""
     import glyphs
     _latin()
-    before = set(glyphs.PAIRS)
     for a in FIRST:
         for b in SECOND:
             if valid(a, b):
                 glyphs.pair_code(a + b)
     for v in DEFAULTS.values():
         encode_name(v)
-    NAME_ONLY.clear()
-    NAME_ONLY.update({pair: glyphs.PAIRS[pair] for pair in set(glyphs.PAIRS) - before})
+    for pr in birthplace.pairs():                # space-padded grid cells: codes before the scratch ones
+        glyphs.pair_code(pr)
     used = set(glyphs.PAIRS.values())
     SCRATCH_CODES[:] = [c for c in glyphs.POOL if ord(c) not in glyphs.RESERVED and c not in used][:SCRATCH]
     assert len(SCRATCH_CODES) == SCRATCH, 'pair code pool exhausted'
-    ONLY.clear()
-    ONLY.update({pair: set() for pair in NAME_ONLY})
-    return ONLY, SCRATCH_CODES
+    return SCRATCH_CODES
 
 
 def letter_rows(ch: str) -> bytes:
@@ -112,9 +108,18 @@ def letter_rows(ch: str) -> bytes:
     return bytes(sum(1 << x for x, c in enumerate(r[:6]) if c == '#') for r in rows)
 
 
-def name_tables() -> bytes:
-    """Sorted u16 codes of name-only pairs, then u16 (first index << 8 | second index) for each."""
-    items = sorted((ord(code), FIRST.index(pair[0]) << 8 | SECOND.index(pair[1])) for pair, code in NAME_ONLY.items())
+def letters() -> list:
+    import glyphs
+    _latin()
+    return sorted(glyphs.LATIN)
+
+
+def pair_tables() -> bytes:
+    """Sorted u16 codes of every letter pair, then u16 (first letter << 8 | second letter) for each, as indexes
+    into letters(). Built last: every pair code must be assigned by then."""
+    import glyphs
+    ix = {c: i for i, c in enumerate(letters())}
+    items = sorted((ord(code), ix[pair[0]] << 8 | ix[pair[1]]) for pair, code in glyphs.PAIRS.items())
     return b''.join(struct.pack('<H', c) for c, _ in items) + b''.join(struct.pack('<H', i) for _, i in items)
 
 
@@ -366,8 +371,12 @@ ROUTINES = """
         pop     {r4-r6, pc}
 """
 
-# NNS_G2dFontFindGlyphIndex (0x0201060C, font*, code) -> glyph index. For a name-only pair code, draw the pair
-# into the next scratch glyph of that font (same stroke/shadow/corner rules as font.render) and return its index.
+# NNS_G2dFontFindGlyphIndex (0x0201060C, font*, code) -> glyph index. For a letter-pair code, draw the pair
+# into the next of SCRATCH rotating glyphs of that font (same stroke/shadow/corner rules as font.render; turned
+# like font.rotate_cw when CGLP flags bit 0 marks a vertical font, e.g. the caption font) and return its index.
+# The slot's CWDH advance is set to 6 for a BLANK-half cell (odd name or text segment), else 12: NNS DrawString
+# steps by it. The dialogue typewriter instead places character `col` at col * 12 (0x0209E11C row 1, 0x0209E360
+# row 2): tw_x1 / tw_x2 replace that multiply with the sum of the advances before it (r9 = the text box).
 FIND_ROUTINES = """
     find_hook:
         push    {r4-r8, lr}
@@ -380,7 +389,8 @@ FIND_ROUTINES = """
         mov     r6, r0
         ldr     r1, slot_ctr
         add     r1, r1, #1
-        and     r1, r1, #15
+        ldr     r2, k_smask
+        and     r1, r1, r2
         str     r1, slot_ctr
         ldr     r2, p_scratch
         lsl     r1, r1, #1
@@ -396,6 +406,16 @@ FIND_ROUTINES = """
         mov     r1, r6
         mov     r2, r7
         bl      compose
+        and     r0, r6, #0xff
+        ldr     r1, k_padix
+        cmp     r0, r1
+        moveq   r8, #6
+        movne   r8, #12
+        mov     r0, r4
+        mov     r1, r7
+        ldr     r12, p_widths
+        blx     r12
+        strb    r8, [r0, #2]
         mov     r0, r7
         pop     {r4-r8, pc}
     fh_orig:
@@ -405,6 +425,31 @@ FIND_ROUTINES = """
     orig_find:
         push    {r3, lr}
         ldr     pc, p_find_body
+    tw_x1:
+        push    {r0-r3, r5, r6, r12, lr}
+        add     r5, r9, #0x2e
+        b       tw_x
+    tw_x2:
+        push    {r0-r3, r5, r6, r12, lr}
+        add     r5, r9, #0x88
+    tw_x:
+        mov     r6, r4
+        mov     r4, #0
+    tw_loop:
+        subs    r6, r6, #1
+        blt     tw_done
+        ldrh    r0, [r5], #2
+        bl      name_lookup
+        add     r4, r4, #12
+        cmp     r0, #0
+        blt     tw_loop
+        and     r0, r0, #0xff
+        ldr     r1, k_padix
+        cmp     r0, r1
+        subeq   r4, r4, #6
+        b       tw_loop
+    tw_done:
+        pop     {r0-r3, r5, r6, r12, pc}
     name_lookup:
         push    {r4, lr}
         ldr     r1, p_ncodes
@@ -429,21 +474,60 @@ FIND_ROUTINES = """
         pop     {r4, pc}
     compose:
         push    {r4-r11, lr}
+        sub     sp, sp, #96
         ldrb    r4, [r0]
         ldrb    r5, [r0, #1]
         ldrh    r6, [r0, #2]
         cmp     r4, #12
         bne     c_out
+        ldrb    r4, [r0, #7]
         add     r7, r0, #8
         mla     r7, r2, r6, r7
         lsr     r8, r1, #8
         and     r9, r1, #0xff
-        ldr     r0, p_letf
+        ldr     r0, p_letters
         add     r8, r8, r8, lsl #1
         add     r8, r0, r8, lsl #2
-        ldr     r0, p_lets
         add     r9, r9, r9, lsl #1
         add     r9, r0, r9, lsl #2
+        mov     r10, #0
+    c_m:
+        ldrb    r0, [r8, r10]
+        ldrb    r1, [r9, r10]
+        orr     r0, r0, r1, lsl #6
+        str     r0, [sp, r10, lsl #2]
+        add     r10, r10, #1
+        cmp     r10, #12
+        blo     c_m
+        tst     r4, #1
+        beq     c_flat
+        mov     r10, #0
+    c_ri:
+        mov     r1, #0
+        mov     r12, #0
+    c_rj:
+        rsb     r2, r12, #11
+        ldr     r2, [sp, r2, lsl #2]
+        lsr     r2, r2, r10
+        and     r2, r2, #1
+        orr     r1, r1, r2, lsl r12
+        add     r12, r12, #1
+        cmp     r12, #12
+        blo     c_rj
+        add     r2, sp, #48
+        str     r1, [r2, r10, lsl #2]
+        add     r10, r10, #1
+        cmp     r10, #12
+        blo     c_ri
+        mov     r10, #0
+    c_rc:
+        add     r2, sp, #48
+        ldr     r1, [r2, r10, lsl #2]
+        str     r1, [sp, r10, lsl #2]
+        add     r10, r10, #1
+        cmp     r10, #12
+        blo     c_rc
+    c_flat:
         mov     r0, #0
         mov     r1, #0
     c_zero:
@@ -458,10 +542,7 @@ FIND_ROUTINES = """
         bhs     c_out
         mov     r0, #0
         cmp     r10, #12
-        bhs     c_mask
-        ldrb    r0, [r8, r10]
-        ldrb    r1, [r9, r10]
-        orr     r0, r0, r1, lsl #6
+        ldrlo   r0, [sp, r10, lsl #2]
     c_mask:
         orr     r1, r11, r0, lsl #1
         bic     r1, r1, r0
@@ -497,6 +578,7 @@ FIND_ROUTINES = """
         add     r10, r10, #1
         b       c_row
     c_out:
+        add     sp, sp, #96
         pop     {r4-r11, pc}
 """
 # SJIS -> UTF-16 converter hook (CONVERT entry). Copies a NUL-terminated SJIS source into p_cbuf when it holds
@@ -717,6 +799,8 @@ def forms_blob() -> tuple[bytes, dict]:
 
 
 FIND_GLYPH = 0x0201060C
+GLYPH_WIDTHS = 0x02010654     # NNS_G2dFontGetCharWidthsFromIndex (font*, index) -> CWDH entry (left, width, advance)
+TYPEWRITER_X = {0x0209E11C: 'tw_x1', 0x0209E360: 'tw_x2'}   # smulbb r4, r4, r2 (r2 = 12): x of the next character
 
 
 def itcm_block(base: int) -> tuple[bytes, dict]:
@@ -724,15 +808,14 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
     defaults = {k: encode_name(v) for k, v in DEFAULTS.items()}
     for k, v in defaults.items():
         assert len(v) <= 13, (k, v)
-    ntab = name_tables()
+    ntab = pair_tables()
     data = {                                    # label -> bytes, placed after the code
         'p_tab': pair_table(),
         'p_firstch': bytes(ord(c) for c in FIRST),
         'p_secondch': bytes(0 if c == BLANK else ord(c) for c in SECOND),
         'p_ncodes': ntab[:len(ntab) // 2],
         'p_npidx': ntab[len(ntab) // 2:],
-        'p_letf': b''.join(letter_rows(c) for c in FIRST),
-        'p_lets': b''.join(letter_rows(' ' if c == BLANK else c) for c in SECOND),
+        'p_letters': b''.join(letter_rows(c) for c in letters()),
         'p_scratch': b''.join(struct.pack('<H', ord(c)) for c in SCRATCH_CODES),
         'p_labels': b''.join(LABEL_TILES[k] for k in ('sur', 'giv', 'nick')),
         'p_cbuf': bytes(CBUF),
@@ -743,7 +826,7 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
     # keystone: no `ldr rX, =imm` pools and no `@` comments, so literals are labelled words. Data whose
     # address the code needs sits after the code at offsets computed in a first pass.
     entries = ('enter_sur', 'enter_giv', 'enter_nick', 'get_target', 'prefill', 'done_wrap', 'del_hook',
-               'find_hook', 'conv_hook')
+               'find_hook', 'conv_hook', 'tw_x1', 'tw_x2')
 
     def source(addr):
         lits = '\n'.join(f'    {k}: .word {addr.get(k, 0):#x}' for k in data)
@@ -836,9 +919,12 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
     lit_mbs:      .word {MBS_TO_WCS:#x}
     p_done:       .word {NICK_DONE:#x}
     p_find_body:  .word {FIND_GLYPH + 4:#x}
+    p_widths:     .word {GLYPH_WIDTHS:#x}
+    k_padix:      .word {letters().index(BLANK)}
 {lits}
     k_ntab:       .word {len(FIRST) * len(SECOND)}
     k_ncount:     .word {len(ntab) // 4}
+    k_smask:      .word {SCRATCH - 1}
     k_ffff:       .word 0xffff
     k_ff41:       .word 0xff41
     k_ff21:       .word 0xff21
@@ -959,7 +1045,10 @@ def patch_arm9(rom):
     birthplace.patch_arm9(data)
     # kanji name fields: markers instead of 緋勇 / 龍麻; the converter expands them
     assert not set(MARKERS.values()) & set(glyphs.PAIRS.values()), 'a later pair took a marker code'
+    assert not set(SCRATCH_CODES) & set(glyphs.PAIRS.values()), 'a later pair took a scratch code'
     _code(data, CONVERT, asm(f'b {s["conv_hook"]:#x}', CONVERT), asm('push {r4-r11, lr}', CONVERT))
+    for addr, sym in TYPEWRITER_X.items():
+        _code(data, addr, bl(addr, s[sym]), asm('smulbb r4, r4, r2', addr))
     for (addr, old), k in zip(KANJI_DEFAULTS.items(), ('sur', 'giv')):
         _code(data, addr, MARKERS[k].encode('cp932').ljust(8, b'\0'), old.encode('cp932').ljust(8, b'\0'))
     # honorific forms -> ASCII copies in ITCM
@@ -1005,7 +1094,7 @@ def patch_pak(p):
     global LABEL_TILES
     LABEL_TILES = redraw.label_tiles(p)
     redraw.patch_pak(p)
-    birthplace.patch_pak(p, ONLY)
+    birthplace.patch_pak(p)
     used = set(glyphs.PAIRS.values()) | set(SCRATCH_CODES) | set(birthplace.TRIPLES.values())
     free = (c for c in glyphs.POOL if ord(c) not in glyphs.RESERVED and c not in used)
     MARKERS.update({k: next(free) for k in ('sur', 'giv')})

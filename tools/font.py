@@ -169,12 +169,7 @@ def pair_rows(pair):
     return [ra.ljust(6, '.') + rb.ljust(6, '.') for ra, rb in zip(a, b)]
 
 
-def rotate_cw(rows):
-    """Quarter turn clockwise: vertical text then reads top to bottom, head tilted right."""
-    return [''.join(r[x] for r in reversed(rows)) for x in range(len(rows[0]))]
-
-
-CAPTION = (1, 8, 17)    # location captions (fi..foc), drawn as a vertical column; 325 glyphs
+CAPTION = (1, 8, 17)    # location captions (fi..foc); 325 glyphs, made horizontal by caption.py
 
 
 def _text_fonts(p):
@@ -193,12 +188,11 @@ def used_codes(p) -> set:
 
 
 def pair_glyph(path, pair, h):
-    rows = pair_rows(pair)
-    return render(rotate_cw(rows) if path == CAPTION else rows, 12, h)
+    return render(pair_rows(pair), 12, h)
 
 
 def patch_all(p, only=None, blank=(), extra=None):
-    """Add a glyph for every letter pair in glyphs.PAIRS to every text font (rotated in CAPTION).
+    """Add a glyph for every letter pair in glyphs.PAIRS to every text font.
     only: {pair: font paths} limits a pair to those fonts (fonts sit in RAM; too many glyphs crash the game).
     blank: extra codes that get an empty 12-wide glyph (scratch cells the name hook draws into at run time).
     extra: {code char: 12x12 stroke rows, or (rows, font paths)}, more cells (birthplace shi / chi, name
@@ -212,7 +206,7 @@ def patch_all(p, only=None, blank=(), extra=None):
         for ch, rows in (extra or {}).items():
             rows, fonts = rows if isinstance(rows, tuple) else (rows, None)
             if fonts is None or path in fonts:
-                new[ord(ch)] = (render(rotate_cw(rows) if path == CAPTION else rows, 12, h), 0, 12, 12)
+                new[ord(ch)] = (render(rows, 12, h), 0, 12, 12)
         new.update({ord(ch): (render(['.' * 12] * 12, 12, h), 0, 12, 12) for ch in blank})
         pak.write(p, path, add_glyphs(x, new))
         done.append(path)

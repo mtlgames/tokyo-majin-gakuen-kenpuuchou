@@ -16,6 +16,7 @@ import struct
 from keystone import KS_ARCH_ARM, KS_MODE_ARM, Ks
 
 import birthplace
+import caption
 
 SAVE = 0x02188614
 SUR, GIV = SAVE + 0x33E1, SAVE + 0x33E8          # 7-byte kanji fields (no longer shown)
@@ -373,7 +374,7 @@ ROUTINES = """
 
 # NNS_G2dFontFindGlyphIndex (0x0201060C, font*, code) -> glyph index. For a letter-pair code, draw the pair
 # into the next of SCRATCH rotating glyphs of that font (same stroke/shadow/corner rules as font.render; turned
-# like font.rotate_cw when CGLP flags bit 0 marks a vertical font, e.g. the caption font) and return its index.
+# a quarter clockwise when CGLP flags bit 0 marks a vertical font, e.g. (0,26,24)) and return its index.
 # The slot's CWDH advance is set to 6 for a BLANK-half cell (odd name or text segment), else 12: NNS DrawString
 # steps by it. The dialogue typewriter instead places character `col` at col * 12 (0x0209E11C row 1, 0x0209E360
 # row 2): tw_x1 / tw_x2 replace that multiply with the sum of the advances before it (r9 = the text box).
@@ -1043,6 +1044,7 @@ def patch_arm9(rom):
     _word(data, 0x020B2A34, SUR_R + 12, SUR_R)
     _word(data, 0x020B2A38, SUR_R + 12, GIV_R)
     birthplace.patch_arm9(data)
+    caption.patch_arm9(data)
     # kanji name fields: markers instead of 緋勇 / 龍麻; the converter expands them
     assert not set(MARKERS.values()) & set(glyphs.PAIRS.values()), 'a later pair took a marker code'
     assert not set(SCRATCH_CODES) & set(glyphs.PAIRS.values()), 'a later pair took a scratch code'
@@ -1095,6 +1097,7 @@ def patch_pak(p):
     LABEL_TILES = redraw.label_tiles(p)
     redraw.patch_pak(p)
     birthplace.patch_pak(p)
+    caption.patch_pak(p)
     used = set(glyphs.PAIRS.values()) | set(SCRATCH_CODES) | set(birthplace.TRIPLES.values())
     free = (c for c in glyphs.POOL if ord(c) not in glyphs.RESERVED and c not in used)
     MARKERS.update({k: next(free) for k in ('sur', 'giv')})

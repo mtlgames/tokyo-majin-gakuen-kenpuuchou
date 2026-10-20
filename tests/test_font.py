@@ -63,12 +63,10 @@ def test_patch_all_adds_pairs_and_keeps_japanese():
     glyphs.reset()
 
 
-def test_rotate_cw_puts_first_letter_on_top():
-    rows = ['ab', 'cd', 'ef']
-    assert font.rotate_cw(rows) == ['eca', 'fdb']
-    import glyphs
-    rot = font.rotate_cw(font.pair_rows('Hi'))
-    assert '#' in ''.join(rot[:6]) and rot[:6] == font.rotate_cw(font.pair_rows('H.'.replace('.', ' ')))[:6]
+def test_caption_unrotate_turns_counter_clockwise():
+    import caption
+    top_left, bottom_left = (bytes(i) + b'\x40' + bytes(35 - i) for i in (0, 33))   # 2bpp pixel 0 / 132
+    assert caption.unrotate(top_left) == bottom_left
 
 
 if __name__ == '__main__':

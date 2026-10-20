@@ -5,6 +5,7 @@ from pathlib import Path
 import ndspy.rom
 
 import emotions
+import encyclopedia
 import font
 import glyphs
 import namehack
@@ -36,6 +37,7 @@ def patch(p):
     glossary = json.loads((ROOT / 'glossary.json').read_text('utf-8'))
     scenario.insert_all(p, ROOT / 'text', glossary['speakers'])   # assigns glyphs.PAIRS
     sysmsg.patch(p)                                                  # system dialogs
+    encyclopedia.patch(p)                                            # dictionary (bottom screen)
     emotions.patch(p)                                                # emotion-cube icons
     scratch = namehack.reserve_pairs()                               # player-name pairs, scratch glyph codes
     namehack.patch_pak(p)                                            # keyboard pages, profile sprites, birthplace

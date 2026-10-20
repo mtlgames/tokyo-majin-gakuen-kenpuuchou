@@ -17,6 +17,7 @@ from keystone import KS_ARCH_ARM, KS_MODE_ARM, Ks
 
 import birthplace
 import caption
+import encyclopedia
 
 SAVE = 0x02188614
 SUR, GIV = SAVE + 0x33E1, SAVE + 0x33E8          # 7-byte kanji fields (no longer shown)
@@ -1045,6 +1046,7 @@ def patch_arm9(rom):
     _word(data, 0x020B2A38, SUR_R + 12, GIV_R)
     birthplace.patch_arm9(data)
     caption.patch_arm9(data)
+    encyclopedia.patch_arm9(data)                      # needs encyclopedia.patch(p) first
     # kanji name fields: markers instead of 緋勇 / 龍麻; the converter expands them
     assert not set(MARKERS.values()) & set(glyphs.PAIRS.values()), 'a later pair took a marker code'
     assert not set(SCRATCH_CODES) & set(glyphs.PAIRS.values()), 'a later pair took a scratch code'

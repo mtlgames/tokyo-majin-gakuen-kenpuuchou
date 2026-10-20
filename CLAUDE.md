@@ -38,4 +38,5 @@ Skill: translate-retro-game (plugin `translate-retro-game@retro-translation`; sc
 - Done: PAK/LZ11 round-trip, extract, digraph font, s002 prologue fully translated (1526 msgs, validate clean), boot-tested in DeSmuME.
 - QA 2026-10-15: s002 toured in DeSmuME (~880 boxes), no overflow. Fixed: tilde glyph. 2026-10-20: location captions horizontal, top left (tools/caption.py; font (1,8,17) upright; max 14 cells).
 - Next: user playtests the prologue. Then specs for the remaining 105 scripts, menus, videos, release packaging. Open: opening vertical red narration is Japanese (not in scenario scripts).
+- Done 2026-10-21: encyclopedia (bottom screen, `tools/encyclopedia.py`); needs a fresh-build savestate for QA. A savestate goes stale after any main.pak change (offsets cached); `tools/debug/state_shot.py` shoots from a state (first input must be a touch).
 - Done 2026-10-16: English name entry, profile screens, birthplace/birthday, name markers + honorific forms ({pm}, {prNN}); details and remaining checks in docs/re/name-entry.md.

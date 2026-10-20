@@ -33,11 +33,19 @@ def check(ja: list, en: dict, speakers: dict) -> list:
 def main():
     speakers = json.loads((ROOT / 'glossary.json').read_text('utf-8'))['speakers']
     problems, total = [], 0
-    for f in sorted((ROOT / 'text' / 'en').glob('*.json')):
+    for f in sorted((ROOT / 'text' / 'en').glob('s*.json')):
         en = json.loads(f.read_text('utf-8'))
         ja = json.loads((ROOT / 'text' / 'ja' / f.name).read_text('utf-8'))
         problems += check(ja, en, speakers)
         total += len(en)
+    import encyclopedia
+    for k, v in json.loads(encyclopedia.EN.read_text('utf-8')).items():
+        try:
+            encyclopedia.encode_article(v)
+            encyclopedia.row(encyclopedia.list_name(v), encyclopedia.LIST_ROW)
+        except (AssertionError, ValueError) as e:
+            problems.append(f'encyclopedia {k}: {e}')
+        total += 1
     print('\n'.join(problems) or f'ok {total} messages')
     sys.exit(1 if problems else 0)
 

@@ -79,9 +79,12 @@ Known layout limits: turn counter reads "1 Turn"; status panel name order is sur
 ## Font-drawn text outside the scenario scripts
 Done: keyboard pages, birthplace grid (tools/birthplace.py), system dialogs (2,9,6,36) (tools/sysmsg.py,
 text/sysmsg_en.txt). Letter pairs are drawn at run time (name-entry.md), so new text no longer grows the fonts.
+Done 2026-10-21: encyclopedia (1,7,*), 276 articles + index lists (tools/encyclopedia.py, text/en/encyclopedia.json);
+romaji kana tabs/row buttons 001/001/139, 152 (gfx/a_encyclopedia.json). Opened from the cloud icon in the dialogue
+touch menu (3D, invisible headless). Per-article max scroll is counted at run time; 80 rows tested.
 Not done (each needs extraction + translation):
 - arm9 data strings around 0x02173B00.. (`POPUP00` + text: 強制参加ユニットです！ etc.) and other UI strings in
   0x0216xxxx-0x0217xxxx.
 - Character data (3,3,0) / (3,3,1): names, readings, nicknames (the party card shows 京一).
-- Encyclopedia (1,7,*) ~360 entries; battle text (2,13,0) 127 KB; chat (0,3,14,*); Old School stories
+- Battle text (2,13,0) 127 KB; chat (0,3,14,*); Old School stories
   (0,17,96/97); voice captions (0,18,*); (0,26,25).

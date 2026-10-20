@@ -60,8 +60,6 @@ Pairing note: an NCER uses the NCGR right after it, else the one right before it
 before/after of every cell in the touched files): ~700 cells. Checked in game: title menu, field command menu,
 party screen buttons, battle start banner, battle command menu, Left counter, Warning titles, Yes/No.
 Not redrawn (need art or a decision):
-- Chapter cards 000/009/026-278 (32 + side stories): lettering painted over the art in the art's colours;
-  no English chapter titles yet.
 - Destination signboards 000/007/007-075: vertical calligraphy on photo art.
 - Quiz grade seals 000/019/007, 011, 015 (不可 可 優); activity chips 000/004/019 (13 px: Cb St Re Py Tk).
 - Vertical text: battle victory/defeat titles and verses, 鬪戦之間, map banners (002/004), status-panel 射界 /
@@ -88,3 +86,27 @@ Not done (each needs extraction + translation):
 - Character data (3,3,0) / (3,3,1): names, readings, nicknames (the party card shows 京一).
 - Battle text (2,13,0) 127 KB; chat (0,3,14,*); Old School stories
   (0,17,96/97); voice captions (0,18,*); (0,26,25).
+
+## Full-screen pictures: chapter cards and transition screens (done 2026-10-21)
+`tools/bgtext.py` + `text/bgtext.json` (English titles, poems, dates; the `ja` fields are the transcription).
+Preview: `.venv/Scripts/python -X utf8 tools/bgtext.py` -> before/after sheets in work/qa/bgtext.
+- Format: 256x192 8bpp linear = palette file (u32 count + BGR555) + 256x128 top + 256x64 bottom (12-byte
+  headers). Script `bgNNNN` pictures sit in (1, 5, group) as triplets; `chNNNNN` images in (1, 6, group) with
+  animation headers interleaved. bg14xx = (1,5,7) (opening feng-shui narration, 13 reveal stages).
+- In-game chapter title cards: script `ch100NN` = (1, 6, 90) images 0-32 (colour 0 transparent, 16 reds):
+  23 chapters, 7 side stories, final chapter, chapter 0, a second chapter-1 copy. Redrawn with TrueType fonts in font/
+  (Anton / Liberation Sans Narrow Bold), mapped to each picture's own palette.
+- Transition screens in (1, 5, 5/7/8/9/14): dates, times, "half a year later", Baudelaire verses (progressive
+  reveals keep line positions), the opening narration, end-of-part card and credit pictures.
+- Save/load chapter cards 000/009: tile sheets 027, 031..275 (027 = slot 0, then two per slot); the text band
+  (cell y 51-95) is covered with palette colour 1 and relettered with font/latin.txt (`redraw` style `fill`).
+Left as art: 鬼 seal (1,5,5/5, 6/0, 10/59), talisman CGs in (1,6,90), stroke-by-stroke 完 (1,6,90/313-349).
+Not surveyed: text over bright pictures in (1,5,*) (the scan picked mostly-black pictures only).
+
+## Item cards (done 2026-10-21)
+(1,3) items 0-147 and (1,4) items 148-282: 256x128 8bpp pictures (rows 0-75 show) + 32-colour palettes.
+Name (with ruby) and description are baked in; the same Japanese is text in the item table (3,4,0) and in
+(0,6,230,item,4). `tools/itemcards.py`: extract -> text/ja/items.json, English in text/en/items.json, `check`
+lints widths (name up to the stats, description 4 rows of 202 px). Not checked in-game yet: the shop and
+equipment screens need the field menu, which warp.py doesn't reach. The talisman art on 符 items keeps its kanji.
+The item table names (3,4,0) and the text descriptions (0,6,230) are still Japanese wherever the game prints them.

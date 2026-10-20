@@ -4,8 +4,10 @@ from pathlib import Path
 
 import ndspy.rom
 
+import bgtext
 import emotions
 import encyclopedia
+import itemcards
 import font
 import glyphs
 import namehack
@@ -39,6 +41,8 @@ def patch(p):
     sysmsg.patch(p)                                                  # system dialogs
     encyclopedia.patch(p)                                            # dictionary (bottom screen)
     emotions.patch(p)                                                # emotion-cube icons
+    bgtext.patch(p)                                                  # chapter title cards, transition screens
+    itemcards.patch(p)                                               # item cards (name + description pictures)
     scratch = namehack.reserve_pairs()                               # player-name pairs, scratch glyph codes
     namehack.patch_pak(p)                                            # keyboard pages, profile sprites, birthplace
     # letter pairs get no font glyphs (fonts sit in RAM): namehack's find hook draws them at run time

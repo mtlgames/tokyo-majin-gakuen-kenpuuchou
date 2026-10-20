@@ -4,3 +4,6 @@
 *.pak binary
 *.png binary
 *.xdelta binary
+*.ttf binary
+*.TTF binary
+*.otf binary

@@ -112,12 +112,16 @@ def draw(ncer, ncgr, cell, box, text, align, style):
     px = cell_pixels(ncer, ncgr, cell)
     x0, y0, x1, y1 = box
     val = {k: v for k, (v, _) in px.items()}
-    old = erasable(px, style, box)
+    old = set() if style.get('fill') is not None else erasable(px, style, box)
     for y in range(y0, y1 + 1):
         keep = [x for x in range(x0, x1 + 1) if (x, y) in val and (x, y) not in old]   # not the frame outside
         for x in range(x0, x1 + 1):
             if (x, y) in old:
                 val[x, y] = 0 if style['erase'] == 'all' else val[min(keep, key=lambda k: abs(k - x)), y]
+    if style.get('fill') is not None:              # lettering painted into art: cover the box with one colour
+        for x, y in val:
+            if x0 <= x <= x1 and y0 <= y <= y1:
+                val[x, y] = style['fill']
     bold = style.get('bold', False)
     w = text_width(text, bold)
     tx = x0 if align == 'l' else x1 + 1 - w if align == 'r' else x0 + (x1 - x0 + 1 - w) // 2

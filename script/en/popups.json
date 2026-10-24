@@ -1,0 +1,13 @@
+{
+  "\n主人公は予定入力できません！": "\nThe hero can't make plans!",
+  "醍醐は失踪中なので\n予定入力できません！": "Daigo is missing:\nhe can't make plans!",
+  "すでに予定を決めたので\n何もできません！": "Plans already set,\nnothing more to do!",
+  "\n　　選択不可ユニットです！": "\nCan't select this unit!",
+  "\n　　強制参加ユニットです！": "\nThis unit is required!",
+  "\n１０人までしか参加できません！": "\nOnly 10 units can join!",
+  "参加ユニットが\n選択されていません！": "\nNo units selected!",
+  "倒した敵の数が足りません！\nあと%s人の敵を倒してください。": "Not enough enemies defeated!\nDefeat %s more!",
+  "戦闘に参加させるキャラクターを\nあと%s人選択可能です。": "You can pick %s more\ncharacters for battle.",
+  "東京魔人学園朧綺譚の\n外伝データを選択してください！": "Select Oboro Kitan\nside-story data!",
+  "は強制参加です。": "must take part."
+}

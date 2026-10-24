@@ -17,7 +17,9 @@ from keystone import KS_ARCH_ARM, KS_MODE_ARM, Ks
 
 import birthplace
 import caption
+import charnames
 import encyclopedia
+import popups
 
 SAVE = 0x02188614
 SUR, GIV = SAVE + 0x33E1, SAVE + 0x33E8          # 7-byte kanji fields (no longer shown)
@@ -32,8 +34,12 @@ DEFAULTS = {'sur': 'Hiyuu', 'giv': 'Tatsuma', 'nick': 'Hi-chan'}
 LABEL_VRAM = 0x06409400
 LABEL_TILES = {}               # 'sur'|'giv'|'nick' -> 256 bytes, set by patch_pak (redraw.label_tiles)
 # The 7-byte kanji fields (status, save header, ...: copied through 7-byte buffers) hold one marker code each;
-# `conv_hook` on the SJIS -> UTF-16 converter swaps a marker for the 13-byte English field.
-MARKERS = {}                   # 'sur'|'giv' -> code char, set by patch_pak
+# `conv_hook` on the SJIS -> UTF-16 converter swaps a marker for the 13-byte English field. Screens that centre a
+# name with leading U+3000 counted the marker as one cell: for a k-cell name the hook drops (k-1)//2 of them when
+# only spaces precede it, and swallows up to k-1 of the U+3000 after it (keeping one), so later columns stay put.
+# Saves store these codes, so they are fixed (the codes builds up to fde33e0 picked) and kept out of the pair pool
+# (build.patch adds them to glyphs.RESERVED).
+MARKERS = {'sur': '噐', 'giv': '營'}
 CBUF = 160                     # expanded-string buffer (bytes) for conv_hook
 CONVERT = 0x0201A848          # (dst u16*, dst len*, src sjis*, src len*, ...); every caller passes src len* = 0
 KANJI_DEFAULTS = {0x02170D70: '緋勇', 0x02170D78: '龍麻'}   # 8-byte slots copied into SUR / GIV at New Game
@@ -584,7 +590,8 @@ FIND_ROUTINES = """
         pop     {r4-r11, pc}
 """
 # SJIS -> UTF-16 converter hook (CONVERT entry). Copies a NUL-terminated SJIS source into p_cbuf when it holds
-# a name marker or a 0x7f: a marker becomes the 13-byte English field; 0x7f (only in FORMS strings; game text
+# a name marker or a 0x7f: a marker becomes the 13-byte English field, a unit-name marker (charnames, looked up
+# in p_cmarks) its English string; 0x7f (only in FORMS strings; game text
 # uses ASCII letters as control codes) starts a run of ASCII letters folded into letter-pair codes, taking in
 # the half-filled last cell before it ("Hiyuu" + "-kun" -> Hi yu u- ku n). Registers: r4 src, r5 dst, r6 changed, r7 room, r8 in a letter run,
 # r9 original src, r10 pending FIRST index (-1 none), r11 last 2-byte code written (0 none).
@@ -703,20 +710,89 @@ CONV_ROUTINES = """
         cmp     r0, r3
         ldreq   r12, lit_giv
         beq     ch_name
+        ldr     r1, p_cmarks
+    ch_cm:
+        ldrh    r2, [r1], #4
+        cmp     r2, #0
+        beq     ch_cmno
+        cmp     r2, r0
+        bne     ch_cm
+        ldrh    r12, [r1, #-2]
+        ldr     r2, p_cnames
+        add     r12, r12, r2
+        b       ch_name
+    ch_cmno:
         bl      ch_emit2
         b       ch_loop
     ch_name:
         mov     r6, #1
+        mov     r0, r12
+        mov     r3, #0
+    cn_len:
+        ldrb    r1, [r0], #2
+        cmp     r1, #0
+        addne   r3, r3, #1
+        bne     cn_len
+        subs    r3, r3, #1
+        movmi   r3, #0
+        lsr     r2, r3, #1
+        ldr     r0, p_cbuf
+    cn_all:
+        cmp     r0, r5
+        bhs     cn_drop
+        ldrb    r1, [r0], #1
+        cmp     r1, #0x81
+        ldrbeq  r1, [r0], #1
+        cmpeq   r1, #0x40
+        movne   r2, #0
+        bne     cn_drop
+        b       cn_all
+    cn_drop:
+        cmp     r2, #0
+        ble     ch_nl
+        ldr     r1, p_cbuf
+        add     r1, r1, #2
+        cmp     r5, r1
+        blo     ch_nl
+        ldrb    r0, [r5, #-2]
+        cmp     r0, #0x81
+        bne     ch_nl
+        ldrb    r0, [r5, #-1]
+        cmp     r0, #0x40
+        bne     ch_nl
+        sub     r5, r5, #2
+        add     r7, r7, #2
+        sub     r2, r2, #1
+        b       cn_drop
     ch_nl:
         ldrb    r0, [r12], #1
         cmp     r0, #0
-        beq     ch_loop
+        beq     cn_tail
         ldrb    r1, [r12], #1
         cmp     r1, #0
-        beq     ch_loop
+        beq     cn_tail
         orr     r0, r1, r0, lsl #8
         bl      ch_emit2
         b       ch_nl
+    cn_tail:
+        mov     r0, r4
+        mov     r1, #0
+    ct_cnt:
+        ldrb    r12, [r0]
+        cmp     r12, #0x81
+        ldrbeq  r12, [r0, #1]
+        cmpeq   r12, #0x40
+        bne     ct_go
+        add     r0, r0, #2
+        add     r1, r1, #1
+        b       ct_cnt
+    ct_go:
+        subs    r1, r1, #1
+        ble     ch_loop
+        cmp     r1, r3
+        movgt   r1, r3
+        add     r4, r4, r1, lsl #1
+        b       ch_loop
     ch_end:
         bl      ch_flush
         mov     r0, #0
@@ -782,6 +858,10 @@ FORMS = {'%sくん': '%s-kun', '%sクン': '%s-kun', '%s君': '%s-kun', '%sく�
          '師匠': 'Master', 'アニキ': 'Aniki', '先生': 'Sensei', 'ご主人様': 'Master'}
 FORM_POOL = (0x0207A0EC, 0x0207AD64)   # builder code + literal pools
 FORM_STRINGS = (0x02171A34, 0x02171C70)
+# party screen card names (0x020CE464): 3-cell name slots, 5 U+3000 apart (column 8); one more puts the second
+# name at column 9, off screen for the right card (popups.py moves the cards' name texts)
+CARD_FMT_PTR, CARD_FMT_JA = 0x020CE628, 0x02173C18
+CARD_FMT = '\n\n\n\n'.join(['%s' + '　' * 6 + '%s'] * 3)
 
 
 def sjis_pairs() -> bytes:
@@ -823,6 +903,9 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
         'p_cbuf': bytes(CBUF),
         'p_sjis': sjis_pairs(),
         'p_forms': forms_blob()[0],
+        'p_cmarks': charnames.itcm_data()[0],
+        'p_cnames': charnames.itcm_data()[1],
+        'p_cardfmt': CARD_FMT.encode('cp932') + b'\0',
     }
     msur, mgiv = (int.from_bytes(MARKERS[k].encode('cp932'), 'big') for k in ('sur', 'giv'))
     # keystone: no `ldr rX, =imm` pools and no `@` comments, so literals are labelled words. Data whose
@@ -953,6 +1036,7 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
         blob += v + b'\0' * (-len(v) % 4)
     syms = {e: base + 4 * i for i, e in enumerate(entries)}
     syms['forms'] = addr['p_forms']
+    syms['cardfmt'] = addr['p_cardfmt']
     for k in ('sur', 'giv', 'nick'):
         syms['def_' + k] = base + len(blob)
         blob += defaults[k] + b'\0' * (-len(defaults[k]) % 4)
@@ -1047,14 +1131,19 @@ def patch_arm9(rom):
     birthplace.patch_arm9(data)
     caption.patch_arm9(data)
     encyclopedia.patch_arm9(data)                      # needs encyclopedia.patch(p) first
+    popups.patch_arm9(data)
     # kanji name fields: markers instead of 緋勇 / 龍麻; the converter expands them
-    assert not set(MARKERS.values()) & set(glyphs.PAIRS.values()), 'a later pair took a marker code'
+    assert not (set(MARKERS.values()) | set(charnames.MARKS.values())) & set(glyphs.PAIRS.values()), \
+        'a later pair took a marker code'
     assert not set(SCRATCH_CODES) & set(glyphs.PAIRS.values()), 'a later pair took a scratch code'
     _code(data, CONVERT, asm(f'b {s["conv_hook"]:#x}', CONVERT), asm('push {r4-r11, lr}', CONVERT))
     for addr, sym in TYPEWRITER_X.items():
         _code(data, addr, bl(addr, s[sym]), asm('smulbb r4, r4, r2', addr))
     for (addr, old), k in zip(KANJI_DEFAULTS.items(), ('sur', 'giv')):
         _code(data, addr, MARKERS[k].encode('cp932').ljust(8, b'\0'), old.encode('cp932').ljust(8, b'\0'))
+    _word(data, CARD_FMT_PTR, s['cardfmt'], CARD_FMT_JA)
+    a = CARD_FMT_JA - 0x02000000
+    assert data[a:data.index(b'\0', a)] == CARD_FMT.replace('　' * 6, '　' * 5).encode('cp932'), 'card format moved'
     # honorific forms -> ASCII copies in ITCM
     _, off = forms_blob()
     lo, hi = FORM_STRINGS
@@ -1088,7 +1177,8 @@ KEYBOARD_FILES = {(1, 8, 22): 11, (1, 8, 23): 17, (1, 8, 24): 11, (1, 8, 25): 17
 
 def font_extra() -> dict:
     """Hand-made font cells: birthplace shi/chi, blank name markers (drawn only if a path skips the hook)."""
-    return {**birthplace.font_extra(), **{c: ['.' * 12] * 12 for c in MARKERS.values()}}
+    marks = list(MARKERS.values()) + list(charnames.MARKS.values())
+    return {**birthplace.font_extra(), **{c: ['.' * 12] * 12 for c in marks}}
 
 
 def patch_pak(p):
@@ -1100,9 +1190,7 @@ def patch_pak(p):
     redraw.patch_pak(p)
     birthplace.patch_pak(p)
     caption.patch_pak(p)
-    used = set(glyphs.PAIRS.values()) | set(SCRATCH_CODES) | set(birthplace.TRIPLES.values())
-    free = (c for c in glyphs.POOL if ord(c) not in glyphs.RESERVED and c not in used)
-    MARKERS.update({k: next(free) for k in ('sur', 'giv')})
+    charnames.patch_pak(p, MARKERS)
     for path, cols in KEYBOARD_FILES.items():
         rows = KEYBOARD[cols]
         assert all(len(r) == cols for r in rows), cols

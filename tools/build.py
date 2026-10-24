@@ -4,14 +4,17 @@ from pathlib import Path
 import ndspy.rom
 
 import bgtext
+import charnames
 import check_rom
 import emotions
 import encyclopedia
 import itemcards
+import itemtext
 import font
 import glyphs
 import namehack
 import pak
+import popups
 import scenario
 import sysmsg
 import validate
@@ -37,12 +40,17 @@ import subprocess
 
 def patch(p):
     glyphs.RESERVED = font.used_codes(p)          # pair codes must not collide with real glyphs
+    glyphs.RESERVED |= {ord(c) for c in namehack.MARKERS.values()}   # ... nor with the name markers
+    glyphs.RESERVED |= charnames.pick_marks()
     scenario.insert_all(p, ROOT / 'script', validate.speakers())     # assigns glyphs.PAIRS
     sysmsg.patch(p)                                                  # system dialogs
     encyclopedia.patch(p)                                            # dictionary (bottom screen)
     emotions.patch(p)                                                # emotion-cube icons
     bgtext.patch(p)                                                  # chapter title cards, transition screens
     itemcards.patch(p)                                               # item cards (name + description pictures)
+    itemtext.patch(p)                                                # item names + descriptions as text
+    charnames.prepare()                                              # unit-name pairs (namehack writes the names)
+    popups.patch(p)                                                  # popup lines (arm9 ones in namehack)
     scratch = namehack.reserve_pairs()                               # player-name pairs, scratch glyph codes
     namehack.patch_pak(p)                                            # keyboard pages, profile sprites, birthplace
     # letter pairs get no font glyphs (fonts sit in RAM): namehack's find hook draws them at run time

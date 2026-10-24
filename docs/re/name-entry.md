@@ -113,7 +113,13 @@ screen ("Tatsuma"), nickname screen ("Hi-chan"); typing "Kyouichi" packs to `Ky 
   0x0213D018, five 0x020B2AAC callers with 7-byte buffers incl. the save header 0x021885F8). Their New Game
   defaults (0x02170D70/78) are now one marker code each; `conv_hook` on the SJIS->UTF-16 converter 0x0201A848
   (7 callers, all with src len* = 0) swaps a marker for the 13-byte English field. Checked: a debug build whose
-  surname default was the given-name marker prefilled "Tatsuma".
+  surname default was the given-name marker prefilled "Tatsuma". Saves store the marker codes, so since 2026-10-24
+  they are fixed (噐 / 營, `namehack.MARKERS`) and reserved from the pair pool; before, they were the first free
+  codes after the pairs and a build with new text blanked the player's name in older saves.
+  Screens that centre a name pad it with leading U+3000 counted on the marker as one cell (the party-screen
+  popup builds "　<marker>" for a 3-cell area); conv_hook drops (k-1)//2 of those before a k-cell name when
+  only spaces precede it. Name slots padded with U+3000 (party cards: 3-cell slots, 0x020CE464) lose up to k-1
+  of the spaces after the name (one is kept), so the next column stays put.
 - Honorific forms ({prNN}: 26 characters x 4 affinity levels, sprintf'd by 0x0207A0EC from 46 format strings
   at 0x02171A34..): now from the marker fields, with ASCII formats in ITCM ("%s\x7f-kun", "\x7fSenpai"...).
   After 0x7f, conv_hook folds ASCII letters into pair codes together with a half-filled last name cell, so

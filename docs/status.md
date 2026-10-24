@@ -12,10 +12,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - 2026-10-21: chapter title cards, save-screen cards, transition screens, opening feng-shui narration
     (tools/bgtext.py, script/bgtext.json; `docs/re/graphics.md`). Item cards, 283 (tools/itemcards.py,
     script/en/items.json). Encyclopedia (bottom screen, tools/encyclopedia.py); needs a fresh-build savestate for QA.
+  - 2026-10-24 (user report: item popup, battle prep): goods cards (1,2), 53 popup pictures incl. the 15 newspapers,
+    labels <Ally>/<Enemy> + Power (itemcards.py). Text tables: goods names/descs (3,6,0)+(0,6,229), 122 items
+    (tools/itemtext.py, script/en/goods.json, Claude's translation), equipment names (3,4,0) ("short" in items.json
+    for 7 long names). Unit names (3,3,0)/(3,3,1), 249 fields + 26 nicknames (tools/charnames.py,
+    script/en/units.json): long names are markers that conv_hook expands from ITCM. Checked: newspaper popup (warp
+    s002-0421), party cards and status panel from the user's save. Name markers are now fixed codes (噐/營):
+    before, any new letter pair moved them and old saves showed a blank player name.
+    Popups (tools/popups.py, script/en/popups.json): 11 arm9 POPUP00/hint strings + the party-screen
+    "<names> must take part." line in menu module (0,4,154,12); its name boxes are 49 px (sprite (0,4,154,10)),
+    51 px apart. Checked: entry popup and required-unit warning.
 - **Next:** user playtests the prologue. Then specs for the remaining 105 scripts, menus, videos, release packaging.
   The bigger remaining job is text, not graphics. Large text tables outside the scenario scripts are still Japanese:
-  - party cards show 京一: character names, readings and nicknames (3,3,*)
-  - popups and help text in arm9 (強制参加ユニットです！ and others)
+  - equipment descriptions as text (0,6,230): 105 English descs need 4 rows; find the screen that prints them first
+  - other arm9 UI strings in 0x0216xxxx-0x0217xxxx (装備/道具/全員 tabs etc.)
   - encyclopedia, about 360 entries (1,7,*)
   - battle text, 127 KB (2,13,0)
   - chat lines, Old School Building stories, voice captions
@@ -24,7 +34,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (2-letter slots); logos and CGs.
 - **Open bugs:**
   - the turn counter reads "1 Turn"
-  - the status panel shows surname first ("Hiyuu Tatsuma")
+  - the status panel shows surname first ("Hiyuu Tatsuma"); long full names ("Houraiji Kyouichi") run under the Lv
+    icon. Party cards fixed 2026-10-24: name texts 8 px left (popups.py), second name column moved to 9
+    (namehack.CARD_FMT); an expanded marker no longer pushes the next card's name onto its Lv icon (conv_hook).
+    Names over 8 letters still reach the Lv icon.
+  - pair codes stored in saves (birthplace name at SAVE+0x3416) still move when scenario text adds pairs earlier on
 - **Waiting on the user:**
   - Chapter titles and transition-screen verses (script/bgtext.json) are Claude's translations: review.
   - Item cards (script/en/items.json, 283): review. Unsure: 孔雀/祝福/金剛/羅刹 status names (Peacock, Blessing, Adamant,
@@ -36,3 +50,5 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Names to review: the 37 combo names and the side-story titles (romanized or rendered by agents); the shop tabs fit
     only ~5 letters ("Kyou."); 45 staff-roll names are shortened to an initial plus family name.
   - 方陣技 is "Combo"; it should go into the glossary.
+  - Goods (script/en/goods.json) and unit names (script/en/units.json, incl. enemies and youkai): review. Unsure:
+    劉弦月 = Ryuu Shenyue (from the ｼｪﾝﾕｴ reading), 渦王須 = Kaosu, 鳧蹊 = Fukei, 馬絆 = Bahan, newspaper headlines.

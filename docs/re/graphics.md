@@ -81,9 +81,7 @@ Done 2026-10-21: encyclopedia (1,7,*), 276 articles + index lists (tools/encyclo
 romaji kana tabs/row buttons 001/001/139, 152 (gfx/a_encyclopedia.json). Opened from the cloud icon in the dialogue
 touch menu (3D, invisible headless). Per-article max scroll is counted at run time; 80 rows tested.
 Not done (each needs extraction + translation):
-- arm9 data strings around 0x02173B00.. (`POPUP00` + text: 強制参加ユニットです！ etc.) and other UI strings in
-  0x0216xxxx-0x0217xxxx.
-- Character data (3,3,0) / (3,3,1): names, readings, nicknames (the party card shows 京一).
+- other arm9 UI strings in 0x0216xxxx-0x0217xxxx (the POPUP00 ones are done: tools/popups.py).
 - Battle text (2,13,0) 127 KB; chat (0,3,14,*); Old School stories
   (0,17,96/97); voice captions (0,18,*); (0,26,25).
 
@@ -109,4 +107,17 @@ Name (with ruby) and description are baked in; the same Japanese is text in the 
 (0,6,230,item,4). `tools/itemcards.py`: extract -> script/ja/items.json, English in script/en/items.json, `check`
 lints widths (name up to the stats, description 4 rows of 202 px). Not checked in-game yet: the shop and
 equipment screens need the field menu, which warp.py doesn't reach. The talisman art on 符 items keeps its kanji.
-The item table names (3,4,0) and the text descriptions (0,6,230) are still Japanese wherever the game prints them.
+The text descriptions (0,6,230) are still Japanese wherever the game prints them (not seen yet).
+
+Done 2026-10-24:
+- Goods cards (1,2): 54 pictures, same layout (card 0 blank), item-get popups for goods and the 15 newspapers;
+  card -> goods record in `itemcards.GOODS_CARDS`. `<味方用>`/`<攻撃用>` and `効果力` sit at fixed spots (x 140-179,
+  197-219) -> `<Ally>`/`<Enemy>` (record byte +48) and `Power`. Goods cards get their own plate (the equipment plate
+  carries stat icons where goods cards have labels). The popup shows the card, not the text tables.
+- Text tables (tools/itemtext.py): equipment names (3,4,0) (60-byte records, 22-byte name field = 10 pair cells);
+  goods (3,6,0) (56-byte records, 171, 119 named) and descriptions (0,6,229,k,4) (122; nameless records 101/102 and
+  a ダミー own descriptions too, so record -> k is `itemtext.goods_desc`, checked by content).
+- Unit names (tools/charnames.py): (3,3,0) roster and (3,3,1) battle units, 93-byte records (+1 surname, +7 given,
+  6 bytes each; +13/+19 readings; +25 nickname, 12 bytes). Names read live from ROM (not in the save). Fields over 6
+  letters hold a marker that conv_hook looks up in an ITCM table (131 names, ~2 KB). The game puts a space between
+  surname and given name in the full name.

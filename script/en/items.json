@@ -13,6 +13,7 @@
  },
  "003": {
   "name": "Yamato no Kami Yasusada",
+  "short": "Yamato Yasusada",
   "desc": "Forged by the Edo-period smith Yasusada. The beloved sword of Okita Souji of the Shinsengumi."
  },
  "004": {
@@ -161,6 +162,7 @@
  },
  "040": {
   "name": "White-Hafted Naginata",
+  "short": "White Naginata",
   "desc": "A naginata with a white haft carved from oak."
  },
  "041": {
@@ -669,6 +671,7 @@
  },
  "167": {
   "name": "Kurosaki Store Ribbon",
+  "short": "Kurosaki Ribbon",
   "desc": "A ribbon bought at Kurosaki Store, a sporting goods shop in Nerima. Its selling points: light! fast! cheap!"
  },
  "168": {
@@ -893,6 +896,7 @@
  },
  "223": {
   "name": "Five Dragons Talisman",
+  "short": "Five Dragon Talisman",
   "desc": "Shows the five dragons of the five phases: Azure in the east, Red south, White west, Black north, Yellow center."
  },
  "224": {
@@ -969,10 +973,12 @@
  },
  "242": {
   "name": "Celestial Master Talisman",
+  "short": "Celestial Talisman",
   "desc": "Shows Zhang Daoling, founder of the Five Pecks of Rice. Wards off the five poisons. Nullifies poison."
  },
  "243": {
   "name": "South-Pointing Chariot",
+  "short": "South-Point Chariot",
   "desc": "A two-wheeled cart whose central figure always points the way. Knocks back enemies you hit."
  },
  "244": {
@@ -1061,6 +1067,7 @@
  },
  "265": {
   "name": "Diamond Realm Mandala",
+  "short": "Diamond Mandala",
   "desc": "Shows how the human heart reaches the Buddha. Nullifies foes' darkness and curse."
  },
  "266": {

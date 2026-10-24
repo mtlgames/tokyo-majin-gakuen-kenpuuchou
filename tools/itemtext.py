@@ -68,13 +68,24 @@ def table_name(v: dict) -> str:
     return v.get('short') or v['name']
 
 
+ITEMS_TEXT = ROOT / 'script' / 'en' / 'items_text.json'      # shorter text descs where the card's needs 4 rows
+_TEXT = json.loads(ITEMS_TEXT.read_text('utf-8')) if ITEMS_TEXT.exists() else {}
+
+
+def table_desc(k: str, v: dict) -> str:
+    """Text description (Status > Equip > Y Info card, 3 rows of 17 cells)."""
+    return _TEXT.get(k) or v['desc'].replace('\n', ' ')
+
+
 def patch(p):
     table = bytearray(pak.read(p, EQUIP))
     items = json.loads(ITEMS_EN.read_text('utf-8'))
-    # shortcut: equipment descriptions (0, 6, 230) stay Japanese: 105 of the card texts need 4 rows; write them
-    # once the screen that prints them (not the item cards) has been seen and its row limit is known.
     for n, off in enumerate(equip_names(bytes(table))):
-        table[off:off + NAME_BYTES] = name_field(table_name(items[f'{n:03}']))
+        v = items[f'{n:03}']
+        table[off:off + NAME_BYTES] = name_field(table_name(v))
+        end = table.index(0, off + NAME_BYTES)        # half-width kana reading: drawn as furigana over the name
+        table[off + NAME_BYTES:end] = bytes(end - off - NAME_BYTES)
+        pak.write(p, EQUIP_DESC + (n, 4), desc_bytes(table_desc(f'{n:03}', v)))
     pak.write(p, EQUIP, bytes(table))
 
     if not GOODS_EN.exists():
@@ -106,6 +117,7 @@ def check() -> int:
     if ITEMS_EN.exists():
         for k, v in json.loads(ITEMS_EN.read_text('utf-8')).items():
             jobs.append((f'items {k}', name_field, table_name(v)))
+            jobs.append((f'items {k} text', desc_bytes, table_desc(k, v)))
     if GOODS_EN.exists():
         goods = json.loads(GOODS_EN.read_text('utf-8'))
         jobs += [(f'goods name {k}', name_field, v) for k, v in goods['names'].items()]

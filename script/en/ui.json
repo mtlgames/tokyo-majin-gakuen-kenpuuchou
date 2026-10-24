@@ -1,0 +1,59 @@
+{
+ "arm9": {
+  "0x217507c": ["なし", "None"],
+  "0x21750a8": ["なし", "None"],
+  "0x2175638": ["【属性】", "Element: "],
+  "0x2175644": ["なし", "None"],
+  "0x217565c": ["【種別】", "Type:"],
+  "0x2175678": ["マス", " sq"],
+  "0x2176ac0": ["オン", "On"],
+  "0x2176ac8": ["オフ", "Off"],
+  "0x2176ad0": ["あり", "On"],
+  "0x2176ad8": ["なし", "Off"],
+  "0x2176ae0": ["あり", "On"],
+  "0x2176ae8": ["なし", "Off"],
+  "0x2176af0": ["あり", "On"],
+  "0x2176af8": ["なし", "Off"],
+  "0x2177e3c": ["なし", "None"],
+  "0x2177e44": ["なし", "None"],
+  "0x2177e4c": ["なし", "None"],
+  "0x21783d0": ["オン", "On"],
+  "0x21783d8": ["オフ", "Off"],
+  "0x21783e0": ["あり", "On"],
+  "0x21783e8": ["なし", "Off"],
+  "0x21783f0": ["あり", "On"],
+  "0x21783f8": ["なし", "Off"],
+  "0x2178400": ["あり", "On"],
+  "0x2178408": ["なし", "Off"]
+ },
+ "0/13/0": {
+  "0x2818": ["カーソル移動速度　　　　フレーム\n【リピート速度】　　　　フレーム\nオートロード　　　　　　　　　　\n味方の演出　　　　　　　　　　　\n敵の演出　　　　　　　　　　　　\n初心者用説明　　　　　　　　　　\nプレイ時間　　　時間　　分　　秒\n",
+             "Cursor Speed　　　　　　frames　\nRepeat Speed　　　　　　frames　\nAuto Load　　　　　　　　　　　\nAlly FX　　　　　　　　　　　　\nEnemy FX　　　　　　　　　　　　\nBeginner Tips　　　　　　　　　\nPlay Time　　　h　　　m　　s\n"],
+  "0x2900": ["カーソル移動速度　　　　フレーム\n【リピート速度】　　　　フレーム\n味方の演出　　　　　　　　　　　\n敵の演出　　　　　　　　　　　　\n初心者用説明　　　　　　　　　　\nプレイ時間　　　時間　　分　　秒\n",
+             "Cursor Speed　　　　　　frames　\nRepeat Speed　　　　　　frames　\nAlly FX　　　　　　　　　　　　\nEnemy FX　　　　　　　　　　　　\nBeginner Tips　　　　　　　　　\nPlay Time　　　h　　　m　　s\n"],
+  "0x29ec": ["カーソル移動速度", "Cursor Speed"],
+  "0x2a1c": ["【リピート速度】", "Repeat Speed"],
+  "0x2a30": ["オートロード", "Auto Load"],
+  "0x2a40": ["オフ", "Off"],
+  "0x2a48": ["味方の演出", "Ally FX"],
+  "0x2a54": ["なし", "Off"],
+  "0x2a5c": ["敵の演出", "Enemy FX"],
+  "0x2a68": ["初心者用説明", "Beginner Tips"]
+ },
+ "2/9/1/23": {
+  "0x2644": ["カーソル移動速度　　　　フレーム\n【リピート速度】　　　　フレーム\nオートロード　　　　　　　　　　\n味方の演出　　　　　　　　　　　\n敵の演出　　　　　　　　　　　　\n初心者用説明　　　　　　　　　　\nプレイ時間　　　時間　　分　　秒\n",
+             "Cursor Speed　　　　　　frames　\nRepeat Speed　　　　　　frames　\nAuto Load　　　　　　　　　　　\nAlly FX　　　　　　　　　　　　\nEnemy FX　　　　　　　　　　　　\nBeginner Tips　　　　　　　　　\nPlay Time　　　h　　　m　　s\n"],
+  "0x275c": ["カーソル移動速度", "Cursor Speed"],
+  "0x278c": ["【リピート速度】", "Repeat Speed"],
+  "0x27a0": ["オートロード", "Auto Load"],
+  "0x27b0": ["オフ", "Off"],
+  "0x27b8": ["味方の演出", "Ally FX"],
+  "0x27c4": ["なし", "Off"],
+  "0x27cc": ["敵の演出", "Enemy FX"],
+  "0x27d8": ["初心者用説明", "Beginner Tips"]
+ },
+ "0/17/2": {
+  "0x1d64": ["カー　ル移動速度　　　　フレーム\n【リピート速度】　　　　フレーム\nオートロード　　　　　　　　　　\n味方の演出　　　　　　　　　　　\n敵の演出　　　　　　　　　　　　\n初心者用説明　　　　　　　　　　\n敵の演出　　　　　　　　　　　　\n初心者用説明　　　　　　　　　　\nプレイ時間　　　時間　　分　　秒\n",
+             "Cursor Speed　　　　　　frames　\nRepeat Speed　　　　　　frames　\nAuto Load　　　　　　　　　　　\nAlly FX　　　　　　　　　　　　\nEnemy FX　　　　　　　　　　　　\nBeginner Tips　　　　　　　　　\nEnemy FX　　　　　　　　　　　　\nBeginner Tips　　　　　　　　　\nPlay Time　　　h　　　m　　s\n"]
+ }
+}

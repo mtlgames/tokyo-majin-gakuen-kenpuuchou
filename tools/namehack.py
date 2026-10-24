@@ -20,6 +20,7 @@ import caption
 import charnames
 import encyclopedia
 import popups
+import uitext
 
 SAVE = 0x02188614
 SUR, GIV = SAVE + 0x33E1, SAVE + 0x33E8          # 7-byte kanji fields (no longer shown)
@@ -882,6 +883,10 @@ def forms_blob() -> tuple[bytes, dict]:
 
 FIND_GLYPH = 0x0201060C
 GLYPH_WIDTHS = 0x02010654     # NNS_G2dFontGetCharWidthsFromIndex (font*, index) -> CWDH entry (left, width, advance)
+# Battle map status panel (0x02117D78): sprintf(buf, "%s%s", surname, given) into ~7 cells; English full names
+# need up to 9 plus a space, so `panel_name` prints the given name alone (the surname when the given name is
+# empty or the single space unit records use for "none").
+PANEL_NAME, SPRINTF = 0x02117D78, 0x02019F78
 TYPEWRITER_X = {0x0209E11C: 'tw_x1', 0x0209E360: 'tw_x2'}   # smulbb r4, r4, r2 (r2 = 12): x of the next character
 
 
@@ -906,12 +911,13 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
         'p_cmarks': charnames.itcm_data()[0],
         'p_cnames': charnames.itcm_data()[1],
         'p_cardfmt': CARD_FMT.encode('cp932') + b'\0',
+        'p_empty': bytes(4),
     }
     msur, mgiv = (int.from_bytes(MARKERS[k].encode('cp932'), 'big') for k in ('sur', 'giv'))
     # keystone: no `ldr rX, =imm` pools and no `@` comments, so literals are labelled words. Data whose
     # address the code needs sits after the code at offsets computed in a first pass.
     entries = ('enter_sur', 'enter_giv', 'enter_nick', 'get_target', 'prefill', 'done_wrap', 'del_hook',
-               'find_hook', 'conv_hook', 'tw_x1', 'tw_x2')
+               'find_hook', 'conv_hook', 'tw_x1', 'tw_x2', 'panel_name')
 
     def source(addr):
         lits = '\n'.join(f'    {k}: .word {addr.get(k, 0):#x}' for k in data)
@@ -995,6 +1001,14 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
     {CONV_ROUTINES}
     {ROUTINES}
     {FIND_ROUTINES}
+    panel_name:
+        ldrb    r12, [r3]
+        cmp     r12, #0x20
+        cmpne   r12, #0
+        movne   r2, r3
+        ldrne   r3, p_empty
+        ldr     r12, lit_sprintf
+        bx      r12
     target:       .word {NICK:#x}
     slot_ctr:     .word 0
     lit_sur:      .word {SUR_R:#x}
@@ -1002,7 +1016,8 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
     lit_nick:     .word {NICK:#x}
     lit_namebody: .word {NAME_ENTRY + 4:#x}
     lit_mbs:      .word {MBS_TO_WCS:#x}
-    p_done:       .word {NICK_DONE:#x}
+    lit_sprintf:  .word {SPRINTF:#x}
+    p_done:      .word {NICK_DONE:#x}
     p_find_body:  .word {FIND_GLYPH + 4:#x}
     p_widths:     .word {GLYPH_WIDTHS:#x}
     k_padix:      .word {letters().index(BLANK)}
@@ -1132,11 +1147,17 @@ def patch_arm9(rom):
     caption.patch_arm9(data)
     encyclopedia.patch_arm9(data)                      # needs encyclopedia.patch(p) first
     popups.patch_arm9(data)
+    uitext.patch_arm9(data)
     # kanji name fields: markers instead of 緋勇 / 龍麻; the converter expands them
     assert not (set(MARKERS.values()) | set(charnames.MARKS.values())) & set(glyphs.PAIRS.values()), \
         'a later pair took a marker code'
     assert not set(SCRATCH_CODES) & set(glyphs.PAIRS.values()), 'a later pair took a scratch code'
     _code(data, CONVERT, asm(f'b {s["conv_hook"]:#x}', CONVERT), asm('push {r4-r11, lr}', CONVERT))
+    # text label buffer allocator 0x0210A124 (callers size it at strlen*2 cells or a fixed count): a 2-byte marker
+    # got 4 cells, so a 4-cell name ("Tatsuma") lost its NUL and the save list printed the next word as a stray
+    # kanji. Every label gets 8 more cells (an expanded name is at most 7 cells + NUL).
+    seq(0x0210A130, 'mov r4, r1', 'add r4, r1, #8')
+    call(PANEL_NAME, SPRINTF, s['panel_name'])
     for addr, sym in TYPEWRITER_X.items():
         _code(data, addr, bl(addr, s[sym]), asm('smulbb r4, r4, r2', addr))
     for (addr, old), k in zip(KANJI_DEFAULTS.items(), ('sur', 'giv')):

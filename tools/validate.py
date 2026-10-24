@@ -40,7 +40,7 @@ def check(ja: list, en: dict, speakers: dict) -> list:
 def main():
     tags = speakers()
     problems, total = [], 0
-    for f in sorted((ROOT / 'script' / 'en').glob('s*.json')):
+    for f in sorted((ROOT / 'script' / 'en').glob('s[0-9]*.json')):
         en = json.loads(f.read_text('utf-8'))
         ja = json.loads((ROOT / 'script' / 'ja' / f.name).read_text('utf-8'))
         problems += check(ja, en, tags)

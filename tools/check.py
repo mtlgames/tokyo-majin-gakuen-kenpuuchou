@@ -6,7 +6,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 for cmd in [*([t] for t in sorted((ROOT / 'tests').glob('test_*.py'))), [ROOT / 'tools' / 'validate.py'],
-            [ROOT / 'tools' / 'itemtext.py', 'check'], [ROOT / 'tools' / 'charnames.py', 'check']]:
+            [ROOT / 'tools' / 'itemtext.py', 'check'], [ROOT / 'tools' / 'charnames.py', 'check'],
+            [ROOT / 'tools' / 'skills.py', 'check']]:
     r = subprocess.run([sys.executable, '-X', 'utf8', *cmd], cwd=ROOT, capture_output=True, text=True)
     if r.returncode:
         sys.exit(f'{cmd[0].relative_to(ROOT)} failed:\n{r.stdout}{r.stderr}')

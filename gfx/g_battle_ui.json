@@ -48,7 +48,7 @@
        29,
        10
       ],
-      "text": "Cncl",
+      "text": "Back",
       "align": "c"
      }
     ]
@@ -76,7 +76,7 @@
        29,
        10
       ],
-      "text": "Cncl",
+      "text": "Back",
       "align": "c"
      }
     ]
@@ -102,12 +102,12 @@
      {
       "box": [
        -126,
-       -63,
-       -96,
-       -43
+       -66,
+       -115,
+       -36
       ],
-      "text": "Range",
-      "align": "l"
+      "text": "RANGE",
+      "style": {"tiny": true, "vertical": true}
      },
      {
       "box": [
@@ -122,12 +122,12 @@
      {
       "box": [
        -126,
-       -29,
-       -92,
-       -12
+       -31,
+       -104,
+       -11
       ],
-      "text": "Resist",
-      "align": "l"
+      "text": "RESIST",
+      "style": {"tiny": true}
      }
     ]
    }
@@ -1300,6 +1300,11 @@
      }
     ]
    }
-  }
+  },
+  {"ncer": "2/4/16/5", "ncgr": "2/4/16/6",
+   "style": {"ink": 14, "shadow": 15, "erase": "all", "tiny": true},
+   "cells": {"0": [{"box": [-128, -94, -114, -83], "text": "ALL"}],
+             "1": [{"box": [-128, -94, -114, -83], "text": "ALLY"}],
+             "2": [{"box": [-128, -94, -114, -83], "text": "FOE"}]}}
  ]
 }

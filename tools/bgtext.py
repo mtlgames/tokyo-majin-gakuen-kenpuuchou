@@ -204,8 +204,8 @@ def card(p, n, item, style):
     return CARDS, n
 
 
-# Save/load chapter cards 000/009: 80x160 cells (cell y -64..95). Tile sheets 027, 031, ... 275 hold the art:
-# 027 is slot 0, then two sheets per slot; slots in this order of text cards (index into spec['cards']).
+# Save/load chapter cards 000/009: 80x160 cells (cell y -64..95). Tile sheets 023, 027, ... 275 hold the art:
+# two per slot (bright, dim; 015/019 are the blank plaque); slots in this order of text cards (index into spec['cards']).
 # The Japanese is painted into the art at cell y ~52-95.
 SAVE_ORDER = list(range(23)) + [26, 23, 24, 27, 29, 30, 28, 31, 25]
 SAVE_W = 78                                         # text width inside the 1-px card edge
@@ -235,12 +235,12 @@ def save_card_spec(cards):
         if redraw.text_width(head) > SAVE_W:
             head = head.replace('Chapter', 'Ch.')
         title = wrap(item.get('save', item['title']), SAVE_W)
-        rows = [{'box': [1, 51, 78, 95], 'text': '', 'style': {'fill': 1}},
+        rows = [{'box': [1, 46, 78, 95], 'text': '', 'style': {'fill': 1}},     # the kanji header starts ~y 47
                 {'box': [1, 53, 78, 65], 'text': head}]
         ys = [[1, 72, 78, 84]] if len(title) == 1 else [[1, 67, 78, 79], [1, 80, 78, 92]]
         rows += [{'box': b, 'text': t} for b, t in zip(ys, title)]
-        for j in {max(0, 2 * k - 1), 2 * k}:          # tile sheets: 27 = slot 0, then two per slot (31, 35 = slot 1)
-            files.append({'ncer': '0/9/26', 'ncgr': f'0/9/{27 + 4 * j}', 'style': {'ink': 15, 'erase': [15]},
+        for g in (23 + 8 * k, 27 + 8 * k):            # tile sheets: bright, dim (15/19 = the blank plaque)
+            files.append({'ncer': '0/9/26', 'ncgr': f'0/9/{g}', 'style': {'ink': 15, 'erase': [15]},
                           'cells': {'0': rows}})       # every card cell has the same layout as 026
     return {'files': files}
 

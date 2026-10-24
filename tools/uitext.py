@@ -1,0 +1,58 @@
+"""Short UI strings rewritten in place: arm9 data and strings inside menu modules (config screen, skill info line,
+"none" in equipment slots). script/en/ui.json: {"arm9" | "a/b/c": {"0xADDR_OR_OFFSET": [Japanese, English]}}.
+A string's room runs to the next 4-byte boundary after its NUL. A multi-row template (config screen) keeps each
+row's cell count, since the game draws values at fixed cells: pad English rows with U+3000 (one cell each).
+"""
+import json
+from pathlib import Path
+
+import glyphs
+import pak
+
+SRC = Path(__file__).resolve().parent.parent / 'script' / 'en' / 'ui.json'
+WIDE = '　'
+
+
+def encode(text: str) -> bytes:
+    """Rows of letter pairs; U+3000 stays a full-width space cell. In a row with U+3000 cells an odd segment ends
+    in a real space, not glyphs.PAD: PAD advances only 6 px and would pull the later cells left."""
+    def seg(s, wide):
+        return glyphs.encode(glyphs.normalize(s + ' ' * (wide and len(s) % 2)))
+    return b'\n'.join(WIDE.encode('cp932').join(seg(s, WIDE in row) for s in row.split(WIDE))
+                      for row in text.split('\n'))
+
+
+def put(buf: bytearray, o: int, ja: str, en: str, where: str):
+    end = buf.index(0, o)
+    old = bytes(buf[o:end]).decode('cp932')
+    assert old == ja, f'{where}: found {old!r}, expected {ja!r}'
+    new = encode(en)
+    if '\n' in ja:
+        for a, b in zip(ja.split('\n'), new.split(b'\n'), strict=True):
+            assert len(b) == len(a.encode('cp932')), f'{where}: row {b!r} is not {len(a)} cells'
+    room = (end + 4) // 4 * 4 - o
+    assert len(new) < room, f'{where}: {en!r} is {len(new)} bytes, room {room}'
+    buf[o:o + room] = new.ljust(room, b'\0')
+
+
+def load() -> dict:
+    return json.loads(SRC.read_text('utf-8'))
+
+
+def patch(p):
+    """Module strings; run before namehack.reserve_pairs so their pairs are assigned before the scratch codes."""
+    for leaf, strings in load().items():
+        if leaf == 'arm9':
+            for ja, en in strings.values():
+                encode(en)
+            continue
+        path = tuple(int(x) for x in leaf.split('/'))
+        buf = bytearray(pak.read(p, path))
+        for at, (ja, en) in strings.items():
+            put(buf, int(at, 16), ja, en, f'{leaf} {at}')
+        pak.write(p, path, bytes(buf))
+
+
+def patch_arm9(data: bytearray):
+    for at, (ja, en) in load()['arm9'].items():
+        put(data, int(at, 16) - 0x02000000, ja, en, f'arm9 {at}')

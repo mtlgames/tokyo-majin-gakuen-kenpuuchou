@@ -96,8 +96,8 @@ Preview: `.venv/Scripts/python -X utf8 tools/bgtext.py` -> before/after sheets i
   (Anton / Liberation Sans Narrow Bold), mapped to each picture's own palette.
 - Transition screens in (1, 5, 5/7/8/9/14): dates, times, "half a year later", Baudelaire verses (progressive
   reveals keep line positions), the opening narration, end-of-part card and credit pictures.
-- Save/load chapter cards 000/009: tile sheets 027, 031..275 (027 = slot 0, then two per slot); the text band
-  (cell y 51-95) is covered with palette colour 1 and relettered with font/latin.txt (`redraw` style `fill`).
+- Save/load chapter cards 000/009: tile sheets 023..275, two per slot (bright 23+8k, dim 27+8k;
+  015/019 = blank plaque); the text band (cell y 46-95; the kanji header starts at ~47) is covered with palette colour 1 and relettered with font/latin.txt (`redraw` style `fill`).
 Left as art: 鬼 seal (1,5,5/5, 6/0, 10/59), talisman CGs in (1,6,90), stroke-by-stroke 完 (1,6,90/313-349).
 Not surveyed: text over bright pictures in (1,5,*) (the scan picked mostly-black pictures only).
 

@@ -16,7 +16,9 @@ import namehack
 import pak
 import popups
 import scenario
+import skills
 import sysmsg
+import uitext
 import validate
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -49,6 +51,8 @@ def patch(p):
     bgtext.patch(p)                                                  # chapter title cards, transition screens
     itemcards.patch(p)                                               # item cards (name + description pictures)
     itemtext.patch(p)                                                # item names + descriptions as text
+    skills.patch(p)                                                  # technique names + descriptions
+    uitext.patch(p)                                                  # config screen, short UI strings
     charnames.prepare()                                              # unit-name pairs (namehack writes the names)
     popups.patch(p)                                                  # popup lines (arm9 ones in namehack)
     scratch = namehack.reserve_pairs()                               # player-name pairs, scratch glyph codes

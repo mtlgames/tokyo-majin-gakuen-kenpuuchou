@@ -101,6 +101,27 @@ def cell_pixels(ncer, ncgr, cell):
     return px
 
 
+TINY = {k: ''.join(rows.split()) for k, rows in {        # 3 columns x 5 rows
+    'A': '.#. #.# ### #.# #.#', 'E': '### #.. ##. #.. ###', 'G': '.## #.. #.# #.# .##', 'I': '### .#. .#. .#. ###',
+    'N': '##. #.# #.# #.# #.#', 'R': '##. #.# ##. #.# #.#', 'S': '.## #.. .#. ..# ##.', 'T': '### .#. .#. .#. .#.',
+    'C': '.## #.. #.. #.. .##', 'F': '### #.. ##. #.. #..', 'L': '#.. #.. #.. #.. ###', 'O': '.#. #.# #.# #.# .#.',
+    'Y': '#.# #.# .#. .#. .#.',
+}.items()}
+
+
+def tiny_pixels(text, box, vertical):
+    """3x5 capitals with 1-px gaps, centred in the box; vertical stacks the letters top to bottom."""
+    x0, y0, x1, y1 = box
+    n = len(text)
+    w, h = (3, 6 * n - 1) if vertical else (4 * n - 1, 5)
+    ox, oy = x0 + (x1 - x0 + 1 - w) // 2, y0 + (y1 - y0 + 1 - h) // 2
+    pts = set()
+    for i, ch in enumerate(text.upper()):
+        dx, dy = (0, 6 * i) if vertical else (4 * i, 0)
+        pts |= {(ox + dx + k % 3, oy + dy + k // 3) for k, c in enumerate(TINY[ch]) if c == '#'}
+    return pts
+
+
 def erasable(px, style, box=None):
     erase = style['erase']
     return {k for k, (v, _) in px.items() if v and (erase == 'all' or v in erase)
@@ -123,10 +144,13 @@ def draw(ncer, ncgr, cell, box, text, align, style):
             if x0 <= x <= x1 and y0 <= y <= y1:
                 val[x, y] = style['fill']
     bold = style.get('bold', False)
-    w = text_width(text, bold)
-    tx = x0 if align == 'l' else x1 + 1 - w if align == 'r' else x0 + (x1 - x0 + 1 - w) // 2
-    ty = (y0 + y1) // 2 - 6                        # caps (rows 3-9) centred in the box
-    pts = text_pixels(text, tx, ty, bold)
+    if style.get('tiny'):                          # 3x5 caps for label slots too small for the font
+        pts = tiny_pixels(text, box, style.get('vertical', False))
+    else:
+        w = text_width(text, bold)
+        tx = x0 if align == 'l' else x1 + 1 - w if align == 'r' else x0 + (x1 - x0 + 1 - w) // 2
+        ty = (y0 + y1) // 2 - 6                    # caps (rows 3-9) centred in the box
+        pts = text_pixels(text, tx, ty, bold)
     deco = set()
     if style.get('outline') is not None:
         deco = {(x + dx, y + dy) for x, y in pts for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - pts

@@ -17,6 +17,9 @@ def encode(text: str) -> bytes:
     """Rows of letter pairs; U+3000 stays a full-width space cell. In a row with U+3000 cells an odd segment ends
     in a real space, not glyphs.PAD: PAD advances only 6 px and would pull the later cells left."""
     def seg(s, wide):
+        if '%s' in s:                       # printf argument stays ASCII (encode pads the text before it)
+            a, b = s.split('%s', 1)
+            return seg(a, wide) + b'%s' + seg(b, wide)
         return glyphs.encode(glyphs.normalize(s + ' ' * (wide and len(s) % 2)))
     return b'\n'.join(WIDE.encode('cp932').join(seg(s, WIDE in row) for s in row.split(WIDE))
                       for row in text.split('\n'))

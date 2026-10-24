@@ -66,8 +66,8 @@ def long_names() -> list:
 def field_bytes(ja: str, player_mark: str | None) -> bytes:
     if player_mark:
         return player_mark.encode('cp932').ljust(FIELD, b'\0')
-    if not ja:
-        return bytes(FIELD)
+    if not ja.strip():                  # blank (' ' for enemies without a given name): namehack's panel_name tests it
+        return ja.encode('cp932').ljust(FIELD, b'\0')
     en = _FIELDS[ja]
     b = glyphs.encode(en)
     return (b if len(b) <= FIELD else MARKS[en].encode('cp932')).ljust(FIELD, b'\0')

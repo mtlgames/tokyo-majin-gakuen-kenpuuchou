@@ -19,6 +19,7 @@ Speaker tags as the Japanese tag names them.
 | マリア | Maria |
 | 美里 | Misato |
 | 佐久間 | Sakuma |
+| 醍醐 | Daigo |
 | 受付の女生徒 | Reception Girl |
 | 女生徒 | Girl |
 | 犬神 | Inugami |

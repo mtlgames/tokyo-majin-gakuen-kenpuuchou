@@ -29,9 +29,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - encyclopedia, about 360 entries (1,7,*)
   - battle text, 127 KB (2,13,0)
   - chat lines, Old School Building stories, voice captions
-- **Still Japanese in graphics** (vertical text or art the tool can't draw): destination signboards; battle victory and
-  defeat titles and verses, and the map banners; 射界 / 耐性 and the 強/弱 icons on the status panel; 12 terrain names
-  (2-letter slots); logos and CGs.
+- **Still Japanese in graphics** (vertical text or art the tool can't draw): destination signboards; the battle intro
+  card 剣戟之間 and flaming map banners (likely video, see docs/bugs.md); 12 terrain names (2-letter slots); help pages
+  (2,8,*); logos and CGs. Done 2026-10-25: victory/defeat verses (bgtext.json "cells"), 射界 / 耐性 / 強弱 marks.
+- **Battle prep + prologue battle playtest 2026-10-25:** checklist in docs/bugs.md (techniques incl. enemy ones,
+  equipment texts, config, save cards, s004 post-battle scene). s004 English is Claude's: review.
 - **Open bugs:**
   - the turn counter reads "1 Turn"
   - the status panel shows surname first ("Hiyuu Tatsuma"); long full names ("Houraiji Kyouichi") run under the Lv

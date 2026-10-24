@@ -171,6 +171,55 @@ def screen(p, item, poems):
     return path, n
 
 
+def cell_pic(p, item):
+    """A picture drawn as one sprite cell (battle victory/defeat, banners): 4bpp, palette 0, leaves 1-3 of
+    item['dir']. Boxes are in screen pixels (cell x + 128, y + 96); each is wiped to its most common colour."""
+    import nitro
+    import redraw
+    base = tuple(int(x) for x in item['dir'].split('/'))
+    ncer, ncgr = nitro.NCER(pak.read(p, base + (1,))), nitro.NCGR(pak.read(p, base + (2,)))
+    cols = nitro.NCLR(pak.read(p, base + (3,))).colors[:16]
+    for c, boxes in item['cells'].items():
+        px = redraw.cell_pixels(ncer, ncgr, ncer.cells[int(c)])
+        flat = bytearray(W * H)
+        for (x, y), (v, _) in px.items():
+            flat[(y + 96) * W + x + 128] = v
+        inks = [tuple(b['ink']) if 'ink' in b else cols[ink_of(cols, flat, b['box'])] for b in boxes]
+        for b, ink in zip(boxes, inks):            # inks read before any box is wiped
+            x0, y0, x1, y1 = b['box']
+            if 'erase' in b:                       # textured art: dim the texture ('dim': index -> darker index);
+                r = b.get('spread', 2)             # the ink and its shadow (r px around) become 'fill'
+                ink_px = {(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1) if flat[y * W + x] in b['erase']}
+                gone = {(x + dx, y + dy) for x, y in ink_px for dx in range(-r, r + 1) for dy in range(-r, r + 1)}
+                for y in range(y0, y1 + 1):
+                    for x in range(x0, x1 + 1):
+                        v = flat[y * W + x]
+                        flat[y * W + x] = b['fill'] if (x, y) in gone else b['dim'].get(str(v), v)
+            else:
+                inside = [flat[y * W + x] for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)]
+                bg =max(set(inside), key=inside.count)
+                for y in range(y0, y1 + 1):
+                    flat[y * W + x0:y * W + x1 + 1] = bytes([bg]) * (x1 - x0 + 1)
+            if 'erase' in b or b.get('pixel'):     # the game's own pixel font in palette indices, outlined
+                for k, (t, ink) in enumerate(zip(b['lines'], b['inks'])):
+                    w = redraw.text_width(t, True)
+                    pts = redraw.text_pixels(t, (x0 + x1 + 1 - w) // 2, b.get('top', y0) + k * b.get('lh', 12) - 3, True)
+                    for x, y in {(x + dx, y + dy) for x, y in pts for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - pts:
+                        flat[y * W + x] = b['outline']
+                    for x, y in pts:
+                        assert x0 <= x <= x1, f'{t!r} wider than {b["box"]}'
+                        flat[y * W + x] = ink
+                continue
+            f, lh = layout(b['lines'], b.get('font', 'texgyrepagella-bold.otf'), b.get('size', 14), x1 - x0 + 1)
+            mask = render(b['lines'], [(f, b.get('lh', lh))] * len(b['lines']), b['box'], top=b.get('top'),
+                          gap=b.get('gap', 0), align=b.get('align', 'c'))
+            paint(cols, flat, mask, ink, range(1, 16))
+        val = {(x, y): flat[(y + 96) * W + x + 128] for x, y in px}
+        redraw.write(ncgr, px, val, item['ja'])
+    pak.write(p, base + (2,), bytes(ncgr.raw))
+    return base
+
+
 def card(p, n, item, style):
     cols, px, th, bh = load(p, CARDS, n)
     ink = cols[ink_of(cols, px, skip={0})]
@@ -251,7 +300,18 @@ def patch(p):
     redraw.apply_spec(p, save_card_spec(spec['cards']))
     done = [card(p, n, item, spec['card_style']) for n, item in enumerate(spec['cards'])]
     done += [screen(p, item, spec['poems']) for item in spec['screens']]
+    done += [(cell_pic(p, item), None) for item in spec['cells']]
     return done
+
+
+def cell_image(p, base):
+    import nitro
+    e, g, c = (cls(pak.read(p, base + (k,))) for k, cls in ((1, nitro.NCER), (2, nitro.NCGR), (3, nitro.NCLR)))
+    im = Image.new('RGB', (W, H))
+    for cell in e.cells:
+        part, x0, y0 = nitro.render_cell(cell, e, g, c)
+        im.paste(part, (x0 + 128, y0 + 96), part)
+    return im
 
 
 def preview(out: Path):
@@ -262,8 +322,11 @@ def preview(out: Path):
     out.mkdir(parents=True, exist_ok=True)
     pairs = []
     for path, n in done:
-        a = to_image(*load(orig, path, n)[:2])
-        b = to_image(*load(p, path, n)[:2])
+        if n is None:
+            a, b = cell_image(orig, path), cell_image(p, path)
+        else:
+            a = to_image(*load(orig, path, n)[:2])
+            b = to_image(*load(p, path, n)[:2])
         pairs.append((f'{path[-1]}/{n}', a, b))
     per = 12
     for k in range(0, len(pairs), per):

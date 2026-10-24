@@ -15,9 +15,18 @@ session on a new build with `tools/debug/replay.py SESSION --sav work/states/use
 - [x] ptB 0010 - map panel "Range"/"Resist" labels under the icons (tiny 3x5 labels); prep panel 射界/耐性 too
 - [x] ptB 0012 - unit list tab 全て (ALL / ALLY / FOE)
 - [x] ptB 0032 - "Cncl" buttons (now "Back")
+- [x] ptA 0017, ptD 0026 - 強/弱 marks on the Weak chart, battle and prep panels (now +/-)
+- [x] ptD, ptE - enemy technique names on the attack ribbon (skills.py "others": (3,2,1-4), 344 names)
+- [x] ptD 0092, ptE 0027 - 「%s」を覚えた！！ (now "Learned %s!!", uitext module string with %s)
+- [x] ptD 0022, ptE 0008 - enemy panel name blank for Thugs (blank given name was encoded as a pair; kept raw)
+- [x] ptD 0016 - Move help wording ("shown at top left of the lower screen")
+- [x] ptE 0071 - post-battle scene s004 all Japanese (script/en/s004.json)
+- [x] ptE 0070, 0033 - victory and defeat poems (bgtext.json "cells": 2/4/5, 6, 19); verified in the cell, not in game
+- [ ] ptD 0039 - enemy panel shows the boss as "3Izou" (given name); dialogue calls him Sakuma
 - [ ] ptB 0012 - unit list: "Kyouichi" (4 cells) runs into the LV column ("Kyouichi1")
 - [ ] ptB 0025 - Controls help pages: full-screen picture text, Japanese
-- [ ] ptB 0007-0008 - battle transition card 剣戟之間, map banner and victory-condition banner (vertical art)
+- [ ] ptB 0007-0008 - battle intro card 剣戟之間 and the two flaming banners: not the sprite cells 2/4/7 and 2/4/12
+      (blanking 2/4/7 left the in-game card unchanged); likely a Mobiclip video (majin_kenpuu.mods). Cells redrawn anyway.
 - [ ] ptA 0017, ptB 0050 - item name on Info card / drop card starts at screen x 0 (first letter's left column clipped)
 - [ ] ptA 0007 - party popup name chips: "Kyouichi" fills its 49 px chip edge to edge
 - [ ] ptC 0008 - save slot and status panel: surname first ("Hiyuu Tatsuma")

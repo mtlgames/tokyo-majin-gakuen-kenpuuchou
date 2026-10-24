@@ -105,7 +105,7 @@ TINY = {k: ''.join(rows.split()) for k, rows in {        # 3 columns x 5 rows
     'A': '.#. #.# ### #.# #.#', 'E': '### #.. ##. #.. ###', 'G': '.## #.. #.# #.# .##', 'I': '### .#. .#. .#. ###',
     'N': '##. #.# #.# #.# #.#', 'R': '##. #.# ##. #.# #.#', 'S': '.## #.. .#. ..# ##.', 'T': '### .#. .#. .#. .#.',
     'C': '.## #.. #.. #.. .##', 'F': '### #.. ##. #.. #..', 'L': '#.. #.. #.. #.. ###', 'O': '.#. #.# #.# #.# .#.',
-    'Y': '#.# #.# .#. .#. .#.',
+    'Y': '#.# #.# .#. .#. .#.', '+': '... .#. ### .#. ...', '-': '... ... ### ... ...',
 }.items()}
 
 
@@ -165,11 +165,16 @@ def draw(ncer, ncgr, cell, box, text, align, style):
         val[p] = style['ink']
     outside = [p for p in pts | deco if p not in px]
     assert not outside, f'{text!r} does not fit box {box} (width {w}): {outside[:3]}'
+    write(ncgr, px, val, text)
+
+
+def write(ncgr, px, val, what=''):
+    """Store the new pixel values val {(x, y): v} through every address cell_pixels found for them."""
     written = {}
     for k, (v, addrs) in px.items():
         if val[k] != v:
             for a, nib in addrs:
-                assert written.setdefault((a, nib), val[k]) == val[k], f'{text!r}: tile shared within the cell'
+                assert written.setdefault((a, nib), val[k]) == val[k], f'{what!r}: tile shared within the cell'
                 if nib is None:
                     ncgr.raw[a] = val[k]
                 else:

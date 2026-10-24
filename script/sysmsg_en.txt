@@ -28,7 +28,7 @@
 25 | | This Combo was already used | and can't be used again!
 26 | | Place your reinforcements. |
 27 | Equipment bag full! Discard this | item or something in the bag. |
-28 | Choose where to move. | Skills usable from there are | shown top left, lower screen.
+28 | Choose where to move. | Skills usable from there are | shown at top left of the lower screen.
 29 | | Choose a facing. |
 30 | | Choose where to use it. |
 31 | | Choose the rally point. |

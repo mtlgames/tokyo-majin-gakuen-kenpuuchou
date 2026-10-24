@@ -192,5 +192,28 @@
   {"img": "14/10", "ja": "1997年 12月17日", "boxes": [{"lines": ["December 17, 1997"], "size": 18}]},
   {"img": "14/11", "ja": "1997年 12月18日", "boxes": [{"lines": ["December 18, 1997"], "size": 18}]},
   {"img": "14/12", "ja": "1997年 12月19日", "boxes": [{"lines": ["December 19, 1997"], "size": 18}]}
+ ],
+ "cells": [
+  {"dir": "2/4/5", "ja": "勝関之祝詠 八千代の闇に咲く花を 誉れ讃えし詠なれば 虚空の月の響きあり (獲得金 報奨金 合計: gfx)", "cells": {"0": [
+   {"box": [148, 8, 247, 160], "lines": ["Song of Victory"], "size": 15, "top": 12},
+   {"box": [148, 34, 247, 46], "lines": ["Kachidoki no Iwaiuta"], "size": 9, "top": 34},
+   {"box": [148, 52, 247, 160], "lines": ["A song in praise of", "the flowers that bloom", "in the dark of ages;", "in it there rings", "the echo of the moon", "in the empty sky."], "size": 12, "top": 56, "gap": 2}]}},
+  {"dir": "2/4/6", "ja": "勝関之祝詠 (verse); 勝利條件達成!! is in gfx/g_battle_ui.json", "cells": {"0": [
+   {"box": [148, 8, 247, 160], "lines": ["Song of Victory"], "size": 15, "top": 12},
+   {"box": [148, 34, 247, 46], "lines": ["Kachidoki no Iwaiuta"], "size": 9, "top": 34},
+   {"box": [148, 52, 247, 160], "lines": ["A song in praise of", "the flowers that bloom", "in the dark of ages;", "in it there rings", "the echo of the moon", "in the empty sky."], "size": 12, "top": 56, "gap": 2}]}},
+  {"dir": "2/4/19", "ja": "黄泉国行之詠 螺旋巡りし修羅の夜に 往くが黄泉路の旅なれば 魂連ねて墓と為す", "cells": {"0": [
+   {"box": [148, 8, 247, 160], "lines": ["Song of the Road", "to Yomi"], "size": 14, "top": 10},
+   {"box": [148, 46, 247, 57], "lines": ["Yomotsukuni Yuki no Uta"], "size": 9, "top": 46},
+   {"box": [148, 62, 247, 170], "lines": ["On a night of carnage", "that spirals on,", "the journey you take", "is the road to Yomi;", "souls laid in a row", "become your grave."], "size": 12, "top": 64, "gap": 2}]}},
+  {"dir": "2/4/7", "ja": "鬪戦之間", "cells": {"0": [
+   {"box": [92, 24, 166, 160], "lines": ["Hall", "of", "Battle"], "size": 20, "gap": 6}]}},
+  {"dir": "2/4/12", "ja": "真神学園高校 体育館裏 / 勝利条件 全ての敵を倒せ", "cells": {
+   "0": [{"box": [10, 38, 62, 174], "erase": [4, 6, 8, 10, 12, 14], "fill": 2, "outline": 1, "top": 52, "lh": 14,
+          "dim": {"15": 5, "13": 5, "11": 3, "9": 3, "7": 3, "5": 2, "3": 2},
+          "lines": ["Magami", "High", "School", "", "Behind", "the Gym"], "inks": [12, 12, 12, 12, 14, 14]}],
+   "1": [{"box": [194, 18, 246, 158], "erase": [4, 6, 8, 10, 12, 14], "fill": 2, "outline": 1, "top": 36, "lh": 14,
+          "dim": {"15": 5, "13": 5, "11": 3, "9": 3, "7": 3, "5": 2, "3": 2},
+          "lines": ["Victory", "Goal", "", "Defeat", "all", "enemies"], "inks": [6, 6, 6, 14, 14, 14]}]}}
  ]
 }

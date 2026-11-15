@@ -76,7 +76,7 @@ def test_wrap_word_too_wide():
 
 
 def test_latin_file_complete():
-    assert set(glyphs.LATIN) == {chr(c) for c in range(0x20, 0x7F)}
+    assert set(glyphs.LATIN) == {chr(c) for c in range(0x20, 0x7F)} | {' '}   # + itemtext.LEAD
     assert all(len(g.rows) == 12 for g in glyphs.LATIN.values())
 
 

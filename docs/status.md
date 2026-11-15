@@ -29,9 +29,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - encyclopedia, about 360 entries (1,7,*)
   - battle text, 127 KB (2,13,0)
   - chat lines, Old School Building stories, voice captions
-- **Still Japanese in graphics** (vertical text or art the tool can't draw): destination signboards; the battle intro
-  card 剣戟之間 and flaming map banners (likely video, see docs/bugs.md); 12 terrain names (2-letter slots); help pages
-  (2,8,*); logos and CGs. Done 2026-10-25: victory/defeat verses (bgtext.json "cells"), 射界 / 耐性 / 強弱 marks.
+- **Still Japanese in graphics** (vertical text or art the tool can't draw): destination signboards; 12 terrain names
+  (2-letter slots); logos and CGs.
+  Done 2026-10-25: victory/defeat verses (bgtext.json "cells"), 射界 / 耐性 / 強弱 marks, battle help pages and the
+  battle intro card (bgtext.json "maps", tiled screens (2,12,*)), the 57 flaming battle-start banners
+  (tools/banners.py, bgtext.json "banners"; only stage 1 seen in game).
+- **Typed-name pair codes are pinned** (font/name_pairs.json): saves hold names as pair codes, so never regenerate
+  that file; new text pairs take other codes.
 - **Battle prep + prologue battle playtest 2026-10-25:** checklist in docs/bugs.md (techniques incl. enemy ones,
   equipment texts, config, save cards, s004 post-battle scene). s004 English is Claude's: review.
 - **Open bugs:**

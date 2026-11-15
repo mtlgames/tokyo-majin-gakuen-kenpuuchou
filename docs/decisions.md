@@ -11,8 +11,11 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D3 | 2026-10-07 | Honorifics and name order | keep (-san), drop; JP or Western order | Keep the Japanese flavour: honorifics (-kun/-san/-senpai/-sensei), given name first (Tatsuma Hiyuu). |
 | D4 | 2026-10-07 | Romanization source for names | official art, earlier patch, Hepburn | Anime romanization (Kyouichi, Daigo). Technique names romanized, English gloss where it helps. |
 | D5 | 2026-10-07 | First milestone | - | Prologue vertical slice (s002), to de-risk PAK repack, script format and font before bulk work. Spec: `docs/superpowers/specs/2026-10-07-*`. |
-| D6 | 2026-10-07 | Font approach | A native half-width ASCII, B digraph font, C VWF | Try in order A -> B -> C. A failed (the renderer uses a fixed 12 px pitch); B in use: digraph glyphs, 2 letters per cell. |
+| D6 | 2026-10-07 | Font approach | A native half-width ASCII, B digraph font, C VWF | Try in order A -> B -> C. A failed (the renderer uses a fixed 12 px pitch); B in use: digraph glyphs, 2 letters per cell (narrow letters packed tighter since D11). |
 | D7 | 2026-10-20 | Address terms | English, romaji | Anime-fansub style: romaji address terms (nee-chan, onee-san, onii-chan, -chan, Senpai, sensei, Transfer-kun); family nouns stay English. Details in `glossary.md` notes. |
 | D8 | - | Credits | stay Japanese, translate | Not asked yet (45 staff-roll names now shortened to initial + family name; see `docs/status.md`). |
 | D9 | - | Abbreviations | engine work first (default), abbreviate | Not asked yet. |
-| D10 | - | Graphics text left in Japanese | none (default), list | Not asked yet; candidates in `docs/status.md`. |
+| D10 | 2026-10-25 | Graphics text left in Japanese | none (default), list | None: translate the flaming battle banners (place, victory goal) "and those alike" too. |
+| D11 | 2026-10-25 | Names too wide for small slots (unit list, party chip, item card at x 0) | 2 rows with a hyphen, narrower letters, 1 px shift | "Try both": narrower advance for narrow letters (i l I j . , : ; ' !, latin.txt) game-wide, and item names start 1 px in (hair-space lead). 2 rows impossible: rows are one font height. |
+| D12 | 2026-10-25 | Boss/enemy map panel name (showed given name only) | given name, surname, full | Stay true to the original: the Japanese shows the full name, so "given surname" when it fits the panel, else the given name. |
+| D13 | 2026-10-25 | Name order on status panel and save slots (surname first) | keep, given first | Consistent everywhere: given name first (as D3 and dialogue). |

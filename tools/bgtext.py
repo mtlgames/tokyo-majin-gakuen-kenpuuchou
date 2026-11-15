@@ -13,6 +13,7 @@ palette, so palettes stay untouched.
     .venv/Scripts/python -X utf8 tools/bgtext.py [OUT_DIR]   -> before/after PNG sheets for review
 """
 import json
+import struct
 import sys
 from pathlib import Path
 
@@ -171,6 +172,35 @@ def screen(p, item, poems):
     return path, n
 
 
+def pixel_box(flat, b, bold=True):
+    """Wipe b['box'] in a W-wide index buffer and write b['lines'] in the game's pixel font, outlined.
+    'erase' (textured art): dim the texture ('dim': index -> darker index) and turn the ink indices and their
+    shadow (b['spread'] px around) into 'fill'; else the box takes its most common index."""
+    import redraw
+    x0, y0, x1, y1 = b['box']
+    if 'erase' in b:
+        r = b.get('spread', 2)
+        ink_px = {(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1) if flat[y * W + x] in b['erase']}
+        gone = {(x + dx, y + dy) for x, y in ink_px for dx in range(-r, r + 1) for dy in range(-r, r + 1)}
+        for y in range(y0, y1 + 1):
+            for x in range(x0, x1 + 1):
+                v = flat[y * W + x]
+                flat[y * W + x] = b['fill'] if (x, y) in gone else b['dim'].get(str(v), v)
+    else:
+        inside = [flat[y * W + x] for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)]
+        bg = max(set(inside), key=inside.count)
+        for y in range(y0, y1 + 1):
+            flat[y * W + x0:y * W + x1 + 1] = bytes([bg]) * (x1 - x0 + 1)
+    for k, (t, ink) in enumerate(zip(b['lines'], b['inks'])):
+        w = redraw.text_width(t, bold)
+        pts = redraw.text_pixels(t, (x0 + x1 + 1 - w) // 2, b.get('top', y0) + k * b.get('lh', 12) - 3, bold)
+        for x, y in {(x + dx, y + dy) for x, y in pts for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - pts:
+            flat[y * W + x] = b['outline']
+        for x, y in pts:
+            assert x0 <= x <= x1, f'{t!r} wider than {b["box"]}'
+            flat[y * W + x] = ink
+
+
 def cell_pic(p, item):
     """A picture drawn as one sprite cell (battle victory/defeat, banners): 4bpp, palette 0, leaves 1-3 of
     item['dir']. Boxes are in screen pixels (cell x + 128, y + 96); each is wiped to its most common colour."""
@@ -187,29 +217,13 @@ def cell_pic(p, item):
         inks = [tuple(b['ink']) if 'ink' in b else cols[ink_of(cols, flat, b['box'])] for b in boxes]
         for b, ink in zip(boxes, inks):            # inks read before any box is wiped
             x0, y0, x1, y1 = b['box']
-            if 'erase' in b:                       # textured art: dim the texture ('dim': index -> darker index);
-                r = b.get('spread', 2)             # the ink and its shadow (r px around) become 'fill'
-                ink_px = {(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1) if flat[y * W + x] in b['erase']}
-                gone = {(x + dx, y + dy) for x, y in ink_px for dx in range(-r, r + 1) for dy in range(-r, r + 1)}
-                for y in range(y0, y1 + 1):
-                    for x in range(x0, x1 + 1):
-                        v = flat[y * W + x]
-                        flat[y * W + x] = b['fill'] if (x, y) in gone else b['dim'].get(str(v), v)
-            else:
-                inside = [flat[y * W + x] for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)]
-                bg =max(set(inside), key=inside.count)
-                for y in range(y0, y1 + 1):
-                    flat[y * W + x0:y * W + x1 + 1] = bytes([bg]) * (x1 - x0 + 1)
-            if 'erase' in b or b.get('pixel'):     # the game's own pixel font in palette indices, outlined
-                for k, (t, ink) in enumerate(zip(b['lines'], b['inks'])):
-                    w = redraw.text_width(t, True)
-                    pts = redraw.text_pixels(t, (x0 + x1 + 1 - w) // 2, b.get('top', y0) + k * b.get('lh', 12) - 3, True)
-                    for x, y in {(x + dx, y + dy) for x, y in pts for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - pts:
-                        flat[y * W + x] = b['outline']
-                    for x, y in pts:
-                        assert x0 <= x <= x1, f'{t!r} wider than {b["box"]}'
-                        flat[y * W + x] = ink
+            if 'erase' in b or b.get('pixel'):
+                pixel_box(flat, b)
                 continue
+            inside = [flat[y * W + x] for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)]
+            bg = max(set(inside), key=inside.count)
+            for y in range(y0, y1 + 1):
+                flat[y * W + x0:y * W + x1 + 1] = bytes([bg]) * (x1 - x0 + 1)
             f, lh = layout(b['lines'], b.get('font', 'texgyrepagella-bold.otf'), b.get('size', 14), x1 - x0 + 1)
             mask = render(b['lines'], [(f, b.get('lh', lh))] * len(b['lines']), b['box'], top=b.get('top'),
                           gap=b.get('gap', 0), align=b.get('align', 'c'))
@@ -217,6 +231,115 @@ def cell_pic(p, item):
         val = {(x, y): flat[(y + 96) * W + x + 128] for x, y in px}
         redraw.write(ncgr, px, val, item['ja'])
     pak.write(p, base + (2,), bytes(ncgr.raw))
+    return base
+
+
+def map_decode(p, base):
+    """A 256x192 tiled screen (battle help pages, the battle intro card): leaves 0 tiles (4bpp), 1 palettes
+    (16 colours each), 2 a 32x32 map. Returns colours, the map, and per pixel its nibble and its 16-colour palette."""
+    tiles, pal = pak.read(p, base + (0,)), pak.read(p, base + (1,))
+    cols = [((c & 31) * 255 // 31, (c >> 5 & 31) * 255 // 31, (c >> 10 & 31) * 255 // 31)
+            for c in struct.unpack(f'<{len(pal) // 2}H', pal)]
+    tmap = list(struct.unpack('<1024H', pak.read(p, base + (2,))))
+    nib, pals = bytearray(W * H), bytearray(W * H)
+    for i, e in enumerate(tmap[:W * H // 64]):
+        t = tiles[(e & 1023) * 32:(e & 1023) * 32 + 32]
+        for y in range(8):
+            for x in range(8):
+                sx, sy = 7 - x if e >> 10 & 1 else x, 7 - y if e >> 11 & 1 else y
+                b = t[sy * 4 + sx // 2]
+                k = (i // 32 * 8 + y) * W + i % 32 * 8 + x
+                nib[k], pals[k] = b >> 4 if sx & 1 else b & 15, e >> 12
+    return cols, tmap, nib, pals
+
+
+def map_image(p, base):
+    cols, _, nib, pals = map_decode(p, base)
+    im = Image.new('RGB', (W, H))
+    im.putdata([cols[(pals[k] * 16 + nib[k]) % len(cols)] for k in range(W * H)])
+    return im
+
+
+def whiteish(c):
+    return min(c) >= 150 and max(c) - min(c) <= 70
+
+
+def map_pic(p, item):
+    """English on a tiled screen (map_decode). Each box: white text inside it (and its 1-px dark outline) is
+    painted over with the average of the art around it, or the whole box is filled with 'fill' (an RGB);
+    'copies' [sx, sy, w, h, dx, dy] then move bits of the original (icons; dark red art pixels are left out) and
+    'lines' are drawn in the game's pixel font, white with a black outline (or, with 'font', a TrueType font in
+    the box's own ink). Changed pixels take the nearest colour of their tile's palette, the tiles are rebuilt."""
+    import redraw
+    base = tuple(int(x) for x in item['dir'].split('/'))
+    cols, tmap, nib, pals = map_decode(p, base)
+    orig = [cols[(pals[k] * 16 + nib[k]) % len(cols)] for k in range(W * H)]
+    rgb = list(orig)
+    for b in item['boxes']:
+        x0, y0, x1, y1 = b['box']
+        box = [(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)]
+        if 'fill' in b:
+            for x, y in box:
+                rgb[y * W + x] = tuple(b['fill'])
+        elif b.get('wipe', True):
+            ink = {(x, y) for x, y in box if whiteish(orig[y * W + x])}
+            gone = {(x + dx, y + dy) for x, y in ink for dx in (-1, 0, 1) for dy in (-1, 0, 1)} & set(box)
+            for x, y in gone:
+                for r in (2, 4, 7, 12):
+                    near = [orig[v * W + u] for v in range(max(0, y - r), min(H, y + r + 1))
+                            for u in range(max(0, x - r), min(W, x + r + 1)) if (u, v) not in gone]
+                    if len(near) >= 4:
+                        break
+                rgb[y * W + x] = tuple(sum(c[i] for c in near) // len(near) for i in range(3))
+    for sx, sy, w, h, dx, dy in item.get('copies', []):
+        for y in range(h):
+            for x in range(w):
+                c = orig[(sy + y) * W + sx + x]
+                if not (c[1] <= 56 and c[2] <= 56 and c[0] <= 170):     # not the dark red art behind
+                    rgb[(dy + y) * W + dx + x] = c
+    for b in item['boxes']:
+        if not b.get('lines'):
+            continue
+        x0, y0, x1, y1 = b['box']
+        if 'font' in b:                                # e.g. the battle intro card's red brush title
+            ink = max((orig[y * W + x] for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)), key=sum)
+            f, lh = layout(b['lines'], b['font'], b.get('size', 14), x1 - x0 + 1)
+            mask = render(b['lines'], [(f, b.get('lh', lh))] * len(b['lines']), b['box'], top=b.get('top'),
+                          gap=b.get('gap', 0))
+            for k, a in enumerate(mask.tobytes()):
+                if a:
+                    rgb[k] = tuple(c * a // 255 for c in ink)
+            continue
+        for n, t in enumerate(b['lines']):
+            w = redraw.text_width(t)
+            x = b.get('x', x0) if b.get('align', 'l') == 'l' else \
+                (x0 + x1 + 1 - w) // 2 if b['align'] == 'c' else x1 + 1 - w
+            pts = redraw.text_pixels(t, x, b.get('top', y0) + n * b.get('lh', 12))
+            assert all(x0 <= u <= x1 and y0 <= v <= y1 for u, v in pts), f'{t!r} outside {b["box"]} ({item["dir"]})'
+            for u, v in {(u + du, v + dv) for u, v in pts for du in (-1, 0, 1) for dv in (-1, 0, 1)} - pts:
+                rgb[v * W + u] = (0, 0, 0)
+            for u, v in pts:
+                rgb[v * W + u] = (248, 248, 248)
+    cache = {}
+    for k in range(W * H):
+        if rgb[k] != orig[k]:
+            key = (pals[k], rgb[k])
+            if key not in cache:
+                cache[key] = min(range(1, 16), key=lambda i: sum(
+                    (a - c) ** 2 for a, c in zip(cols[(pals[k] * 16 + i) % len(cols)], rgb[k])))
+            nib[k] = cache[key]
+    old = pak.read(p, base + (0,))
+    tiles, index = [], {}                          # map rows 24-31 (off screen) may now point at any tile
+    for i in range(W * H // 64):
+        k0 = i // 32 * 8 * W + i % 32 * 8
+        t = bytes(nib[k0 + y * W + x] | nib[k0 + y * W + x + 1] << 4 for y in range(8) for x in range(0, 8, 2))
+        if t not in index:
+            index[t] = len(tiles)
+            tiles.append(t)
+        tmap[i] = pals[k0] << 12 | index[t]
+    assert len(tiles) * 32 <= len(old), f'{item["dir"]}: {len(tiles)} tiles, room for {len(old) // 32}'
+    pak.write(p, base + (0,), b''.join(tiles).ljust(len(old), b'\0'))
+    pak.write(p, base + (2,), struct.pack('<1024H', *tmap))
     return base
 
 
@@ -301,6 +424,7 @@ def patch(p):
     done = [card(p, n, item, spec['card_style']) for n, item in enumerate(spec['cards'])]
     done += [screen(p, item, spec['poems']) for item in spec['screens']]
     done += [(cell_pic(p, item), None) for item in spec['cells']]
+    done += [(map_pic(p, item), 'map') for item in spec['maps']]
     return done
 
 
@@ -324,6 +448,8 @@ def preview(out: Path):
     for path, n in done:
         if n is None:
             a, b = cell_image(orig, path), cell_image(p, path)
+        elif n == 'map':
+            a, b = map_image(orig, path), map_image(p, path)
         else:
             a = to_image(*load(orig, path, n)[:2])
             b = to_image(*load(p, path, n)[:2])

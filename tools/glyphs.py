@@ -67,7 +67,7 @@ LATIN = load_latin() if LATIN_TXT.exists() else {}
 POOL = _kanji_pool()            # JIS level-2 kanji, rarely used by this game's text
 RESERVED = set()                # code points the ROM's fonts already map; never reused
 PAIRS = {}                      # 'ab' -> borrowed kanji char, in order of first use
-PAD = ' '                  # empty half of a one-letter cell (= namehack.BLANK): the find hook gives it 6 px advance
+PAD = ' '                  # empty half of a one-letter cell (= namehack.BLANK): the find hook gives it 0 px advance
 
 def reset():
     PAIRS.clear()

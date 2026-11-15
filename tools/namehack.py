@@ -11,7 +11,9 @@ that cell holds one letter, else turns it into a one-letter cell. Capitals are a
 letter after a space; lowercase after a letter, `-` or `'`. Backspace (`del_hook`) removes one letter.
 The field label (Last / First / Nick) is swapped in OBJ VRAM by `label`, also every frame.
 """
+import json
 import struct
+from pathlib import Path
 
 from keystone import KS_ARCH_ARM, KS_MODE_ARM, Ks
 
@@ -89,6 +91,19 @@ SCRATCH = 64                   # blank glyphs per text font that the find hook d
 SCRATCH_CODES = []
 
 
+NAME_PAIRS = Path(__file__).resolve().parent.parent / 'font' / 'name_pairs.json'
+
+
+def pin_pairs():
+    """Typed names sit in saves as pair codes, so every typeable pair keeps the code it had when saves were first
+    made (font/name_pairs.json, from build d87c29b). Call before any text is encoded: new text pairs then take
+    other codes instead of shifting these (29677ea's new skill names turned a saved 'Hiyuu' into 'Hih:u')."""
+    import glyphs
+    pinned = {k: chr(int(v, 16)) for k, v in json.loads(NAME_PAIRS.read_text('utf-8')).items()}
+    assert not {ord(c) for c in pinned.values()} & glyphs.RESERVED, 'a pinned name pair is now a real glyph'
+    glyphs.PAIRS.update(pinned)
+
+
 def reserve_pairs() -> list:
     """Assign a pair code to every pair a typed name can contain, plus SCRATCH codes (returned: font.patch_all
     gives them blank glyphs in every text font). No letter pair gets a font glyph: fonts live in RAM and ~800
@@ -109,12 +124,22 @@ def reserve_pairs() -> list:
     return SCRATCH_CODES
 
 
+def advance(ch: str) -> int:
+    """Pixels a letter takes in a pair (latin.txt; narrow letters < 6, the BLANK half 0)."""
+    import glyphs
+    return 0 if ch == BLANK else glyphs.LATIN[ch].advance
+
+
 def letter_rows(ch: str) -> bytes:
-    """12 row masks of a Latin letter (bit x = column x, columns 0-5)."""
+    """12 row masks of a Latin letter (bit x = column x, columns 0-5), moved left so its ink and the shadow
+    column after it fit in its advance."""
     import glyphs
     rows = glyphs.LATIN[ch].rows
     assert all('#' not in r[6:] for r in rows), f'{ch!r} is wider than 6 px'
-    return bytes(sum(1 << x for x, c in enumerate(r[:6]) if c == '#') for r in rows)
+    ink = [x for r in rows for x, c in enumerate(r) if c == '#']
+    trim = max(0, max(ink) + 2 - advance(ch)) if ink and advance(ch) < 6 else 0
+    assert not ink or min(ink) >= trim, f'{ch!r} does not fit its advance'
+    return bytes(sum(1 << x for x, c in enumerate(r[:6]) if c == '#') >> trim for r in rows)
 
 
 def letters() -> list:
@@ -383,9 +408,10 @@ ROUTINES = """
 # NNS_G2dFontFindGlyphIndex (0x0201060C, font*, code) -> glyph index. For a letter-pair code, draw the pair
 # into the next of SCRATCH rotating glyphs of that font (same stroke/shadow/corner rules as font.render; turned
 # a quarter clockwise when CGLP flags bit 0 marks a vertical font, e.g. (0,26,24)) and return its index.
-# The slot's CWDH advance is set to 6 for a BLANK-half cell (odd name or text segment), else 12: NNS DrawString
-# steps by it. The dialogue typewriter instead places character `col` at col * 12 (0x0209E11C row 1, 0x0209E360
-# row 2): tw_x1 / tw_x2 replace that multiply with the sum of the advances before it (r9 = the text box).
+# The second letter is drawn at the first one's advance and the slot's CWDH advance is set to the sum (p_ladv:
+# 6, less for narrow letters, 0 for a BLANK half): NNS DrawString steps by it. The dialogue typewriter instead
+# places character `col` at col * 12 (0x0209E11C row 1, 0x0209E360 row 2): tw_x1 / tw_x2 replace that multiply
+# with the sum of the advances before it (r9 = the text box).
 FIND_ROUTINES = """
     find_hook:
         push    {r4-r8, lr}
@@ -415,11 +441,11 @@ FIND_ROUTINES = """
         mov     r1, r6
         mov     r2, r7
         bl      compose
+        ldr     r1, p_ladv
+        ldrb    r8, [r1, r6, lsr #8]
         and     r0, r6, #0xff
-        ldr     r1, k_padix
-        cmp     r0, r1
-        moveq   r8, #6
-        movne   r8, #12
+        ldrb    r0, [r1, r0]
+        add     r8, r8, r0
         mov     r0, r4
         mov     r1, r7
         ldr     r12, p_widths
@@ -449,13 +475,15 @@ FIND_ROUTINES = """
         blt     tw_done
         ldrh    r0, [r5], #2
         bl      name_lookup
-        add     r4, r4, #12
         cmp     r0, #0
+        addlt   r4, r4, #12
         blt     tw_loop
+        ldr     r1, p_ladv
+        ldrb    r2, [r1, r0, lsr #8]
+        add     r4, r4, r2
         and     r0, r0, #0xff
-        ldr     r1, k_padix
-        cmp     r0, r1
-        subeq   r4, r4, #6
+        ldrb    r2, [r1, r0]
+        add     r4, r4, r2
         b       tw_loop
     tw_done:
         pop     {r0-r3, r5, r6, r12, pc}
@@ -477,10 +505,67 @@ FIND_ROUTINES = """
         blo     nl_loop
         movhi   r3, r12
         bhi     nl_loop
-        ldr     r1, p_npidx
+        ldr     r2, k_ncount
+        add     r1, r1, r2, lsl #1
         lsl     r12, r12, #1
         ldrh    r0, [r1, r12]
         pop     {r4, pc}
+    px_of:
+        push    {r4, r5, lr}
+        mov     r4, r0
+        ldrb    r0, [r4]
+        ldrb    r1, [r4, #1]
+        orr     r0, r1, r0, lsl #8
+        ldr     r1, k_msur
+        cmp     r0, r1
+        ldreq   r4, lit_sur
+        beq     px_go
+        ldr     r1, k_mgiv
+        cmp     r0, r1
+        ldreq   r4, lit_giv
+        beq     px_go
+        ldr     r1, p_cmarks
+    px_cm:
+        ldrh    r2, [r1], #4
+        cmp     r2, #0
+        beq     px_go
+        cmp     r2, r0
+        bne     px_cm
+        ldrh    r4, [r1, #-2]
+        ldr     r2, p_cnames
+        add     r4, r4, r2
+    px_go:
+        ldr     r0, p_cbuf
+        mov     r1, #0
+        mov     r2, #0
+    px_zero:
+        str     r1, [r0, r2]
+        add     r2, r2, #4
+        cmp     r2, #32
+        blo     px_zero
+        mov     r1, r4
+        ldr     r12, lit_mbs
+        blx     r12
+        ldr     r4, p_cbuf
+        mov     r5, #0
+    px_loop:
+        ldrh    r0, [r4], #2
+        cmp     r0, #0
+        beq     px_done
+        bl      name_lookup
+        cmp     r0, #0
+        addlt   r5, r5, #12
+        blt     px_loop
+        ldr     r1, p_ladv
+        ldrb    r2, [r1, r0, lsr #8]
+        add     r5, r5, r2
+        and     r0, r0, #0xff
+        ldrb    r2, [r1, r0]
+        add     r5, r5, r2
+        b       px_loop
+    px_done:
+        mov     r0, r5
+        pop     {r4, r5, pc}
     compose:
         push    {r4-r11, lr}
         sub     sp, sp, #96
@@ -494,6 +579,8 @@ FIND_ROUTINES = """
         mla     r7, r2, r6, r7
         lsr     r8, r1, #8
         and     r9, r1, #0xff
+        ldr     r11, p_ladv
+        ldrb    r11, [r11, r8]
         ldr     r0, p_letters
         add     r8, r8, r8, lsl #1
         add     r8, r0, r8, lsl #2
@@ -503,7 +590,7 @@ FIND_ROUTINES = """
     c_m:
         ldrb    r0, [r8, r10]
         ldrb    r1, [r9, r10]
-        orr     r0, r0, r1, lsl #6
+        orr     r0, r0, r1, lsl r11
         str     r0, [sp, r10, lsl #2]
         add     r10, r10, #1
         cmp     r10, #12
@@ -596,6 +683,8 @@ FIND_ROUTINES = """
 # uses ASCII letters as control codes) starts a run of ASCII letters folded into letter-pair codes, taking in
 # the half-filled last cell before it ("Hiyuu" + "-kun" -> Hi yu u- ku n). Registers: r4 src, r5 dst, r6 changed, r7 room, r8 in a letter run,
 # r9 original src, r10 pending FIRST index (-1 none), r11 last 2-byte code written (0 none).
+# A surname marker with the given-name marker later in the string writes the given name first and the surname at
+# the second marker (`swapped`): given name first, as in dialogue (D3, D13).
 CONV_ROUTINES = """
     conv_hook:
         cmp     r3, #0
@@ -613,6 +702,8 @@ CONV_ROUTINES = """
         mov     r8, #0
         mvn     r10, #0
         mov     r11, #0
+        mov     r0, #0
+        str     r0, swapped
     ch_loop:
         ldrb    r0, [r4], #1
         cmp     r0, #0
@@ -705,12 +796,10 @@ CONV_ROUTINES = """
         orr     r0, r1, r0, lsl #8
         ldr     r3, k_msur
         cmp     r0, r3
-        ldreq   r12, lit_sur
-        beq     ch_name
+        beq     ch_sur
         ldr     r3, k_mgiv
         cmp     r0, r3
-        ldreq   r12, lit_giv
-        beq     ch_name
+        beq     ch_giv
         ldr     r1, p_cmarks
     ch_cm:
         ldrh    r2, [r1], #4
@@ -725,6 +814,37 @@ CONV_ROUTINES = """
     ch_cmno:
         bl      ch_emit2
         b       ch_loop
+    ch_sur:
+        ldr     r12, lit_sur
+        ldr     r3, k_mgiv
+        mov     r1, r4
+    cs_scan:
+        ldrb    r2, [r1], #1
+        cmp     r2, #0
+        beq     ch_name
+        sub     r0, r2, #0x81
+        cmp     r0, #0x1f
+        subhs   r0, r2, #0xe0
+        cmphs   r0, #0x1d
+        bhs     cs_scan
+        ldrb    r0, [r1], #1
+        cmp     r0, #0
+        beq     ch_name
+        orr     r0, r0, r2, lsl #8
+        cmp     r0, r3
+        bne     cs_scan
+        ldr     r12, lit_giv
+        mov     r0, #1
+        str     r0, swapped
+        b       ch_name
+    ch_giv:
+        ldr     r12, lit_giv
+        ldr     r0, swapped
+        cmp     r0, #0
+        ldrne   r12, lit_sur
+        mov     r0, #0
+        str     r0, swapped
+        b       ch_name
     ch_name:
         mov     r6, #1
         mov     r0, r12
@@ -883,10 +1003,16 @@ def forms_blob() -> tuple[bytes, dict]:
 
 FIND_GLYPH = 0x0201060C
 GLYPH_WIDTHS = 0x02010654     # NNS_G2dFontGetCharWidthsFromIndex (font*, index) -> CWDH entry (left, width, advance)
-# Battle map status panel (0x02117D78): sprintf(buf, "%s%s", surname, given) into ~7 cells; English full names
-# need up to 9 plus a space, so `panel_name` prints the given name alone (the surname when the given name is
-# empty or the single space unit records use for "none").
+# Battle map status panel (0x02117D78): sprintf(buf, "%s%s", surname, given), the full name as in the Japanese.
+# `panel_name` prints "given surname" when it fits PANEL_PX (px_of sums the letter advances), else the given name
+# alone; the surname alone when the given name is empty or the single space unit records use for "none".
 PANEL_NAME, SPRINTF = 0x02117D78, 0x02019F78
+PANEL_PX = 86                 # Japanese name area: level digit to the panel's right edge
+# Save list (0x0211A2F0): two 64 px labels, surname at x 4, given name at x 40 (x: 20.12 fixed at label +0xCC,
+# copied at +0x128 / +0x150). `slot_first` gives the first label the given name, `slot_second` the second label the
+# surname and moves it to 6 px after the given name. Both use the markers, which expand to the loaded profile's
+# name as the slot fields did.
+SET_TEXT, SLOT_SUR, SLOT_GIV = 0x0210A160, 0x0211A2FC, 0x0211A318
 TYPEWRITER_X = {0x0209E11C: 'tw_x1', 0x0209E360: 'tw_x2'}   # smulbb r4, r4, r2 (r2 = 12): x of the next character
 
 
@@ -900,9 +1026,10 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
         'p_tab': pair_table(),
         'p_firstch': bytes(ord(c) for c in FIRST),
         'p_secondch': bytes(0 if c == BLANK else ord(c) for c in SECOND),
-        'p_ncodes': ntab[:len(ntab) // 2],
-        'p_npidx': ntab[len(ntab) // 2:],
+        'p_ncodes': ntab,
+        'p_panelfmt': b'%s\x7f %s\0',
         'p_letters': b''.join(letter_rows(c) for c in letters()),
+        'p_ladv': bytes(advance(c) for c in letters()),
         'p_scratch': b''.join(struct.pack('<H', ord(c)) for c in SCRATCH_CODES),
         'p_labels': b''.join(LABEL_TILES[k] for k in ('sur', 'giv', 'nick')),
         'p_cbuf': bytes(CBUF),
@@ -912,12 +1039,14 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
         'p_cnames': charnames.itcm_data()[1],
         'p_cardfmt': CARD_FMT.encode('cp932') + b'\0',
         'p_empty': bytes(4),
+        'p_slotgiv': MARKERS['giv'].encode('cp932') + b'\0',
+        'p_slotsur': MARKERS['sur'].encode('cp932') + b'\0',
     }
     msur, mgiv = (int.from_bytes(MARKERS[k].encode('cp932'), 'big') for k in ('sur', 'giv'))
     # keystone: no `ldr rX, =imm` pools and no `@` comments, so literals are labelled words. Data whose
     # address the code needs sits after the code at offsets computed in a first pass.
     entries = ('enter_sur', 'enter_giv', 'enter_nick', 'get_target', 'prefill', 'done_wrap', 'del_hook',
-               'find_hook', 'conv_hook', 'tw_x1', 'tw_x2', 'panel_name')
+               'find_hook', 'conv_hook', 'tw_x1', 'tw_x2', 'panel_name', 'slot_first', 'slot_second')
 
     def source(addr):
         lits = '\n'.join(f'    {k}: .word {addr.get(k, 0):#x}' for k in data)
@@ -1005,13 +1134,54 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
         ldrb    r12, [r3]
         cmp     r12, #0x20
         cmpne   r12, #0
-        movne   r2, r3
-        ldrne   r3, p_empty
-        ldr     r12, lit_sprintf
-        bx      r12
+        ldreq   r12, lit_sprintf
+        bxeq    r12
+        push    {{r0-r4, lr}}
+        mov     r0, r3
+        bl      px_of
+        mov     r4, r0
+        ldr     r0, [sp, #8]
+        bl      px_of
+        add     r4, r4, r0
+        pop     {{r0-r3}}
+        mov     r12, r2
+        mov     r2, r3
+        ldr     r3, k_panelpx
+        cmp     r4, r3
+        movls   r3, r12
+        ldrls   r1, p_panelfmt
+        ldrhi   r3, p_empty
+        bl      {SPRINTF:#x}
+        pop     {{r4, pc}}
+    slot_first:
+        str     r0, slot_obj
+        ldr     r1, p_slotgiv
+        b       {SET_TEXT:#x}
+    slot_second:
+        push    {{r4-r6, lr}}
+        mov     r4, r0
+        ldr     r1, p_slotsur
+        bl      {SET_TEXT:#x}
+        ldr     r0, p_slotgiv
+        bl      px_of
+        add     r0, r0, #6
+        lsl     r0, r0, #12
+        ldr     r5, slot_obj
+        ldr     r1, [r5, #0xcc]
+        add     r1, r1, r0
+        str     r1, [r4, #0xcc]
+        ldr     r1, [r5, #0x128]
+        add     r1, r1, r0
+        str     r1, [r4, #0x128]
+        ldr     r1, [r5, #0x150]
+        add     r1, r1, r0
+        str     r1, [r4, #0x150]
+        pop     {{r4-r6, pc}}
     target:       .word {NICK:#x}
     slot_ctr:     .word 0
-    lit_sur:      .word {SUR_R:#x}
+    swapped:      .word 0
+    slot_obj:     .word 0
+    lit_sur:     .word {SUR_R:#x}
     lit_giv:      .word {GIV_R:#x}
     lit_nick:     .word {NICK:#x}
     lit_namebody: .word {NAME_ENTRY + 4:#x}
@@ -1020,11 +1190,11 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
     p_done:      .word {NICK_DONE:#x}
     p_find_body:  .word {FIND_GLYPH + 4:#x}
     p_widths:     .word {GLYPH_WIDTHS:#x}
-    k_padix:      .word {letters().index(BLANK)}
 {lits}
     k_ntab:       .word {len(FIRST) * len(SECOND)}
     k_ncount:     .word {len(ntab) // 4}
     k_smask:      .word {SCRATCH - 1}
+    k_panelpx:    .word {PANEL_PX - 6}
     k_ffff:       .word 0xffff
     k_ff41:       .word 0xff41
     k_ff21:       .word 0xff21
@@ -1158,6 +1328,15 @@ def patch_arm9(rom):
     # kanji. Every label gets 8 more cells (an expanded name is at most 7 cells + NUL).
     seq(0x0210A130, 'mov r4, r1', 'add r4, r1, #8')
     call(PANEL_NAME, SPRINTF, s['panel_name'])
+    # battle prep status (sprintf "%s~%s", surname, given at 0x020CFD08 and 0x0210452C): given name first; the
+    # widest party name (Kyouichi Houraiji, 93 px) ends before the Lv mark. The player's markers then come
+    # given-first too.
+    seq(0x020CFCF4, 'addgt r2, sp, #0x23\nldrle r2, [pc, #0x3fc]\nldr r1, [pc, #0x3fc]\nadd r0, sp, #0x6e\nmov r3, r5',
+        'addgt r3, sp, #0x23\nldrle r3, [pc, #0x3fc]\nldr r1, [pc, #0x3fc]\nadd r0, sp, #0x6e\nmov r2, r5')
+    seq(0x02104518, 'addgt r2, sp, #0x1b\nldrle r2, [pc, #0x7cc]\nldr r1, [pc, #0x7cc]\nadd r0, sp, #0x64\nmov r3, r5',
+        'addgt r3, sp, #0x1b\nldrle r3, [pc, #0x7cc]\nldr r1, [pc, #0x7cc]\nadd r0, sp, #0x64\nmov r2, r5')
+    call(SLOT_SUR, SET_TEXT, s['slot_first'])
+    call(SLOT_GIV, SET_TEXT, s['slot_second'])
     for addr, sym in TYPEWRITER_X.items():
         _code(data, addr, bl(addr, s[sym]), asm('smulbb r4, r4, r2', addr))
     for (addr, old), k in zip(KANJI_DEFAULTS.items(), ('sur', 'giv')):

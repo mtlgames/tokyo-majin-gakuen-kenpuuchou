@@ -3,6 +3,7 @@ from pathlib import Path
 
 import ndspy.rom
 
+import banners
 import bgtext
 import charnames
 import check_rom
@@ -44,11 +45,13 @@ def patch(p):
     glyphs.RESERVED = font.used_codes(p)          # pair codes must not collide with real glyphs
     glyphs.RESERVED |= {ord(c) for c in namehack.MARKERS.values()}   # ... nor with the name markers
     glyphs.RESERVED |= charnames.pick_marks()
+    namehack.pin_pairs()                                             # typed-name pair codes, as saves hold them
     scenario.insert_all(p, ROOT / 'script', validate.speakers())     # assigns glyphs.PAIRS
     sysmsg.patch(p)                                                  # system dialogs
     encyclopedia.patch(p)                                            # dictionary (bottom screen)
     emotions.patch(p)                                                # emotion-cube icons
     bgtext.patch(p)                                                  # chapter title cards, transition screens
+    banners.patch(p)                                                 # flaming battle-start banners
     itemcards.patch(p)                                               # item cards (name + description pictures)
     itemtext.patch(p)                                                # item names + descriptions as text
     skills.patch(p)                                                  # technique names + descriptions

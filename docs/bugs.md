@@ -22,13 +22,24 @@ session on a new build with `tools/debug/replay.py SESSION --sav work/states/use
 - [x] ptD 0016 - Move help wording ("shown at top left of the lower screen")
 - [x] ptE 0071 - post-battle scene s004 all Japanese (script/en/s004.json)
 - [x] ptE 0070, 0033 - victory and defeat poems (bgtext.json "cells": 2/4/5, 6, 19); verified in the cell, not in game
-- [ ] ptD 0039 - enemy panel shows the boss as "3Izou" (given name); dialogue calls him Sakuma
-- [ ] ptB 0012 - unit list: "Kyouichi" (4 cells) runs into the LV column ("Kyouichi1")
-- [ ] ptB 0025 - Controls help pages: full-screen picture text, Japanese
-- [ ] ptB 0007-0008 - battle intro card 剣戟之間 and the two flaming banners: not the sprite cells 2/4/7 and 2/4/12
-      (blanking 2/4/7 left the in-game card unchanged); likely a Mobiclip video (majin_kenpuu.mods). Cells redrawn anyway.
-- [ ] ptA 0017, ptB 0050 - item name on Info card / drop card starts at screen x 0 (first letter's left column clipped)
-- [ ] ptA 0007 - party popup name chips: "Kyouichi" fills its 49 px chip edge to edge
-- [ ] ptC 0008 - save slot and status panel: surname first ("Hiyuu Tatsuma")
+- [x] ptD 0039 - map panel name: full name as in the Japanese, "given surname" when it fits 86 px, else the given
+      name (D12; namehack.panel_name). Seen in game: "1Tatsuma Hiyuu"; the boss panel itself not re-seen (replay
+      diverges in the enemy phase)
+- [x] ptA 0031 (user shot) - battle prep status: "Houraiji Kyouichi" ran into the Lv mark, surname first. Both
+      "%s~%s" builders swapped to given first (namehack); "Kyouichi Houraiji" ends 1 px before Lv (seen in game).
+      Two lines don't fit: only the furigana line is free, and its 7x8 kana font has no Latin
+- [x] ptB 0012 - unit list: "Kyouichi" ran into the LV column; narrow letters (D11) make it 44 px, a 3 px gap
+      before "1" now (still wider than the 36 px name box)
+- [x] ptB 0025 - battle help pages: 4bpp tiled screens (2,12,0-6), bgtext.json "maps" (verified in game)
+- [x] ptB 0007 - battle intro card 鬪戦之間: tiled screen (2,12,8), "Hall of Battle" (verified in game)
+- [x] ptB 0008 - the two flaming banners (place, victory goal): RLE 3D textures (2,15,1-57), tools/banners.py,
+      bgtext.json "banners" (stage 1 verified in game, work/qa/ban_B; other 56 checked in work/qa/banprev only)
+- [x] 29677ea regression - saved player name "Hiyuu" showed "Hih:u": name-pair codes shifted when new text pairs
+      came first; now pinned (font/name_pairs.json, namehack.pin_pairs)
+- [x] ptA 0017, ptB 0050 - item name on Info card / drop card started at screen x 0: names lead with a 1 px hair
+      space (itemtext.LEAD), verified in game
+- [x] ptA 0007 - party popup name chips: "Kyouichi" filled its 49 px chip; 44 px now (narrow letters)
+- [x] ptC 0008 - save slot and status panel: surname first; given name first now (D13: conv_hook swaps a marker
+      pair in one string, save list labels via slot_first/slot_second), verified in game
 - [ ] ptC 0020 - slot saved in a play.py session showed empty in Load (likely harness: backup memory not carried in states)
 - [ ] ptB - victory, level-up and results screens not reached yet

@@ -46,8 +46,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   floors beyond B1, whether the game wraps to step 6 (New Game+) after the side-story credits; see
   docs/re/debug-tool.md. Fixed 2026-11-15: Oboro character gallery
   (`oboro_gallery`) names ran into each other; now "given surname" or the given name alone (namehack
-  `gallery_name`, D12); Alan Kuroudo / Marie Claire were reversed. Open: a stray comma-like mark after "Sayaka" in
-  the gallery. Kitan grid "Blood/line" does not overlap ("Blood-" is 33 px, slot 32). Still Japanese, found this way:
+  `gallery_name`, D12); Alan Kuroudo / Marie Claire were reversed. The mark after "Sayaka" is the stage photo
+  (lavender pixels, not the text palette; さやか covers it). Kitan grid "Blood/line" does not overlap ("Blood-" is 33 px, slot 32). Still Japanese, found this way:
   the schedule screen, the synopsis (vertical text over art), the Old School dialog 旧校舎 / 地下□階, shop tabs
   装備/道具, the side-story staff roll (vertical names over art), the 朧綺譚 logo, the yin-yang choice words
   観る/戻る/問題/占う/設定/聴く/桜之杜; (3) phase 4: extract the
@@ -70,8 +70,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   equipment texts, config, save cards, s004 post-battle scene). s004 English is Claude's: review.
 - **Open bugs:**
   - the turn counter reads "1 Turn"
-  - the status panel shows surname first ("Hiyuu Tatsuma"); long full names ("Houraiji Kyouichi") run under the Lv
-    icon. Party cards fixed 2026-10-24: name texts 8 px left (popups.py), second name column moved to 9
+  - status panel: fixed by namehack `panel_name` ("Tatsuma Hiyuu", long names given alone; `prep` 2026-11-15).
+    Party cards fixed 2026-10-24: name texts 8 px left (popups.py), second name column moved to 9
     (namehack.CARD_FMT); an expanded marker no longer pushes the next card's name onto its Lv icon (conv_hook).
     Names over 8 letters still reach the Lv icon.
   - pair codes stored in saves (birthplace name at SAVE+0x3416) still move when scenario text adds pairs earlier on

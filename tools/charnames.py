@@ -2,7 +2,8 @@
 (740), both arrays of 93-byte records: +1 surname, +7 given name (6-byte Shift-JIS fields, NUL padded), +13/+19
 half-width katakana readings (furigana), +25 nickname (12 bytes).
 
-English in script/en/units.json {"fields": {ja: en}, "nicks": {ja: en}}. A name field whose English fits in 6
+English in script/en/units.json {"fields": {ja: en}, "nicks": {ja: en}}. Western-order names (アラン蔵人, マリィクレア)
+store the given name in the surname field, so their English is swapped: the game shows given first (D13). A name field whose English fits in 6
 bytes (3 pair cells) is written as is; a longer one gets a marker code that namehack's conv_hook expands from the
 ITCM string table `itcm_data()`. The player's record (roster 0) gets the profile name markers. Readings are
 cleared (English has no furigana).

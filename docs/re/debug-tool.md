@@ -88,7 +88,12 @@ ending and the credits from a cold boot, each with a shot.
   Biology Lab Kitan = load slot → episode grid (kanji, English titles where unlocked; Dragon's Hour replays the
   ending movie), Load = "No ... side story data found!". arm9 names: obo_ok_cha/gra/ep, obo_k_quiz + grade seals
   obo_k_huka/ka/yuu. Rows `oboro_*`. Yin-yang choices: first tap highlights, A (or a second tap) confirms.
-  Not reached: the SAVE+4 = 3-5 / SAVE+8 scenario set (needs side-story save data).
+  Episode grid → Bloodline (t148,52 twice, A) replays the side story (title card, date card, Japanese script).
+- **SAVE+4 = 3-5 (read 2026-11-15, arm9):** increment 0x0205CC00 for modes 3/4 skips SAVE+8 = 3, 0xD, 0x1A ...
+  0x82 (13-step blocks, 11 episodes = the Oboro Kitan side-story set); mode 5 skips them only if bit n of
+  SAVE+0x3462 is set (episode unlocked). The step-type reader 0x0205D284 returns 0 for modes 3-5, so another flow
+  runs them. `scenes.py --step 1 --mode 3` (step.lua MODE) goes black after s004, as direct jumps to story types do;
+  needs the data the Biology Lab Load reads. Their scripts are still reachable with warp.py, so not pursued.
 - **`--all -j 4` (2026-11-15):** 39/40 rows right on the first full run, ~1 h. Under parallel load DeSmuME runs are
   not fully deterministic: one run never drew a frame (`detour`, timeout) and one diverged (`oldschool` ended in
   the shop). Both were right when re-run alone, so re-run odd tiles alone before trusting or fixing them. Final

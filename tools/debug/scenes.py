@@ -57,7 +57,7 @@ def make_rom(out: Path, translate: bool = True):
     rom.saveToFile(str(out))
 
 
-def run(rom: Path, name: str, step: int, frames: int, then: str = '', win: str = '') -> Path:
+def run(rom: Path, name: str, step: int, frames: int, then: str = '', win: str = '', mode: int = None) -> Path:
     out = build.ROOT / 'work' / 'qa' / 'scenes' / name
     shutil.rmtree(out, ignore_errors=True)   # no stale shots from an earlier, longer run
     out.mkdir(parents=True)
@@ -69,6 +69,7 @@ def run(rom: Path, name: str, step: int, frames: int, then: str = '', win: str =
     subprocess.run([sys.executable, '-X', 'utf8', str(Path(SKILL) / 'scripts' / 'emu.py'), str(rom), '--out', str(out),
                     '--route', str(route), '--script', str(HERE / 'step.lua'), '--var', f'STEP={step - 1}',
                     '--var', f'FROM={FROM}', '--shot-every', '300', '--timeout', str(max(300, frames // 8))]
+                   + (['--var', f'MODE={mode}'] if mode is not None else [])
                    + (['--script', str(HERE / 'win.lua'), '--var', f'WIN_FROM={win}'] if win else [])
                    + (['--var', 'WIN_OBJ=0x021C822C'] if win and rom.stem.endswith('_orig') else []),  # heap not moved
                    check=True, cwd=build.ROOT)
@@ -84,6 +85,7 @@ def main():
     ap.add_argument('--route', default='', help='with --step: follow-up route, scenes.tsv syntax (@row, a|b*N)')
     ap.add_argument('--win', default='', help='with --step: frame from which win.lua wins the battle')
     ap.add_argument('--name', help='with --step: output folder name (default stepNNN)')
+    ap.add_argument('--mode', type=int, help='with --step: scenario mode SAVE+4 (3-5: side-story set, step at SAVE+8)')
     ap.add_argument('--list', action='store_true')
     ap.add_argument('--all', action='store_true', help='every scenes.tsv row, then one sheet of their final shots')
     ap.add_argument('--frames', type=int, default=6000)
@@ -107,7 +109,7 @@ def main():
         make_rom(rom, not a.orig)
     def one(j):
         try:
-            return run(rom, j[0], j[1], a.frames, j[2], j[3])
+            return run(rom, j[0], j[1], a.frames, j[2], j[3], a.mode)
         except subprocess.CalledProcessError as e:   # a hung or crashed run must not stop the others
             print(f'FAILED {j[0]}: exit {e.returncode}', file=sys.stderr)
 

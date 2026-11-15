@@ -41,10 +41,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   layout changed); in-game saves are fine.
 - **Next:** user playtests the prologue. Meanwhile, in order: (2) finish phase 2: `tools/debug/scenes.py` (41 rows,
   `--all -j 4`, ~1 h; re-run odd tiles alone, parallel runs are not fully deterministic) reaches everything in the
-  phase table above; still missing: side-story save data for Biology Lab Load (SAVE+4 = 3-5, SAVE+8), Old School
+  phase table above; still missing: side-story save data for Biology Lab Load (SAVE+4 = 3-5, SAVE+8; `scenes.py --mode 3`
+  goes black, set aside 2026-11-15, see debug-tool.md), Old School
   floors beyond B1, whether the game wraps to step 6 (New Game+) after the side-story credits; see
-  docs/re/debug-tool.md. Found broken this way: Oboro character gallery (`oboro_gallery`) English names run into
-  each other; Kitan episode grid (`oboro_kitan`) "Blood line" overlaps the kanji. Still Japanese, found this way:
+  docs/re/debug-tool.md. Fixed 2026-11-15: Oboro character gallery
+  (`oboro_gallery`) names ran into each other; now "given surname" or the given name alone (namehack
+  `gallery_name`, D12); Alan Kuroudo / Marie Claire were reversed. Open: a stray comma-like mark after "Sayaka" in
+  the gallery. Kitan grid "Blood/line" does not overlap ("Blood-" is 33 px, slot 32). Still Japanese, found this way:
   the schedule screen, the synopsis (vertical text over art), the Old School dialog 旧校舎 / 地下□階, shop tabs
   装備/道具, the side-story staff roll (vertical names over art), the 朧綺譚 logo, the yin-yang choice words
   観る/戻る/問題/占う/設定/聴く/桜之杜; (3) phase 4: extract the

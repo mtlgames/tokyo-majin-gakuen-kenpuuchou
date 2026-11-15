@@ -68,7 +68,11 @@ Letter-pair glyphs pack 2 letters per 2-byte code, so a 7-byte kanji field fits 
   name screen.
 - Keyboard pages are data: `001/008/022` (kanji-mode kana), `023`/`024` (hiragana), `025` (katakana),
   `026` (alphanumeric): Shift-JIS rows, U+3000 gaps.
-- Free code space: ITCM 0x01FF8920-0x01FFFFFF is unused at run time (checked in two states; recheck in battle).
+- Hook code space (fixed 2026-11-15): **not ITCM.** ITCM 0x01FF8920.. is the OS ITCM arena, which the ending movie
+  (Mobiclip `.mods`) fills; the hook blob that sat there was overwritten and the game crashed right after the
+  credits. The blob ("ITCM block" below, name kept) is now its own autoload block at 0x0218E880 (the old main arena
+  start); the main arena-lo literal 0x020165FC is raised by a fixed 0xA000 (`namehack.BLOB_RESERVE`), so heap
+  addresses are the original + 0xA000. Check with `tools/debug/itcm_dump.lua`.
   arm9 is uncompressed (module params at file 0xBA0; autoload list 0x02179580).
 
 ## Implemented (tools/namehack.py, 2026-10-16)

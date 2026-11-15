@@ -40,8 +40,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   a ch3 battle (type 4) via menu routes, and the hub items: synopsis, detour, save/load, config, club newspapers,
   shop Buy, Old School History and its party pick, battle wins (tools/debug/win.lua) into the post-battle script
   (`after_battle`, `final_battle`); added the same day: Old School Descend → dungeon battle, equip / item info /
-  skills, encyclopedia, ending movie, credits (DeSmuME exits -1 just after the closing logo, ~f37500;
-  `scenes.py --all` runs every row, final shots in
+  skills, encyclopedia, ending movie, credits, after-credits (fixed a crash after the credits: the ending movie
+  overwrote the hook code in ITCM; the blob now lives in main RAM; `scenes.py --all` runs every row, final shots in
   work/qa/scenes/_all/); still missing: quizzes/minigames (s204+?), the second scenario set (SAVE+4 = 3-5, SAVE+8),
   whether there is more than one ending; see docs/re/debug-tool.md. Still Japanese, found this way: the schedule
   screen, the synopsis (vertical text over art), the Old School dialog 旧校舎 / 地下□階, shop tabs 装備/道具, the

@@ -69,10 +69,13 @@ ending and the credits from a cold boot, each with a shot.
   (`equip`, `equip_list`, `skills`). Tabs ignore taps while a list has focus: B first.
 - **Ending + credits (verified 2026-11-15, cold boot):** after `final_battle`, keep tapping through step 235's script
   (~f27000): ending movie, then the staff roll (~f31500-36000), then the 東京魔人學園剣風帖 logo. About f37500,
-  just after the logo, DeSmuME exits with -1 (no final shot), with or without step.lua forcing the step back (it
-  saw the step drop below 233 there; step.lua now lets go once the step has passed STEP). Cause unknown; what
-  follows the logo (clear save? title?) is not reached. Rows `ending`, `credits`. scenes.tsv routes take `@row;`
-  (another row's route first) and `a|b*N` (steps a;b N times).
+  then (as the untranslated ROM) a schedule screen (`after_credits`). Until 2026-11-15 the translated build crashed
+  right after the logo: the movie overwrote our hook code in ITCM (name-entry.md, "Hook code space"); found by
+  `scenes.py --orig` (same route on a warp-only untranslated ROM) and `tools/debug/itcm_dump.lua`. step.lua lets go
+  once the step has passed STEP. scenes.tsv routes take `@row;` (another row's route first) and `a|b*N` (steps a;b
+  N times); `--step N --route R --win F --name X` runs one ad-hoc warp.
+- **Heap moved:** the translated arm9 starts the heap 0xA000 later, so heap addresses here (battle object
+  0x021C822C, unit records 0x022ABF6E) are +0xA000 in debug.nds; win.lua adds it, `--orig` passes the original.
 - **Encyclopedia (verified):** in any story dialogue, tap the cloud icon right of the yin-yang (bottom t205,45)
   twice: kana tabs + English index (`encyclopedia`).
 

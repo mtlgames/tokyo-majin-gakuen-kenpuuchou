@@ -27,7 +27,10 @@ import uitext
 SAVE = 0x02188614
 SUR, GIV = SAVE + 0x33E1, SAVE + 0x33E8          # 7-byte kanji fields (no longer shown)
 SUR_R, GIV_R, NICK = SAVE + 0x33EF, SAVE + 0x33FC, SAVE + 0x3409   # 13-byte fields: the English names
-ITCM_LO = 0x01FF8000
+# OS_GetInitArenaLo (0x02016570) literal for the main arena: the hook blob goes there (see patch_arm9)
+MAIN_ARENA_LO, ARENA_LO_MAIN_LIT = 0x0218E880, 0x020165FC
+# Fixed, so heap addresses (tools/debug/win.lua's battle object) don't move whenever the blob grows: heap = original + this
+BLOB_RESERVE = 0xA000
 NICK_CTOR, NICK_INIT, NICK_DONE, NICK_UPDATE, NICK_DTOR = 0x020EBE60, 0x020EF07C, 0x020EBEA4, 0x020EF52C, 0x020EBE84
 MBS_TO_WCS = 0x0209D200        # (dst u16*, src sjis*) -> converts until NUL
 NAME_ENTRY, READ_ENTRY, NICK_ENTRY = 0x0206D888, 0x0206DA0C, 0x0206DAE4   # request branches of the profile manager
@@ -1245,15 +1248,16 @@ def patch_arm9(rom):
     import glyphs
     a9 = rom.loadArm9()
     main = next(s for s in a9.sections if s.ramAddress == 0x02000000)
-    itcm = next(s for s in a9.sections if s.ramAddress == ITCM_LO)
     data = bytearray(main.data)
-    idata = bytearray(itcm.data)
-    while len(idata) % 32:
-        idata += b'\0'
-    base = ITCM_LO + len(idata)
+    # The blob gets its own autoload block at the start of the main arena, and the arena starts after it. It used
+    # to sit in free ITCM, but the ITCM arena (0x01FF8920..) is the ending movie's work area: after the credits the
+    # hooks ran overwritten code and the game crashed. do_autoload (0x02000A1C) cleans/invalidates the caches per
+    # block, so code here is safe on hardware too.
+    base = MAIN_ARENA_LO
     blob, s = itcm_block(base)
-    assert base + len(blob) <= 0x02000000, 'ITCM full'
-    idata += blob
+    assert len(blob) <= BLOB_RESERVE, f'hook blob {len(blob):#x} > reserve {BLOB_RESERVE:#x}: raise it (and win.lua)'
+    _word(data, ARENA_LO_MAIN_LIT, base + BLOB_RESERVE, MAIN_ARENA_LO)
+    a9.sections.append(type(main)(bytes(blob), base, 0))
 
     def call(addr, old_target, new_target):
         _code(data, addr, bl(addr, new_target), bl(addr, old_target))
@@ -1361,7 +1365,6 @@ def patch_arm9(rom):
     assert n == 46, n          # every non-%s format in 0x02171A34.. is referenced once from these pools
 
     main.data = bytes(data)
-    itcm.data = bytes(idata)
     rom.arm9 = a9.save(compress=False)
     return s
 

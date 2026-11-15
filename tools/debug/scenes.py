@@ -4,6 +4,7 @@ while tools/debug/step.lua holds SAVE+6 at STEP-1; when it ends the game starts 
     .venv/Scripts/python -X utf8 tools/debug/scenes.py --list
     .venv/Scripts/python -X utf8 tools/debug/scenes.py schedule [more names] [--frames 6000] [--no-build]
     .venv/Scripts/python -X utf8 tools/debug/scenes.py --step 108          # any step, unnamed
+    .venv/Scripts/python -X utf8 tools/debug/scenes.py --step 220 --name x --route "@detour;6 t44,98;300 -"
     .venv/Scripts/python -X utf8 tools/debug/scenes.py --all               # every row; final shots in work/qa/scenes/_all/
 Shots + sheet in work/qa/scenes/<name>/ (emptied first). Debug build only (build/debug.nds); never ship.
 """
@@ -31,21 +32,25 @@ def scenes():
             if l and not l.startswith('#')]
     t = {r[0]: (int(r[1]), r[2] if len(r) > 2 else '', r[3] if len(r) > 3 else '', r[4] if len(r) > 4 else '')
          for r in rows}
-    # route "@other;..." = other's route, then the rest; "6 t128,96|300 -*40" = those steps 40 times
     for k, (s, note, then, win) in list(t.items()):
-        if then.startswith('@'):
-            ref, _, rest = then[1:].partition(';')
-            then = t[ref][2] + ';' + rest
-        then = ';'.join(';'.join([p.rpartition('*')[0].replace('|', ';')] * int(p.rpartition('*')[2]))
-                        if '*' in p else p for p in then.split(';'))
-        t[k] = (s, note, then, win)
+        t[k] = (s, note, expand(then, t), win)
     return t
 
 
-def make_rom(out: Path):
+def expand(then: str, table: dict) -> str:
+    """Route "@other;..." = other's route, then the rest; "6 t128,96|300 -*40" = those two steps 40 times."""
+    if then.startswith('@'):
+        ref, _, rest = then[1:].partition(';')
+        then = table[ref][2] + ';' + rest
+    return ';'.join(';'.join([p.rpartition('*')[0].replace('|', ';')] * int(p.rpartition('*')[2]))
+                    if '*' in p else p for p in then.split(';'))
+
+
+def make_rom(out: Path, translate: bool = True):
     rom, p = build.load()
-    build.patch(p)
-    build.namehack.patch_arm9(rom)
+    if translate:   # --orig: the warp alone, to tell the game's own behaviour from ours
+        build.patch(p)
+        build.namehack.patch_arm9(rom)
     warp.warp(p, 's004', 's004-0099')
     rom.setFileByName('main.pak', pak.build(p))
     rom.saveToFile(str(out))
@@ -63,7 +68,8 @@ def run(rom: Path, name: str, step: int, frames: int, then: str = '', win: str =
     subprocess.run([sys.executable, '-X', 'utf8', str(Path(SKILL) / 'scripts' / 'emu.py'), str(rom), '--out', str(out),
                     '--route', str(route), '--script', str(HERE / 'step.lua'), '--var', f'STEP={step - 1}',
                     '--var', f'FROM={FROM}', '--shot-every', '300', '--timeout', str(max(300, frames // 8))]
-                   + (['--script', str(HERE / 'win.lua'), '--var', f'WIN_FROM={win}'] if win else []),
+                   + (['--script', str(HERE / 'win.lua'), '--var', f'WIN_FROM={win}'] if win else [])
+                   + (['--var', 'WIN_OBJ=0x021C822C'] if win and rom.stem.endswith('_orig') else []),  # heap not moved
                    check=True, cwd=build.ROOT)
     subprocess.run([sys.executable, '-X', 'utf8', str(Path(SKILL) / 'scripts' / 'sheet.py'), str(out), '--changed', '0'],
                    check=True, cwd=build.ROOT)
@@ -74,10 +80,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('names', nargs='*')
     ap.add_argument('--step', type=int, help='any story step instead of a named scene')
+    ap.add_argument('--route', default='', help='with --step: follow-up route, scenes.tsv syntax (@row, a|b*N)')
+    ap.add_argument('--win', default='', help='with --step: frame from which win.lua wins the battle')
+    ap.add_argument('--name', help='with --step: output folder name (default stepNNN)')
     ap.add_argument('--list', action='store_true')
     ap.add_argument('--all', action='store_true', help='every scenes.tsv row, then one sheet of their final shots')
     ap.add_argument('--frames', type=int, default=6000)
     ap.add_argument('--no-build', action='store_true', help='reuse build/debug.nds')
+    ap.add_argument('--orig', action='store_true', help='untranslated ROM (build/debug_orig.nds), out dirs NAME_orig')
     a = ap.parse_args()
     table = scenes()
     if a.all:
@@ -86,11 +96,13 @@ def main():
         for k, (s, note, _, _) in table.items():
             print(f'{k:20s} {s:4d}  {note}')
         return
-    jobs = ([(f'step{a.step:03d}', a.step, '', '')] if a.step is not None
+    jobs = ([(a.name or f'step{a.step:03d}', a.step, expand(a.route, table), a.win)] if a.step is not None
             else [(n, *(table[n][i] for i in (0, 2, 3))) for n in a.names])
-    rom = build.OUT / 'debug.nds'
+    rom = build.OUT / ('debug_orig.nds' if a.orig else 'debug.nds')
+    if a.orig:
+        jobs = [(n + '_orig', *rest) for n, *rest in jobs]
     if not a.no_build:
-        make_rom(rom)
+        make_rom(rom, not a.orig)
     outs = [run(rom, name, step, a.frames, then, win) for name, step, then, win in jobs]
     print(*outs, sep='\n')
     if a.all:   # tiles are labelled by file name, so copy each final shot to <scene>.png first

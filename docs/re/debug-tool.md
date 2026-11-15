@@ -40,8 +40,18 @@ ending and the credits from a cold boot, each with a shot.
   a story script (ch3, Japanese, advance by touch); prep (17) → Back → Battle (tap twice, then A) starts step 18 =
   type 4, the battle ("Hall of Battle" card). scenes.tsv column 4 holds these routes (`story`, `battle`,
   `schedule_menu`, `prep_menu`). So type 3 = story script, 4 = battle, 2 = post-battle script (guess).
-- **Open:** type 2 (step 19) needs the battle won; no win flag/cheat found yet. Next: RAM-watch the battle for the
-  enemy count or HP table and zero it.
+- **Open:** type 2 (step 19) needs the battle won. Tried: battle units are 0x110-byte records from 0x022ABF6E
+  (byte +1 = unit id: player 0x01, enemies 0x80+; +14/+16 = HP cur/max u16; ch3 battle 18 has 9 enemies). Zeroing
+  enemy HP leaves them on the map and the battle goes on, so death/victory is a separate flag or check. probes/watch.lua
+  logs one line per PC, so it hides enemy reads from the loop that also reads the player; watch only an enemy's
+  record during the enemy phase next. Post-battle scripts themselves are reachable with warp.py.
+- Holding SAVE+6 at another value while on the hub only relabels the hub (step 18 at the schedule hub shows the prep
+  hub): the hub reads the step type live. Prep → Battle at step 18 starts the step-19 battle (another map).
+- **Hub (verified 2026-11-15, scenes.tsv):** schedule hub = Schedule / Synopsis / Detour / Save / Load / Config /
+  Continue; prep hub = Party / Synopsis / Save / Load / Config / Battle. Menu items: tap twice; Continue/Battle also
+  need A. Detour = 3 signboards: newspaper club (Read Paper → No. 1-15), Kisaragi Shop (Buy/Sell), Old School
+  Building (dialog 旧校舎 ◀ 地下□階 / History ▶, A confirms; floor → Yes → party pick with Descend). Not found yet:
+  selecting a unit on that party screen (tapping the card does not), so Descend says "No units selected".
 
 ## Plan
 1. ~~Find the progress field~~ (done, above): RAM-diff the save struct (0x02188614, size from the serializer) at (a) mid-s002,

@@ -7,4 +7,13 @@ save_quit	218	type 1 ch0: "Save game data and quit?" dialog
 schedule_menu	15	schedule -> Back: menu Schedule/Synopsis/Detour/Save/Load/Config/Continue	30 -;6 t208,16;300 -
 prep_menu	17	prep -> Back: menu Party/Synopsis/Save/Load/Config/Battle	30 -;6 t208,16;300 -
 story	15	schedule -> Continue starts step 16 (type 3 ch3): story script, Japanese (a direct jump to 16 goes black)	30 -;6 t208,16;200 -;6 t128,163;60 -;6 t128,163;120 -;6 a;120 -;6 a;600 -;6 t128,96;240 -;6 t128,96;300 -
+synopsis	15	hub -> Synopsis: chapter synopsis, vertical Japanese text over art (top screen)	30 -;6 t208,16;200 -;6 t128,68;60 -;6 t128,68;400 -
+detour	15	hub -> Detour: 3 destination signboards (Japanese art)	30 -;6 t208,16;200 -;6 t128,87;60 -;6 t128,87;400 -
+save_menu	15	hub -> Save: save slots	30 -;6 t208,16;200 -;6 t128,106;60 -;6 t128,106;400 -
+load_menu	15	hub -> Load: load slots	30 -;6 t208,16;200 -;6 t128,125;60 -;6 t128,125;400 -
+config	15	hub -> Config: options	30 -;6 t208,16;200 -;6 t128,144;60 -;6 t128,144;400 -
+club	15	Detour -> newspaper club: Read Paper -> No. 1-15 list	30 -;6 t208,16;200 -;6 t128,87;60 -;6 t128,87;400 -;6 t44,98;60 -;6 t44,98;300 -;6 a;600 -
+shop	15	Detour -> Kisaragi Shop -> Buy: list, tabs 装備/道具 Japanese	30 -;6 t208,16;200 -;6 t128,87;60 -;6 t128,87;400 -;6 t124,98;60 -;6 t124,98;300 -;6 a;600 -
+oldschool_history	15	Detour -> Old School Building: dialog 旧校舎 <History> (Japanese label), then the Old School History screen	30 -;6 t208,16;200 -;6 t128,87;60 -;6 t128,87;400 -;6 t204,98;60 -;6 t204,98;300 -;6 t81,100;60 -;6 t81,100;1500 -;6 t128,96;300 -;6 t128,96;300 -
+oldschool	15	Detour -> Old School Building -> 地下□階 (floor, Japanese) -> Yes: party pick (Party/Status/Descend); unit select + Descend not found yet	30 -;6 t208,16;200 -;6 t128,87;60 -;6 t128,87;400 -;6 t204,98;60 -;6 t204,98;300 -;6 t205,96;100 -;6 a;200 -;6 t81,100;60 -;6 t81,100;1500 -
 battle	17	prep -> Battle starts step 18 (type 4 ch3): "Hall of Battle" card, then the battle	30 -;6 t208,16;200 -;6 t128,144;60 -;6 t128,144;120 -;6 a;120 -;6 a;1500 -

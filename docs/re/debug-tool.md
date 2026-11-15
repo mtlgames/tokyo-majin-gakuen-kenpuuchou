@@ -40,11 +40,22 @@ ending and the credits from a cold boot, each with a shot.
   a story script (ch3, Japanese, advance by touch); prep (17) → Back → Battle (tap twice, then A) starts step 18 =
   type 4, the battle ("Hall of Battle" card). scenes.tsv column 4 holds these routes (`story`, `battle`,
   `schedule_menu`, `prep_menu`). So type 3 = story script, 4 = battle, 2 = post-battle script (guess).
-- **Open:** type 2 (step 19) needs the battle won. Tried: battle units are 0x110-byte records from 0x022ABF6E
-  (byte +1 = unit id: player 0x01, enemies 0x80+; +14/+16 = HP cur/max u16; ch3 battle 18 has 9 enemies). Zeroing
-  enemy HP leaves them on the map and the battle goes on, so death/victory is a separate flag or check. probes/watch.lua
-  logs one line per PC, so it hides enemy reads from the loop that also reads the player; watch only an enemy's
-  record during the enemy phase next. Post-battle scripts themselves are reachable with warp.py.
+- **Battle win (verified 2026-11-15): `tools/debug/win.lua`.** Battle object 0x021C822C (ch3 and ch28 battles):
+  [obj+4] = battle scene from the handler table 0x02168004 (dispatch 0x020B4154), [obj+8] = sub-phase from table
+  0x02168064 (dispatch 0x020B564C): 0/1 setup, 2 = battle (handler 0x020B84C0), 3 = victory ("Katidoki" verse),
+  4 = defeat ("Yomikuni"). The battle handler reads the result word [[obj+0x58]+0x32C4] (0 going on, 1 won, 2 lost)
+  and switches phase with its cleanup; win.lua sets it to 1. Writing 3 to [obj+8] directly froze the emulator after
+  the victory screen. After the win the game starts the next step: step 19 = type 2 = post-battle script. So types:
+  3 story script, 4 battle, 2 post-battle script, 1 prep. scenes.tsv column 5 = frame from which win.lua acts
+  (`after_battle`, `final_battle`).
+- Battle units (unused now): 0x110-byte records from 0x022ABF6E (byte +1 = unit id: player 0x01, enemies 0x80+;
+  +14/+16 = HP cur/max u16). Zeroing enemy HP does not end the battle.
+- **Tooling gotchas:** exec hooks (L.on_exec) miss most addresses without `emu.py --debugger`, and `--debugger` runs
+  about 30x slower; prefer frame hooks on RAM. probes/watch.lua logs one line per PC, which hides the other units a
+  loop reads.
+- Step order is not script order: step 235 (ch28 post-battle) opens with Sakuma's "クッ…", which looks like s156
+  (judged by its first line). Endings and credits are not reached yet: what starts the staff roll (graphics
+  000/016/003) is unknown; the route ran out after step 235's script.
 - Holding SAVE+6 at another value while on the hub only relabels the hub (step 18 at the schedule hub shows the prep
   hub): the hub reads the step type live. Prep → Battle at step 18 starts the step-19 battle (another map).
 - **Hub (verified 2026-11-15, scenes.tsv):** schedule hub = Schedule / Synopsis / Detour / Save / Load / Config /

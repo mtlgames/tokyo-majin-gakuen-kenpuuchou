@@ -38,8 +38,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Next:** user playtests the prologue. Meanwhile, in order: (2) phase 2 (in progress 2026-11-15: story step SAVE+6 and step table found, `tools/debug/scenes.py`
   reaches schedule, prep, clear-save, chapter opening, save-quit, schedule/prep menus, a ch3 story script (type 3) and
   a ch3 battle (type 4) via menu routes, and the hub items: synopsis, detour, save/load, config, club newspapers,
-  shop Buy, Old School History and its party pick; type 2 (post-battle) needs a battle win and Old School Descend a
-  unit pick, see docs/re/debug-tool.md §Open. Still Japanese, found this way: the schedule screen, the synopsis
+  shop Buy, Old School History and its party pick, battle wins (tools/debug/win.lua) into the post-battle script
+  (`after_battle`, `final_battle`); still missing: Old School Descend (unit pick), endings, credits, encyclopedia,
+  equip; see docs/re/debug-tool.md. Still Japanese, found this way: the schedule screen, the synopsis
   (vertical text over art), the Old School dialog 旧校舎 / 地下□階, shop tabs 装備/道具): debug scene list
   (tools/debug) covering menus/shop/equip/encyclopedia/endings/credits, each with a shot; (3) phase 4: extract the
   tables below with roundtrip tests; (4) phase 5: measure every remaining box variant; (5) phase 6: translate the

@@ -27,7 +27,8 @@ THEN_AT = 3000  # schedule/prep screens are up by ~f2400; a scene's follow-up ro
 def scenes():
     rows = [l.split('\t') for l in (HERE / 'scenes.tsv').read_text(encoding='utf-8').splitlines()
             if l and not l.startswith('#')]
-    return {r[0]: (int(r[1]), r[2] if len(r) > 2 else '', r[3] if len(r) > 3 else '') for r in rows}
+    return {r[0]: (int(r[1]), r[2] if len(r) > 2 else '', r[3] if len(r) > 3 else '', r[4] if len(r) > 4 else '')
+            for r in rows}
 
 
 def make_rom(out: Path):
@@ -39,7 +40,7 @@ def make_rom(out: Path):
     rom.saveToFile(str(out))
 
 
-def run(rom: Path, name: str, step: int, frames: int, then: str = '') -> Path:
+def run(rom: Path, name: str, step: int, frames: int, then: str = '', win: str = '') -> Path:
     out = build.ROOT / 'work' / 'qa' / 'scenes' / name
     out.mkdir(parents=True, exist_ok=True)
     route = out / 'route.txt'
@@ -48,7 +49,8 @@ def run(rom: Path, name: str, step: int, frames: int, then: str = '') -> Path:
                      + ''.join(s.strip() + '\n' for s in then.split(';') if s.strip()))
     subprocess.run([sys.executable, '-X', 'utf8', str(Path(SKILL) / 'scripts' / 'emu.py'), str(rom), '--out', str(out),
                     '--route', str(route), '--script', str(HERE / 'step.lua'), '--var', f'STEP={step - 1}',
-                    '--var', f'FROM={FROM}', '--shot-every', '300', '--timeout', str(max(300, frames // 12))],
+                    '--var', f'FROM={FROM}', '--shot-every', '300', '--timeout', str(max(300, frames // 12))]
+                   + (['--script', str(HERE / 'win.lua'), '--var', f'WIN_FROM={win}'] if win else []),
                    check=True, cwd=build.ROOT)
     subprocess.run([sys.executable, '-X', 'utf8', str(Path(SKILL) / 'scripts' / 'sheet.py'), str(out), '--changed', '0'],
                    check=True, cwd=build.ROOT)
@@ -65,16 +67,16 @@ def main():
     a = ap.parse_args()
     table = scenes()
     if a.list or not (a.names or a.step is not None):
-        for k, (s, note, _) in table.items():
+        for k, (s, note, _, _) in table.items():
             print(f'{k:20s} {s:4d}  {note}')
         return
-    jobs = ([(f'step{a.step:03d}', a.step, '')] if a.step is not None
-            else [(n, table[n][0], table[n][2]) for n in a.names])
+    jobs = ([(f'step{a.step:03d}', a.step, '', '')] if a.step is not None
+            else [(n, *(table[n][i] for i in (0, 2, 3))) for n in a.names])
     rom = build.OUT / 'debug.nds'
     if not a.no_build:
         make_rom(rom)
-    for name, step, then in jobs:
-        print(name, run(rom, name, step, a.frames, then))
+    for name, step, then, win in jobs:
+        print(name, run(rom, name, step, a.frames, then, win))
 
 
 if __name__ == '__main__':

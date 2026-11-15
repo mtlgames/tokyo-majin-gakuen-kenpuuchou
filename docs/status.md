@@ -29,27 +29,25 @@ Updated at the end of every session. Keep it to what the next session needs; his
     labels <Ally>/<Enemy> + Power (itemcards.py). Text tables: goods names/descs (3,6,0)+(0,6,229), 122 items
     (tools/itemtext.py, script/en/goods.json, Claude's translation), equipment names (3,4,0) ("short" in items.json
     for 7 long names). Unit names (3,3,0)/(3,3,1), 249 fields + 26 nicknames (tools/charnames.py,
-    script/en/units.json): long names are markers that conv_hook expands from ITCM. Checked: newspaper popup (warp
+    script/en/units.json): long names are markers that conv_hook expands from the hook blob (ITCM then; main RAM since 2026-11-15). Checked: newspaper popup (warp
     s002-0421), party cards and status panel from the user's save. Name markers are now fixed codes (噐/營):
     before, any new letter pair moved them and old saves showed a blank player name.
     Popups (tools/popups.py, script/en/popups.json): 11 arm9 POPUP00/hint strings + the party-screen
     "<names> must take part." line in menu module (0,4,154,12); its name boxes are 49 px (sprite (0,4,154,10)),
     51 px apart. Checked: entry popup and required-unit warning.
-- **Next:** user playtests the prologue. Meanwhile, in order: (2) phase 2 (in progress 2026-11-15: story step SAVE+6 and step table found, `tools/debug/scenes.py`
-  reaches schedule, prep, clear-save, chapter opening, save-quit, schedule/prep menus, a ch3 story script (type 3) and
-  a ch3 battle (type 4) via menu routes, and the hub items: synopsis, detour, save/load, config, club newspapers,
-  shop Buy, Old School History and its party pick, battle wins (tools/debug/win.lua) into the post-battle script
-  (`after_battle`, `final_battle`); added the same day: Old School Descend → dungeon battle, equip / item info /
-  skills, encyclopedia, ending movie, credits, after-credits (fixed a crash after the credits: the ending movie
-  overwrote the hook code in ITCM; the blob now lives in main RAM; `scenes.py --all` runs every row, final shots in
-  work/qa/scenes/_all/, `-j 4`); later the same day: main ending + main staff roll (steps 194-197), Oboro Kitan
-  (via the clear desk's End: school map, gallery, quiz, fortune, settings, music, episode grid + movie replay);
-  still missing: side-story save data for Biology Lab Load (SAVE+4 = 3-5, SAVE+8), Old School floors beyond B1; see
-  docs/re/debug-tool.md. Found broken: Oboro character gallery (`oboro_gallery`): English names run into each
-  other (no space, columns overlap); Kitan episode grid (`oboro_kitan`): "Blood line" overlaps the kanji. Still Japanese, found this way: the schedule
-  screen, the synopsis (vertical text over art), the Old School dialog 旧校舎 / 地下□階, shop tabs 装備/道具, the
-  side-story staff roll (vertical names over art), the 朧綺譚 title logo, the yin-yang choice words 観る/戻る/問題/
-  占う/設定/聴く/桜之杜); (3) phase 4: extract the
+- **Build for the user (2026-11-15 20:11):** build/tmgk-en.nds sha1 847f4365d9168bb0a5b6f79b89f508ffcd4a9171, smoke
+  ok. Fixes the crash right after the ending credits (the ending movie overwrote our hook code in ITCM; the blob is
+  now its own main-RAM autoload block, heap +0xA000). Cold boot: every savestate in work/states/ is stale (arm9
+  layout changed); in-game saves are fine.
+- **Next:** user playtests the prologue. Meanwhile, in order: (2) finish phase 2: `tools/debug/scenes.py` (41 rows,
+  `--all -j 4`, ~1 h; re-run odd tiles alone, parallel runs are not fully deterministic) reaches everything in the
+  phase table above; still missing: side-story save data for Biology Lab Load (SAVE+4 = 3-5, SAVE+8), Old School
+  floors beyond B1, whether the game wraps to step 6 (New Game+) after the side-story credits; see
+  docs/re/debug-tool.md. Found broken this way: Oboro character gallery (`oboro_gallery`) English names run into
+  each other; Kitan episode grid (`oboro_kitan`) "Blood line" overlaps the kanji. Still Japanese, found this way:
+  the schedule screen, the synopsis (vertical text over art), the Old School dialog 旧校舎 / 地下□階, shop tabs
+  装備/道具, the side-story staff roll (vertical names over art), the 朧綺譚 logo, the yin-yang choice words
+  観る/戻る/問題/占う/設定/聴く/桜之杜; (3) phase 4: extract the
   tables below with roundtrip tests; (4) phase 5: measure every remaining box variant; (5) phase 6: translate the
   remaining 104 scripts in batches with translator agents; (6) phase 8: qa_gate manifest over slice tours.
   The bigger remaining job is text, not graphics. Large text tables outside the scenario scripts are still Japanese:
@@ -78,8 +76,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Chapter titles and transition-screen verses (script/bgtext.json) are Claude's translations: review.
   - Item cards (script/en/items.json, 283): review. Unsure: 孔雀/祝福/金剛/羅刹 status names (Peacock, Blessing, Adamant,
     Rasetsu), 伏姫 = Fusehime, 白衣 = Uniform, 足甲 = Greaves, readings guessed for 172 越後呪歌, 182 意美豆怒, 211 大羅仙,
-    045 亀次, 048 舎人鬼武; 261 創世記 = Genesis but describes Nostradamus (as in the Japanese). Not yet seen in-game
-    (shop/equip screens).
+    045 亀次, 048 舎人鬼武; 261 創世記 = Genesis but describes Nostradamus (as in the Japanese). Shop/equip screens
+    are now reachable (scenes `shop`, `equip`): check them there.
   - Activity chips: the schedule-screen chips only fit 2 letters (Cb / St / Re / Py / Tk). Icons, or leave them Japanese?
   - Quiz grade seals 不可 / 可 / 優: brush calligraphy. Draw a big F / C / A?
   - Names to review: the 37 combo names and the side-story titles (romanized or rendered by agents); the shop tabs fit

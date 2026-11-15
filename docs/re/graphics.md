@@ -107,7 +107,8 @@ Name (with ruby) and description are baked in; the same Japanese is text in the 
 (0,6,230,item,4). `tools/itemcards.py`: extract -> script/ja/items.json, English in script/en/items.json, `check`
 lints widths (name up to the stats, description 4 rows of 202 px). Not checked in-game yet: the shop and
 equipment screens need the field menu, which warp.py doesn't reach. The talisman art on 符 items keeps its kanji.
-The text descriptions (0,6,230) are still Japanese wherever the game prints them (not seen yet).
+The text descriptions (0,6,230) are English (itemtext.py; 3-row versions in script/en/items_text.json), shown by
+Status > Equip > Y (scene `equip`, 2026-11-15).
 
 Done 2026-10-24:
 - Goods cards (1,2): 54 pictures, same layout (card 0 blank), item-get popups for goods and the 15 newspapers;

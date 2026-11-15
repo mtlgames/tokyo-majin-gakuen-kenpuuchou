@@ -48,14 +48,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (`oboro_gallery`) names ran into each other; now "given surname" or the given name alone (namehack
   `gallery_name`, D12); Alan Kuroudo / Marie Claire were reversed. The mark after "Sayaka" is the stage photo
   (lavender pixels, not the text palette; さやか covers it). Kitan grid "Blood/line" does not overlap ("Blood-" is 33 px, slot 32). Still Japanese, found this way:
-  the schedule screen, the synopsis (vertical text over art), the Old School dialog 旧校舎 / 地下□階, shop tabs
-  装備/道具, the side-story staff roll (vertical names over art), the 朧綺譚 logo, the yin-yang choice words
+  the schedule screen, the synopsis (vertical text over art), the Old School dialog 旧校舎 / 地下□階, the side-story staff roll (vertical names over art), the 朧綺譚 logo, the yin-yang choice words
   観る/戻る/問題/占う/設定/聴く/桜之杜; (3) phase 4: extract the
   tables below with roundtrip tests; (4) phase 5: measure every remaining box variant; (5) phase 6: translate the
   remaining 104 scripts in batches with translator agents; (6) phase 8: qa_gate manifest over slice tours.
   The bigger remaining job is text, not graphics. Large text tables outside the scenario scripts are still Japanese:
-  - equipment descriptions as text (0,6,230): 105 English descs need 4 rows; likely shown by the Equip screen's Y info (scene `equip`), but Wristband's desc there is already English: check which table that came from
-  - other arm9 UI strings in 0x0216xxxx-0x0217xxxx (装備/道具/全員 tabs etc.)
+  - other arm9 UI strings in 0x0216xxxx-0x0217xxxx. Shop tabs 装備/道具 (0x02173E88/90) are font text drawn
+    into a sprite canvas, not art: now English via ui.json (scene `shop` 2026-11-15); 全員 (0x02173F04) -> "All",
+    screen not seen yet
   - encyclopedia, about 360 entries (1,7,*)
   - battle text, 127 KB (2,13,0)
   - chat lines, Old School Building stories, voice captions

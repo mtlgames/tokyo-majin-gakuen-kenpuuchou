@@ -61,8 +61,20 @@ ending and the credits from a cold boot, each with a shot.
 - **Hub (verified 2026-11-15, scenes.tsv):** schedule hub = Schedule / Synopsis / Detour / Save / Load / Config /
   Continue; prep hub = Party / Synopsis / Save / Load / Config / Battle. Menu items: tap twice; Continue/Battle also
   need A. Detour = 3 signboards: newspaper club (Read Paper → No. 1-15), Kisaragi Shop (Buy/Sell), Old School
-  Building (dialog 旧校舎 ◀ 地下□階 / History ▶, A confirms; floor → Yes → party pick with Descend). Not found yet:
-  selecting a unit on that party screen (tapping the card does not), so Descend says "No units selected".
+  Building (dialog 旧校舎 ◀ 地下□階 / History ▶, A confirms; floor → Yes → party pick with Descend).
+- **Party screens (verified 2026-11-15, cold boot):** the unit card takes A, not touch. Old School pick: tap the
+  info dialog away, A (cursor on), A (card pink = picked), B (leave the list), tap Descend twice, A, A → "Hall of
+  Battle" → dungeon battle (`oldschool`). Prep: Status tab twice, A, A → Equip screen (3 slots, Equip/Skills/Back);
+  Y = item info (picture + English description), A on a slot = owned list; B then Skills tab twice = skill list
+  (`equip`, `equip_list`, `skills`). Tabs ignore taps while a list has focus: B first.
+- **Ending + credits (verified 2026-11-15, cold boot):** after `final_battle`, keep tapping through step 235's script
+  (~f27000): ending movie, then the staff roll (~f31500-36000), then the 東京魔人學園剣風帖 logo. About f37500,
+  just after the logo, DeSmuME exits with -1 (no final shot), with or without step.lua forcing the step back (it
+  saw the step drop below 233 there; step.lua now lets go once the step has passed STEP). Cause unknown; what
+  follows the logo (clear save? title?) is not reached. Rows `ending`, `credits`. scenes.tsv routes take `@row;`
+  (another row's route first) and `a|b*N` (steps a;b N times).
+- **Encyclopedia (verified):** in any story dialogue, tap the cloud icon right of the yin-yang (bottom t205,45)
+  twice: kana tabs + English index (`encyclopedia`).
 
 ## Plan
 1. ~~Find the progress field~~ (done, above): RAM-diff the save struct (0x02188614, size from the serializer) at (a) mid-s002,

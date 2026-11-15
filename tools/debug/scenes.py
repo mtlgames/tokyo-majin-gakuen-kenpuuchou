@@ -4,9 +4,11 @@ while tools/debug/step.lua holds SAVE+6 at STEP-1; when it ends the game starts 
     .venv/Scripts/python -X utf8 tools/debug/scenes.py --list
     .venv/Scripts/python -X utf8 tools/debug/scenes.py schedule [more names] [--frames 6000] [--no-build]
     .venv/Scripts/python -X utf8 tools/debug/scenes.py --step 108          # any step, unnamed
-Shots + sheet in work/qa/scenes/<name>/. Debug build only (build/debug.nds); never ship.
+    .venv/Scripts/python -X utf8 tools/debug/scenes.py --all               # every row; final shots in work/qa/scenes/_all/
+Shots + sheet in work/qa/scenes/<name>/ (emptied first). Debug build only (build/debug.nds); never ship.
 """
 import argparse
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -27,8 +29,17 @@ THEN_AT = 3000  # schedule/prep screens are up by ~f2400; a scene's follow-up ro
 def scenes():
     rows = [l.split('\t') for l in (HERE / 'scenes.tsv').read_text(encoding='utf-8').splitlines()
             if l and not l.startswith('#')]
-    return {r[0]: (int(r[1]), r[2] if len(r) > 2 else '', r[3] if len(r) > 3 else '', r[4] if len(r) > 4 else '')
-            for r in rows}
+    t = {r[0]: (int(r[1]), r[2] if len(r) > 2 else '', r[3] if len(r) > 3 else '', r[4] if len(r) > 4 else '')
+         for r in rows}
+    # route "@other;..." = other's route, then the rest; "6 t128,96|300 -*40" = those steps 40 times
+    for k, (s, note, then, win) in list(t.items()):
+        if then.startswith('@'):
+            ref, _, rest = then[1:].partition(';')
+            then = t[ref][2] + ';' + rest
+        then = ';'.join(';'.join([p.rpartition('*')[0].replace('|', ';')] * int(p.rpartition('*')[2]))
+                        if '*' in p else p for p in then.split(';'))
+        t[k] = (s, note, then, win)
+    return t
 
 
 def make_rom(out: Path):
@@ -42,14 +53,16 @@ def make_rom(out: Path):
 
 def run(rom: Path, name: str, step: int, frames: int, then: str = '', win: str = '') -> Path:
     out = build.ROOT / 'work' / 'qa' / 'scenes' / name
-    out.mkdir(parents=True, exist_ok=True)
+    shutil.rmtree(out, ignore_errors=True)   # no stale shots from an earlier, longer run
+    out.mkdir(parents=True)
     route = out / 'route.txt'
     taps = THEN_AT if then else frames   # with a follow-up route, tap only until the step's screen is up (~f2400)
     route.write_text(f'{3 * TAP} -\n' + f'6 t128,93\n{TAP - 6} -\n6 t128,55\n{TAP - 6} -\n' * (taps // TAP // 2)
                      + ''.join(s.strip() + '\n' for s in then.split(';') if s.strip()))
+    frames = max(frames, sum(int(l.split()[0]) for l in route.read_text().splitlines()))   # long routes need time
     subprocess.run([sys.executable, '-X', 'utf8', str(Path(SKILL) / 'scripts' / 'emu.py'), str(rom), '--out', str(out),
                     '--route', str(route), '--script', str(HERE / 'step.lua'), '--var', f'STEP={step - 1}',
-                    '--var', f'FROM={FROM}', '--shot-every', '300', '--timeout', str(max(300, frames // 12))]
+                    '--var', f'FROM={FROM}', '--shot-every', '300', '--timeout', str(max(300, frames // 8))]
                    + (['--script', str(HERE / 'win.lua'), '--var', f'WIN_FROM={win}'] if win else []),
                    check=True, cwd=build.ROOT)
     subprocess.run([sys.executable, '-X', 'utf8', str(Path(SKILL) / 'scripts' / 'sheet.py'), str(out), '--changed', '0'],
@@ -62,10 +75,13 @@ def main():
     ap.add_argument('names', nargs='*')
     ap.add_argument('--step', type=int, help='any story step instead of a named scene')
     ap.add_argument('--list', action='store_true')
+    ap.add_argument('--all', action='store_true', help='every scenes.tsv row, then one sheet of their final shots')
     ap.add_argument('--frames', type=int, default=6000)
     ap.add_argument('--no-build', action='store_true', help='reuse build/debug.nds')
     a = ap.parse_args()
     table = scenes()
+    if a.all:
+        a.names = list(table)
     if a.list or not (a.names or a.step is not None):
         for k, (s, note, _, _) in table.items():
             print(f'{k:20s} {s:4d}  {note}')
@@ -75,8 +91,16 @@ def main():
     rom = build.OUT / 'debug.nds'
     if not a.no_build:
         make_rom(rom)
-    for name, step, then, win in jobs:
-        print(name, run(rom, name, step, a.frames, then, win))
+    outs = [run(rom, name, step, a.frames, then, win) for name, step, then, win in jobs]
+    print(*outs, sep='\n')
+    if a.all:   # tiles are labelled by file name, so copy each final shot to <scene>.png first
+        sheet = build.ROOT / 'work' / 'qa' / 'scenes' / '_all'
+        shutil.rmtree(sheet, ignore_errors=True)
+        sheet.mkdir()
+        for o in outs:
+            shutil.copy(o / 'final.png', sheet / f'{o.name}.png')
+        subprocess.run([sys.executable, '-X', 'utf8', str(Path(SKILL) / 'scripts' / 'sheet.py'), str(sheet),
+                        '--changed', '0'], check=True, cwd=build.ROOT)
 
 
 if __name__ == '__main__':

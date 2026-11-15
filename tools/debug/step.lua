@@ -2,8 +2,12 @@
 -- increments it, so the next step it starts is STEP+1.  emu.py ... --script tools/debug/step.lua --var STEP=14
 local SAVE = 0x02188614
 local step, from = assert(STEP, "set --var STEP=n"), FROM or 0   -- FROM: first frame to write (after New Game)
+local passed = false   -- once the game moves past STEP, let go: after the credits it resets the step (wrap)
 L.on_frame(function(f)
-  if f >= from and memory.readword(SAVE + 6) < step then
+  if f < from or passed then return end
+  local cur = memory.readword(SAVE + 6)
+  if cur > step then passed = true; L.log(string.format("f%d step %d, released", f, cur)) return end
+  if cur < step then
     memory.writeword(SAVE + 6, step)
     L.log(string.format("f%d step := %d", f, step))
   end

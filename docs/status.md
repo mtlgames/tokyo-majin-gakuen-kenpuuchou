@@ -7,7 +7,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   | # | Phase | State |
   |---|---|---|
   | 1 | Recon | done: docs/re (PAK, LZ11, scenario codes, graphics, name entry) |
-  | 2 | Debug tool | partial: warp.py reaches any scenario line; scenes.py + scenes.tsv reach 5 screens by story step; battles, chapter cards, shop/equip, encyclopedia, endings, credits not yet |
+  | 2 | Debug tool | mostly done: warp.py reaches any scenario line; scenes.py + scenes.tsv (27 rows, `--all`) reach hub menus, shop, equip/skills, encyclopedia, Old School dungeon battle, story/battle/post-battle, ending movie, credits; not yet: minigames/quizzes, chapter cards per chapter, the second scenario set (SAVE+4 modes 3-5) |
   | 3 | Identity | done: tests/test_pak.py `test_rom_roundtrip`, test_scenario `test_insert_noop_is_identical` |
   | 4 | Extract | scenarios done (106); battle text (2,13,0), encyclopedia (1,7,*), chat/Old School Building/voice captions, equipment descs (0,6,230), arm9 UI strings not extracted |
   | 5 | Marker/width gate | dialogue box measured via s002 tour (2 rows, no overflow); no marker build; other box variants unmeasured |
@@ -39,14 +39,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   reaches schedule, prep, clear-save, chapter opening, save-quit, schedule/prep menus, a ch3 story script (type 3) and
   a ch3 battle (type 4) via menu routes, and the hub items: synopsis, detour, save/load, config, club newspapers,
   shop Buy, Old School History and its party pick, battle wins (tools/debug/win.lua) into the post-battle script
-  (`after_battle`, `final_battle`); still missing: Old School Descend (unit pick), endings, credits, encyclopedia,
-  equip; see docs/re/debug-tool.md. Still Japanese, found this way: the schedule screen, the synopsis
-  (vertical text over art), the Old School dialog 旧校舎 / 地下□階, shop tabs 装備/道具): debug scene list
-  (tools/debug) covering menus/shop/equip/encyclopedia/endings/credits, each with a shot; (3) phase 4: extract the
+  (`after_battle`, `final_battle`); added the same day: Old School Descend → dungeon battle, equip / item info /
+  skills, encyclopedia, ending movie, credits (DeSmuME exits -1 just after the closing logo, ~f37500;
+  `scenes.py --all` runs every row, final shots in
+  work/qa/scenes/_all/); still missing: quizzes/minigames (s204+?), the second scenario set (SAVE+4 = 3-5, SAVE+8),
+  whether there is more than one ending; see docs/re/debug-tool.md. Still Japanese, found this way: the schedule
+  screen, the synopsis (vertical text over art), the Old School dialog 旧校舎 / 地下□階, shop tabs 装備/道具, the
+  staff roll (vertical names over art)); (3) phase 4: extract the
   tables below with roundtrip tests; (4) phase 5: measure every remaining box variant; (5) phase 6: translate the
   remaining 104 scripts in batches with translator agents; (6) phase 8: qa_gate manifest over slice tours.
   The bigger remaining job is text, not graphics. Large text tables outside the scenario scripts are still Japanese:
-  - equipment descriptions as text (0,6,230): 105 English descs need 4 rows; find the screen that prints them first
+  - equipment descriptions as text (0,6,230): 105 English descs need 4 rows; likely shown by the Equip screen's Y info (scene `equip`), but Wristband's desc there is already English: check which table that came from
   - other arm9 UI strings in 0x0216xxxx-0x0217xxxx (装備/道具/全員 tabs etc.)
   - encyclopedia, about 360 entries (1,7,*)
   - battle text, 127 KB (2,13,0)

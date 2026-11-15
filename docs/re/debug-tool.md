@@ -35,9 +35,13 @@ ending and the credits from a cold boot, each with a shot.
   `scenes.tsv` is the list. Writing it at boot (before the reset) gives a black screen.
 - Seen (work/qa/scenes/stepNNN): types 6/7/9 → schedule screen; type 1 (step 17) → battle prep; type 8 → desk +
   "Clear Story" save; types 5/14 and step 236 → compass narration; step 218 → "Save game data and quit?".
-- **Open:** jumping straight to types 2, 3, 4 (steps 16, 18, 19) goes black from ~f2100 and stays black (hang, or a
-  video / input the tap route lacks). Next try: jump to the prep step before, then tap through prep to start the
-  next step the normal way; also try the A button and longer runs.
+- Jumping straight to types 2, 3, 4 (steps 16, 18, 19) goes black from ~f2100 and stays black. **Fixed by
+  going through the menu (verified):** schedule (15) → Back → Continue (tap twice, then A) starts step 16 = type 3,
+  a story script (ch3, Japanese, advance by touch); prep (17) → Back → Battle (tap twice, then A) starts step 18 =
+  type 4, the battle ("Hall of Battle" card). scenes.tsv column 4 holds these routes (`story`, `battle`,
+  `schedule_menu`, `prep_menu`). So type 3 = story script, 4 = battle, 2 = post-battle script (guess).
+- **Open:** type 2 (step 19) needs the battle won; no win flag/cheat found yet. Next: RAM-watch the battle for the
+  enemy count or HP table and zero it.
 
 ## Plan
 1. ~~Find the progress field~~ (done, above): RAM-diff the save struct (0x02188614, size from the serializer) at (a) mid-s002,

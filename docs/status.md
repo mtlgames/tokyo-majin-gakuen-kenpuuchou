@@ -36,8 +36,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     "<names> must take part." line in menu module (0,4,154,12); its name boxes are 49 px (sprite (0,4,154,10)),
     51 px apart. Checked: entry popup and required-unit warning.
 - **Next:** user playtests the prologue. Meanwhile, in order: (2) phase 2 (in progress 2026-11-15: story step SAVE+6 and step table found, `tools/debug/scenes.py`
-  reaches schedule, prep, clear-save, chapter opening, save-quit; steps of type 2/3/4 go black, see
-  docs/re/debug-tool.md §Open. New: the schedule screen is still Japanese): debug scene list
+  reaches schedule, prep, clear-save, chapter opening, save-quit, schedule/prep menus, a ch3 story script (type 3) and
+  a ch3 battle (type 4) via menu routes; type 2 (post-battle) needs a battle win, see docs/re/debug-tool.md §Open.
+  The schedule screen is still Japanese): debug scene list
   (tools/debug) covering menus/shop/equip/encyclopedia/endings/credits, each with a shot; (3) phase 4: extract the
   tables below with roundtrip tests; (4) phase 5: measure every remaining box variant; (5) phase 6: translate the
   remaining 104 scripts in batches with translator agents; (6) phase 8: qa_gate manifest over slice tours.

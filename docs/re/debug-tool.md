@@ -1,0 +1,53 @@
+# Debug tool (phase 2): how to reach any scene
+
+Goal (skill emulator-qa.md §Debug tool): `tools/debug/` reaches every chapter, menu, shop, battle type, minigame,
+ending and the credits from a cold boot, each with a shot.
+
+## What works now
+- `tools/debug/warp.py sNNN [--at id]`: copies a scenario text/flow pair into New Game's slot (s002/003). Reaches
+  any dialogue line. Skips the chapter card (chapter entry isn't the game's own) and doesn't reach menus.
+- Savestates in `work/states/` (battle_prep, s002_battle, s002_party...) and the user save `user-2026-10-24.dsv`
+  (battle prep after s002): go stale after main.pak changes.
+
+## Findings 2026-11-15
+- **guess→checked:** no leftover debug menu. arm9 holds only `-- DEBUG WINDOWS DISP --` / `OFF WIN(%2d)` (0x0216F6FC),
+  a window-layer toggle, not a scene select.
+- **verified (scan of all 106 text scripts):** text scripts never start battles, menus or shops. Their commands are
+  display/sound only: ef, w, si, xa, mi, mo, wge, fi, so, in, bgo, ig, eg, fq, ws, fs, mq, ms, wc, c, gc, g, profile
+  prompts on/or/oa/op/ob, a, l, r, s. So the chapter sequence (script → battle → script → prep) lives in code or in
+  a table outside PAK (1,10).
+- **guess:** small ascending u16 tables (0,12,14) `1,3,6,8,10,13,15,...` and (0,0,0,2,2) `2,4,7,10,12,14,...` may be
+  per-chapter indices. Not tested.
+- PAK (4,0) is a 9 KB LZ11 code module tagged `CN1_ScriptSMAPI`; not read yet.
+- Save struct 0x02188614 (name-entry.md); serializer 0x0205E538, loader 0x0205EB5C. Story progress is almost
+  certainly in it.
+
+## Story step (found 2026-11-15, verified)
+- **SAVE+4** (u8) = scenario mode; 0-2 use the step at **SAVE+6** (u16), 3-5 use SAVE+8 (other scenario set,
+  `majin_oboro.mods`?). Readers 0x0205CBC0 (get), 0x0205CC00 (increment: +6 wraps 0xED → 6; +8 skips 3, 0xD,
+  0x1A...). Found by RAM diff mid-s002 (1) vs battle prep (2); writers 0x0205C830 (New Game reset, ~f999),
+  0x0205E9D8 (save load).
+- **Step table** arm9 0x0216753E, 0xED u8 pairs (type, chapter), read by 0x0205D284 (`[0x0216753F + step*2]`).
+  Per chapter mostly 7,3,1,4,2,1,4,2,1. First step of each type: 0:0 1:2 4:3 2:4 6:6 3:7 7:15 9:108 8:198 5:199
+  14:219. Chapters 1-28; step 218 is (1,0).
+- **Warp:** `tools/debug/step.lua` holds SAVE+6 >= STEP from frame FROM (1300, after the New Game reset) while
+  s004 runs from its last line; when it ends the game starts STEP+1. `tools/debug/scenes.py` wraps this,
+  `scenes.tsv` is the list. Writing it at boot (before the reset) gives a black screen.
+- Seen (work/qa/scenes/stepNNN): types 6/7/9 → schedule screen; type 1 (step 17) → battle prep; type 8 → desk +
+  "Clear Story" save; types 5/14 and step 236 → compass narration; step 218 → "Save game data and quit?".
+- **Open:** jumping straight to types 2, 3, 4 (steps 16, 18, 19) goes black from ~f2100 and stays black (hang, or a
+  video / input the tap route lacks). Next try: jump to the prep step before, then tap through prep to start the
+  next step the normal way; also try the A button and longer runs.
+
+## Plan
+1. ~~Find the progress field~~ (done, above): RAM-diff the save struct (0x02188614, size from the serializer) at (a) mid-s002,
+   (b) battle prep after s002, (c) s004, using `$SKILL/scripts/emu.py` + `lua/probes/ramdump.lua` on fresh warps
+   (`warp.py s002 --at ...`, then the s002 battle route). Confirm with `watch.lua` on the candidate: its reader
+   should index the scenario/battle table.
+2. From that reader, find the chapter table (scripts, battle id, prep/free-time flags) and document it here.
+3. `tools/debug/scenes.tsv`: name → progress value (+ flags, party, money) + route; a Lua (`tools/debug/warp.lua`)
+   that writes them at the title and starts Continue/New Game so the chapter card plays. Entries: each chapter,
+   battle prep tabs (party, equip, items, save, config), shop, encyclopedia, schedule screen, quizzes (s204+),
+   Old School Building, each ending, credits.
+4. `warp.py --scene NAME` / `--all` runs each with a shot to `work/qa/warp/<name>/`; regen-all writes states and an
+   in-game save (`work/saves/<scene>.dsv`) per entry.

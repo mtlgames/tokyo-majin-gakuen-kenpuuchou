@@ -7,7 +7,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   | # | Phase | State |
   |---|---|---|
   | 1 | Recon | done: docs/re (PAK, LZ11, scenario codes, graphics, name entry) |
-  | 2 | Debug tool | partial: warp.py reaches any scenario line; no scene list with proof shots for menus, shop/equip, encyclopedia, endings, credits |
+  | 2 | Debug tool | partial: warp.py reaches any scenario line; scenes.py + scenes.tsv reach 5 screens by story step; battles, chapter cards, shop/equip, encyclopedia, endings, credits not yet |
   | 3 | Identity | done: tests/test_pak.py `test_rom_roundtrip`, test_scenario `test_insert_noop_is_identical` |
   | 4 | Extract | scenarios done (106); battle text (2,13,0), encyclopedia (1,7,*), chat/Old School Building/voice captions, equipment descs (0,6,230), arm9 UI strings not extracted |
   | 5 | Marker/width gate | dialogue box measured via s002 tour (2 rows, no overflow); no marker build; other box variants unmeasured |
@@ -35,7 +35,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Popups (tools/popups.py, script/en/popups.json): 11 arm9 POPUP00/hint strings + the party-screen
     "<names> must take part." line in menu module (0,4,154,12); its name boxes are 49 px (sprite (0,4,154,10)),
     51 px apart. Checked: entry popup and required-unit warning.
-- **Next:** user playtests the prologue. Meanwhile, in order: (2) phase 2: debug scene list
+- **Next:** user playtests the prologue. Meanwhile, in order: (2) phase 2 (in progress 2026-11-15: story step SAVE+6 and step table found, `tools/debug/scenes.py`
+  reaches schedule, prep, clear-save, chapter opening, save-quit; steps of type 2/3/4 go black, see
+  docs/re/debug-tool.md §Open. New: the schedule screen is still Japanese): debug scene list
   (tools/debug) covering menus/shop/equip/encyclopedia/endings/credits, each with a shot; (3) phase 4: extract the
   tables below with roundtrip tests; (4) phase 5: measure every remaining box variant; (5) phase 6: translate the
   remaining 104 scripts in batches with translator agents; (6) phase 8: qa_gate manifest over slice tours.

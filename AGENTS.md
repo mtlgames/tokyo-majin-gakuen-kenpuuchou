@@ -4,7 +4,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root; venv has ndspy + Pillow + keystone, no pytest)
 - Build:    `.venv/Scripts/python -X utf8 tools/build.py` -> build/tmgk-en.nds + build/tmgk-en.xdelta (checks the dump against `rom.sha1` first; needs xdelta3 on PATH, scoop)
-- Check:    `.venv/Scripts/python -X utf8 tools/check.py` (tests + validate, ~17 s; the pre-commit hook runs this)
+- Check:    `.venv/Scripts/python -X utf8 tools/check.py` (tests + validate, ~17 s; the pre-commit hook tools/hooks/pre-commit runs this; after cloning: `git config core.hooksPath tools/hooks`). Gotchas for the skill: `docs/skill-gotchas.md`
 - Validate: `.venv/Scripts/python -X utf8 tools/validate.py` (script/en vs script/ja + glossary: tokens, speakers, unsupported chars, row overflow)
 - Extract:  `.venv/Scripts/python -X utf8 tools/scenario.py extract` (writes script/ja, 106 scripts)
 - Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/tmgk-en.nds --out work/qa/smoke --route-str "300 -;6 a;300 -" --smoke` (DeSmuME QA fork in tools/desmume-qa, headless, picked before stock tools/desmume; both gitignored; fetch with `fetch_emu.py desmume`). Routes: keys `a+start`, touch `t128,96`.

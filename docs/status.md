@@ -2,7 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** QA of the prologue slice (s002) while scoping the rest. Last build: fde33e0 (2026-10-21).
+- **Phase (skill translate-retro-game, mapped 2026-11-15):** slice (s002+s004+battle UI) is in **phase 8 QA**,
+  waiting on the user's playtest. The whole game is **phase 6 (translate)** with gaps left in phases 2, 4, 5:
+  | # | Phase | State |
+  |---|---|---|
+  | 1 | Recon | done: docs/re (PAK, LZ11, scenario codes, graphics, name entry) |
+  | 2 | Debug tool | partial: warp.py reaches any scenario line; no scene list with proof shots for menus, shop/equip, encyclopedia, endings, credits |
+  | 3 | Identity | done: tests/test_pak.py `test_rom_roundtrip`, test_scenario `test_insert_noop_is_identical` |
+  | 4 | Extract | scenarios done (106); battle text (2,13,0), encyclopedia (1,7,*), chat/Old School Building/voice captions, equipment descs (0,6,230), arm9 UI strings not extracted |
+  | 5 | Marker/width gate | dialogue box measured via s002 tour (2 rows, no overflow); no marker build; other box variants unmeasured |
+  | 6 | Translate | 2/106 scripts (s002 1526/1527, s004 100); tables: items, goods, units, popups, skills, ui partly |
+  | 7 | Insert/check | check.py green; no `romdiff.py` range check (tools/romdiff.py, tbl.py not copied) |
+  | 8 | QA | tours + boxes.py, but no `qa_gate.py` manifest/verdicts, no `textcover.py` run |
+  | 9 | Release | not started; no docs/polish.md |
+- Skill gaps closed 2026-11-15: pre-commit hook in tools/hooks (core.hooksPath), docs/skill-gotchas.md.
 - **Done:**
   - PAK/LZ11 round-trip, extract, digraph font, s002 prologue fully translated (1526 msgs, validate clean), boot-tested in DeSmuME.
   - 2026-10-15: s002 toured in DeSmuME (~880 boxes), no overflow. Fixed: tilde glyph.
@@ -22,7 +35,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Popups (tools/popups.py, script/en/popups.json): 11 arm9 POPUP00/hint strings + the party-screen
     "<names> must take part." line in menu module (0,4,154,12); its name boxes are 49 px (sprite (0,4,154,10)),
     51 px apart. Checked: entry popup and required-unit warning.
-- **Next:** user playtests the prologue. Then specs for the remaining 105 scripts, menus, videos, release packaging.
+- **Next:** user playtests the prologue. Meanwhile, in order: (2) phase 2: debug scene list
+  (tools/debug) covering menus/shop/equip/encyclopedia/endings/credits, each with a shot; (3) phase 4: extract the
+  tables below with roundtrip tests; (4) phase 5: measure every remaining box variant; (5) phase 6: translate the
+  remaining 104 scripts in batches with translator agents; (6) phase 8: qa_gate manifest over slice tours.
   The bigger remaining job is text, not graphics. Large text tables outside the scenario scripts are still Japanese:
   - equipment descriptions as text (0,6,230): 105 English descs need 4 rows; find the screen that prints them first
   - other arm9 UI strings in 0x0216xxxx-0x0217xxxx (装備/道具/全員 tabs etc.)

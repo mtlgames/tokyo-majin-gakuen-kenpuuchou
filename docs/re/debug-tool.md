@@ -74,6 +74,25 @@ ending and the credits from a cold boot, each with a shot.
   `scenes.py --orig` (same route on a warp-only untranslated ROM) and `tools/debug/itcm_dump.lua`. step.lua lets go
   once the step has passed STEP. scenes.tsv routes take `@row;` (another row's route first) and `a|b*N` (steps a;b
   N times); `--step N --route R --win F --name X` runs one ad-hoc warp.
+- **Two staff rolls (verified 2026-11-15):** the main story ends in ch23: prep 194 → battle 195 → ending script
+  196 (shrine, sunrise, party art) → step 197 (table says type 1) plays the main staff roll (horizontal, English) →
+  198 desk + "Clear Story" save (`main_ending`, `main_credits`). Steps 199-236 (ch24-28) are the side stories
+  (save card "Side Story 1 / Secret Sword"); their finale 233-235 ends in the movie + vertical Japanese staff roll
+  (`ending`, `credits`), then a schedule screen (likely the +6 wrap to step 6; not checked).
+- **Oboro Kitan (verified 2026-11-15):** at step 198 (Clear Story desk) B, B, End, Yes (Left+A) goes straight into
+  Oboro Kitan's Biology Lab (Inugami: Kitan / Load / Back); Back → 朧綺譚 logo + school map. (A soft reset after step
+  198 also shows Delete Data + Oboro Kitan on the title, but DeSmuME hung after the reset in about 1 run in 3, so
+  the rows avoid it.) Each place is a character with yin-yang choices (Japanese graphics): Auditorium 観る =
+  character gallery, Old School 問題 = Komaki's quiz (Part 1 / Part 2 / Overall menu, questions s204-s210), Occult
+  Club 占う = fortune sticks, Staff Room 設定 = settings, (x50,y135) 聴く = music player, 3-C 桜之杜 (greyed),
+  Biology Lab Kitan = load slot → episode grid (kanji, English titles where unlocked; Dragon's Hour replays the
+  ending movie), Load = "No ... side story data found!". arm9 names: obo_ok_cha/gra/ep, obo_k_quiz + grade seals
+  obo_k_huka/ka/yuu. Rows `oboro_*`. Yin-yang choices: first tap highlights, A (or a second tap) confirms.
+  Not reached: the SAVE+4 = 3-5 / SAVE+8 scenario set (needs side-story save data).
+- **`--all -j 4` (2026-11-15):** 39/40 rows right on the first full run, ~1 h. Under parallel load DeSmuME runs are
+  not fully deterministic: one run never drew a frame (`detour`, timeout) and one diverged (`oldschool` ended in
+  the shop). Both were right when re-run alone, so re-run odd tiles alone before trusting or fixing them. Final
+  shots: work/qa/scenes/_all/sheet*.png.
 - **Heap moved:** the translated arm9 starts the heap 0xA000 later, so heap addresses here (battle object
   0x021C822C, unit records 0x022ABF6E) are +0xA000 in debug.nds; win.lua adds it, `--orig` passes the original.
 - **Encyclopedia (verified):** in any story dialogue, tap the cloud icon right of the yin-yang (bottom t205,45)

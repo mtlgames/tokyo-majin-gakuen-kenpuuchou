@@ -12,6 +12,7 @@ import argparse
 import shutil
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -87,6 +88,7 @@ def main():
     ap.add_argument('--all', action='store_true', help='every scenes.tsv row, then one sheet of their final shots')
     ap.add_argument('--frames', type=int, default=6000)
     ap.add_argument('--no-build', action='store_true', help='reuse build/debug.nds')
+    ap.add_argument('-j', '--jobs', type=int, default=1, help='emulators in parallel')
     ap.add_argument('--orig', action='store_true', help='untranslated ROM (build/debug_orig.nds), out dirs NAME_orig')
     a = ap.parse_args()
     table = scenes()
@@ -103,16 +105,26 @@ def main():
         jobs = [(n + '_orig', *rest) for n, *rest in jobs]
     if not a.no_build:
         make_rom(rom, not a.orig)
-    outs = [run(rom, name, step, a.frames, then, win) for name, step, then, win in jobs]
+    def one(j):
+        try:
+            return run(rom, j[0], j[1], a.frames, j[2], j[3])
+        except subprocess.CalledProcessError as e:   # a hung or crashed run must not stop the others
+            print(f'FAILED {j[0]}: exit {e.returncode}', file=sys.stderr)
+
+    with ThreadPoolExecutor(a.jobs) as ex:   # each run is its own emulator process
+        outs = [o for o in ex.map(one, jobs) if o]
     print(*outs, sep='\n')
+    failed = len(jobs) - len(outs)
     if a.all:   # tiles are labelled by file name, so copy each final shot to <scene>.png first
         sheet = build.ROOT / 'work' / 'qa' / 'scenes' / '_all'
         shutil.rmtree(sheet, ignore_errors=True)
         sheet.mkdir()
         for o in outs:
             shutil.copy(o / 'final.png', sheet / f'{o.name}.png')
-        subprocess.run([sys.executable, '-X', 'utf8', str(Path(SKILL) / 'scripts' / 'sheet.py'), str(sheet),
-                        '--changed', '0'], check=True, cwd=build.ROOT)
+        subprocess.run([sys.executable, '-X', 'utf8', str(Path(SKILL) / 'scripts' / 'sheet.py'),
+                        *map(str, sorted(sheet.glob('*.png'))), '--out', str(sheet / 'sheet.png')],
+                       check=True, cwd=build.ROOT)
+    sys.exit(f'{failed} scene(s) failed' if failed else 0)
 
 
 if __name__ == '__main__':

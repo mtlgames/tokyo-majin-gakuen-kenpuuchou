@@ -7,7 +7,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   | # | Phase | State |
   |---|---|---|
   | 1 | Recon | done: docs/re (PAK, LZ11, scenario codes, graphics, name entry) |
-  | 2 | Debug tool | mostly done: warp.py reaches any scenario line; scenes.py + scenes.tsv (27 rows, `--all`) reach hub menus, shop, equip/skills, encyclopedia, Old School dungeon battle, story/battle/post-battle, ending movie, credits; not yet: minigames/quizzes, chapter cards per chapter, the second scenario set (SAVE+4 modes 3-5) |
+  | 2 | Debug tool | mostly done: warp.py reaches any scenario line; scenes.py + scenes.tsv (41 rows, `--all -j 4`) reach hub menus, shop, equip/skills, encyclopedia, Old School dungeon battle, story/battle/post-battle, main ending + staff roll, side-story ending + staff roll, Oboro Kitan (gallery, quiz, fortune, settings, music); not yet: Biology Lab side-story replay (SAVE+4 modes 3-5), chapter cards per chapter |
   | 3 | Identity | done: tests/test_pak.py `test_rom_roundtrip`, test_scenario `test_insert_noop_is_identical` |
   | 4 | Extract | scenarios done (106); battle text (2,13,0), encyclopedia (1,7,*), chat/Old School Building/voice captions, equipment descs (0,6,230), arm9 UI strings not extracted |
   | 5 | Marker/width gate | dialogue box measured via s002 tour (2 rows, no overflow); no marker build; other box variants unmeasured |
@@ -42,10 +42,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (`after_battle`, `final_battle`); added the same day: Old School Descend → dungeon battle, equip / item info /
   skills, encyclopedia, ending movie, credits, after-credits (fixed a crash after the credits: the ending movie
   overwrote the hook code in ITCM; the blob now lives in main RAM; `scenes.py --all` runs every row, final shots in
-  work/qa/scenes/_all/); still missing: quizzes/minigames (s204+?), the second scenario set (SAVE+4 = 3-5, SAVE+8),
-  whether there is more than one ending; see docs/re/debug-tool.md. Still Japanese, found this way: the schedule
+  work/qa/scenes/_all/, `-j 4`); later the same day: main ending + main staff roll (steps 194-197), Oboro Kitan
+  (via the clear desk's End: school map, gallery, quiz, fortune, settings, music, episode grid + movie replay);
+  still missing: side-story save data for Biology Lab Load (SAVE+4 = 3-5, SAVE+8), Old School floors beyond B1; see
+  docs/re/debug-tool.md. Found broken: Oboro character gallery (`oboro_gallery`): English names run into each
+  other (no space, columns overlap); Kitan episode grid (`oboro_kitan`): "Blood line" overlaps the kanji. Still Japanese, found this way: the schedule
   screen, the synopsis (vertical text over art), the Old School dialog 旧校舎 / 地下□階, shop tabs 装備/道具, the
-  staff roll (vertical names over art)); (3) phase 4: extract the
+  side-story staff roll (vertical names over art), the 朧綺譚 title logo, the yin-yang choice words 観る/戻る/問題/
+  占う/設定/聴く/桜之杜); (3) phase 4: extract the
   tables below with roundtrip tests; (4) phase 5: measure every remaining box variant; (5) phase 6: translate the
   remaining 104 scripts in batches with translator agents; (6) phase 8: qa_gate manifest over slice tours.
   The bigger remaining job is text, not graphics. Large text tables outside the scenario scripts are still Japanese:

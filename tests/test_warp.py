@@ -32,4 +32,19 @@ def test_skip_to_keeps_crcr_eol():
     assert out.split(b'\r\n')[6] == b'w1\r'
 
 
+def test_scenes_tsv_parses():
+    # a dropped tab merges columns (the edit tool eats trailing tabs); every route step must be "FRAMES KEYS"
+    import scenes
+    for name, (step, note, then, win) in scenes.scenes().items():
+        assert note and 0 <= step < 0xED, name
+        assert all(len(s.split()) == 2 and s.split()[0].isdigit() for s in then.split(';') if s), name
+        assert win == '' or win.isdigit(), name
+
+
+def test_route_expand():
+    t = {'a': (1, '', '5 x;6 y', '')}
+    import scenes
+    assert scenes.expand('@a;1 z|2 -*2', t) == '5 x;6 y;1 z;2 -;1 z;2 -'
+
+
 util.run(globals())

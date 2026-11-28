@@ -165,7 +165,16 @@ ending and the credits from a cold boot, each with a shot.
   container hash 0xAFA06512 = PAK (3,1) (14 KB save template) into 0x24-byte records (obj+0x20, count obj+0x24);
   not called on New Game warp nor on Continue of the user save (data link / NG+ import?). `MenuHoujin` module
   (2,9,3,110) = the combo picker; `HoujinFace%02d`, (0,8,4,99) houjin_* sprites (status-screen combo tab).
-  With bit 0x20 forced the picker is empty: the per-unit combo list is computed upstream (not found yet).
+  With bit 0x20 forced the picker is empty: the per-unit combo list is computed upstream.
+- **The combo menu check** (found 2026-11-29): unit command menu 0x02083B54 (r10 = battle object), state 2:
+  `bl 0x0208953C` fills a 38-bit set of usable combos at [r10+0xD0]; any bit set -> 0x020C1D0C(moved?, hasCombo)
+  returns the button mask with 0x20; 0x020AA2F4 -> 0x020AA0D0 -> start_task 0x02053E4C(0x02187EE8, module, 3,
+  0x50, mask, 0) runs the menu module. Call chain found with tools/debug/regs.lua (`--debugger`: the JIT also
+  skips arm9 exec hooks). `tools/debug/combo.lua --var COMBO_BIT=N` sets bit N after the check: Combo shows,
+  the picker lists combo N (bit 10 = "Onmyou Reifujin"), then "Choose where to use it."; with Kyouichi alone
+  (Daigo not on the field: only Hiyuu + Kyouichi were deployed in the Old School B1 run) no cell confirms, so
+  target cells come from the member formation too. Next: deploy both members (or find the target check in
+  0x0208953C / the attack process 0x02088F80) to play the cut-in.
 - `tools/debug/strwatch.lua` logs the first read of each literal-pool word that points at an arm9 string
   (pools from a scan of arm9 for the string address). `scenes.py --all` with it: 旧校舎 0x02177E88 = Old School
   dialog label (f4135); 旧校舎 Ｂ%sＦ / 全ての敵を倒せ！ read at the dungeon battle start (pc 0x02097E4C) but the

@@ -32,5 +32,5 @@ the cut lines were also searched as cp932 in every main.pak leaf, with no match)
   s142, s154, s160, s162, s170, s172, s174, s206, s208 is leftover bytes after the script end (`ｗ`, `違い`, ...).
   Leave them untranslated.
 - **English already shared:** s002/s004 (prologue) repeat S28_1/S28_2. Of 1233 shared lines, 1110 have the same
-  English. The rest differ in style only (NDS shortened for the 2-row box), apart from these terms: Occult Research
-  Society / Occult Club (NDS) vs Occult Club / Reiken (PS1), "Magami's Arsene Lupin" vs "Phantom Thief Lupin".
+  English. The rest differ in style only (NDS shortened for the 2-row box), The two term mismatches
+  (オカルト研究会, 快盗ルパン) were settled in D14: Occult Research Society, Phantom Thief Lupin, both repos.

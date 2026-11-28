@@ -16,7 +16,8 @@ ROOT = Path(__file__).resolve().parent.parent
 JA = ROOT / 'script' / 'ja' / 'arm9.json'
 LO, HI = 0x02170000, 0x02179000
 FW = '　'
-RUN = re.compile(rb'(?<=\x00)(?:[\x81-\x9f\xe0-\xef][\x40-\x7e\x80-\xfc]|[\x20-\x7e\n])+(?=\x00)')
+# after a NUL, or after a pointer's top byte 0x02 (0x021770C8 follows a pointer table)
+RUN = re.compile(rb'(?<=[\x00\x02])(?:[\x81-\x9f\xe0-\xef][\x40-\x7e\x80-\xfc]|[\x20-\x7e\n])+(?=\x00)')
 # done elsewhere: default names (namehack), honorific formats (namehack FORM_STRINGS)
 HANDLED_RANGES = [(0x02170D70, 0x02170D9C), (0x02171A34, 0x02171C70)]
 

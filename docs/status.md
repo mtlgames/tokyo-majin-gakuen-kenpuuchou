@@ -78,9 +78,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   strings): marker runs found none of them on screen (Old School entry panels are another, English table; load menu
   has no chapter names); usage of 旧校舎 B%sF, chapter names 0x021781C0.., %+3d％ unknown. `scenes.py --every N` =
   denser shots. D15 (user: keep hunting): roster poke + strwatch/readwatch in docs/re/debug-tool.md "Party
-  roster"; oldschool_label measured. Combo: opening the unit menu (Kyouichi+Daigo on the field) reads only SAVE+6
-  from the save struct (readwatch.lua), so the combo check reads elsewhere (battle heap?); next: readwatch the
-  heap, or find the menu builder for 方陣技 (002/009 sprite) in arm9. arm9: 50 strings never read in any scene
+  roster"; oldschool_label measured. Combo menu check found (debug-tool.md "The combo menu check"): tools/debug/combo.lua forces
+  a combo into the picker; the target never confirms without the 2nd member on the field. Next: deploy both
+  members (only Hiyuu + Kyouichi were placed in Old School B1) or bypass the target check, then play the cut-in
+  with markers. arm9: 50 strings never read in any scene
   (list in debug-tool.md); next: xref their code (pools in work/a9refs.txt) to a screen. NEW Japanese not extracted: music player (oboro_music) BGM titles 幕上げ～鬼道衆編, 音声/セリフ
   labels, voice/line names. Was: a
   text export (id, group, jp, en) for `$SKILL/scripts/boxes.py` against docs/boxes.tsv. Synopsis: English comes

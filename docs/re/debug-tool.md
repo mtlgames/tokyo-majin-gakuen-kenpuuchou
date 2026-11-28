@@ -127,6 +127,24 @@ ending and the credits from a cold boot, each with a shot.
 - **Encyclopedia (verified):** in any story dialogue, tap the cloud icon right of the yin-yang (bottom t205,45)
   twice: kana tabs + English index (`encyclopedia`).
 
+## Screens (found 2026-11-29, verified by shots)
+- arm9 0x02009B6C-0x02009CC8: 44 (key hash, factory) pairs, registered at boot (0x02058CC8) into the screen
+  manager 0x0218807C+0x2C4; 0x02058BA4 looks a key up and calls its factory. The factory builds a small
+  descriptor; its vtable's first method builds the real screen. Names are only hashes (CRC32/FNV/djb2 etc. of the
+  arm9 strings don't match).
+- PAK (4,0) `CN1_ScriptSMAPI` (code, 9 KB): its boot code registers each screen (key, id) and fills per-screen
+  slot tables (slot -> next screen id), e.g. the step controller (key 0x414BF37B, factory 0x0205C450) slot 0x31
+  and the battle screen (0x689010B1, 0x020B3DA8) slot 0x0E -> id 0x16F54F4C = key 0x71F449A1 (factory 0x0212A714).
+- 0x0212A714 = the **Oboro Kitan Old School place** (Daigo; greeting rows arm9 0x02176D88; yin-yang 旧校舎 /
+  真旧校舎 / 螺旋洞 / 戻る). Screen class vtable 0x02176E80, built by 0x0212AEB0, which loads the Old School
+  cards (0,17,96) and briefs (0,17,97), 50 each (0x0212C3F0, by PAK hash). 螺旋洞 (Spiral Cave) = mission list
+  第N問 (bottom), card + "Victory Conditions" (top), brief (middle panel). Not on the Kitan map at our warp's
+  progress (unlock unknown). Reach it: `scenes.py --markers --swap 9270c54e=0212a714 spiral_cave` (0x9270C54E =
+  the Occult club place, factory 0x0212A8F0). Outside the Kitan (no clear save) it warns "No ... scenario data
+  found" and 螺旋洞 hangs.
+- Tools: `scenes.py --swap KEY=FACTORY` (make_rom patches the registry); tools/debug/vtscan.lua (is a class
+  instance in RAM? scan for its vtable); tools/debug/screenlog.lua (log 0x020592E0 calls: all 45 registrations at f7).
+
 ## Plan
 1. ~~Find the progress field~~ (done, above): RAM-diff the save struct (0x02188614, size from the serializer) at (a) mid-s002,
    (b) battle prep after s002, (c) s004, using `$SKILL/scripts/emu.py` + `lua/probes/ramdump.lua` on fresh warps

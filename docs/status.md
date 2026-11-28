@@ -69,7 +69,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   rows 2 (arm9.json +10 strings), choices (NEW table: 1275 choice words in the flow bytecode, tools/choicetext.py,
   script/ja/choices.json, 17 cells; `warp.py --markers`); text export done 2026-11-29: `tools/textexport.py` ->
   work/text.tsv, then `$SKILL/scripts/boxes.py work/text.tsv docs/boxes.tsv` (boxes.tsv now in its units:
-  letter 1, kanji 2): 4 groups left, arm9 (misc UI, byte room enforced by uitext), briefs, combo, oldschool;
+  letter 1, kanji 2): 2 groups left, arm9 (misc UI, byte room enforced by uitext) and combo; Old School
+  cards/briefs measured 2026-11-29: they belong to the Kitan Old School place (Daigo) -> 螺旋洞, not on the
+  Kitan map at our progress; reached with `scenes.py --markers --swap 9270c54e=0212a714 spiral_cave`
+  (docs/re/debug-tool.md "Screens"); its list 第N問 and 旧校舎/真旧校舎/螺旋洞 yin-yang art are still Japanese;
   add it to check.py once they pass. Was: a
   text export (id, group, jp, en) for `$SKILL/scripts/boxes.py` against docs/boxes.tsv. Synopsis: English comes
   out rotated (reads sideways); a horizontal hack or accept it is the user's call; (5) phase 6: translate the remaining 104 scripts and the new tables in

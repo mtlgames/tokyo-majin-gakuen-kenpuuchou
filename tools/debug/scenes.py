@@ -47,12 +47,23 @@ def expand(then: str, table: dict) -> str:
                     if '*' in p else p for p in then.split(';'))
 
 
-def make_rom(out: Path, translate: bool = True, markers: bool = False):
+REGISTRY = (0x02009B6C, 0x02009CC8)   # arm9 (screen key hash, factory) pairs, docs/re/debug-tool.md "Screens"
+
+
+def make_rom(out: Path, translate: bool = True, markers: bool = False, swap: dict = None):
     rom, p = build.load()
     if translate:   # --orig: the warp alone, to tell the game's own behaviour from ours
         build.patch(p, markers)
         build.namehack.patch_arm9(rom)
     warp.warp(p, 's004', 's004-0099')
+    if swap:   # screen KEY opens FACTORY's screen instead (reach screens the warp can't)
+        a9, done = bytearray(rom.arm9), set()
+        for x in range(*REGISTRY, 8):
+            k = int.from_bytes(a9[x - 0x02000000:x - 0x01FFFFFC], 'little')
+            if k in swap:
+                a9[x - 0x01FFFFFC:x - 0x01FFFFF8] = swap[k].to_bytes(4, 'little'); done.add(k)
+        assert done == set(swap), f'keys not in the registry: {set(swap) - done}'
+        rom.arm9 = bytes(a9)
     rom.setFileByName('main.pak', pak.build(p))
     rom.saveToFile(str(out))
 
@@ -99,6 +110,8 @@ def main():
     ap.add_argument('--no-build', action='store_true', help='reuse build/debug.nds')
     ap.add_argument('-j', '--jobs', type=int, default=1, help='emulators in parallel')
     ap.add_argument('--orig', action='store_true', help='untranslated ROM (build/debug_orig.nds), out dirs NAME_orig')
+    ap.add_argument('--swap', action='append', default=[], metavar='KEY=FACTORY',
+                    help='hex: screen KEY builds FACTORY\'s screen (e.g. 9270c54e=0212a714: a Kitan place -> Old School place)')
     a = ap.parse_args()
     table = scenes()
     if a.all:
@@ -115,7 +128,7 @@ def main():
     if a.spare_first:
         build.glyphs.KEEP_FREE = 10 ** 6   # free[:-KEEP_FREE] is empty: SPARE comes first
     if not a.no_build:
-        make_rom(rom, not a.orig, a.markers)
+        make_rom(rom, not a.orig, a.markers, {int(k, 16): int(v, 16) for k, v in (s.split('=') for s in a.swap)})
     def one(j):
         try:
             return run(rom, j[0], j[1], a.frames, j[2], j[3], a.mode,

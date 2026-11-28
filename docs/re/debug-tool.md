@@ -95,6 +95,13 @@ ending and the credits from a cold boot, each with a shot.
   (`oboro_episode`). Biology Lab Load wants a save made inside such a replay ("No ... Oboro Kitan side story data"
   is one of three such warnings, gfx/e_popups.json); not reached. Tried: saving at the clear desk with SAVE+4
   forced to 3 sent the game to the Old School milestone menu instead (SAVE+8 doubles as the floor).
+  Tried 2026-11-28: the replay runs step 219 (f6581) then 220 (f11235, type 6) = s146 as an adventure, not a hub:
+  choice 生物室へ移動する / まだ、教室に残る (text in flow s147, rows at bottom y56/y76), then name + nickname
+  entry ("Is this OK?" Left+A). Poking SAVE+6 to 220 during 219 starts 221 (type 1, prep hub with Save) but the
+  emulator hangs right there. No-op'ing s146-s152 messages in place (warp.skip_to) gets past the choices and names
+  but then freezes on the half-drawn yin-yang over a red flash, as `warp.py --at` does. A real save needs the
+  replay played through s146 by hand (thousands of frames, choices); not worth it: the Load list is load_menu's
+  slot screen.
 - **Oboro Kitan (verified 2026-11-15):** at step 198 (Clear Story desk) B, B, End, Yes (Left+A) goes straight into
   Oboro Kitan's Biology Lab (Inugami: Kitan / Load / Back); Back → 朧綺譚 logo + school map. (A soft reset after step
   198 also shows Delete Data + Oboro Kitan on the title, but DeSmuME hung after the reset in about 1 run in 3, so

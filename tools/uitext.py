@@ -11,6 +11,7 @@ import pak
 
 SRC = Path(__file__).resolve().parent.parent / 'script' / 'en' / 'ui.json'
 WIDE = '　'
+ARM9_EXTRA = {}     # same form as ui.json's "arm9"; the marker build (tools/markers.py) fills it
 
 
 def encode(text: str) -> bytes:
@@ -57,5 +58,5 @@ def patch(p):
 
 
 def patch_arm9(data: bytearray):
-    for at, (ja, en) in load()['arm9'].items():
+    for at, (ja, en) in {**ARM9_EXTRA, **load()['arm9']}.items():
         put(data, int(at, 16) - 0x02000000, ja, en, f'arm9 {at}')

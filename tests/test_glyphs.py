@@ -80,5 +80,20 @@ def test_latin_file_complete():
     assert all(len(g.rows) == 12 for g in glyphs.LATIN.values())
 
 
+def test_spare_codes_come_after_the_pool_but_before_the_scratch_tail():
+    pool, reserved, spare, keep = glyphs.POOL[:], set(glyphs.RESERVED), glyphs.SPARE[:], glyphs.KEEP_FREE
+    try:
+        glyphs.POOL[:] = list('abcdef')
+        glyphs.RESERVED = {ord('b')}
+        glyphs.SPARE[:] = list('XY')
+        glyphs.KEEP_FREE = 2
+        glyphs.reset()
+        got = [glyphs.pair_code(f'{i:02}') for i in range(6)]
+        assert got == list('acdXYe'), got     # free = a c d e f; e f kept for scratch until spare is used up
+    finally:
+        glyphs.POOL[:], glyphs.RESERVED, glyphs.SPARE[:], glyphs.KEEP_FREE = pool, reserved, spare, keep
+        glyphs.reset()
+
+
 if __name__ == '__main__':
     util.run(globals())

@@ -1,0 +1,5 @@
+# Width gate (skill phase 5): one row per text group. group<TAB>wrap<TAB>line_max (cells; a cell = 2 letters)<TAB>shot<TAB>note
+# Marker build: tools/debug/scenes.py --markers NAME.. (tools/markers.py). Unmeasured groups: see docs/status.md.
+dialogue	px	21	docs/boxes/dialogue.png	scenario.ROW_PX / MAX_ROWS=2; scenario.encode wraps by pixels (s002 tour 2026-10-15, no overflow)
+synopsis	stored	13	docs/boxes/synopsis.png	(0,26,25) 16 columns of 13 cells, drawn vertically: pair glyphs come out rotated 90 deg (English reads sideways, top to bottom); a full 26-letter column fits (marker 2026-11-28)
+kitan_greeting	stored	21	docs/boxes/kitan_greeting_ura.png	arm9 one-row strings in the Oboro Kitan place dialogue (row 1 = 【name】text, row 2 = indented text, two separate strings); a 42-letter marker fits the box; the hard limit is each string's byte room (to the 4-byte boundary after its NUL) unless relocated (marker 2026-11-28)

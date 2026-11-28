@@ -80,10 +80,13 @@ script/sysmsg_en.txt). Letter pairs are drawn at run time (name-entry.md), so ne
 Done 2026-10-21: encyclopedia (1,7,*), 276 articles + index lists (tools/encyclopedia.py, script/en/encyclopedia.json);
 romaji kana tabs/row buttons 001/001/139, 152 (gfx/a_encyclopedia.json). Opened from the cloud icon in the dialogue
 touch menu (3D, invisible headless). Per-article max scroll is counted at run time; 80 rows tested.
-Not done (each needs extraction + translation):
-- other arm9 UI strings in 0x0216xxxx-0x0217xxxx (the POPUP00 ones are done: tools/popups.py).
-- Battle text (2,13,0) 127 KB; chat (0,3,14,*); Old School stories
-  (0,17,96/97); voice captions (0,18,*); (0,26,25).
+Extracted 2026-11-28 (script/ja, roundtrip tests), not translated or inserted yet:
+- combo cut-in captions (2,13,0): tools/combotext.py, 441 rows (combo.json); format in its docstring.
+- chat (0,3,14,*): tools/chattext.py, 302 talks (chat.json).
+- Old School cards (0,17,96), briefs (0,17,97), chapter synopses (0,26,25; drawn vertically): tools/fixedtext.py.
+- arm9 strings 0x02170000-0x02179000 not handled elsewhere: tools/arm9text.py, 88 (arm9.json): Kitan hub
+  greetings, save-data errors, Old School floor title, chapter names for save cards, quiz "第%s問".
+- (0,18,*) is graphics, not voice captions.
 
 ## Full-screen pictures: chapter cards and transition screens (done 2026-10-21)
 `tools/bgtext.py` + `script/bgtext.json` (English titles, poems, dates; the `ja` fields are the transcription).

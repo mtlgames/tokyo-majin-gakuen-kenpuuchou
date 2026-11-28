@@ -64,10 +64,15 @@ def _kanji_pool():
 
 
 LATIN = load_latin() if LATIN_TXT.exists() else {}
-POOL = _kanji_pool()            # JIS level-2 kanji, rarely used by this game's text
+POOL = _kanji_pool()            # user-defined area, NEC/IBM extension and JIS level-2 kanji (see _kanji_pool)
 RESERVED = set()                # code points the ROM's fonts already map; never reused
 PAIRS = {}                      # 'ab' -> borrowed kanji char, in order of first use
 PAD = ' '                  # empty half of a one-letter cell (= namehack.BLANK): the find hook gives it 0 px advance
+
+SPARE = []                      # font kanji no Japanese text uses (build.spare_codes); the find hook checks pairs
+                                # before the font, so they can be pair codes; used only once POOL runs short
+KEEP_FREE = 64                  # last free POOL codes stay for namehack's scratch glyphs (= namehack.SCRATCH)
+
 
 def reset():
     PAIRS.clear()
@@ -76,7 +81,9 @@ def reset():
 def pair_code(pair: str) -> str:
     if pair not in PAIRS:
         used = set(PAIRS.values())
-        PAIRS[pair] = next(c for c in POOL if ord(c) not in RESERVED and c not in used)
+        free = [c for c in POOL if ord(c) not in RESERVED]
+        order = free[:-KEEP_FREE] + SPARE + free[-KEEP_FREE:]   # same codes as before until the pool runs short
+        PAIRS[pair] = next(c for c in order if c not in used)
     return PAIRS[pair]
 
 

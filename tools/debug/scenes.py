@@ -47,10 +47,10 @@ def expand(then: str, table: dict) -> str:
                     if '*' in p else p for p in then.split(';'))
 
 
-def make_rom(out: Path, translate: bool = True):
+def make_rom(out: Path, translate: bool = True, markers: bool = False):
     rom, p = build.load()
     if translate:   # --orig: the warp alone, to tell the game's own behaviour from ours
-        build.patch(p)
+        build.patch(p, markers)
         build.namehack.patch_arm9(rom)
     warp.warp(p, 's004', 's004-0099')
     rom.setFileByName('main.pak', pak.build(p))
@@ -90,6 +90,9 @@ def main():
     ap.add_argument('--mode', type=int, help='with --step: scenario mode SAVE+4 (3-5: side-story set, step at SAVE+8)')
     ap.add_argument('--script', action='append', default=[], help='extra Lua for emu.py (e.g. tools/debug/mode.lua)')
     ap.add_argument('--var', action='append', default=[], help='extra emu.py --var K=V')
+    ap.add_argument('--markers', action='store_true', help='marker rows in the untranslated tables (tools/markers.py)')
+    ap.add_argument('--spare-first', action='store_true',
+                    help='text pairs take the spare font kanji first (glyphs.SPARE), to test them in game')
     ap.add_argument('--list', action='store_true')
     ap.add_argument('--all', action='store_true', help='every scenes.tsv row, then one sheet of their final shots')
     ap.add_argument('--frames', type=int, default=6000)
@@ -109,8 +112,10 @@ def main():
     rom = build.OUT / ('debug_orig.nds' if a.orig else 'debug.nds')
     if a.orig:
         jobs = [(n + '_orig', *rest) for n, *rest in jobs]
+    if a.spare_first:
+        build.glyphs.KEEP_FREE = 10 ** 6   # free[:-KEEP_FREE] is empty: SPARE comes first
     if not a.no_build:
-        make_rom(rom, not a.orig)
+        make_rom(rom, not a.orig, a.markers)
     def one(j):
         try:
             return run(rom, j[0], j[1], a.frames, j[2], j[3], a.mode,

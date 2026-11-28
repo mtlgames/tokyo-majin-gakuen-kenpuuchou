@@ -7,10 +7,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   | # | Phase | State |
   |---|---|---|
   | 1 | Recon | done: docs/re (PAK, LZ11, scenario codes, graphics, name entry) |
-  | 2 | Debug tool | done 2026-11-28: warp.py reaches any scenario line and every chapter card (`--cards`); scenes.py + scenes.tsv (43 rows, `--all -j 4`) reach hub menus, shop, equip/skills, encyclopedia, Old School B1 and deep floors, story/battle/post-battle, main ending + staff roll, side-story ending + staff roll + New Game+, Oboro Kitan (gallery, quiz, fortune, settings, music, episode replay); not yet: a populated Biology Lab Load list |
+  | 2 | Debug tool | done 2026-11-28: warp.py reaches any scenario line and every chapter card (`--cards`); scenes.py + scenes.tsv (43 rows, `--all -j 4`) reach hub menus, shop, equip/skills, encyclopedia, Old School B1 and deep floors, story/battle/post-battle, main ending + staff roll, side-story ending + staff roll + New Game+, Oboro Kitan (gallery, quiz, fortune, settings, music, episode replay); dropped: a populated Biology Lab Load list (same slot screen as load_menu; tries hang) |
   | 3 | Identity | done: tests/test_pak.py `test_rom_roundtrip`, test_scenario `test_insert_noop_is_identical` |
-  | 4 | Extract | scenarios done (106); battle text (2,13,0), encyclopedia (1,7,*), chat/Old School Building/voice captions, equipment descs (0,6,230), arm9 UI strings not extracted |
-  | 5 | Marker/width gate | dialogue box measured via s002 tour (2 rows, no overflow); no marker build; other box variants unmeasured |
+  | 4 | Extract | done 2026-11-28: scenarios (106) + combo captions, chat, Old School cards/briefs, synopses, arm9 leftovers in script/ja (tools/combotext, chattext, fixedtext, arm9text; roundtrip tests); earlier: encyclopedia, items, skills, units. Not swept: Japanese inside other PAK menu modules (uitext.py covers the config ones) |
+  | 5 | Marker/width gate | in progress 2026-11-28: marker build `scenes.py --markers` (tools/markers.py: combo, chat, Old School, synopsis, one-row arm9); docs/boxes.tsv has dialogue, synopsis, Kitan greetings. Blocked: chat + combo need party members (warps have only the protagonist); Old School cards (0,17,96) screen not found. Pair-code pool extended (below). No text export / `boxes.py` gate yet |
   | 6 | Translate | 2/106 scripts (s002 1526/1527, s004 100); tables: items, goods, units, popups, skills, ui partly |
   | 7 | Insert/check | check.py green; no `romdiff.py` range check (tools/romdiff.py, tbl.py not copied) |
   | 8 | QA | tours + boxes.py, but no `qa_gate.py` manifest/verdicts, no `textcover.py` run |
@@ -46,22 +46,29 @@ Updated at the end of every session. Keep it to what the next session needs; his
   phase table above. Done 2026-11-28: all 34 chapter cards (`warp.py --cards`), New Game+ (step 236 -> 6, checked),
   Old School deep floors (`oldschool_deep`: SAVE+8 = floor, poke.lua + WIN_ALL), Kitan episode replay
   (`oboro_episode` = step 219). Only gap: a populated Biology Lab Load list (needs a save made inside a Kitan
-  replay; same slot screen as `load_menu`); see docs/re/debug-tool.md. Newly seen Japanese: the side-story
+  replay; same slot screen as `load_menu`); 2026-11-28 tries (step poke, in-place message no-op) hang or freeze,
+  so dropped: phase 2 closed. See docs/re/debug-tool.md. Kitan replay step 220 = s146 adventure with choices and
+  name/nickname entry (choice text in flow s147: translate it with the Kitan scripts). Newly seen Japanese: the side-story
   opening staff names (vertical, over art); the Old School milestone menu is already English. Fixed 2026-11-15: Oboro character gallery
   (`oboro_gallery`) names ran into each other; now "given surname" or the given name alone (namehack
   `gallery_name`, D12); Alan Kuroudo / Marie Claire were reversed. The mark after "Sayaka" is the stage photo
   (lavender pixels, not the text palette; さやか covers it). Kitan grid "Blood/line" does not overlap ("Blood-" is 33 px, slot 32). Still Japanese, found this way:
   the schedule screen, the synopsis (vertical text over art), the Old School dialog 旧校舎 / 地下□階, the side-story staff roll (vertical names over art), the 朧綺譚 logo, the yin-yang choice words
-  観る/戻る/問題/占う/設定/聴く/桜之杜; (3) phase 4: extract the
-  tables below with roundtrip tests; (4) phase 5: measure every remaining box variant; (5) phase 6: translate the
-  remaining 104 scripts in batches with translator agents; (6) phase 8: qa_gate manifest over slice tours.
-  The bigger remaining job is text, not graphics. Large text tables outside the scenario scripts are still Japanese:
-  - other arm9 UI strings in 0x0216xxxx-0x0217xxxx. Shop tabs 装備/道具 (0x02173E88/90) are font text drawn
-    into a sprite canvas, not art: now English via ui.json (scene `shop` 2026-11-15); 全員 (0x02173F04) -> "All",
-    screen not seen yet
-  - encyclopedia, about 360 entries (1,7,*)
-  - battle text, 127 KB (2,13,0)
-  - chat lines, Old School Building stories, voice captions
+  観る/戻る/問題/占う/設定/聴く/桜之杜; (3) phase 4 done 2026-11-28 (below); optional: sweep PAK menu
+  modules for Japanese; (4) phase 5: pair-code pool fixed 2026-11-29: the free pool (2412, 2293 taken) was ~300-500
+  codes short for the whole game (estimate from the PS1 Kenpuuchou English, ../tokyo-majin-gakuen-kenpuuchou-psx:
+  text pairs 1494 -> ~2000); now 1803 spare font kanji follow it (glyphs.SPARE, AGENTS.md), same codes as before
+  until the pool runs out; in-game check docs/boxes/spare_pairs.png. Then measure the rest: chat and combo (need a party poke in the
+  warp save: RE the party list; or 2026-11-29: `emu.py --sav work/states/user-2026-10-24.dsv`, route
+  `3000 -;6 a;300 -;6 a;300 -;6 a;600 -` = prep hub with Kyouichi, then `6 t208,16;300 -;6 t208,16;300 -;6 t128,125;60 -;6 t128,125;60 -;6 a`
+  = battle, player turn 1 (combo needs manual play)), Old School cards (find the screen), choice list, Kitan greeting rows 2; then a
+  text export (id, group, jp, en) for `$SKILL/scripts/boxes.py` against docs/boxes.tsv. Synopsis: English comes
+  out rotated (reads sideways); a horizontal hack or accept it is the user's call; (5) phase 6: translate the remaining 104 scripts and the new tables in
+  batches with translator agents, plus patch() for each new tool; (6) phase 8: qa_gate manifest over slice tours.
+  Extracted but still Japanese in game (script/ja/*.json, docs/re/graphics.md "Extracted 2026-11-28"): combo
+  captions (combo.json, 441 rows; ｜ at row start, meaning unknown), chat (chat.json, 302), Old School cards/briefs
+  (oldschool.json 45, briefs.json 50), synopses (synopsis.json 22, `ara_NNNN` tags unknown), arm9 leftovers
+  (arm9.json 88). Shop tabs and 全員 are English via ui.json (全員 screen not seen yet).
 - **Still Japanese in graphics** (vertical text or art the tool can't draw): destination signboards; 12 terrain names
   (2-letter slots); logos and CGs.
   Done 2026-10-25: victory/defeat verses (bgtext.json "cells"), 射界 / 耐性 / 強弱 marks, battle help pages and the

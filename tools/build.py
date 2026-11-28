@@ -6,7 +6,10 @@ import ndspy.rom
 import banners
 import bgtext
 import charnames
+import chattext
 import check_rom
+import combotext
+import fixedtext
 import emotions
 import encyclopedia
 import itemcards
@@ -41,10 +44,48 @@ def load():
 import subprocess
 
 
-def patch(p):
+TEXT_LEAVES = [(0, 8, 9), (0, 6, 229), (0, 6, 230), (2, 9, 6), (3, 2), (3, 3), (3, 4, 0), (3, 6, 0)]
+
+
+def leaves(p, path):
+    e = pak.entry(p, path)
+    if getattr(e.data, 'entries', None) is None:
+        yield pak.read(p, path)
+        return
+    for i in range(len(e.data.entries)):
+        yield from leaves(p, path + (i,))
+
+
+def spare_codes(p, used: set) -> list:
+    """JIS level-2 kanji the text fonts have but no Japanese text uses (script/ja, script/*.json, gfx transcriptions,
+    the Japanese kept in script/en, raw description and name leaves): pair codes once the free pool runs out.
+    Call on the unpatched pak. ponytail: text not extracted yet is not in the corpus; a spare kanji in it would
+    print as letters, so new extractions shrink this list (and move later pair codes)."""
+    seen = set()
+    for f in [*(ROOT / 'script').glob('*/*.json'), *(ROOT / 'script').glob('*.json'), *(ROOT / 'gfx').glob('*.json')]:
+        seen.update(f.read_text('utf-8'))
+    for path in TEXT_LEAVES:
+        for d in leaves(p, path):
+            seen.update(d.decode('cp932', 'ignore'))
+    out = []
+    for cp in sorted(used):
+        try:
+            b = chr(cp).encode('cp932')
+        except UnicodeEncodeError:
+            continue
+        if len(b) == 2 and 0x989F <= int.from_bytes(b, 'big') <= 0xEAA4 and chr(cp) not in seen:
+            out.append(chr(cp))
+    return out
+
+
+def patch(p, markers: bool = False):
+    """markers: debug ROMs only, the tables in tools/markers.py get "[id] quick brown fox" rows (phase 5)."""
     glyphs.RESERVED = font.used_codes(p)          # pair codes must not collide with real glyphs
+    fonts = set(glyphs.RESERVED)
     glyphs.RESERVED |= {ord(c) for c in namehack.MARKERS.values()}   # ... nor with the name markers
     glyphs.RESERVED |= charnames.pick_marks()
+    marks = glyphs.RESERVED - fonts
+    glyphs.SPARE[:] = [c for c in spare_codes(p, fonts) if ord(c) not in marks]   # unused kanji, after the pool
     namehack.pin_pairs()                                             # typed-name pair codes, as saves hold them
     scenario.insert_all(p, ROOT / 'script', validate.speakers())     # assigns glyphs.PAIRS
     sysmsg.patch(p)                                                  # system dialogs
@@ -56,6 +97,12 @@ def patch(p):
     itemtext.patch(p)                                                # item names + descriptions as text
     skills.patch(p)                                                  # technique names + descriptions
     uitext.patch(p)                                                  # config screen, short UI strings
+    combotext.patch(p)                                               # combo cut-in captions
+    chattext.patch(p)                                                # free-time chats
+    fixedtext.patch(p)                                               # Old School cards/briefs, synopses
+    if markers:
+        import markers as m
+        m.patch(p)
     charnames.prepare()                                              # unit-name pairs (namehack writes the names)
     popups.patch(p)                                                  # popup lines (arm9 ones in namehack)
     scratch = namehack.reserve_pairs()                               # player-name pairs, scratch glyph codes

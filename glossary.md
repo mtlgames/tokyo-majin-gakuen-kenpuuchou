@@ -44,6 +44,26 @@ Speaker tags as the Japanese tag names them.
 | 女の先生 | Female Teacher |
 | 最後に並んでいる女生徒 | Last Girl in Line |
 | 杏子・小蒔 | Kyouko & Komaki |
+| アラン | Alan |
+| マリィ | Marie |
+| 劉 | Ryuu |
+| 壬生 | Mibu |
+| 如月 | Kisaragi |
+| 御門 | Mikado |
+| 本郷 | Hongou |
+| 村雨 | Murasame |
+| 比良坂 | Hirasaka |
+| 紅井 | Akai |
+| 紫暮 | Shigure |
+| 舞園 | Maizono |
+| 芙蓉 | Fuyou |
+| 藤咲 | Fujisaki |
+| 雛乃 | Hinano |
+| 雨紋 | Umon |
+| 雪乃 | Yukino |
+| 霧島 | Kirishima |
+| 高見沢 | Takamizawa |
+| 黒崎 | Kurosaki |
 
 ## Terms
 

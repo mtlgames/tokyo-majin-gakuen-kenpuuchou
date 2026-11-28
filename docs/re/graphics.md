@@ -84,7 +84,9 @@ Extracted 2026-11-28 (script/ja, roundtrip tests), not translated or inserted ye
 - combo cut-in captions (2,13,0): tools/combotext.py, 441 rows (combo.json); format in its docstring.
 - chat (0,3,14,*): tools/chattext.py, 302 talks (chat.json).
 - Old School cards (0,17,96), briefs (0,17,97), chapter synopses (0,26,25; drawn vertically): tools/fixedtext.py.
-- arm9 strings 0x02170000-0x02179000 not handled elsewhere: tools/arm9text.py, 88 (arm9.json): Kitan hub
+- choice words in the scenario flow bytecode (odd (1,10) leaves): tools/choicetext.py, 1275 in 66 flows
+  (choices.json; 2026-11-29, verified by marker shot docs/boxes/choice.png). Quizzes s205-s209 hold ~370.
+- arm9 strings 0x02170000-0x02179000 not handled elsewhere: tools/arm9text.py, 98 (arm9.json; +10 2026-11-29): Kitan hub
   greetings, save-data errors, Old School floor title, chapter names for save cards, quiz "第%s問".
 - (0,18,*) is graphics, not voice captions.
 

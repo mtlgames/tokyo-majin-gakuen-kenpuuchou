@@ -19,7 +19,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Text: `script/ja/sNNN.json` (extracted), `script/en/sNNN.json` (id -> English); `script/en/items.json`, `encyclopedia.json`; `script/bgtext.json` (picture text), `script/sysmsg_en.txt`. Graphics jobs: `gfx/`. Font letters: `font/latin.txt`.
 - Glossary + style rulings: `glossary.md` (rulings, speakers, terms; build.py and validate.py read its Speakers table). Decisions: `docs/decisions.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`. Spec/plan: `docs/superpowers/specs|plans/2026-10-07-*`.
 - Code: `tools/` (pak.py nested PAK, lz11.py, scenario.py, glyphs.py digraphs, font.py NFTR, build.py, debug/warp.py).
-- Scenario scripts: PAK (1,10) even = text, odd = flow bytecode; `/N` lines are branch labels (`/12・愛` = emotion choice).
+- Scenario scripts: PAK (1,10) even = text, odd = flow bytecode; `/N` lines are branch labels (`/12・愛` = emotion choice). Choice words sit in the flow leaves (tools/choicetext.py -> script/ja/choices.json).
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

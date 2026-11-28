@@ -7,6 +7,7 @@ import banners
 import bgtext
 import charnames
 import chattext
+import choicetext
 import check_rom
 import combotext
 import fixedtext
@@ -100,6 +101,7 @@ def patch(p, markers: bool = False):
     combotext.patch(p)                                               # combo cut-in captions
     chattext.patch(p)                                                # free-time chats
     fixedtext.patch(p)                                               # Old School cards/briefs, synopses
+    choicetext.patch(p)                                              # choice words in the flow bytecode
     if markers:
         import markers as m
         m.patch(p)

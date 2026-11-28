@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 
 import chattext
+import choicetext
 import combotext
 import fixedtext
 import uitext
@@ -44,6 +45,8 @@ def patch(p):
                                               for i, r in enumerate(rec['text'].split('\n')))}
                         for k, rec in ja(name).items()}
     fixedtext.patch(p, tables)
+    choicetext.patch(p, {sid: {o: marker(f'{sid[1:]}.{i}', (choicetext.SLOT - 2) // 2) for i, o in enumerate(recs)}
+                         for sid, recs in ja('choices').items()})
     done = uitext.load()['arm9']
     for n, (at, t) in enumerate(ja('arm9').items()):   # one-row strings: as many letters as their room holds
         if '\n' in t or '%' in t or at.lower() in {k.lower() for k in done}:

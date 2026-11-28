@@ -31,10 +31,10 @@ THEN_AT = 3000  # schedule/prep screens are up by ~f2400; a scene's follow-up ro
 def scenes():
     rows = [l.split('\t') for l in (HERE / 'scenes.tsv').read_text(encoding='utf-8').splitlines()
             if l and not l.startswith('#')]
-    t = {r[0]: (int(r[1]), r[2] if len(r) > 2 else '', r[3] if len(r) > 3 else '', r[4] if len(r) > 4 else '')
-         for r in rows}
-    for k, (s, note, then, win) in list(t.items()):
-        t[k] = (s, note, expand(then, t), win)
+    r6 = lambda r: (r + [''] * 6)[:6]
+    t = {r[0]: (int(r[1]), *r6(r)[2:]) for r in rows}
+    for k, (s, note, then, win, extra) in list(t.items()):
+        t[k] = (s, note, expand(then, t), win, extra.split())   # column 6: extra emu.py args (poke.lua, WIN_ALL)
     return t
 
 
@@ -57,7 +57,8 @@ def make_rom(out: Path, translate: bool = True):
     rom.saveToFile(str(out))
 
 
-def run(rom: Path, name: str, step: int, frames: int, then: str = '', win: str = '', mode: int = None) -> Path:
+def run(rom: Path, name: str, step: int, frames: int, then: str = '', win: str = '', mode: int = None,
+        extra: list = ()) -> Path:
     out = build.ROOT / 'work' / 'qa' / 'scenes' / name
     shutil.rmtree(out, ignore_errors=True)   # no stale shots from an earlier, longer run
     out.mkdir(parents=True)
@@ -71,7 +72,8 @@ def run(rom: Path, name: str, step: int, frames: int, then: str = '', win: str =
                     '--var', f'FROM={FROM}', '--shot-every', '300', '--timeout', str(max(300, frames // 8))]
                    + (['--var', f'MODE={mode}'] if mode is not None else [])
                    + (['--script', str(HERE / 'win.lua'), '--var', f'WIN_FROM={win}'] if win else [])
-                   + (['--var', 'WIN_OBJ=0x021C822C'] if win and rom.stem.endswith('_orig') else []),  # heap not moved
+                   + (['--var', 'WIN_OBJ=0x021C822C'] if win and rom.stem.endswith('_orig') else [])  # heap not moved
+                   + list(extra),
                    check=True, cwd=build.ROOT)
     subprocess.run([sys.executable, '-X', 'utf8', str(Path(SKILL) / 'scripts' / 'sheet.py'), str(out), '--changed', '0'],
                    check=True, cwd=build.ROOT)
@@ -86,6 +88,8 @@ def main():
     ap.add_argument('--win', default='', help='with --step: frame from which win.lua wins the battle')
     ap.add_argument('--name', help='with --step: output folder name (default stepNNN)')
     ap.add_argument('--mode', type=int, help='with --step: scenario mode SAVE+4 (3-5: side-story set, step at SAVE+8)')
+    ap.add_argument('--script', action='append', default=[], help='extra Lua for emu.py (e.g. tools/debug/mode.lua)')
+    ap.add_argument('--var', action='append', default=[], help='extra emu.py --var K=V')
     ap.add_argument('--list', action='store_true')
     ap.add_argument('--all', action='store_true', help='every scenes.tsv row, then one sheet of their final shots')
     ap.add_argument('--frames', type=int, default=6000)
@@ -97,11 +101,11 @@ def main():
     if a.all:
         a.names = list(table)
     if a.list or not (a.names or a.step is not None):
-        for k, (s, note, _, _) in table.items():
+        for k, (s, note, *_) in table.items():
             print(f'{k:20s} {s:4d}  {note}')
         return
-    jobs = ([(a.name or f'step{a.step:03d}', a.step, expand(a.route, table), a.win)] if a.step is not None
-            else [(n, *(table[n][i] for i in (0, 2, 3))) for n in a.names])
+    jobs = ([(a.name or f'step{a.step:03d}', a.step, expand(a.route, table), a.win, [])] if a.step is not None
+            else [(n, *(table[n][i] for i in (0, 2, 3, 4))) for n in a.names])
     rom = build.OUT / ('debug_orig.nds' if a.orig else 'debug.nds')
     if a.orig:
         jobs = [(n + '_orig', *rest) for n, *rest in jobs]
@@ -109,7 +113,9 @@ def main():
         make_rom(rom, not a.orig)
     def one(j):
         try:
-            return run(rom, j[0], j[1], a.frames, j[2], j[3], a.mode)
+            return run(rom, j[0], j[1], a.frames, j[2], j[3], a.mode,
+                       j[4] + [x for s in a.script for x in ('--script', str(Path(s).resolve()))]
+                       + [x for v in a.var for x in ('--var', v)])
         except subprocess.CalledProcessError as e:   # a hung or crashed run must not stop the others
             print(f'FAILED {j[0]}: exit {e.returncode}', file=sys.stderr)
 

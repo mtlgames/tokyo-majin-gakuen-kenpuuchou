@@ -1,4 +1,4 @@
-# name	story step (SAVE+6; type,chapter from the arm9 table 0x0216753E)	what it shows (run: tools/debug/scenes.py NAME)	optional route (;-separated), played from f3000	optional frame: from then win the battle (tools/debug/win.lua)
+# name	story step (SAVE+6; type,chapter from the arm9 table 0x0216753E)	what it shows (run: tools/debug/scenes.py NAME)	optional route (;-separated), played from f3000	optional frame: from then win the battle (tools/debug/win.lua)	optional extra emu.py args (tools/debug/poke.lua, --var WIN_ALL=1)
 schedule	15	type 7 ch3: schedule screen (club/study/rest/play/talk), Japanese. Steps 6 and 108 (types 6, 9) show it too
 prep	17	type 1 ch3: battle prep, party screen (Party/Status/Back)
 clear_save	198	type 8 ch24: desk screen, then "Clear Story" save prompt
@@ -23,7 +23,7 @@ main_ending	194	main story finale: last prep (ch23) -> Battle (195), won -> step
 main_credits	197	main story staff roll (horizontal, English) over the red dragon seal; then the desk + Clear Story save	30 -;4000 -
 ending	233	final_battle, then taps through step 235's script (ends ~f26700): ending movie (red dragon seal, ~f27000-31000)	@final_battle;6 t128,96|300 -*50;600 -	4300
 credits	233	ending, then the staff roll (vertical Japanese names over art, ~f31500-36000), then the 東京魔人學園剣風帖 logo	@final_battle;6 t128,96|300 -*64;300 -	4300
-after_credits	233	credits, logo, then the game goes on to a schedule screen (as the original; crashed before the hook blob left ITCM)	@final_battle;6 t128,96|300 -*84;3000 -	4300
+after_credits	233	credits, logo, then New Game+: the step wraps 236 -> 6 (~f37500, step.lua logs it) and the ch2 schedule screen opens (as the original; crashed before the hook blob left ITCM)	@final_battle;6 t128,96|300 -*84;3000 -	4300
 oboro_biolab	198	clear-story desk: B B, End, Yes (Left+A) -> Oboro Kitan's Biology Lab (Inugami: Load / Back)	30 -;6 b;200 -;6 b;400 -;6 t128,107;60 -;6 t128,107;300 -;6 left;60 -;6 a;1500 -
 oboro_hub	198	Biology Lab -> Back: 朧綺譚 logo + school map (3-C, Biology Lab, Auditorium, Occult Club, Staff Room, Music Room, Archery Hall, Old School)	@oboro_biolab;6 t128,140;60 -;6 t128,140;900 -
 oboro_gallery	198	Auditorium (Ura's collection) -> 観る on the yin-yang: character gallery (English names overlap)	@oboro_hub;6 t50,51;60 -;6 t50,51;600 -;6 t128,96|300 -*8;6 t125,68;60 -;6 t125,68;600 -
@@ -39,3 +39,5 @@ equip	17	prep -> Status tab, A A on the unit: Equip screen (slots, Equip/Skills/
 equip_list	17	Equip screen -> A on the first slot: owned-equipment list (only None at ch3)	30 -;6 t128,96;120 -;6 t128,16;60 -;6 t128,16;200 -;6 a;200 -;6 a;300 -;6 a;300 -
 skills	17	Equip screen -> B, Skills tab (tap twice): skill list	30 -;6 t128,96;120 -;6 t128,16;60 -;6 t128,16;200 -;6 a;200 -;6 a;300 -;6 b;120 -;6 t95,39;60 -;6 t95,39;300 -
 battle	17	prep -> Battle starts step 18 (type 4 ch3): "Hall of Battle" card, then the battle	30 -;6 t208,16;200 -;6 t128,144;60 -;6 t128,144;120 -;6 a;120 -;6 a;1500 -
+oldschool_deep	15	Old School, floor counter SAVE+8 poked from 1 to 19 in the party pick, every battle won: after B1 the milestone menu (x1.75; Stat/Equip / Descend / Escape), then floors from B20 (~1600 frames per floor; unpoked, the menu first shows at B8 with x1.25)	@oldschool;6 t128,96|300 -*14	6500	--var WIN_ALL=1 --script tools/debug/poke.lua --var POKE_ADDR=0x0218861C --var POKE_VAL=19 --var POKE_FROM=6200
+oboro_episode	198	episode grid -> Bloodline: side-story replay = story step 219 (ch27; step.lua logs it, mode SAVE+4 stays 0): vertical opening staff names, compass narration, date card, Asuka school, Japanese script	@oboro_kitan;6 t148,52;60 -;6 t148,52;300 -;6 a;600 -;6 t128,96|300 -*10

@@ -78,7 +78,23 @@ ending and the credits from a cold boot, each with a shot.
   196 (shrine, sunrise, party art) → step 197 (table says type 1) plays the main staff roll (horizontal, English) →
   198 desk + "Clear Story" save (`main_ending`, `main_credits`). Steps 199-236 (ch24-28) are the side stories
   (save card "Side Story 1 / Secret Sword"); their finale 233-235 ends in the movie + vertical Japanese staff roll
-  (`ending`, `credits`), then a schedule screen (likely the +6 wrap to step 6; not checked).
+  (`ending`, `credits`), then New Game+: **verified 2026-11-28**, step 236 → 6 at ~f37500 (step.lua now logs every
+  step change after it lets go) and the ch2 schedule screen opens (`after_credits`).
+- **Chapter title cards (verified 2026-11-28):** `ch100NN` commands near the top of each chapter's first script
+  (s006 = ch2 ... s178; ch1 = ch10100 in s002/s154). `warp.py --cards --run 9000` turns s002's longest label-free
+  run of lines into a slideshow of all 34 (ch10000-ch10032 + ch10100, w100 each), done by ~f8500.
+- **Old School floors (verified 2026-11-28):** after a won floor battle the game goes on to the next floor at once;
+  every few floors it shows a milestone menu over the building (money/EXP x1.25 at B8, Stat/Equip / Descend /
+  Escape; taps at y96 hit Descend) and sometimes a "Descend?" Yes/No. SAVE+8 (0x0218861C, the side-story step in
+  modes 3-5) is the floor of the current run in mode 0: 1 at the party pick, +1 per floor (~1600 frames each with
+  `WIN_ALL`). The 旧校舎 dialog still offers B1 when SAVE+8 is poked at the hub (it is reset on entry); poked to
+  19 at the party pick, the next floor pays x1.75 and bigger bonuses (`oldschool_deep`: tools/debug/poke.lua +
+  win.lua `WIN_ALL=1`). scenes.tsv column 6 holds such extra emu.py args.
+- **Kitan episode replay (verified 2026-11-28):** episode grid → Bloodline sets story step 219 (ch27 start, type 14)
+  with mode SAVE+4 still 0: vertical opening staff names, compass narration, date card, Asuka school
+  (`oboro_episode`). Biology Lab Load wants a save made inside such a replay ("No ... Oboro Kitan side story data"
+  is one of three such warnings, gfx/e_popups.json); not reached. Tried: saving at the clear desk with SAVE+4
+  forced to 3 sent the game to the Old School milestone menu instead (SAVE+8 doubles as the floor).
 - **Oboro Kitan (verified 2026-11-15):** at step 198 (Clear Story desk) B, B, End, Yes (Left+A) goes straight into
   Oboro Kitan's Biology Lab (Inugami: Kitan / Load / Back); Back → 朧綺譚 logo + school map. (A soft reset after step
   198 also shows Delete Data + Oboro Kitan on the title, but DeSmuME hung after the reset in about 1 run in 3, so
@@ -94,6 +110,7 @@ ending and the credits from a cold boot, each with a shot.
   SAVE+0x3462 is set (episode unlocked). The step-type reader 0x0205D284 returns 0 for modes 3-5, so another flow
   runs them. `scenes.py --step 1 --mode 3` (step.lua MODE) goes black after s004, as direct jumps to story types do;
   needs the data the Biology Lab Load reads. Their scripts are still reachable with warp.py, so not pursued.
+  Emu.py `--var`s are Lua globals shared by every script: step.lua reads MODE, so other scripts need other names.
 - **`--all -j 4` (2026-11-15):** 39/40 rows right on the first full run, ~1 h. Under parallel load DeSmuME runs are
   not fully deterministic: one run never drew a frame (`detour`, timeout) and one diverged (`oldschool` ended in
   the shop). Both were right when re-run alone, so re-run odd tiles alone before trusting or fixing them. Final

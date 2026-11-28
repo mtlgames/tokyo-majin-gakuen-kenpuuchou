@@ -35,10 +35,11 @@ def test_skip_to_keeps_crcr_eol():
 def test_scenes_tsv_parses():
     # a dropped tab merges columns (the edit tool eats trailing tabs); every route step must be "FRAMES KEYS"
     import scenes
-    for name, (step, note, then, win) in scenes.scenes().items():
+    for name, (step, note, then, win, extra) in scenes.scenes().items():
         assert note and 0 <= step < 0xED, name
         assert all(len(s.split()) == 2 and s.split()[0].isdigit() for s in then.split(';') if s), name
         assert win == '' or win.isdigit(), name
+        assert all(a.startswith('--') for a in extra[::2]), name   # flag/value pairs
 
 
 def test_route_expand():

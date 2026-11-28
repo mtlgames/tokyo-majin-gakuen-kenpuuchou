@@ -7,7 +7,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   | # | Phase | State |
   |---|---|---|
   | 1 | Recon | done: docs/re (PAK, LZ11, scenario codes, graphics, name entry) |
-  | 2 | Debug tool | mostly done: warp.py reaches any scenario line; scenes.py + scenes.tsv (41 rows, `--all -j 4`) reach hub menus, shop, equip/skills, encyclopedia, Old School dungeon battle, story/battle/post-battle, main ending + staff roll, side-story ending + staff roll, Oboro Kitan (gallery, quiz, fortune, settings, music); not yet: Biology Lab side-story replay (SAVE+4 modes 3-5), chapter cards per chapter |
+  | 2 | Debug tool | done 2026-11-28: warp.py reaches any scenario line and every chapter card (`--cards`); scenes.py + scenes.tsv (43 rows, `--all -j 4`) reach hub menus, shop, equip/skills, encyclopedia, Old School B1 and deep floors, story/battle/post-battle, main ending + staff roll, side-story ending + staff roll + New Game+, Oboro Kitan (gallery, quiz, fortune, settings, music, episode replay); not yet: a populated Biology Lab Load list |
   | 3 | Identity | done: tests/test_pak.py `test_rom_roundtrip`, test_scenario `test_insert_noop_is_identical` |
   | 4 | Extract | scenarios done (106); battle text (2,13,0), encyclopedia (1,7,*), chat/Old School Building/voice captions, equipment descs (0,6,230), arm9 UI strings not extracted |
   | 5 | Marker/width gate | dialogue box measured via s002 tour (2 rows, no overflow); no marker build; other box variants unmeasured |
@@ -43,10 +43,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   copy edits and a few cut scenes; map and differences in docs/re/oboro-psx.md. Reuse its English when translating them.
 - **Next:** user playtests the prologue. Meanwhile, in order: (2) finish phase 2: `tools/debug/scenes.py` (41 rows,
   `--all -j 4`, ~1 h; re-run odd tiles alone, parallel runs are not fully deterministic) reaches everything in the
-  phase table above; still missing: side-story save data for Biology Lab Load (SAVE+4 = 3-5, SAVE+8; `scenes.py --mode 3`
-  goes black, set aside 2026-11-15, see debug-tool.md), Old School
-  floors beyond B1, whether the game wraps to step 6 (New Game+) after the side-story credits; see
-  docs/re/debug-tool.md. Fixed 2026-11-15: Oboro character gallery
+  phase table above. Done 2026-11-28: all 34 chapter cards (`warp.py --cards`), New Game+ (step 236 -> 6, checked),
+  Old School deep floors (`oldschool_deep`: SAVE+8 = floor, poke.lua + WIN_ALL), Kitan episode replay
+  (`oboro_episode` = step 219). Only gap: a populated Biology Lab Load list (needs a save made inside a Kitan
+  replay; same slot screen as `load_menu`); see docs/re/debug-tool.md. Newly seen Japanese: the side-story
+  opening staff names (vertical, over art); the Old School milestone menu is already English. Fixed 2026-11-15: Oboro character gallery
   (`oboro_gallery`) names ran into each other; now "given surname" or the given name alone (namehack
   `gallery_name`, D12); Alan Kuroudo / Marie Claire were reversed. The mark after "Sayaka" is the stage photo
   (lavender pixels, not the text palette; さやか covers it). Kitan grid "Blood/line" does not overlap ("Blood-" is 33 px, slot 32). Still Japanese, found this way:

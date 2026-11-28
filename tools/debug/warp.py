@@ -2,6 +2,7 @@
 
     .venv/Scripts/python -X utf8 tools/debug/warp.py --list
     .venv/Scripts/python -X utf8 tools/debug/warp.py s004 [--at s004-0020] [--run 6000] [-o build/debug.nds]
+    .venv/Scripts/python -X utf8 tools/debug/warp.py --cards --run 9000   # all 34 chapter title cards by ~f8500
 
 New Game plays script pair (s002 text, 003 flow). This copies the chosen pair (translated
 text included) over that slot. --at turns every earlier message and wait into a 'w1' no-op,
@@ -51,6 +52,31 @@ def warp(p, sid: str, mid: str | None = None):
     pak.write(p, path, skip_to(pak.read(p, path), sid, mid))
 
 
+CARDS = [b'ch%d' % n for n in (*range(10000, 10033), 10100)]   # chapter title cards, (1,6,90) (docs/re/graphics.md)
+
+
+def cards(p):
+    """New Game shows every chapter title card in turn: s002's longest run of plain lines (no labels, so the flow
+    bytecode still fits) becomes card commands; the lines before it race through as in --at."""
+    warp(p, 's002')
+    path = scenario.SCRIPTS + (START,)
+    data = pak.read(p, path)
+    lines = data.split(b'\r\n')
+    def run_len(i):
+        n = 0
+        while i + n < len(lines) and not lines[i + n].startswith((b'/', b'_')):
+            n += 1
+        return n
+    m = max(scenario.parse(data, 's002'), key=lambda m: run_len(m.first))
+    show = [b'ef01x+000y+000w+000h+000s1bi1bg1010']   # black background, as before s006's card
+    for c in CARDS:
+        show += [b'ef01x+000y+000w+000h+000s4ci4' + c, b'w100', b'ef01x+000y+000w+000h+000s3co3']
+    assert len(show) <= run_len(m.first), 'run too short for the cards'
+    lines = skip_to(data, 's002', m.id).split(b'\r\n')
+    lines[m.first:m.first + len(show)] = show
+    pak.write(p, path, b'\r\n'.join(lines))
+
+
 def scene_list(p):
     for _, sid, data in scenario.scripts(p):
         msgs = scenario.parse(data, sid)
@@ -79,20 +105,21 @@ def main():
     ap.add_argument('script', nargs='?', help='text script id, e.g. s004')
     ap.add_argument('--at', help='message id to start at, e.g. s004-0020')
     ap.add_argument('--list', action='store_true', help='list scripts: message count, translated?, first line')
+    ap.add_argument('--cards', action='store_true', help='instead of a script: every chapter title card in turn')
     ap.add_argument('--run', type=int, metavar='FRAMES', help='then boot it headless for FRAMES, tapping through')
     ap.add_argument('-o', '--out', default=str(build.OUT / 'debug.nds'))
     a = ap.parse_args()
     rom, p = build.load()
-    if a.list or not a.script:
+    if a.list or not (a.script or a.cards):
         return scene_list(p)
     build.patch(p)
     build.namehack.patch_arm9(rom)
-    warp(p, a.script, a.at)
+    cards(p) if a.cards else warp(p, a.script, a.at)
     rom.setFileByName('main.pak', pak.build(p))
     rom.saveToFile(a.out)
     print('wrote', a.out)
     if a.run:
-        run(a.out, a.at or a.script, a.run)
+        run(a.out, 'cards' if a.cards else a.at or a.script, a.run)
 
 
 if __name__ == '__main__':

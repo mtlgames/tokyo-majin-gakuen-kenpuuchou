@@ -145,6 +145,19 @@ ending and the credits from a cold boot, each with a shot.
 - Tools: `scenes.py --swap KEY=FACTORY` (make_rom patches the registry); tools/debug/vtscan.lua (is a class
   instance in RAM? scan for its vtable); tools/debug/screenlog.lua (log 0x020592E0 calls: all 45 registrations at f7).
 
+## Party roster and arm9 string usage (2026-11-29)
+- Character records: 0x02188628 + i*0xE0 (i = units.json order: 0 Hiyuu, 1 Kyouichi, ...; byte +0 = 2i). Byte
+  **+0x50 = 1 puts the character on the roster** (Old School pick lists them; found by bisecting a RAM diff of the
+  user save vs a warp, work/bisect.py). Poke from ~f2000: `--script tools/debug/pokes.lua --var POKES="0x2188728=1,..."`
+  (many bytes, every frame). Story battles keep their fixed party. With Kyouichi + Daigo (combo 11) in an
+  Old School battle the unit menu has no Combo entry: the formation and the "condition learned" flag (popup
+  方陣技 No.N …会得) are still unknown.
+- `tools/debug/strwatch.lua` logs the first read of each literal-pool word that points at an arm9 string
+  (pools from a scan of arm9 for the string address). `scenes.py --all` with it: 旧校舎 0x02177E88 = Old School
+  dialog label (f4135); 旧校舎 Ｂ%sＦ / 全ての敵を倒せ！ read at the dungeon battle start (pc 0x02097E4C) but the
+  panels show another table's text; Kitan greetings as known. Never read: save-corrupt / scenario-data messages,
+  bag full, kill count, pitch hints, chapter names 0x021781C0.., %+3d％, ？？？/~女性~.
+
 ## Plan
 1. ~~Find the progress field~~ (done, above): RAM-diff the save struct (0x02188614, size from the serializer) at (a) mid-s002,
    (b) battle prep after s002, (c) s004, using `$SKILL/scripts/emu.py` + `lua/probes/ramdump.lua` on fresh warps

@@ -10,6 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FW = '　'
+# arm9 strings whose screen is known (tools/debug/strwatch.lua); the rest stay in the unmeasured 'arm9' group
+ARM9_GROUPS = {'0x02177e7c': 'oldschool_label', '0x02177e88': 'oldschool_label'}
 
 
 def load(lang, name, default=None):
@@ -46,7 +48,7 @@ def rows():
             yield f'combo{k}', 'combo', t.strip(FW), en.get(k, '')
     done = {k.lower(): v for k, v in load('en', 'ui').get('arm9', {}).items()}
     for at, t in load('ja', 'arm9').items():   # Kitan place dialogue rows: 【name】 or an indent; the rest UI strings
-        group = 'kitan_greeting' if t.startswith(('【', FW * 4)) else 'arm9'
+        group = ('kitan_greeting' if t.startswith(('【', FW * 4)) else ARM9_GROUPS.get(at.lower(), 'arm9'))
         e = done.get(at.lower(), '')
         yield f'arm9_{at}', group, t, e[1] if isinstance(e, list) else e
 

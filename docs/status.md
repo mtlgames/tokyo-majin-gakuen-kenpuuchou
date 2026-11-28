@@ -39,6 +39,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   ok. Fixes the crash right after the ending credits (the ending movie overwrote our hook code in ITCM; the blob is
   now its own main-RAM autoload block, heap +0xA000). Cold boot: every savestate in work/states/ is stale (arm9
   layout changed); in-game saves are fine.
+- **Oboro Kitan vs PS1 (2026-11-28):** s142-s208 match the PS1 disc's translated S27-S36 (sister repo) bar NDS
+  copy edits and a few cut scenes; map and differences in docs/re/oboro-psx.md. Reuse its English when translating them.
 - **Next:** user playtests the prologue. Meanwhile, in order: (2) finish phase 2: `tools/debug/scenes.py` (41 rows,
   `--all -j 4`, ~1 h; re-run odd tiles alone, parallel runs are not fully deterministic) reaches everything in the
   phase table above; still missing: side-story save data for Biology Lab Load (SAVE+4 = 3-5, SAVE+8; `scenes.py --mode 3`

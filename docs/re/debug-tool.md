@@ -152,6 +152,14 @@ ending and the credits from a cold boot, each with a shot.
   (many bytes, every frame). Story battles keep their fixed party. With Kyouichi + Daigo (combo 11) in an
   Old School battle the unit menu has no Combo entry: the formation and the "condition learned" flag (popup
   方陣技 No.N …会得) are still unknown.
+- **Battle unit menu** = PAK (2,9,5,54) `CN1_MajinMenuScriptAPI`, PIC code loaded at 0x02198910 when the menu
+  opens (other modules use that address earlier). Exec hooks there need `emu.py --debugger` (JIT skips them;
+  an Old School battle run takes ~80 s interpreted). Entry reads script args: arg0 (0x50), arg1 = **button mask**
+  (9 bits, one button per set bit, read into r0 at 0x0219896C; Kyouichi got 0x1DA). Bit 0x20 = **Combo**:
+  `--script tools/debug/orreg.lua --var OR_AT=0x0219896C --var OR_VAL=0x20 --var OR_FROM=10000` shows it;
+  choosing it opens an empty combo-name box ("*") and "Choose where to use it.". The mask comes from the battle
+  script, so the real check is upstream. Button graphics are named kodo_*_n/_r (hojin = 方陣), loaded via
+  sprintf "%s.NCGR" (0x02003954; tools/debug/sprintf.lua logs names).
 - `tools/debug/strwatch.lua` logs the first read of each literal-pool word that points at an arm9 string
   (pools from a scan of arm9 for the string address). `scenes.py --all` with it: 旧校舎 0x02177E88 = Old School
   dialog label (f4135); 旧校舎 Ｂ%sＦ / 全ての敵を倒せ！ read at the dungeon battle start (pc 0x02097E4C) but the

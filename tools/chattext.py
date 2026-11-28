@@ -18,6 +18,8 @@ ROOT = Path(__file__).resolve().parent.parent
 JA, EN = ROOT / 'script' / 'ja' / 'chat.json', ROOT / 'script' / 'en' / 'chat.json'
 DIR = (0, 3, 14)
 MSGS, ROWS, CHOICES = 4, 3, 3
+# Japanese maxima (42 / 14 bytes); markers at 22 / 10 cells froze the game when the chat opened, 21 / 7 work
+ROW_CELLS, CHOICE_CELLS = 21, 7
 FW = '　'
 
 
@@ -60,6 +62,9 @@ def english(leaf: dict, speakers: dict) -> bytes:
         rows += [ind + glyphs.encode(glyphs.normalize(r)) if r else b'' for r in rest]
     rows += [glyphs.encode(glyphs.normalize(c)) for c in leaf['choices']]
     assert len(rows) == MSGS * ROWS + CHOICES
+    for i, r in enumerate(rows):
+        room = 2 * (ROW_CELLS if i < MSGS * ROWS else CHOICE_CELLS)
+        assert len(r) <= room, f'row {i} is {len(r)} bytes (max {room}, longer freezes the game): {r!r}'
     return b''.join(r + b'\r\n' for r in rows)
 
 

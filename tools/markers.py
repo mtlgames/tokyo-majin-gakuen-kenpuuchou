@@ -16,8 +16,8 @@ import validate
 ROOT = Path(__file__).resolve().parent.parent
 FOX = 'The quick brown fox jumps over the lazy dog. Pack my box with five dozen liquor jugs. '
 FW = '　'
-CHAT_ROW = 22          # longest Japanese chat row, indent included
-CHOICE = 10            # chat choice words (Japanese: up to 5); deliberately long to find the edge
+CHAT_ROW = chattext.ROW_CELLS   # 22 / choice 10 froze the game at the chat (2026-11-29)
+CHOICE = chattext.CHOICE_CELLS
 
 
 def marker(tag: str, cells: int) -> str:

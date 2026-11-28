@@ -61,7 +61,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   until the pool runs out; in-game check docs/boxes/spare_pairs.png. Then measure the rest: chat and combo (need a party poke in the
   warp save: RE the party list; or 2026-11-29: `emu.py --sav work/states/user-2026-10-24.dsv`, route
   `3000 -;6 a;300 -;6 a;300 -;6 a;600 -` = prep hub with Kyouichi, then `6 t208,16;300 -;6 t208,16;300 -;6 t128,125;60 -;6 t128,125;60 -;6 a`
-  = battle, player turn 1 (combo needs manual play)), Old School cards (find the screen), choice list, Kitan greeting rows 2; then a
+  = battle, player turn 1 (combo needs manual play); chat measured 2026-11-29 (docs/boxes.tsv: rows 21 cells, choices 7;
+  longer froze the game; chattext asserts). Route: that battle won with win.lua WIN_FROM=6400 + 250 x `6 t128,96;120 -`
+  = schedule (work/qa/route_sched.txt, states work/states/sched_kyouichi*.dst, stale after main.pak changes); talk:
+  state_shot "6 t190,95;60 -;6 kA;60 -;6 t190,60;60 -;10 t122,26;60 -;10 t122,20;60 -;10 t232,14;120 -;10 t232,14;200 -"), Old School cards (find the screen), choice list, Kitan greeting rows 2; then a
   text export (id, group, jp, en) for `$SKILL/scripts/boxes.py` against docs/boxes.tsv. Synopsis: English comes
   out rotated (reads sideways); a horizontal hack or accept it is the user's call; (5) phase 6: translate the remaining 104 scripts and the new tables in
   batches with translator agents, plus patch() for each new tool; (6) phase 8: qa_gate manifest over slice tours.

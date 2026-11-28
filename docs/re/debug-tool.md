@@ -160,6 +160,12 @@ ending and the credits from a cold boot, each with a shot.
   choosing it opens an empty combo-name box ("*") and "Choose where to use it.". The mask comes from the battle
   script, so the real check is upstream. Button graphics are named kodo_*_n/_r (hojin = 方陣), loaded via
   sprintf "%s.NCGR" (0x02003954; tools/debug/sprintf.lua logs names).
+- Combo leads (arm9 strings): `HojinAtk Prc Start!!` 0x02171E18 used by the combo attack process 0x02088F80
+  (battle object in sl; member count at +0x22E); `houjin.bin` 0x02172F88 = a section that 0x020B1940 reads from
+  container hash 0xAFA06512 = PAK (3,1) (14 KB save template) into 0x24-byte records (obj+0x20, count obj+0x24);
+  not called on New Game warp nor on Continue of the user save (data link / NG+ import?). `MenuHoujin` module
+  (2,9,3,110) = the combo picker; `HoujinFace%02d`, (0,8,4,99) houjin_* sprites (status-screen combo tab).
+  With bit 0x20 forced the picker is empty: the per-unit combo list is computed upstream (not found yet).
 - `tools/debug/strwatch.lua` logs the first read of each literal-pool word that points at an arm9 string
   (pools from a scan of arm9 for the string address). `scenes.py --all` with it: 旧校舎 0x02177E88 = Old School
   dialog label (f4135); 旧校舎 Ｂ%sＦ / 全ての敵を倒せ！ read at the dungeon battle start (pc 0x02097E4C) but the

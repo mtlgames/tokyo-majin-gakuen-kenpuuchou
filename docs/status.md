@@ -73,7 +73,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   cards/briefs measured 2026-11-29: they belong to the Kitan Old School place (Daigo) -> 螺旋洞, not on the
   Kitan map at our progress; reached with `scenes.py --markers --swap 9270c54e=0212a714 spiral_cave`
   (docs/re/debug-tool.md "Screens"); its list 第N問 and 旧校舎/真旧校舎/螺旋洞 yin-yang art are still Japanese;
-  add it to check.py once they pass. Was: a
+  add it to check.py once they pass. 2026-11-29 width gate (`boxes.py work/text.tsv docs/boxes.tsv`): only arm9 and
+  combo lack rows. combo: no protagonist+Kyouichi combo exists, so needs a later save with a combo pair. arm9 (52
+  strings): marker runs found none of them on screen (Old School entry panels are another, English table; load menu
+  has no chapter names); usage of 旧校舎 B%sF, chapter names 0x021781C0.., %+3d％ unknown. `scenes.py --every N` =
+  denser shots. NEW Japanese not extracted: music player (oboro_music) BGM titles 幕上げ～鬼道衆編, 音声/セリフ
+  labels, voice/line names. Was: a
   text export (id, group, jp, en) for `$SKILL/scripts/boxes.py` against docs/boxes.tsv. Synopsis: English comes
   out rotated (reads sideways); a horizontal hack or accept it is the user's call; (5) phase 6: translate the remaining 104 scripts and the new tables in
   batches with translator agents, plus patch() for each new tool; (6) phase 8: qa_gate manifest over slice tours.

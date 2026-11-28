@@ -69,7 +69,7 @@ def make_rom(out: Path, translate: bool = True, markers: bool = False, swap: dic
 
 
 def run(rom: Path, name: str, step: int, frames: int, then: str = '', win: str = '', mode: int = None,
-        extra: list = ()) -> Path:
+        extra: list = (), every: int = 300) -> Path:
     out = build.ROOT / 'work' / 'qa' / 'scenes' / name
     shutil.rmtree(out, ignore_errors=True)   # no stale shots from an earlier, longer run
     out.mkdir(parents=True)
@@ -80,7 +80,7 @@ def run(rom: Path, name: str, step: int, frames: int, then: str = '', win: str =
     frames = max(frames, sum(int(l.split()[0]) for l in route.read_text().splitlines()))   # long routes need time
     subprocess.run([sys.executable, '-X', 'utf8', str(Path(SKILL) / 'scripts' / 'emu.py'), str(rom), '--out', str(out),
                     '--route', str(route), '--script', str(HERE / 'step.lua'), '--var', f'STEP={step - 1}',
-                    '--var', f'FROM={FROM}', '--shot-every', '300', '--timeout', str(max(300, frames // 8))]
+                    '--var', f'FROM={FROM}', '--shot-every', str(every), '--timeout', str(max(300, frames // 8))]
                    + (['--var', f'MODE={mode}'] if mode is not None else [])
                    + (['--script', str(HERE / 'win.lua'), '--var', f'WIN_FROM={win}'] if win else [])
                    + (['--var', 'WIN_OBJ=0x021C822C'] if win and rom.stem.endswith('_orig') else [])  # heap not moved
@@ -107,7 +107,8 @@ def main():
     ap.add_argument('--list', action='store_true')
     ap.add_argument('--all', action='store_true', help='every scenes.tsv row, then one sheet of their final shots')
     ap.add_argument('--frames', type=int, default=6000)
-    ap.add_argument('--no-build', action='store_true', help='reuse build/debug.nds')
+    ap.add_argument('--every', type=int, default=300, help='frames between shots')
+    ap.add_argument('--no-build',action='store_true', help='reuse build/debug.nds')
     ap.add_argument('-j', '--jobs', type=int, default=1, help='emulators in parallel')
     ap.add_argument('--orig', action='store_true', help='untranslated ROM (build/debug_orig.nds), out dirs NAME_orig')
     ap.add_argument('--swap', action='append', default=[], metavar='KEY=FACTORY',
@@ -133,7 +134,7 @@ def main():
         try:
             return run(rom, j[0], j[1], a.frames, j[2], j[3], a.mode,
                        j[4] + [x for s in a.script for x in ('--script', str(Path(s).resolve()))]
-                       + [x for v in a.var for x in ('--var', v)])
+                       + [x for v in a.var for x in ('--var', v)], a.every)
         except subprocess.CalledProcessError as e:   # a hung or crashed run must not stop the others
             print(f'FAILED {j[0]}: exit {e.returncode}', file=sys.stderr)
 

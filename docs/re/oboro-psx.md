@@ -33,4 +33,4 @@ the cut lines were also searched as cp932 in every main.pak leaf, with no match)
   Leave them untranslated.
 - **English already shared:** s002/s004 (prologue) repeat S28_1/S28_2. Of 1233 shared lines, 1110 have the same
   English. The rest differ in style only (NDS shortened for the 2-row box), The two term mismatches
-  (オカルト研究会, 快盗ルパン) were settled in D14: Occult Research Society, Phantom Thief Lupin, both repos.
+  (オカルト研究会, 快盗ルパン) were settled in D14: Occult Research Club, Phantom Thief Lupin, both repos.

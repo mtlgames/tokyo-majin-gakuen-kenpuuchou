@@ -61,7 +61,7 @@ Speaker tags as the Japanese tag names them.
 | 佐久間猪三 | Izou Sakuma |  |
 | 真神学園 | Magami Academy |  |
 | 真神 | Magami |  |
-| オカルト研究会 | Occult Research Society | short 霊研/オカルト研 = Occult Club (D14) |
+| オカルト研究会 | Occult Research Club | short 霊研/オカルト研 = Occult Club (D14) |
 | 真神の快盗ルパン | Magami's Phantom Thief Lupin | Anko's nickname (D14) |
 | 新宿 | Shinjuku |  |
 | 旧校舎 | Old School Building |  |

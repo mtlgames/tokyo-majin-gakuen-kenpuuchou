@@ -83,7 +83,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   a combo into the picker; the target never confirms without the 2nd member on the field. Next: deploy both
   members (only Hiyuu + Kyouichi were placed in Old School B1) or bypass the target check, then play the cut-in
   with markers. arm9: 50 strings never read in any scene
-  (list in debug-tool.md); next: xref their code (pools in work/a9refs.txt) to a screen. NEW Japanese not extracted: music player (oboro_music) BGM titles 幕上げ～鬼道衆編, 音声/セリフ
+  (list in debug-tool.md); xref'd 2026-11-29 (debug-tool.md "arm9 leftovers, static"): 23 chapter names = an
+  unused chapter picker (MenuGraph) inside Synopsis, never drawn; save-error / scenario-data texts sit beside
+  POPUPnn ids (popup table shows instead?), corrupt saves boot silently as "no save". Left: decide (user) whether
+  to cap the rest at JP width. NEW Japanese not extracted: music player (oboro_music) BGM titles 幕上げ～鬼道衆編, 音声/セリフ
   labels, voice/line names. Was: a
   text export (id, group, jp, en) for `$SKILL/scripts/boxes.py` against docs/boxes.tsv. Synopsis: English comes
   out rotated (reads sideways); a horizontal hack or accept it is the user's call; (5) phase 6: translate the remaining 104 scripts and the new tables in

@@ -192,6 +192,18 @@ ending and the credits from a cold boot, each with a shot.
   `--script tools/debug/gridpoke.lua --var GRIDPOKES="11,8=02;13,8=03" --var BATTLE=0x023093FC` (partners
   round the enemy at (12,8)) and route `6 t126,135;60 -;6 t126,135;120 -;6 a;150 -;6 t126,79;60 -;6 t126,79;200 -;6 a;200 -;6 a;200 -;6 a;200 -;6 a;200 -`
   (Cancel, reopen, Combo, A on Sahasrara, A on the target) plays the cut-in (~f1100-1700; docs/boxes/combo.png).
+- **arm9 leftovers, static (2026-11-29):** chapter names 0x021781D8.. come only from getter switch 0x021465F0
+  (index 0..0x17), called once, from MenuGraph's redraw 0x02145CE4 (vtable 0x0217816C, name 0x02178158 "MenuGraph",
+  `%3d` + name, `－－－` when empty). Its input method 0x02145BE0: left/right step the chapter (+0x40, 1..+0x41),
+  up/down a 5-row cursor (+0x42). Built once, at 0x020FB9E4 inside screen factory 0x020F4644 (key 0xEE2C9350;
+  that screen builds ~12 widgets). Nearby formats `t_x_%d` / `x_%d`: maybe a dev graphics/chapter viewer.
+  Runtime: `scenes.py --all` + vtscan.lua VT=0x0217816C finds a MenuGraph object only in **synopsis** (step 15),
+  but with d-pad presses there its redraw 0x02145CE4 and the getter 0x021465F0 never run (`--debugger` exec
+  hooks, work/qa/syn_hook) and the bottom screen stays black: an unused chapter picker in the Synopsis screen.
+  Unchecked: Synopsis later in the story (more chapters, +0x41 > 1).
+  The Kitan episode grid is tile art, not these strings (marker run 2026-11-29). Save-error / "select scenario
+  data" strings sit beside POPUPnn ids in separate functions 0x0211A810.. (save screen code); a save with corrupt
+  slot data or header boots as "no save" with no message (work/states/corrupt2/3.dsv, 2026-11-29).
 - `tools/debug/strwatch.lua` logs the first read of each literal-pool word that points at an arm9 string
   (pools from a scan of arm9 for the string address). `scenes.py --all` with it: 旧校舎 0x02177E88 = Old School
   dialog label (f4135); 旧校舎 Ｂ%sＦ / 全ての敵を倒せ！ read at the dungeon battle start (pc 0x02097E4C) but the

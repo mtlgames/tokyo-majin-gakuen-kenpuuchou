@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase (skill translate-retro-game, mapped 2026-11-15):** slice (s002+s004+battle UI) is in **phase 8 QA**,
+- **Phase:** 6. Translate (whole game; phases 1-5 done, mapped to skill translate-retro-game 2026-11-15). The slice (s002+s004+battle UI) is in **phase 8 QA**,
   waiting on the user's playtest. The whole game is **phase 6 (translate)** with gaps left in phases 2, 4, 5:
   | # | Phase | State |
   |---|---|---|

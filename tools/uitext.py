@@ -58,5 +58,7 @@ def patch(p):
 
 
 def patch_arm9(data: bytearray):
+    for at, (ja, en) in load()['arm9'].items():   # D16: English no wider than the Japanese (bytes = width units)
+        assert len(encode(en)) <= len(ja.encode('cp932')), f'arm9 {at}: {en!r} is wider than {ja!r}'
     for at, (ja, en) in {**ARM9_EXTRA, **load()['arm9']}.items():
         put(data, int(at, 16) - 0x02000000, ja, en, f'arm9 {at}')

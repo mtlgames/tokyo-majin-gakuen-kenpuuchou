@@ -10,7 +10,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   | 2 | Debug tool | done 2026-11-28: warp.py reaches any scenario line and every chapter card (`--cards`); scenes.py + scenes.tsv (43 rows, `--all -j 4`) reach hub menus, shop, equip/skills, encyclopedia, Old School B1 and deep floors, story/battle/post-battle, main ending + staff roll, side-story ending + staff roll + New Game+, Oboro Kitan (gallery, quiz, fortune, settings, music, episode replay); dropped: a populated Biology Lab Load list (same slot screen as load_menu; tries hang) |
   | 3 | Identity | done: tests/test_pak.py `test_rom_roundtrip`, test_scenario `test_insert_noop_is_identical` |
   | 4 | Extract | done 2026-11-28: scenarios (106) + combo captions, chat, Old School cards/briefs, synopses, arm9 leftovers in script/ja (tools/combotext, chattext, fixedtext, arm9text; roundtrip tests); earlier: encyclopedia, items, skills, units. Not swept: Japanese inside other PAK menu modules (uitext.py covers the config ones) |
-  | 5 | Marker/width gate | in progress 2026-11-28: marker build `scenes.py --markers` (tools/markers.py: combo, chat, Old School, synopsis, one-row arm9); docs/boxes.tsv has dialogue, synopsis, Kitan greetings. Blocked: chat + combo need party members (warps have only the protagonist); Old School cards (0,17,96) screen not found. Pair-code pool extended (below). No text export / `boxes.py` gate yet |
+  | 5 | Marker/width gate | done 2026-11-29 (`boxes.py` 0 problems; arm9 capped, D16). Was in progress 2026-11-28: marker build `scenes.py --markers` (tools/markers.py: combo, chat, Old School, synopsis, one-row arm9); docs/boxes.tsv has dialogue, synopsis, Kitan greetings. Blocked: chat + combo need party members (warps have only the protagonist); Old School cards (0,17,96) screen not found. Pair-code pool extended (below). No text export / `boxes.py` gate yet |
   | 6 | Translate | 2/106 scripts (s002 1526/1527, s004 100); tables: items, goods, units, popups, skills, ui partly |
   | 7 | Insert/check | check.py green; no `romdiff.py` range check (tools/romdiff.py, tbl.py not copied) |
   | 8 | QA | tours + boxes.py, but no `qa_gate.py` manifest/verdicts, no `textcover.py` run |
@@ -85,8 +85,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   with markers. arm9: 50 strings never read in any scene
   (list in debug-tool.md); xref'd 2026-11-29 (debug-tool.md "arm9 leftovers, static"): 23 chapter names = an
   unused chapter picker (MenuGraph) inside Synopsis, never drawn; save-error / scenario-data texts sit beside
-  POPUPnn ids (popup table shows instead?), corrupt saves boot silently as "no save". Left: decide (user) whether
-  to cap the rest at JP width. NEW Japanese not extracted: music player (oboro_music) BGM titles 幕上げ～鬼道衆編, 音声/セリフ
+  POPUPnn ids (popup table shows instead?), corrupt saves boot silently as "no save". D16: capped at JP width
+  (uitext.patch_arm9 asserts); width gate clean 2026-11-29 (`boxes.py`: 0 problems) -> phase 6 can start. NEW Japanese not extracted: music player (oboro_music) BGM titles 幕上げ～鬼道衆編, 音声/セリフ
   labels, voice/line names. Was: a
   text export (id, group, jp, en) for `$SKILL/scripts/boxes.py` against docs/boxes.tsv. Synopsis: English comes
   out rotated (reads sideways); a horizontal hack or accept it is the user's call; (5) phase 6: translate the remaining 104 scripts and the new tables in

@@ -73,8 +73,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   cards/briefs measured 2026-11-29: they belong to the Kitan Old School place (Daigo) -> 螺旋洞, not on the
   Kitan map at our progress; reached with `scenes.py --markers --swap 9270c54e=0212a714 spiral_cave`
   (docs/re/debug-tool.md "Screens"); its list 第N問 and 旧校舎/真旧校舎/螺旋洞 yin-yang art are still Japanese;
-  add it to check.py once they pass. 2026-11-29 width gate (`boxes.py work/text.tsv docs/boxes.tsv`): only arm9 and
-  combo lack rows. combo: no protagonist+Kyouichi combo exists, so needs a later save with a combo pair. arm9 (52
+  add it to check.py once they pass. 2026-11-29 width gate (`boxes.py work/text.tsv docs/boxes.tsv`): only arm9
+  lacks a row. combo measured 2026-11-29: 21 cells (= screen width; docs/boxes/combo.png; route in debug-tool.md
+  "Combo formation rule", gridpoke.lua fakes the formation). arm9 (52
   strings): marker runs found none of them on screen (Old School entry panels are another, English table; load menu
   has no chapter names); usage of 旧校舎 B%sF, chapter names 0x021781C0.., %+3d％ unknown. `scenes.py --every N` =
   denser shots. D15 (user: keep hunting): roster poke + strwatch/readwatch in docs/re/debug-tool.md "Party

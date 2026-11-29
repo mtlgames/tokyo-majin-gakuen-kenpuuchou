@@ -175,6 +175,23 @@ ending and the credits from a cold boot, each with a shot.
   (Daigo not on the field: only Hiyuu + Kyouichi were deployed in the Old School B1 run) no cell confirms, so
   target cells come from the member formation too. Next: deploy both members (or find the target check in
   0x0208953C / the attack process 0x02088F80) to play the cut-in.
+- **Combo formation rule** (static read of 0x0208953C, 2026-11-29): for each of the 8 cells around the actor
+  (centre at battle+4 -> +0x32D0/+0x32D2) whose occupant is an enemy (0x02089D74: cell slot 1..11 = ally (1),
+  12..31 = enemy (2); slot from 0x02080C80(obj, x, y, 0)), 0x020895D4 checks the enemy's 4 orthogonal neighbours
+  for allies with char index (+0x50) <= 0x1A, state 0x0E (0x02073458) and not the actor's own side id
+  (0x02092DB8): count r4, mask r5 |= 1 << (char-1). Then it walks the combo table [r6+0x20], count [r6+0x24],
+  0x24-byte records (rec+0x18 = partner count, +0x1C/+0x20 member masks) and ORs matches into [battle+0xD0].
+  So: actor next to an enemy (diagonal ok), partner orthogonally next to the same enemy, and the combo in the
+  table (filled by 0x020B1940 from houjin.bin, which our warps never call: maybe empty there).
+  Runtime (tools/debug/hojinlog.lua, `--debugger`): the table is full in the Old School run (38 records, rec+1 =
+  combo id, mask bit = char id - 1 in canon order: 0 Hiyuu, 1 Kyouichi, 3 Daigo, 5 Umon). Combo 11 Sahasrara =
+  0x0B (Hiyuu + Kyouichi + Daigo). Grid = [battle+4]+0xB5A + y*35 + x (slot; 0x20/0x21 = walls);
+  tools/debug/griddump.lua prints it. **Cut-in reached 2026-11-29**: work/os_pick4_route.txt (oldschool route,
+  pick Hiyuu (extra A), Kyouichi, Umon, Daigo; slots 01-04 = Hiyuu, Kyouichi, Daigo, Umon) -> state
+  work/states/os_pick4.dst (Hiyuu's menu, battle 0x023093FC); then
+  `--script tools/debug/gridpoke.lua --var GRIDPOKES="11,8=02;13,8=03" --var BATTLE=0x023093FC` (partners
+  round the enemy at (12,8)) and route `6 t126,135;60 -;6 t126,135;120 -;6 a;150 -;6 t126,79;60 -;6 t126,79;200 -;6 a;200 -;6 a;200 -;6 a;200 -;6 a;200 -`
+  (Cancel, reopen, Combo, A on Sahasrara, A on the target) plays the cut-in (~f1100-1700; docs/boxes/combo.png).
 - `tools/debug/strwatch.lua` logs the first read of each literal-pool word that points at an arm9 string
   (pools from a scan of arm9 for the string address). `scenes.py --all` with it: 旧校舎 0x02177E88 = Old School
   dialog label (f4135); 旧校舎 Ｂ%sＦ / 全ての敵を倒せ！ read at the dungeon battle start (pc 0x02097E4C) but the

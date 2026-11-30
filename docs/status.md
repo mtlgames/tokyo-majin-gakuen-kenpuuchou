@@ -2,7 +2,19 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert/fit/check: next (phase 6 done 2026-12-01).
+- **Phase:** 8. QA in the emulator: next (phase 7 done 2026-12-01).
+- **Phase 7 done (2026-12-01):** build.py now ends with `tools/romcheck.py` (fails the build): only main.pak and
+  arm9 change; arm9 main bytes only inside logged writes (build/arm9_writes.txt via namehack.log_write, overlaps
+  assert; plus ndspy's module params for the hook block), pak tree/flags unchanged, changed leaves only under
+  romcheck.ALLOWED dirs (each with its owner). Width gate `boxes.py work/text.tsv docs/boxes.tsv` 0 problems
+  (after `tools/textexport.py`), validate + batch lint (`batches.py check ... --current`, now in check.py) clean.
+  Build 2026-12-01 2f442fd1b363fc0bb757ee8bd602559d297d140c, smoke ok. Gate gaps: romcheck checks where bytes
+  change, not that table text renders; that is phase 8 (tours, qa_gate, textcover, inkbox, stress saves).
+  `tools/storyminors.py` copies story-pass Minors into docs/polish.md (not run yet; run before phase 9).
+  Note: work/bisect.py shadows the stdlib `bisect` for scripts run from work/: keep scratch scripts elsewhere.
+  **Next (phase 8):** qa_gate manifest over warp tours of all scripts (`warp.py`, `boxes.py` crops) and
+  scenes.py `--all`; visual-QA verdicts via review_agent.py (claude); textcover.py; graphics-text cold-boot shots
+  (chapter cards `warp.py --cards`, game over, credits); inkbox on choice/centred boxes; stress saves.
 - **Phase 6 done (2026-12-01):** story pass 61/61 chapters ok/fixed (`qa_gate.py check work/qa/story/manifest.tsv
   work/qa/story/verdicts` exits 0; reports work/qa/story/reports, fixes in verdicts/zz_fixed_2026-12-01.tsv);
   reviewer pass on the 718 new lines (work/review/new_*.report.md) and on chat/combo (work/review/tables/*.report.md:
@@ -12,7 +24,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   build, so run build.py before committing table edits.
   Still untranslated (carry into phase 7/8): synopsis (22, PS1 English in S0x_A.json; waits on the vertical display
   question), Oboro music titles (not extracted), translator UNSURE lines s040-0677, s046-0353, s074-1583, s090-0115,
-  s170-0745 (dev notes/fragments). **Next (phase 7):** romdiff range check, width/overflow lint over all tables.
+  s170-0745 (dev notes/fragments).
 - **Phase 6 history:** owner override: reuse the PS1 English (../tokyo-majin-gakuen-kenpuuchou-psx, Oboro
   Kitan ../tokyo-majin-gakuen-oboro-kitan-en), translate only what it lacks. `tools/tm.py fill` put PS1 English on
   ~57k lines; 4 translator agents did the other 718 (work/tl/b001-b075, merged; column 6 = closest PS1 English).

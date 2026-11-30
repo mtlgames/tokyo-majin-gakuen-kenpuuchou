@@ -40,6 +40,8 @@ def put(buf: bytearray, o: int, ja: str, en: str, where: str):
             assert len(b) == len(a.encode('cp932')), f'{where}: row {b!r} is not {len(a)} cells'
     room = (end + 4) // 4 * 4 - o
     assert len(new) < room, f'{where}: {en!r} is {len(new)} bytes, room {room}'
+    from namehack import log_write
+    log_write(buf, o, room, f'uitext {where}')
     buf[o:o + room] = new.ljust(room, b'\0')
 
 

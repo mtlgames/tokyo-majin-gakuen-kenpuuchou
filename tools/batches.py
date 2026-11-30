@@ -31,6 +31,7 @@ VAR = re.compile(r'\{(?:pr\d+|pm|pn|pa)\}')
 KANJI = re.compile(r'[一-鿿々ヶ]+')
 KATA = re.compile(r'[゠-ヿー・]+')
 HIRA = re.compile(r'[぀-ゟ]+')
+KANA_RUBY = re.compile(r'[一-鿿々ヶ]+《([぀-ゟー゛゜]+)》')   # kanji《hiragana》 = ruby reading
 # honorific after a name in the Japanese -> what the English must show (glossary rulings D3/D7)
 HONORIFIC = [(r'さん|サン', '-san'), (r'くん|クン|君', '-kun'), (r'ちゃん|チャン', '-chan'), (r'先輩|センパイ', 'senpai'),
              (r'先生|せんせ[いー]?|センセ[イー]?', 'sensei')]
@@ -250,7 +251,10 @@ def check(name, current=False):
         except ValueError as e:
             errs.append(str(e))
         jp = re.sub(r'¦[^«]*«([^»]*)»', r'\1', m['jp'])     # ruby: the reading is what is said (学園«がっこう»)
+        jp = KANA_RUBY.sub(r'\1', jp)                        # 岩角《こいつ》: said as "this guy"
         for a, e in names:
+            if a not in jp:
+                continue        # also spares the honorific regexes below (compiling them per term took ~1 min)
             if a in jp and any(a != b and a in b and b in jp for b, _ in names):
                 continue        # 鬼道 inside 鬼道衆: the longer term is checked instead
             if a in jp and not any(x.lower() in en.lower() for x in e.split(' / ')) and term_in(a, jp):

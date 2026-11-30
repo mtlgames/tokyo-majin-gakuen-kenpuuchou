@@ -1243,17 +1243,42 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
     return bytes(blob), syms
 
 
+ARM9 = {'buf': None, 'writes': []}      # write log of the arm9 main section: (offset, length, by)
+
+
+def log_write(buf, o: int, n: int, by: str):
+    """Record a write into the arm9 buffer (other buffers pass through); two writes may not overlap. patch_arm9 then
+    fails on any changed byte no write covers (pipeline §Checks: write log)."""
+    if buf is not ARM9['buf']:
+        return
+    for s, m, b in ARM9['writes']:
+        assert o + n <= s or s + m <= o, f'arm9 write {o + 0x02000000:#x}+{n} ({by}) overlaps {s + 0x02000000:#x}+{m} ({b})'
+    ARM9['writes'].append((o, n, by))
+
+
 def _word(data: bytearray, addr: int, value: int, expect: int):
     o = addr - 0x02000000
     old = struct.unpack_from('<I', data, o)[0]
     assert old == expect, f'{addr:#x}: {old:#x} != {expect:#x}'
+    log_write(data, o, 4, 'word')
     struct.pack_into('<I', data, o, value)
 
 
 def _code(data: bytearray, addr: int, new: bytes, expect: bytes):
     o = addr - 0x02000000
     assert bytes(data[o:o + len(expect)]) == expect, f'{addr:#x}: unexpected code'
+    log_write(data, o, len(new), 'code')
     data[o:o + len(new)] = new
+
+
+def check_writes(orig: bytes, data: bytes):
+    """Every changed arm9 byte lies inside a logged write. Returns the log as text lines."""
+    cover = bytearray(len(data))
+    for o, n, _ in ARM9['writes']:
+        cover[o:o + n] = b'\1' * n
+    bad = [i for i in range(len(orig)) if orig[i] != data[i] and not cover[i]]
+    assert not bad, f'{len(bad)} arm9 bytes changed with no logged write, first {bad[0] + 0x02000000:#x}'
+    return [f'{o + 0x02000000:08X} {n} {by}' for o, n, by in sorted(ARM9['writes'])]
 
 
 def patch_arm9(rom):
@@ -1261,6 +1286,7 @@ def patch_arm9(rom):
     a9 = rom.loadArm9()
     main = next(s for s in a9.sections if s.ramAddress == 0x02000000)
     data = bytearray(main.data)
+    ARM9.update(buf=data, writes=[])
     # The blob gets its own autoload block at the start of the main arena, and the arena starts after it. It used
     # to sit in free ITCM, but the ITCM arena (0x01FF8920..) is the ending movie's work area: after the credits the
     # hooks ran overwritten code and the game crashed. do_autoload (0x02000A1C) cleans/invalidates the caches per
@@ -1371,12 +1397,14 @@ def patch_arm9(rom):
             p = ptr - 0x02000000
             ja = bytes(data[p:data.index(b'\0', p)]).decode('cp932')
             if ja in FORMS:
+                log_write(data, o, 4, 'honorific form')
                 struct.pack_into('<I', data, o, s['forms'] + off[FORMS[ja]])
                 n += 1
             else:
                 assert ja == '%s', ja
     assert n == 46, n          # every non-%s format in 0x02171A34.. is referenced once from these pools
 
+    ARM9['log'] = check_writes(main.data, data)
     main.data = bytes(data)
     rom.arm9 = a9.save(compress=False)
     return s

@@ -121,11 +121,15 @@ def main():
     namehack.patch_arm9(rom)
     rom.setFileByName('main.pak', pak.build(p))
     OUT.mkdir(exist_ok=True)
+    (OUT / 'arm9_writes.txt').write_text('\n'.join(namehack.ARM9['log']) + '\n', 'utf-8')
     out = OUT / 'tmgk-en.nds'
     rom.saveToFile(str(out))
     subprocess.run(['xdelta3', '-e', '-f', '-s', str(rom_path()), str(out),
                     str(OUT / 'tmgk-en.xdelta')], check=True)
     print('wrote', out)
+    import romcheck
+    if romcheck.main():
+        raise SystemExit('romcheck failed: the build changed bytes outside the allowed ranges')
 
 
 if __name__ == '__main__':

@@ -3,7 +3,7 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `<SKILL_DIR>/SKILL.md`; `$SKILL` = the directory holding its SKILL.md, for the plugin `~/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game`). Read it before ROM, text or QA work.
 
 ## Commands (run from repo root; venv has ndspy + Pillow + keystone, no pytest)
-- Build:    `.venv/Scripts/python -X utf8 tools/build.py` -> build/tmgk-en.nds + build/tmgk-en.xdelta (checks the dump against `rom.sha1` first; needs xdelta3 on PATH, scoop)
+- Build:    `.venv/Scripts/python -X utf8 tools/build.py` -> build/tmgk-en.nds + build/tmgk-en.xdelta (checks the dump against `rom.sha1` first, ends with tools/romcheck.py range check; needs xdelta3 on PATH, scoop)
 - Check:    `.venv/Scripts/python -X utf8 tools/check.py` (tests + validate, ~17 s; the pre-commit hook tools/hooks/pre-commit runs this; after cloning: `git config core.hooksPath tools/hooks`). Gotchas for the skill: `docs/skill-gotchas.md`
 - Validate: `.venv/Scripts/python -X utf8 tools/validate.py` (script/en vs script/ja + glossary: tokens, speakers, unsupported chars, row overflow)
 - Extract:  `.venv/Scripts/python -X utf8 tools/scenario.py extract` (writes script/ja, 106 scripts)

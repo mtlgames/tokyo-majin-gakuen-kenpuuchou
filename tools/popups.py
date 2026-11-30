@@ -32,6 +32,8 @@ def put(buf: bytearray, o: int, en: dict, used: set):
     room = (end + 4) // 4 * 4 - o                  # bytes incl. the NUL
     new = encode(en[ja])
     assert len(new) < room, f'{en[ja]!r}: {len(new)} bytes >= {room}'
+    from namehack import log_write
+    log_write(buf, o, room, 'popups')
     buf[o:o + room] = new.ljust(room, b'\0')
     used.add(ja)
 

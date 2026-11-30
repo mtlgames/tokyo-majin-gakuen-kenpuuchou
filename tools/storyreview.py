@@ -24,6 +24,19 @@ file below, in passes. End with the brief's report; its Assessment must start wi
 
 Story file: work/qa/story/chapters/{id}.txt
 """
+RECHECK = """
+This file changed after an earlier review (work/qa/story/old/reports/{id}.md). Review it in full as above, and also
+say under each of that review's Important findings below whether the current text fixes it (an unfixed one stays
+Important):
+{imp}
+"""
+
+
+def old_important(i):
+    """The Important section of the report the chapter had before its fix, or None."""
+    f = STORY / 'old/reports' / f'{i}.md'
+    m = f.exists() and re.search(r'#+\s*Important\s*\n(.*?)(?=\n#+\s)', f.read_text('utf-8'), re.S)
+    return m.group(1).strip() if m and m.group(1).strip().lower().rstrip('.') != 'none' else None
 
 
 def todo():
@@ -41,7 +54,8 @@ def verdict(report):
 def run(i, agent):
     rep = STORY / 'reports' / f'{i}.md'
     r = subprocess.run([sys.executable, '-X', 'utf8', f'{SKILL}/scripts/review_agent.py', agent, '--out', str(rep)],
-                       input=PROMPT.format(id=i), capture_output=True, text=True, encoding='utf-8', cwd=ROOT)
+                       input=PROMPT.format(id=i) + (RECHECK.format(id=i, imp=imp) if (imp := old_important(i)) else ''),
+                       capture_output=True, text=True, encoding='utf-8', cwd=ROOT)
     if r.returncode or not rep.exists():
         return i, 'failed', r.stderr[-300:]
     v = verdict(rep.read_text('utf-8'))

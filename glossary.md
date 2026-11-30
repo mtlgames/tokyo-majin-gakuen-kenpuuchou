@@ -339,7 +339,7 @@ Speaker tags as the Japanese tag names them.
 | 新宿 | Shinjuku |  |
 | 旧校舎 | Old School Building |  |
 | 《力》 | <Power> |  |
-| 鬼道 | Kidou (Demon Path) |  |
+| 鬼道 | Kidou | gloss "Kidou (Demon Path)" on first use only (polish.md); a kanji《hiragana》 ruby reading overrides any term (岩角《こいつ》 = "this guy") |
 | 龍脈 | Dragon Vein |  |
 | 先生 | -sensei | マリア先生 / マリアせんせ = Maria-sensei; bare せんせ = sensei; never Ms./Mr./teach |
 | 愛 | Love |  |

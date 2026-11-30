@@ -94,11 +94,14 @@ def patch_arm9(data: bytearray):
     assert not set(TRIPLES.values()) & set(glyphs.PAIRS.values()), 'a later pair took a shi/chi code'
     t = table()
     assert len(t) == 47 * 9
+    from namehack import log_write
+    log_write(data, o, len(t), 'birthplace table')
     data[o:o + len(t)] = t
     # screen default (0x020E1C68..): obj+0xA6.. = '~' 東 京 都 from three literal-pool words
     for addr, old, ch in zip(DEFAULT_LITS, '東京都', entry('Tokyo').decode('cp932')[1:]):
         a = addr - 0x02000000
         assert int.from_bytes(data[a:a + 4], 'little') == ord(old), hex(addr)
+        log_write(data, a, 4, 'birthplace default')
         data[a:a + 4] = ord(ch).to_bytes(4, 'little')
 
 

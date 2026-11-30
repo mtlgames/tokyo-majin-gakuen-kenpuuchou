@@ -58,7 +58,10 @@ def patch(p):
 
 
 def patch_arm9(data: bytearray):
+    import arm9text                                # D16 covers the unmeasured leftovers (script/ja/arm9.json) only
+    leftovers = {int(a, 16) for a in json.loads(arm9text.JA.read_text('utf-8'))}
     for at, (ja, en) in load()['arm9'].items():   # D16: English no wider than the Japanese (bytes = width units)
-        assert len(encode(en)) <= len(ja.encode('cp932')), f'arm9 {at}: {en!r} is wider than {ja!r}'
+        assert int(at, 16) not in leftovers or len(encode(en)) <= len(ja.encode('cp932')), \
+            f'arm9 {at}: {en!r} is wider than {ja!r}'
     for at, (ja, en) in {**ARM9_EXTRA, **load()['arm9']}.items():
         put(data, int(at, 16) - 0x02000000, ja, en, f'arm9 {at}')

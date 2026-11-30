@@ -74,16 +74,24 @@ SPARE = []                      # font kanji no Japanese text uses (build.spare_
 KEEP_FREE = 64                  # last free POOL codes stay for namehack's scratch glyphs (= namehack.SCRATCH)
 
 
+TAKEN = set()                   # codes claimed outside PAIRS (birthplace shi/chi triples)
+
+
 def reset():
     PAIRS.clear()
+    TAKEN.clear()
+
+
+def free_codes():
+    """Pair codes in allocation order: POOL, then SPARE, then the last KEEP_FREE pool codes."""
+    free = [c for c in POOL if ord(c) not in RESERVED]
+    return free[:-KEEP_FREE] + SPARE + free[-KEEP_FREE:]
 
 
 def pair_code(pair: str) -> str:
     if pair not in PAIRS:
-        used = set(PAIRS.values())
-        free = [c for c in POOL if ord(c) not in RESERVED]
-        order = free[:-KEEP_FREE] + SPARE + free[-KEEP_FREE:]   # same codes as before until the pool runs short
-        PAIRS[pair] = next(c for c in order if c not in used)
+        used = set(PAIRS.values()) | TAKEN
+        PAIRS[pair] = next(c for c in free_codes() if c not in used)   # same codes as before until the pool runs short
     return PAIRS[pair]
 
 

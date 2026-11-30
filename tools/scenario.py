@@ -18,9 +18,12 @@ import pak
 SCRIPTS = (1, 10)
 ROW_PX = 21 * glyphs.FW_PX     # widest Japanese row is 21 full-width columns, tag included
 MAX_ROWS = 2                   # box shows 2 rows; a 3rd scrolls the first away (spike, 2026-10-08)
+MAX_PAGES = 3                  # longer English goes on extra pages (D17); 3 x 2 rows
 CAPTION_PX = 14 * glyphs.FW_PX # caption box (caption.py): longest Japanese caption is 14 cells
 TAG_EXTRA_PX = 24              # '[ ' and ' ]' as half-width ASCII; confirmed in the Task 7 spike
 FW_SPACE = '　'
+CENTRE = '♀'                   # starts boxless narration (s138 etc.); the Japanese centres rows in 20 cells
+CENTRE_PX = 20 * glyphs.FW_PX
 TAG = re.compile(r'\[ (.*?) \]')
 END = re.compile(r'(wc_?|w\d+c|w|c)$')       # bare w / c also occur (rare)
 RUBY = re.compile(r'l([^(]+)\(([^)]*)\)')
@@ -97,16 +100,25 @@ def encode(m: Message, en: str, speakers: dict) -> list:
         indent = (FW_SPACE * (tag_px // glyphs.FW_PX)).encode('cp932')
         if tag_px % glyphs.FW_PX:
             indent += glyphs.pair_code(' ' + glyphs.PAD).encode('cp932')
+    centred = m.text.startswith(CENTRE)
     try:
-        rows = glyphs.wrap(en, ROW_PX - tag_px)
+        rows = glyphs.wrap(en, CENTRE_PX - 2 * glyphs.FW_PX if centred else ROW_PX - tag_px)   # JP rows <= 18 cells
     except ValueError as e:
         raise ValueError(f'{m.id}: {e}') from None
-    if len(rows) > MAX_ROWS:
-        raise ValueError(f'{m.id}: needs {len(rows)} rows, box holds {MAX_ROWS}')
+    if len(rows) > MAX_ROWS * MAX_PAGES:
+        raise ValueError(f'{m.id}: needs {len(rows)} rows, {MAX_PAGES} pages hold {MAX_ROWS * MAX_PAGES}')
+    if len(rows) > MAX_ROWS and not re.fullmatch(r'wc_?|w\d+c', m.end):
+        raise ValueError(f'{m.id}: needs {len(rows)} rows, box holds {MAX_ROWS} (end {m.end!r} cannot page)')
+    page_end = m.end.encode() if re.fullmatch(r'w\d+c', m.end) else b'wc'    # timed pages keep their timer
     out = []
     for k, row in enumerate(rows):
-        head = tag if k == 0 else indent
-        tail = b'r' if k < len(rows) - 1 else (m.end + m.eol).encode()
+        # extra page (D17): each 2 rows close with wc and the next page starts a new message with the same tag
+        head = tag if k % MAX_ROWS == 0 else indent
+        if centred:     # boxless narration: ♀ (no width) opens each page, full-width spaces centre each row
+            pad = FW_SPACE * ((CENTRE_PX - glyphs.width(row)) // 2 // glyphs.FW_PX)
+            head = ((CENTRE if k % MAX_ROWS == 0 else '') + pad).encode('cp932')
+        last = k == len(rows) - 1
+        tail = (m.end + m.eol).encode() if last else page_end if k % MAX_ROWS == MAX_ROWS - 1 else b'r'
         out.append(head + glyphs.encode(row) + tail)
     return out
 

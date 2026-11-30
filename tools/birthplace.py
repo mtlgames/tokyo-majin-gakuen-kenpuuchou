@@ -80,8 +80,9 @@ def patch_pak(p):
     for pr in pairs():
         glyphs.pair_code(pr)
     used = set(glyphs.PAIRS.values()) | set(namehack.SCRATCH_CODES)
-    free = (c for c in glyphs.POOL if ord(c) not in glyphs.RESERVED and c not in used)
+    free = (c for c in glyphs.free_codes() if c not in used)
     TRIPLES.update({k: next(free) for k in TRIPLE_ROWS})
+    glyphs.TAKEN.update(TRIPLES.values())           # later pairs skip them
     old = pak.read(p, GRID)
     assert old.count(b'\n') == 12, 'birthplace grid moved'
     pak.write(p, GRID, grid())

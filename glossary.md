@@ -615,3 +615,14 @@ Speaker tags as the Japanese tag names them.
 | 静姫 | Princess Shizu |  |
 | 霊銃 | spirit gun |  |
 | 若《わか》 (Kidoushuu's lord) | the young lord |  |
+| 五色の方陣 | Five-Color formation | chat |
+| 八つ橋 | yatsuhashi |  |
+| 飛水流 | the Hisui clan | Hisui-ryuu where a school name is needed |
+| 御神体 | sacred object |  |
+| 陰陽五行の大極 | the Great Pole of Yin-Yang | combo chant |
+| 呪言降霊陣 | Cursed Word Seance Circle | combo |
+| 六芒魔法陣 | Hexagram Magic Circle | combo |
+| 黒帝水龍印 / 赤帝火龍符 | Black Emperor Water Dragon Seal / Red Emperor Fire Dragon Charm | combo |
+| エロイムエッサイム | Eloim Essaim |  |
+| 火之迦具土 | Kagutsuchi |  |
+| 仁義礼智忠信孝悌 (Satomi virtues, combo) | Benevolence, Justice, Courtesy, Wisdom, Loyalty, Faith, Piety, Brotherhood |  |

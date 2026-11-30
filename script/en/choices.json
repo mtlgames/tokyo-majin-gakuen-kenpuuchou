@@ -866,7 +866,6 @@
   "416": "Tell her",
   "456": "Don't tell her",
   "548": "Go to the hospital together",
-  "588": "Go to Narutaki's dojo alone",
   "696": "I want to be stronger",
   "736": "I don't want to be stronger",
   "828": "I have",
@@ -874,7 +873,8 @@
   "1106": "It's true",
   "1146": "It's a lie",
   "1422": "I'm transferring",
-  "1462": "I'm not transferring"
+  "1462": "I'm not transferring",
+  "588": "Go to Narutaki's dojo alone"
  },
  "s155": {
   "7154": "2F",
@@ -898,11 +898,11 @@
  },
  "s161": {
   "120": "I study Japanese dance.",
-  "160": "Nothing in particular...",
   "248": "Go with them",
   "288": "Don't go with them",
   "376": "Tell her",
-  "416": "Don't tell her"
+  "416": "Don't tell her",
+  "160": "Nothing in particular..."
  },
  "s163": {
   "48": "......",
@@ -911,7 +911,6 @@
  "s167": {
   "198": "Accept the ticket",
   "238": "Refuse the ticket",
-  "366": "Not really...",
   "326": "Sometimes... I do feel that way.",
   "454": "You want to hear it?",
   "494": "......",
@@ -921,7 +920,8 @@
   "750": "Actually...",
   "838": "Go look for Tachibana-san",
   "878": "What good would going to look do?",
-  "966": "I'll go look for Tachibana-san"
+  "966": "I'll go look for Tachibana-san",
+  "366": "Not really..."
  },
  "s171": {
   "144": "No...",
@@ -935,11 +935,11 @@
  },
  "s175": {
   "142": "The season of hellos and goodbyes",
+  "358": "Yeah",
   "102": "Kyouichi-senpai's big day!",
   "230": "Understood",
   "270": "Um...",
-  "398": "Ah, no...",
-  "358": "Yeah"
+  "398": "Ah, no..."
  },
  "s177": {
   "90": "Kiss her",
@@ -1133,7 +1133,6 @@
   "7772": "Ash Storm",
   "7812": "Big Bang Attack",
   "7952": "Blizzard Hail",
-  "7992": "Rosenkreuz",
   "8032": "Blast Touch",
   "8148": "Misa Urami",
   "8188": "Arisa Fujisaki",
@@ -1157,7 +1156,8 @@
   "9356": "Miso ramen",
   "9396": "Salt ramen",
   "9436": "Kalbi ramen",
-  "9476": "He hates ramen"
+  "9476": "He hates ramen",
+  "7992": "Rosenkreuz"
  },
  "s207": {
   "978": "Yuange",
@@ -1238,7 +1238,6 @@
   "5788": "Suikaku",
   "5928": "Sentai",
   "5968": "Burning Friendship",
-  "6008": "Hymn of the Cosmos",
   "6048": "Heroes of Justice",
   "6088": "Indomitable Spirit",
   "6252": "Toshima Ward Abandoned Factory",
@@ -1290,7 +1289,8 @@
   "9240": "3:00",
   "9280": "10:00",
   "9320": "12:00",
-  "9360": "8:00"
+  "9360": "8:00",
+  "6008": "Hymn of the Cosmos"
  },
  "s209": {
   "864": "Blue in summer, red in winter",

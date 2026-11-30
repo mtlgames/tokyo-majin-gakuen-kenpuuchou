@@ -1,4 +1,4 @@
-# Story reviewer brief - Tokyo Majin Gakuen Kenpuuchou (PS1)
+# Story reviewer brief - Tokyo Majin Gakuen Kenpuuchou (NDS)
 
 You read one chapter of a JP->English fan translation straight through, in story order, the way a player
 meets it. Per-batch reviewers already judged single lines with +-2 lines of context; your job is what they can't see.
@@ -28,11 +28,14 @@ Each: `id - JP gist - problem - suggested EN`.
 `ok` (no Critical/Important) | `issue` - one sentence why. The controller writes this word into the chapter's verdict.
 
 ## This game
-- Chapter files: `work/qa/story/chapters/Sxx[-n].txt` (written by `tools/story.py`). A chapter over ~160 KB is
-  split into parts; judge your part, reading the previous part's tail only if a line needs it.
-- `(recap)` = the chapter's "story so far" screen; `(caption)` = scene captions. Choice menus and TALK chats are
-  appendices, not in story order. Lines in one part may be alternative branches (a choice's replies): don't flag a
-  repeat or a jump between two replies as a continuity break.
+- Story files: `work/qa/story/chapters/sNNN[-sMMM][-n].txt` (written by `tools/story.py`): consecutive NDS
+  scenario scripts in story order; a script over ~160 KB is split into parts; judge your part, reading the previous
+  part's tail only if a line needs it.
+- NDS port of the PS1 game: lines marked `>>*` were written for the NDS port; the others reuse the PS1 English,
+  which already had many story-pass rounds. Read everything, but focus on the `>>*` lines and the seams where they
+  meet PS1 lines (does the new line read on, same voice, same names); flag a PS1 line only for a real break.
+- `(caption)` = scene captions, `(narration)` = narration. Lines in one script may be alternative branches (a
+  choice's replies): don't flag a repeat or a jump between two replies as a continuity break.
 - English line breaks are shown as ` / `; they are box rows set by the build, not your concern.
 - Names: given name first, honorifics kept (-kun, -san, -senpai, -sensei). Hero's default name 緋勇龍麻 = Tatsuma
   Hiyuu.

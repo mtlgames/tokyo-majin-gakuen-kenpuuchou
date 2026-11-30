@@ -1,6 +1,7 @@
-"""Fill the NDS tables from the PS1 translations (per-game override, D17): chat, combo captions, choice words.
+"""Fill the NDS tables from the PS1 translations (per-game override, D17): chat, combo captions, choice words,
+Old School cards/briefs.
 
-    python -X utf8 tools/tmtables.py [--dry]    # writes script/en/{chat,combo,choices}.json (never overwrites),
+    python -X utf8 tools/tmtables.py [--dry]    # writes script/en/{chat,combo,choices,oldschool,briefs}.json (never overwrites),
                                                 # and work/tl/tables_todo.json: entries with no PS1 match or no fit
 Sources: ../tokyo-majin-gakuen-kenpuuchou-psx/script/{ja,en}/{TALK,COMBO,CHOICE}.json and the Oboro Kitan repo's
 COMBO/CHOICE. Matching is on tm.loose() Japanese (chat: speaker too); English must fit the NDS field.
@@ -114,10 +115,39 @@ def fill_choices(todo):
     return out
 
 
+def fill_fixed(name, todo):
+    """Old School cards/briefs (fixedtext) row by row from the Oboro repo's TRIAL.json (line-aligned ja/en)."""
+    import fixedtext
+    cells_per_row = fixedtext.TABLES[name][1]
+    ja_t = json.loads((tm.OBORO / 'script/ja/TRIAL.json').read_text('utf-8'))
+    en_t = json.loads((tm.OBORO / 'script/en/TRIAL.json').read_text('utf-8'))
+    mem = {}
+    for m in ja_t:
+        for a, b in zip(m['text'].split('\n'), en_t[m['id']].split('\n'), strict=True):
+            if a.strip(FW):
+                mem.setdefault(tm.loose(a.strip(FW)), b.strip())
+    out = {}
+    for k, rec in json.loads((ROOT / 'script/ja' / f'{name}.json').read_text('utf-8')).items():
+        rows, ok = [], True
+        for row in rec['text'].split('\n'):
+            body = row.lstrip(FW)
+            e = mem.get(tm.loose(body)) if body else ''
+            if e is None or cells(e) > cells_per_row:
+                ok = False
+                break
+            rows.append(FW * ((cells_per_row - cells(e)) // 2) + e if row != body else e)  # centred rows stay centred
+        if ok:
+            out[k] = {'text': '\n'.join(rows)}
+        else:
+            todo[name].append(k)
+    return out
+
+
 def main(dry):
     sp = validate.speakers()
     todo = collections.defaultdict(list)
-    new = {'chat': fill_chat(sp, todo), 'combo': fill_combo(sp, todo), 'choices': fill_choices(todo)}
+    new = {'chat': fill_chat(sp, todo), 'combo': fill_combo(sp, todo), 'choices': fill_choices(todo),
+           'oldschool': fill_fixed('oldschool', todo), 'briefs': fill_fixed('briefs', todo)}
     for name, add in new.items():
         f = ROOT / 'script/en' / f'{name}.json'
         old = json.loads(f.read_text('utf-8')) if f.exists() else {}

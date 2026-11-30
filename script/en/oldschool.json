@@ -1,0 +1,137 @@
+{
+ "000": {
+  "text": "　　　　　\"Training\"\nCast: Kyouichi\n\nPlace: Old School Building Cave\nLimit: 1 turn\n\n\n　　　Defeat all enemies\n\n　　　　　　\"Flash\""
+ },
+ "001": {
+  "text": "Cast: Umon\n\nPlace: Shibuya Ward, Back Alley\nLimit: 1 turn\n\n\n　　　Defeat all enemies\n\n　　　　　　\"Ambush\"\nCast: Kisaragi, Murasame"
+ },
+ "002": {
+  "text": "\nPlace: Kabukichou Back Alley\nLimit: 1 turn\n\n\n　　　Defeat all enemies\n\n　　　　　\"Punishment\"\nCast: Fujisaki\n"
+ },
+ "003": {
+  "text": "Place: Shinjuku Ward, Back Alley\nLimit: 1 turn\n\n\n　　　Defeat all enemies\n\n　　　　　\"Nightmare\"\nCast: Komaki\n\nPlace: Desert of Dreams"
+ },
+ "004": {
+  "text": "Limit: 10 turns\n\n\n　　　　Defeat the doll\n\n　　　　\"Twisted Love\"\nCast: Misato, Komaki\n\nPlace: Shinjuku Ward, Back Alley\nLimit: None"
+ },
+ "005": {
+  "text": "\n\n　　Without losing an ally,\n　　　defeat all enemies\n　　\"Those Who Bear Shadows\"\nCast: Hirasaka, Mibu\n\nPlace: Shinjuku Central Park\nLimit: None\n"
+ },
+ "006": {
+  "text": "\n　　Without losing an ally,\n　　　defeat all enemies\n　　　　\"Counterattack\"\nCast: Kyouichi, Misato, Komaki,\n\nPlace: East Ikebukuro Park\nLimit: 1 turn\n\n"
+ },
+ "007": {
+  "text": "　　　Defeat all enemies\n\n　　\"Pretty Roses Have...\"\nCast: Takamizawa, Fujisaki,\n\nPlace: Shinjuku Central Park\nLimit: None\n\n\n　　Without losing an ally,"
+ },
+ "008": {
+  "text": "　　　defeat all enemies\n　　　　　\"An Instant\"\nCast: Kisaragi, Mibu\n\nPlace: Old School Building Cave\nLimit: 1 turn\n\n\n　　Without losing an ally,\n　　　defeat all enemies"
+ },
+ "009": {
+  "text": "　　　　　\"Phantom\"\nCast: Ryuu\n\nPlace: Shinjuku Central Park\nLimit: None\n\n\n　　Defeat the real Tanaka\n\n　　　\"Worst Timing...\""
+ },
+ "010": {
+  "text": "Cast: Alan, Ryuu\n\nPlace: Shinjuku Ward, Back Alley\nLimit: 3 turns\n\n\n　　Without losing an ally,\n　　　defeat all enemies\n　　　\"The Weak of Heart\"\nCast: Daigo"
+ },
+ "011": {
+  "text": "\nPlace: Wrestling Club\nLimit: None\n\n\n　　　Defeat all enemies\n\n　　\"Misa-chan's Experiment\"\nCast: Urami\n"
+ },
+ "012": {
+  "text": "Place: Magami Academy Rooftop\nLimit: 10 turns\n\n\n　　　Defeat all enemies\n\n　　　\"Surprise Attack\"\nCast: Misato, Marie\n\nPlace: Shinjuku Ward, Back Alley"
+ },
+ "013": {
+  "text": "Limit: None\n\n\nWithout losing an ally,\nmove Misato to the lit square\n　　　　　　\"Crisis\"\nCast: Kyouichi, Misato, Komaki,\n\nPlace: Old School Building Room\nLimit: Clear in 5 turns"
+ },
+ "014": {
+  "text": "\n\n　Protect Misato for 4 turns\n\n　　　\"Let's Go, Moroha!!\"\nCast: Kyouichi, Kirishima\n\nPlace: Old School Building Cave\nLimit: 2 turns\n"
+ },
+ "015": {
+  "text": "\n　　Without losing an ally,\n　　defeat the Karasu Tengu\n\"Someone to Call a Friend...\"\nCast: Daigo\n\nPlace: Suginami Factory Site\nLimit: None\n\n"
+ },
+ "016": {
+  "text": "　　　　Defeat Magatsu\n\n　　　\"Those Who Endure\"\nCast: Umon, Kisaragi, Kurosaki\n\nPlace: Hisui Village\nLimit: 15 turns\n\n\nMove the Jewel to the lit square"
+ },
+ "017": {
+  "text": "　　[Don't defeat the dolls]\n\"Finish It!! Akai Special!!\"\nCast: Akai, Kurosaki, Hongou\n\nPlace: Nerima Ward, Back Alley\nLimit: None\n\n\nDefeat the monster Snake-Lizard\n"
+ },
+ "018": {
+  "text": "　　　\"Unexpected Outcome\"\nCast: Marie\n\nPlace: Under Rosenkreuz Academy\nLimit: None\n\n\n　　　Defeat all enemies\n\n　　　　　　\"Orders\""
+ },
+ "019": {
+  "text": "Cast: Mibu\n\nPlace: Toshima Ward, Empty House\nLimit: None\n\n\n　　　Eliminate the target\n　　　[Defeat no one else]\n　　　\"Before Showtime...\"\nCast: Kirishima, Maizono"
+ },
+ "020": {
+  "text": "\nPlace: Suginami Factory Site\nLimit: 10 turns\n\n\nWithout losing an ally,\nmove Maizono to the lit square\n　　　　\"Wicked Spirits\"\nCast: Umon, Alan, Yukino\n"
+ },
+ "021": {
+  "text": "Place: Shinjuku Central Park\nLimit: 1 turn\n\n\n　Defeat all Wicked Spirits\n\n　　　　　\"Songstress\"\nCast: Maizono, Hirasaka\n\nPlace: Houmei High Rooftop"
+ },
+ "022": {
+  "text": "Limit: 2 turns\n\n\n　　Without losing an ally,\n　　　defeat all enemies\n　　　　　　\"Trap\"\nCast: Murasame, Fuyou\n\nPlace: Tomioka Hachimangu\nLimit: 1 turn"
+ },
+ "023": {
+  "text": "\n\n　　Defeat Tomoaki Ashiya\n[Tomoaki's evasion never fails]\n　　\"What Blocks the Way\"\nCast: Daigo, Komaki\n\nPlace: Kabukichou Back Alley\nLimit: 5 turns\n"
+ },
+ "024": {
+  "text": "\n　　Without losing an ally,\n　　　defeat the Chuunin\n　　　　　　\"Rescue\"\nCast: Hinano, Ryuu\n\nPlace: Shinjuku Central Park\nLimit: None\n\n"
+ },
+ "025": {
+  "text": "Without losing an ally,\nmove Hinano to the lit square\n　　　　\"Great Serpents\"\nCast: Umon, Yukino\n\nPlace: Shinjuku Central Park\nLimit: 2 turns\n\n\n　　Without losing an ally,"
+ },
+ "026": {
+  "text": "　　　defeat all enemies\n　　　　\"New Stock In!!\"\nCast: Kisaragi\n\nPlace: Temple of Hidden Treasure\nLimit: 10 turns\n\n\n　　Defeat all the Hitodama\n"
+ },
+ "027": {
+  "text": "　　　\"Business as Usual\"\nCast: Urami, Takamizawa\n\nPlace: Shinjuku Central Park\nLimit: None\n\n\n　　Without losing an ally,\n　　　defeat all enemies\n　　　　　\"Assassins\""
+ },
+ "028": {
+  "text": "Cast: Mibu\n\nPlace: East Ikebukuro Park\nLimit: 10 turns\n\n\n　　Defeat all the assassins\n　　　[Defeat no one else]\n　　　　　\"Revenge\"\nCast: Shigure"
+ },
+ "029": {
+  "text": "\nPlace: Gaisenji High Karate Club\nLimit: 1 turn\n\n\n　　　Defeat all enemies\n\n　　　　　　\"Duty\"\nCast: Yukino, Hinano\n"
+ },
+ "030": {
+  "text": "Place: Arakawa Bamboo Grove\nLimit: None\n\n\n　　Without losing an ally,\n　　　defeat all enemies\n　　\"Souls Beyond Saving\"\nCast: Ryuu, Murasame, Mikado\n\nPlace: Katsushika Subway Station"
+ },
+ "031": {
+  "text": "Limit: 1 turn\n\n\n　　Without losing an ally,\n　　Defeat all the Hitodama\n　　　\"Desperate Straits\"\nCast: Misato, Hinano, Maizono\n\nPlace: Shinjuku Central Park\nLimit: 1 turn"
+ },
+ "032": {
+  "text": "\n\n　　Without losing an ally,\n　　　defeat the Vampire\n　　　　\"Inner Force\"\nCast: Kyouichi, Daigo, Ryuu\n\nPlace: Shinjuku Central Park\nLimit: 1 turn\n"
+ },
+ "033": {
+  "text": "\n　　　Defeat all enemies\n\n　　　\"Horde of the Dead\"\nCast: Alan\n\nPlace: Edogawa, Abandoned House\nLimit: 4 turns\n\n"
+ },
+ "034": {
+  "text": "　　　Defeat all enemies\n\n　　　　\"The Four Gods\"\nCast: Daigo, Kisaragi,\n　　　　　Alan, Marie\nPlace: Shinjuku Central Park\nLimit: 5 turns\n\n\n　　Without losing an ally,"
+ },
+ "035": {
+  "text": "　defeat the Gehou Sorcerer\n\"Cosmo Pink in Big Trouble!!\"\nCast: Akai, Kurosaki, Hongou\n\nPlace: Old School Building Cave\nLimit: None\n\n\n　　Without losing an ally,\n　　　　defeat Baron Bat"
+ },
+ "036": {
+  "text": "　　\"Between Life and Death\"\nCast: Hirasaka\n\nPlace: ???\nLimit: 10 turns\n\n\n　Destroy the Orb of Darkness\n\n　　　　　　\"Fame\""
+ },
+ "037": {
+  "text": "Cast: Kyouichi, Daigo\n\nPlace: Behind the Gym\nLimit: 1 turn\n\n\n　　　Defeat all enemies\n\n　　　　　　\"Scheme\"\nCast: Mikado, Fuyou"
+ },
+ "038": {
+  "text": "\nPlace: Chiyoda Ward, Cave\nLimit: 1 turn\n\n\n　　　Defeat all enemies\n\n　　　　　\"Technique\"\nCast: Shigure, Mibu\n"
+ },
+ "039": {
+  "text": "Place: Meguro Bamboo Grove\nLimit: 2 turns\n\n\n　　　Defeat all enemies\n\n　　\"Wings of Three Colors\"\nCast: Misato, Marie, Alan\n\nPlace: Old School Building Cave"
+ },
+ "040": {
+  "text": "Limit: None\n\n\n　　Without losing an ally,\n　　　defeat all enemies\n　　　　　\"New Power\"\nCast: Kyouichi, Misato, Komaki,\n\nPlace: Shinjuku Ward, Back Alley\nLimit: 1 turn"
+ },
+ "041": {
+  "text": "\n\n　　Without losing an ally,\n　　　defeat all enemies\n　　\"Bonds Forged by Swords\"\nCast: Kyouichi, Kirishima, Ryuu\n\nPlace: Shinjuku, Abandoned House\nLimit: 2 turns\n"
+ },
+ "042": {
+  "text": "\n　　Without losing an ally,\n　　　defeat all enemies\n　\"A Life-or-Death Settlement\"\nCast: Kyouichi, Kisaragi,\n\nPlace: Temple of Hidden Treasure\nLimit: 10 turns\n\n"
+ },
+ "043": {
+  "text": "　　Without losing an ally,\n　　　　defeat the Kirin\n\"Showdown!! Evil Secret Base!!\"\nCast: Akai, Kurosaki, Hongou\nReinforcements: Alan, Ryuu\nPlace: Evil Secret Base\nLimit: 5 turns\n\n\n　　Without losing an ally,"
+ },
+ "044": {
+  "text": "　　　defeat Doctor Corpse\n　　　　　\"Friendship\"\nCast: Komaki, Yukino, Hinano\n\nPlace: Shibuya, Half-Built Tower\nLimit: None\n\n\n　　Without losing an ally,\n　　　defeat all enemies"
+ }
+}

@@ -866,6 +866,7 @@
   "416": "Tell her",
   "456": "Don't tell her",
   "548": "Go to the hospital together",
+  "588": "Go to Narutaki's dojo alone",
   "696": "I want to be stronger",
   "736": "I don't want to be stronger",
   "828": "I have",
@@ -897,17 +898,20 @@
  },
  "s161": {
   "120": "I study Japanese dance.",
+  "160": "Nothing in particular...",
   "248": "Go with them",
   "288": "Don't go with them",
   "376": "Tell her",
   "416": "Don't tell her"
  },
  "s163": {
-  "48": "......"
+  "48": "......",
+  "88": "Toward Nerima..."
  },
  "s167": {
   "198": "Accept the ticket",
   "238": "Refuse the ticket",
+  "366": "Not really...",
   "326": "Sometimes... I do feel that way.",
   "454": "You want to hear it?",
   "494": "......",
@@ -931,6 +935,10 @@
  },
  "s175": {
   "142": "The season of hellos and goodbyes",
+  "102": "Kyouichi-senpai's big day!",
+  "230": "Understood",
+  "270": "Um...",
+  "398": "Ah, no...",
   "358": "Yeah"
  },
  "s177": {
@@ -1125,6 +1133,7 @@
   "7772": "Ash Storm",
   "7812": "Big Bang Attack",
   "7952": "Blizzard Hail",
+  "7992": "Rosenkreuz",
   "8032": "Blast Touch",
   "8148": "Misa Urami",
   "8188": "Arisa Fujisaki",
@@ -1229,6 +1238,7 @@
   "5788": "Suikaku",
   "5928": "Sentai",
   "5968": "Burning Friendship",
+  "6008": "Hymn of the Cosmos",
   "6048": "Heroes of Justice",
   "6088": "Indomitable Spirit",
   "6252": "Toshima Ward Abandoned Factory",

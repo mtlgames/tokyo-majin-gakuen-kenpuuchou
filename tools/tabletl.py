@@ -118,7 +118,9 @@ def main(cmd, batches):
         if cmd == 'check' and not errs:
             print(b, 'OK', len(out))
         if b.startswith('combo'):
-            merged['combo'].update(out)
+            ja = json.loads(combotext.JA.read_text('utf-8'))
+            # rows with no kana/kanji (＃【＄】 = a name-tag placeholder, full-width Latin) stay as the game has them
+            merged['combo'].update({i: e for i, e in out.items() if any('぀' <= c <= '鿿' for c in ja[i])})
         else:
             for i, e in out.items():
                 k, _, f = i.partition(':')

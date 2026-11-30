@@ -45,7 +45,10 @@ def field(text) -> bytes:
 
 def english_field(text: str) -> bytes:
     """English row centred in ROW_CELLS cells like the Japanese (full-width spaces; letter pairs are one cell)."""
-    b = glyphs.encode(glyphs.normalize(text))
+    if text.startswith('【') and text.endswith('】'):      # speaker row: the brackets stay full-width
+        b = '【'.encode('cp932') + glyphs.encode(glyphs.normalize(text[1:-1])) + '】'.encode('cp932')
+    else:
+        b = glyphs.encode(glyphs.normalize(text))
     n = len(b) // 2
     assert n <= ROW_CELLS, f'{n} cells > {ROW_CELLS}: {text!r}'
     left = (ROW_CELLS - n) // 2

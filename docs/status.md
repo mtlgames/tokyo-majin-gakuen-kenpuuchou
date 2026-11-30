@@ -2,8 +2,29 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate (whole game; phases 1-5 done, mapped to skill translate-retro-game 2026-11-15). The slice (s002+s004+battle UI) is in **phase 8 QA**,
-  waiting on the user's playtest. The whole game is **phase 6 (translate)** with gaps left in phases 2, 4, 5:
+- **Phase:** 6. Translate in progress: all 105 story scripts have English (2026-12-01); left: reviewer pass, story pass, tables (below).
+- **Phase 6 state (2026-12-01):** owner override: reuse the PS1 English (../tokyo-majin-gakuen-kenpuuchou-psx, Oboro
+  Kitan ../tokyo-majin-gakuen-oboro-kitan-en), translate only what it lacks. `tools/tm.py fill` put PS1 English on
+  ~57k lines; 4 translator agents did the other 718 (work/tl/b001-b075, merged; column 6 = closest PS1 English).
+  `batches.py stats`: 59112/59432; the rest is s000 (developer test script, skipped) and leftover bytes/dev notes
+  (batches.SKIP/DEV_NOTES/TAIL_BYTES). Engine: extra pages D17, short captions D18, `♀` centred narration D19
+  (all checked in game: warps s006, s138, s068). Build 2026-12-01 bfed7112b0529600d0a7319e50e9797dadefad47, smoke ok.
+  Tables: `tools/tmtables.py` filled chat 129/302 leaves (173 left: 189 PS1 messages exceed 3 rows x 21 cells,
+  61 NDS-edited), combo 285/396 rows (111 left), choices 1265/1275 (10 left); list in work/tl/tables_todo.json
+  (rerun the tool to regenerate). Not started: oldschool (45) + briefs (50) (English exists in the Oboro repo's
+  script/en/TRIAL.json), synopsis (22; PS1 English in S0x_A.json; vertical display open, see Waiting), arm9
+  leftovers (D16), Oboro music titles (not extracted).
+  **Next (phase 6):** (a) table batches for chat/combo/choices leftovers (chat needs condensing to 3 rows: give
+  agents the PS1 English); fill oldschool/briefs from TRIAL.json; (b) reviewer pass on the 718 new lines
+  (`batches.py pairs bNNN`, docs/reviewer-brief.md; review agent claude via $SKILL/scripts/review_agent.py) and
+  translator UNSURE lines: dev-note/fragment lines s040-0677, s046-0353, s074-1583 (broken `美里 ]` tag in the JP),
+  s090-0115, s170-0745; (c) story pass per chapter (docs/story-reviewer-brief.md, qa_gate manifest
+  work/qa/story/manifest.tsv). Warp ids after a paged message shift in built data (warp.py parses the built
+  script): `--at` targets past a paged line land later than asked.
+  Push failed 2026-12-01: `gh` account nathantonsoniq cannot see github.com/mtlgames/tokyo-majin-gakuen-kenpuuchou
+  (commits are local only).
+- **Phase history:** phases 1-5 done, mapped to skill translate-retro-game 2026-11-15. The slice (s002+s004+battle UI) was in phase 8 QA,
+  waiting on the user's playtest. Older table (gaps left in phases 2, 4, 5):
   | # | Phase | State |
   |---|---|---|
   | 1 | Recon | done: docs/re (PAK, LZ11, scenario codes, graphics, name entry) |
@@ -112,6 +133,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Names over 8 letters still reach the Lv icon.
   - pair codes stored in saves (birthplace name at SAVE+0x3416) still move when scenario text adds pairs earlier on
 - **Waiting on the user:**
+  - Push access: the `gh` login (nathantonsoniq) gets "Repository not found" for origin; work is committed locally.
+  - Chat replies (free-time talks) are 3 rows of 21 cells and longer freezes the game: 189 PS1 replies must be
+    condensed (the only place the PS1 English gets cut). Default: condense.
+  - Synopsis reads sideways in English (vertical drawing); default: leave it until a horizontal hack is tried.
   - Chapter titles and transition-screen verses (script/bgtext.json) are Claude's translations: review.
   - Item cards (script/en/items.json, 283): review. Unsure: 孔雀/祝福/金剛/羅刹 status names (Peacock, Blessing, Adamant,
     Rasetsu), 伏姫 = Fusehime, 白衣 = Uniform, 足甲 = Greaves, readings guessed for 172 越後呪歌, 182 意美豆怒, 211 大羅仙,

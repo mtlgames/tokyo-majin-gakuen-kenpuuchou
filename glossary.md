@@ -306,6 +306,17 @@ Speaker tags as the Japanese tag names them.
 | 看護師？ | Nurse? |
 | 子ども | Child |
 | ２を持った男 | Man Holding 2 |
+| 弓を持った少女 | Girl with a Bow |
+| 紅い髪の男 | Red-Haired Man |
+| 黒髪の女 | Black-Haired Woman |
+| 比嘉の声 | Higa's Voice |
+| スタッフの声 | Staff's Voice |
+| 若い僧侶 | Young Monk |
+| 幼い子ども | Little Child |
+| 妖艶な女 | Bewitching Woman |
+| 舞園さやかの声 | Sayaka Maizono's Voice |
+| 異形の者たち | Monstrous Beings |
+| 背の小さな少年 | Short Boy |
 
 ## Terms
 
@@ -598,3 +609,9 @@ Speaker tags as the Japanese tag names them.
 | 体育館裏 / 夢の砂漠 / 異空間 / 地下生物研究所 | Behind the Gym / Desert of Dreams / Void / Underground Bio Lab | battle maps |
 | 等々力不動尊境内 / 富岡八幡宮境内 | Todoroki Fudou Grounds / Tomioka Hachimangu Grounds |  |
 | 結界 | barrier | EXE menu uses "Ward" |
+| ダーリン | Darling | Takamizawa to the hero (NDS s170) |
+| 浄火《ニードファイア》 | <Need-fire> |  |
+| 鬼勁 | Kikei |  |
+| 静姫 | Princess Shizu |  |
+| 霊銃 | spirit gun |  |
+| 若《わか》 (Kidoushuu's lord) | the young lord |  |

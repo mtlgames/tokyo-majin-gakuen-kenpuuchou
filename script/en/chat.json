@@ -2315,7 +2315,7 @@
    },
    {
     "speaker": "裏密",
-    "text": "...Maybe it will~, and maybe it\nwon't~. On this one, you'll just\nhave to charge in and shatter~."
+    "text": "...Maybe it will~, and maybe it\nwon't~. On this one, you'll just\nhave to go for broke~."
    }
   ],
   "choices": [
@@ -2596,7 +2596,7 @@
   "choices": [
    "Like what?",
    "No way",
-   "If I feel like"
+   "We'll see"
   ]
  },
  "104": {
@@ -2846,7 +2846,7 @@
   "choices": [
    "Exactly",
    "It's a memory",
-   "You're clumsy"
+   "Not very savvy"
   ]
  },
  "114": {
@@ -3446,7 +3446,7 @@
   "choices": [
    "Thanks",
    "You're a pal",
-   "Maybe, someday"
+   "We'll see"
   ]
  },
  "138": {
@@ -3571,7 +3571,7 @@
   "choices": [
    "I count on you",
    "I'm fine",
-   "Don't bother"
+   "No need"
   ]
  },
  "143": {
@@ -3596,7 +3596,7 @@
   "choices": [
    "I count on you",
    "I'm not stuck",
-   "Don't bother"
+   "No need"
   ]
  },
  "144": {

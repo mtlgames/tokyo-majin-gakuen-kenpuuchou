@@ -21,6 +21,10 @@ def encode(text: str) -> bytes:
         if '%s' in s:                       # printf argument stays ASCII (encode pads the text before it)
             a, b = s.split('%s', 1)
             return seg(a, wide) + b'%s' + seg(b, wide)
+        for br in '【】':                    # speaker brackets stay full-width cells (as in combotext/chattext)
+            if br in s:
+                a, b = s.split(br, 1)
+                return seg(a, wide) + br.encode('cp932') + seg(b, wide)
         return glyphs.encode(glyphs.normalize(s + ' ' * (wide and len(s) % 2)))
     return b'\n'.join(WIDE.encode('cp932').join(seg(s, WIDE in row) for s in row.split(WIDE))
                       for row in text.split('\n'))

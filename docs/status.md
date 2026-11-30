@@ -2,8 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress: all 105 story scripts have English (2026-12-01); left: reviewer pass, story pass, tables (below).
-- **Phase 6 state (2026-12-01):** owner override: reuse the PS1 English (../tokyo-majin-gakuen-kenpuuchou-psx, Oboro
+- **Phase:** 7. Insert/fit/check: next (phase 6 done 2026-12-01).
+- **Phase 6 done (2026-12-01):** story pass 61/61 chapters ok/fixed (`qa_gate.py check work/qa/story/manifest.tsv
+  work/qa/story/verdicts` exits 0; reports work/qa/story/reports, fixes in verdicts/zz_fixed_2026-12-01.tsv);
+  reviewer pass on the 718 new lines (work/review/new_*.report.md) and on chat/combo (work/review/tables/*.report.md:
+  4 chat Important fixed; combo `#[$]` flag is a false alarm, row 0450 etc. stays the JP hero macro). validate clean.
+  Build 2026-12-01 8d8a92474a1cfb58aac1789446f41862ce9f8310, smoke ok. Fixed: build was broken since 929eb5d
+  (ui.json arm9 leftovers: `【】` unsupported in uitext, 9 scenario-data rows 2 cells too wide); check.py does not
+  build, so run build.py before committing table edits.
+  Still untranslated (carry into phase 7/8): synopsis (22, PS1 English in S0x_A.json; waits on the vertical display
+  question), Oboro music titles (not extracted), translator UNSURE lines s040-0677, s046-0353, s074-1583, s090-0115,
+  s170-0745 (dev notes/fragments). **Next (phase 7):** romdiff range check, width/overflow lint over all tables.
+- **Phase 6 history:** owner override: reuse the PS1 English (../tokyo-majin-gakuen-kenpuuchou-psx, Oboro
   Kitan ../tokyo-majin-gakuen-oboro-kitan-en), translate only what it lacks. `tools/tm.py fill` put PS1 English on
   ~57k lines; 4 translator agents did the other 718 (work/tl/b001-b075, merged; column 6 = closest PS1 English).
   `batches.py stats`: 59112/59432; the rest is s000 (developer test script, skipped) and leftover bytes/dev notes
@@ -133,7 +143,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Names over 8 letters still reach the Lv icon.
   - pair codes stored in saves (birthplace name at SAVE+0x3416) still move when scenario text adds pairs earlier on
 - **Waiting on the user:**
-  - Push access: the `gh` login (nathantonsoniq) gets "Repository not found" for origin; work is committed locally.
+  - Push access: origin github.com/mtlgames/tokyo-majin-gakuen-kenpuuchou does not exist or is invisible to the `gh`
+    login nathantonsoniq (not in `gh repo list mtlgames`, 2026-12-01); work is committed locally. Create the repo or
+    grant access.
   - Chat replies (free-time talks) are 3 rows of 21 cells and longer freezes the game: 189 PS1 replies must be
     condensed (the only place the PS1 English gets cut). Default: condense.
   - Synopsis reads sideways in English (vertical drawing); default: leave it until a horizontal hack is tried.

@@ -617,6 +617,7 @@ Speaker tags as the Japanese tag names them.
 | 若《わか》 (Kidoushuu's lord) | the young lord |  |
 | 五色の方陣 | Five-Color formation | chat |
 | 八つ橋 | yatsuhashi |  |
+| 氷の男《アイスマン》 / 冷血女《れいけつおんな》 | <Iceman> / <Cold-Blooded Woman> | Kisaragi's and Akebi's labels (s166); keep them apart |
 | 飛水流 | the Hisui clan | Hisui-ryuu where a school name is needed |
 | 御神体 | sacred object |  |
 | 陰陽五行の大極 | the Great Pole of Yin-Yang | combo chant |

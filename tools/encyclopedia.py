@@ -138,6 +138,7 @@ def patch(p):
             text = encode_article(en[f'{a:03d}']) if f'{a:03d}' in en else texts[a].encode('cp932')
             if f'{a:03d}' in en:
                 entries[a].data = lz11.compress(text + b'\0')
+                pak.WRITES.add((*PATH, a))
             rows = text.rstrip(b'\n').count(b'\n') + 1
             assert j < 30, kana
             SCROLL[TABS.index(kana[:-1]) * 150 + 'aiueo'.index(kana[-1]) * 30 + j] = max(rows - VIEW_ROWS, 0)
@@ -148,6 +149,7 @@ def patch(p):
             body = b''.join(row(list_name(en[f'{a:03d}']) if k < len(arts) else '', LIST_ROW) + b'\n'
                             for k, a in enumerate((arts + [None] * n)[:n]))
             entries[li].data = lz11.compress(body + b'\0')
+            pak.WRITES.add((*PATH, li))
 
 
 def patch_arm9(data: bytearray):

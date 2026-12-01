@@ -82,7 +82,11 @@ def read(p: Pak, path) -> bytes:
     return lz11.decompress(e.data) if e.flag == 1 else e.data
 
 
+WRITES = set()                         # every leaf path written; build.py logs it for romcheck
+
+
 def write(p: Pak, path, data: bytes):
+    WRITES.add(tuple(path))
     e = entry(p, path)
     blob = lz11.compress(data) if e.flag == 1 else data
     e.data = blob + bytes(-len(blob) % 4)

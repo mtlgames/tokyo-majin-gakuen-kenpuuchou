@@ -8,7 +8,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   assert; plus ndspy's module params for the hook block), pak tree/flags unchanged, changed leaves only under
   romcheck.ALLOWED dirs (each with its owner). Width gate `boxes.py work/text.tsv docs/boxes.tsv` 0 problems
   (after `tools/textexport.py`), validate + batch lint (`batches.py check ... --current`, now in check.py) clean.
-  Build 2026-12-01 2f442fd1b363fc0bb757ee8bd602559d297d140c, smoke ok. Gate gaps: romcheck checks where bytes
+  Phase-7 review fixes (2026-12-01): I1 s022-1003 "Mm.", s044-1343/1413 Alan's broken English, story gate exits 0
+  again (61/61); I2 ALLOWED narrowed to second-level dirs + every changed leaf must be in build/pak_writes.txt
+  (pak.write logs it); I3 check.py runs textexport + `tools/coverage.py` (Japanese with no English fails unless
+  script/keep_jp.txt names it) + boxes.py; I4 romcheck fails on an original B/BL/BLX landing inside a `code` span
+  (±4 KB, ARM spans vs ARM branches). M2 kept "I was little careless." (Alan's voice, PS1 has the same).
+  Build 2026-12-01 2635dde73954168dadb3a58ff2b776293b9f9dcd, smoke ok. Gate gaps: romcheck checks where bytes
   change, not that table text renders; that is phase 8 (tours, qa_gate, textcover, inkbox, stress saves).
   `tools/storyminors.py` copies story-pass Minors into docs/polish.md (not run yet; run before phase 9).
   Note: work/bisect.py shadows the stdlib `bisect` for scripts run from work/: keep scratch scripts elsewhere.
@@ -16,7 +21,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   scenes.py `--all`; visual-QA verdicts via review_agent.py (claude); textcover.py; graphics-text cold-boot shots
   (chapter cards `warp.py --cards`, game over, credits); inkbox on choice/centred boxes; stress saves.
 - **Phase 6 done (2026-12-01):** story pass 61/61 chapters ok/fixed (`qa_gate.py check work/qa/story/manifest.tsv
-  work/qa/story/verdicts` exits 0; reports work/qa/story/reports, fixes in verdicts/zz_fixed_2026-12-01.tsv);
+  work/qa/story/verdicts` exits 0; reports work/qa/story/reports, earlier reports work/qa/story/old/reports);
   reviewer pass on the 718 new lines (work/review/new_*.report.md) and on chat/combo (work/review/tables/*.report.md:
   4 chat Important fixed; combo `#[$]` flag is a false alarm, row 0450 etc. stays the JP hero macro). validate clean.
   Build 2026-12-01 8d8a92474a1cfb58aac1789446f41862ce9f8310, smoke ok. Fixed: build was broken since 929eb5d
@@ -55,7 +60,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   | 4 | Extract | done 2026-11-28: scenarios (106) + combo captions, chat, Old School cards/briefs, synopses, arm9 leftovers in script/ja (tools/combotext, chattext, fixedtext, arm9text; roundtrip tests); earlier: encyclopedia, items, skills, units. Not swept: Japanese inside other PAK menu modules (uitext.py covers the config ones) |
   | 5 | Marker/width gate | done 2026-11-29 (`boxes.py` 0 problems; arm9 capped, D16). Was in progress 2026-11-28: marker build `scenes.py --markers` (tools/markers.py: combo, chat, Old School, synopsis, one-row arm9); docs/boxes.tsv has dialogue, synopsis, Kitan greetings. Blocked: chat + combo need party members (warps have only the protagonist); Old School cards (0,17,96) screen not found. Pair-code pool extended (below). No text export / `boxes.py` gate yet |
   | 6 | Translate | 2/106 scripts (s002 1526/1527, s004 100); tables: items, goods, units, popups, skills, ui partly |
-  | 7 | Insert/check | check.py green; no `romdiff.py` range check (tools/romdiff.py, tbl.py not copied) |
+  | 7 | Insert/check | done 2026-12-01: tools/romcheck.py (romdiff.py can't see inside the LZ11 pak) |
   | 8 | QA | tours + boxes.py, but no `qa_gate.py` manifest/verdicts, no `textcover.py` run |
   | 9 | Release | not started; no docs/polish.md |
 - Skill gaps closed 2026-11-15: pre-commit hook in tools/hooks (core.hooksPath), docs/skill-gotchas.md.

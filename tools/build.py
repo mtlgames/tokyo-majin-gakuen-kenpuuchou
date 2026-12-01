@@ -122,6 +122,7 @@ def main():
     rom.setFileByName('main.pak', pak.build(p))
     OUT.mkdir(exist_ok=True)
     (OUT / 'arm9_writes.txt').write_text('\n'.join(namehack.ARM9['log']) + '\n', 'utf-8')
+    (OUT / 'pak_writes.txt').write_text(''.join(f'{",".join(map(str, w))}\n' for w in sorted(pak.WRITES)), 'utf-8')
     out = OUT / 'tmgk-en.nds'
     rom.saveToFile(str(out))
     subprocess.run(['xdelta3', '-e', '-f', '-s', str(rom_path()), str(out),

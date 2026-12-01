@@ -8,7 +8,7 @@ Tick each line when fixed or ruled out. Release needs none unticked (phase 9).
 - [x] s022-1566: "Just another ordinary day..."
 - [x] s050-1150: drop the repeated "(Demon Path)" gloss after Kidou
 - [x] s050-0715: "W-Whatever! So what?"; s050-0634: "Geez, she's always in such a rush."; s050-0611: "that I leave for you all to judge."; s050-0632: "I've gotta sweep the shrine grounds."
-- [x] s044-1354: past tense "I was little careless."; s038-0874: keep Kyouichi's childish ボク ("I promise I'll be good...")
+- [x] s044-1354: past tense "I was little careless." (Alan's broken English, as PS1 "I am little careless"; kept 2026-12-01 over the phase-7 review's grammar note); s038-0874: keep Kyouichi's childish ボク ("I promise I'll be good...")
 - [ ] s054-1388: 岩角《こいつ》 -> "this guy"; s068-0584 "With us, the Kidoushuu--"; s068-0561 "Here I come!!"; s068-0572 "darkness"; s062-0327/0328 あのお方 "the one I serve"
 - [x] s080-1510: "besides, it looks like they've come back!"
 - [ ] s116-0192/0193, s116-0367, s116-1049: tense/doubling; s104-0732 plant-jumping ninja trope; s100-0207, s118-1203 "------" -> "--"

@@ -1,0 +1,30 @@
+# Strings with Japanese and no English that are meant to stay so (tools/coverage.py). id or prefix* <TAB> reason
+s000-*	developer test script, never shown (batches.SKIP)
+s146-0471	developer note after the script end (batches.DEV_NOTES)
+s146-0472	developer note after the script end (batches.DEV_NOTES)
+s146-0473	developer note after the script end (batches.DEV_NOTES)
+s142-0129	leftover bytes after the script end (batches.TAIL_BYTES)
+s162-0183	leftover bytes after the script end (batches.TAIL_BYTES)
+s206-0118	leftover bytes after the script end (batches.TAIL_BYTES)
+s208-0090	leftover bytes after the script end (batches.TAIL_BYTES)
+combo0450	hero name macro #[$], not text
+combo0816	hero name macro #[$], not text
+combo0904	hero name macro #[$], not text
+combo0999	hero name macro #[$], not text
+combo1339	hero name macro #[$], not text
+combo0499	already English (fullwidth) in the Japanese release
+combo0500	already English (fullwidth) in the Japanese release
+combo0507	already English (fullwidth) in the Japanese release
+combo0508	already English (fullwidth) in the Japanese release
+combo0509	already English (fullwidth) in the Japanese release
+combo0940	already English (fullwidth) in the Japanese release
+combo1039	already English (fullwidth) in the Japanese release
+combo1041	already English (fullwidth) in the Japanese release
+arm9_0x02173C98	symbols and a number format, no words
+arm9_0x02175708	placeholder ？？？
+arm9_0x02177DBC	number format
+arm9_0x02177DC4	number format
+arm9_0x02177DCC	number format
+arm9_0x02177DD4	number format
+arm9_0x021781C0	dashes
+synopsis*	not translated yet: waits on the vertical display question (docs/status.md, Waiting on the user); remove before phase 9

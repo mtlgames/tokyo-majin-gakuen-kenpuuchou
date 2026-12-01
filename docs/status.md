@@ -5,10 +5,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01).
 - **Phase 8 progress (2026-12-01):** `tools/tour.py` (warp each script, tap through, boxes.py pages into
   work/qa/tour/pages/sNNN-NN.png; resumable: skips scripts whose pages exist; log work/qa/tour/run.log). Full run
-  started 2026-12-01 detached (-j 6, est. 3-4 h). When done: `qa_gate.py init work/qa/tour/manifest.tsv
-  work/qa/tour/pages --glob "*.png"`, then visual-QA verdicts per chunk via review_agent.py (claude,
-  docs/visual-qa-brief.md or $SKILL/assets/visual-qa-brief.md). Not started: textcover (no per-message text log yet:
-  needs a hook logging `TEXT <id>` from the scenario reader), cards/game over/credits shots, inkbox, stress saves.
+  started 2026-12-01 detached (-j 6, est. 3-4 h; check `tasklist | grep DeSmuME`, rerun tour.py to resume). When
+  done: `qa_gate.py init work/qa/tour/manifest.tsv work/qa/tour/pages --glob "*.png"`, then
+  `tools/vqa.py work/qa/tour/manifest.tsv work/qa/tour/verdicts` (review_agent claude per chunk; brief
+  docs/visual-qa-brief.md, rewritten for NDS: the old one was the PS1 project's).
+  Flow gate work/qa/flow (tools/flowsheets.py: scenes.py --all sheets + chapter cards): cards 5/5 ok; scenes.py
+  --all ran clean (43 scenes, 330 sheets); their vqa.py run started detached 2026-12-01 (log work/qa/flow/vqa.log;
+  rerun vqa.py to finish missing ids). Then fix every `issue` and re-run that scene.
+  Not started: textcover (no per-message text log yet: needs a hook logging `TEXT <id>` from the scenario reader,
+  address not found yet), a game-over scene (none in scenes.tsv: battle lost), inkbox on choice/centred boxes,
+  stress saves (longest names/full lists/max numbers).
 - **Phase 7 done (2026-12-01):** build.py now ends with `tools/romcheck.py` (fails the build): only main.pak and
   arm9 change; arm9 main bytes only inside logged writes (build/arm9_writes.txt via namehack.log_write, overlaps
   assert; plus ndspy's module params for the hook block), pak tree/flags unchanged, changed leaves only under

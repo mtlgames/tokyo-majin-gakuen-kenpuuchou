@@ -22,5 +22,8 @@ names = [l.split('\t')[0] for l in (ROOT / 'tools/debug/scenes.tsv').read_text(e
 for run in [*(ROOT / 'work/qa/scenes' / n for n in names), ROOT / 'work/qa/warp/cards']:
     for f in sorted(run.glob('sheet*.png')):
         shutil.copyfile(f, OUT / f'{run.name}-{f.stem[5:]}.png')
+MAN = ROOT / 'work/qa/flow/manifest.tsv'
+if MAN.exists():
+    subprocess.run([sys.executable, '-X', 'utf8', ROOT / 'tools/prune_manifest.py', MAN], check=True)
 sys.exit(subprocess.run([sys.executable, '-X', 'utf8', f'{SKILL}/scripts/qa_gate.py', 'init',
                          str(ROOT / 'work/qa/flow/manifest.tsv'), str(OUT), '--glob', '*.png']).returncode)

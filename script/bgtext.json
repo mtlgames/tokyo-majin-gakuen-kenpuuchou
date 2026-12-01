@@ -337,7 +337,24 @@
     {"box": [157, 168, 252, 182], "lines": ["Fade obstacles"], "top": 169}]},
   {"dir": "2/12/8", "ja": "battle intro card 鬪戦之間 (the sprite 2/4/7 is not what shows)", "boxes": [
     {"box": [92, 24, 166, 160], "fill": [0, 0, 0], "lines": ["Hall", "of", "Battle"], "font": "texgyrepagella-bold.otf",
-     "size": 20, "gap": 6}]}
+     "size": 20, "gap": 6}]},
+  {"dir": "0/4", "at": 6, "room": 512, "ja": "schedule help panel (top screen of the hub/schedule; tiles at VRAM 0x06004000, free up to 0x8000): キャラクターの予定を組んで下さい 【部】部活動 【勉】勉強 【休】休息 【遊】遊び 【話】話", "boxes": [
+    {"box": [27, 7, 228, 22], "fill": [197, 197, 197], "lines": ["Plan each character's schedule."], "align": "c", "top": 9},
+    {"box": [31, 24, 224, 59], "fill": [115, 115, 115]},
+    {"box": [31, 64, 224, 87], "fill": [115, 115, 115]},
+    {"box": [31, 92, 224, 115], "fill": [115, 115, 115]},
+    {"box": [31, 120, 224, 143], "fill": [115, 115, 115]},
+    {"box": [31, 148, 224, 183], "fill": [115, 115, 115]},
+    {"box": [33, 24, 62, 59], "wipe": false, "lines": ["[Cb]"], "align": "c", "top": 24},
+    {"box": [64, 24, 224, 59], "wipe": false, "lines": ["Club activities. Each", "character's club changes", "different stats."], "top": 24},
+    {"box": [33, 64, 62, 87], "wipe": false, "lines": ["[St]"], "align": "c", "top": 64},
+    {"box": [64, 64, 224, 87], "wipe": false, "lines": ["Study.", "Mainly changes Spirit."], "top": 64},
+    {"box": [33, 92, 62, 115], "wipe": false, "lines": ["[Re]"], "align": "c", "top": 92},
+    {"box": [64, 92, 224, 115], "wipe": false, "lines": ["Rest.", "Mainly changes Life."], "top": 92},
+    {"box": [33, 120, 62, 143], "wipe": false, "lines": ["[Py]"], "align": "c", "top": 120},
+    {"box": [64, 120, 224, 143], "wipe": false, "lines": ["Go out and play.", "Mainly changes AP."], "top": 120},
+    {"box": [33, 148, 62, 183], "wipe": false, "lines": ["[Tk]"], "align": "c", "top": 148},
+    {"box": [64, 148, 224, 183], "wipe": false, "lines": ["Talk with a character.", "Talking with the one you", "pick changes emotions."], "top": 148}]}
  ],
  "banners": {
   "_": "battle-start banner textures (2,15,k), tools/banners.py; left = place, right = victory goal (default right below). Lines <= 51 px in the plain pixel font",

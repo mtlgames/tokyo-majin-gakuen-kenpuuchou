@@ -234,13 +234,14 @@ def cell_pic(p, item):
     return base
 
 
-def map_decode(p, base):
-    """A 256x192 tiled screen (battle help pages, the battle intro card): leaves 0 tiles (4bpp), 1 palettes
-    (16 colours each), 2 a 32x32 map. Returns colours, the map, and per pixel its nibble and its 16-colour palette."""
-    tiles, pal = pak.read(p, base + (0,)), pak.read(p, base + (1,))
+def map_decode(p, base, at=0):
+    """A 256x192 tiled screen (battle help pages, the battle intro card, the schedule help panel): leaves at+0
+    tiles (4bpp), at+1 palettes (16 colours each), at+2 a 32x32 map. Returns colours, the map, and per pixel its
+    nibble and its 16-colour palette."""
+    tiles, pal = pak.read(p, base + (at,)), pak.read(p, base + (at + 1,))
     cols = [((c & 31) * 255 // 31, (c >> 5 & 31) * 255 // 31, (c >> 10 & 31) * 255 // 31)
             for c in struct.unpack(f'<{len(pal) // 2}H', pal)]
-    tmap = list(struct.unpack('<1024H', pak.read(p, base + (2,))))
+    tmap = list(struct.unpack('<1024H', pak.read(p, base + (at + 2,))))
     nib, pals = bytearray(W * H), bytearray(W * H)
     for i, e in enumerate(tmap[:W * H // 64]):
         t = tiles[(e & 1023) * 32:(e & 1023) * 32 + 32]
@@ -253,8 +254,8 @@ def map_decode(p, base):
     return cols, tmap, nib, pals
 
 
-def map_image(p, base):
-    cols, _, nib, pals = map_decode(p, base)
+def map_image(p, base, at=0):
+    cols, _, nib, pals = map_decode(p, base, at)
     im = Image.new('RGB', (W, H))
     im.putdata([cols[(pals[k] * 16 + nib[k]) % len(cols)] for k in range(W * H)])
     return im
@@ -271,8 +272,8 @@ def map_pic(p, item):
     'lines' are drawn in the game's pixel font, white with a black outline (or, with 'font', a TrueType font in
     the box's own ink). Changed pixels take the nearest colour of their tile's palette, the tiles are rebuilt."""
     import redraw
-    base = tuple(int(x) for x in item['dir'].split('/'))
-    cols, tmap, nib, pals = map_decode(p, base)
+    base, at = tuple(int(x) for x in item['dir'].split('/')), item.get('at', 0)
+    cols, tmap, nib, pals = map_decode(p, base, at)
     orig = [cols[(pals[k] * 16 + nib[k]) % len(cols)] for k in range(W * H)]
     rgb = list(orig)
     for b in item['boxes']:
@@ -328,7 +329,7 @@ def map_pic(p, item):
                 cache[key] = min(range(1, 16), key=lambda i: sum(
                     (a - c) ** 2 for a, c in zip(cols[(pals[k] * 16 + i) % len(cols)], rgb[k])))
             nib[k] = cache[key]
-    old = pak.read(p, base + (0,))
+    old = pak.read(p, base + (at,))
     tiles, index = [], {}                          # map rows 24-31 (off screen) may now point at any tile
     for i in range(W * H // 64):
         k0 = i // 32 * 8 * W + i % 32 * 8
@@ -337,9 +338,11 @@ def map_pic(p, item):
             index[t] = len(tiles)
             tiles.append(t)
         tmap[i] = pals[k0] << 12 | index[t]
-    assert len(tiles) * 32 <= len(old), f'{item["dir"]}: {len(tiles)} tiles, room for {len(old) // 32}'
-    pak.write(p, base + (0,), b''.join(tiles).ljust(len(old), b'\0'))
-    pak.write(p, base + (2,), struct.pack('<1024H', *tmap))
+    # 'room': tiles the VRAM slot holds past the file (checked in a VRAM dump), so the leaf may grow
+    room = item.get('room', len(old) // 32)
+    assert len(tiles) <= room, f'{item["dir"]}: {len(tiles)} tiles, room for {room}'
+    pak.write(p, base + (at,), b''.join(tiles).ljust(len(old), b'\0'))
+    pak.write(p, base + (at + 2,), struct.pack('<1024H', *tmap))
     return base
 
 
@@ -424,7 +427,7 @@ def patch(p):
     done = [card(p, n, item, spec['card_style']) for n, item in enumerate(spec['cards'])]
     done += [screen(p, item, spec['poems']) for item in spec['screens']]
     done += [(cell_pic(p, item), None) for item in spec['cells']]
-    done += [(map_pic(p, item), 'map') for item in spec['maps']]
+    done += [(map_pic(p, item), ('map', item.get('at', 0))) for item in spec['maps']]
     return done
 
 
@@ -448,8 +451,9 @@ def preview(out: Path):
     for path, n in done:
         if n is None:
             a, b = cell_image(orig, path), cell_image(p, path)
-        elif n == 'map':
-            a, b = map_image(orig, path), map_image(p, path)
+        elif isinstance(n, tuple):
+            a, b = map_image(orig, path, n[1]), map_image(p, path, n[1])
+            n = 'map'
         else:
             a = to_image(*load(orig, path, n)[:2])
             b = to_image(*load(p, path, n)[:2])

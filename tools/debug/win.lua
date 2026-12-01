@@ -14,7 +14,8 @@ L.on_frame(function(f)
     return
   end
   if done then return end
-  memory.writedword(memory.readdword(obj + 0x58) + 0x32C4, 1)
+  local res = WIN_RESULT or 1   -- --var WIN_RESULT=2: lose instead (game-over scene)
+  memory.writedword(memory.readdword(obj + 0x58) + 0x32C4, res)
   done = true
-  L.log(string.format("f%d battle result := 1 (won)", f))
+  L.log(string.format("f%d battle result := %d", f, res))
 end)

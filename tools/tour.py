@@ -21,6 +21,8 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'work/qa/tour'
 TAP = 180                                   # warp.TAP
 BOXES = threading.Lock()
+PRE = 'tour-'                               # own shot dirs/ROMs: orphan runs of older tours still write sNNN
+STALL = 600                                # s without a new shot = hung emulator
 
 
 def frames(sid):
@@ -28,22 +30,43 @@ def frames(sid):
     return int(n * 1.4 * TAP) + 6000        # paged lines and effects take extra taps; warp start ~3000 frames
 
 
+def warp(py, sid, rom):
+    """warp.py --run; kills its tree (DeSmuME too) when no shot lands for STALL s. Returns (rc, output)."""
+    shots = ROOT / 'work/qa/warp' / (PRE + sid)
+    for f in shots.glob('f*.png'):          # old shots would mix into the pages
+        f.unlink()
+    log = OUT / 'logs' / f'{sid}.txt'
+    log.parent.mkdir(exist_ok=True)
+    with open(log, 'w', encoding='utf-8') as fh:
+        p = subprocess.Popen([*py, ROOT / 'tools/debug/warp.py', sid, '-o', rom, '--run', str(frames(sid)),
+                              '--name', PRE + sid],
+                             cwd=ROOT, stdout=fh, stderr=subprocess.STDOUT)
+        last = time.time()
+        while p.poll() is None:
+            time.sleep(15)
+            last = max([last] + [f.stat().st_mtime for f in shots.glob('f*.png')])
+            if time.time() - last > STALL:  # run1-4 emulators hung at frame ~540 for hours
+                subprocess.run(['taskkill', '/F', '/T', '/PID', str(p.pid)], capture_output=True)
+                p.wait()
+                return 'stalled', log.read_text('utf-8', 'replace')
+    return p.returncode, log.read_text('utf-8', 'replace')
+
+
 def tour(sid):
     py = [sys.executable, '-X', 'utf8']
-    rom = OUT / 'roms' / f'{sid}.nds'
+    rom = OUT / 'roms' / f'{PRE}{sid}.nds'
     for attempt in range(4):
-        r = subprocess.run([*py, ROOT / 'tools/debug/warp.py', sid, '-o', rom, '--run', str(frames(sid))],
-                           cwd=ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace')
+        rc, out = warp(py, sid, rom)
         # 0xC0000142 STATUS_DLL_INIT_FAILED: python/DeSmuME could not start (desktop heap full while hung
-        # emulators linger; run3 lost 91/96 scripts to it). Transient: wait and retry.
-        if r.returncode != 0xC0000142:
+        # emulators linger; run3 lost 91/96 scripts to it). Transient: wait and retry. A stall retries at once.
+        if rc not in (0xC0000142, 'stalled'):
             break
-        time.sleep(60 * (attempt + 1))
-    if r.returncode:
-        return sid, f'warp failed rc={r.returncode}: ' + (r.stdout + r.stderr)[-300:]
+        time.sleep(60 * (attempt + 1) if rc != 'stalled' else 5)
+    if rc:
+        return sid, f'warp failed rc={rc}: ' + out[-300:]
     rom.unlink(missing_ok=True)
     with BOXES:     # boxes.py failed silently when several ran at once (s098/s118/s144 passed alone)
-        r = subprocess.run([*py, ROOT / 'tools/debug/boxes.py', ROOT / 'work/qa/warp' / sid, '--out', OUT / 'pages'],
+        r = subprocess.run([*py, ROOT / 'tools/debug/boxes.py', ROOT / 'work/qa/warp' / (PRE + sid), '--out', OUT / 'pages'],
                            cwd=ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace')
     return sid, 'ok' if not r.returncode else 'boxes failed: ' + (r.stdout + r.stderr)[-300:]
 
@@ -56,7 +79,7 @@ def main():
     (OUT / 'roms').mkdir(parents=True, exist_ok=True)
     (OUT / 'pages').mkdir(parents=True, exist_ok=True)
     ids = a.ids or [f.stem for f in sorted((ROOT / 'script/ja').glob('s[0-9][0-9][0-9].json'))
-                    if f.stem != 's000' and not any((OUT / 'pages').glob(f'{f.stem}-*.png'))]
+                    if f.stem != 's000' and not any((OUT / 'pages').glob(f'{PRE}{f.stem}-*.png'))]
     # longest first, so the pool doesn't end on one long script
     ids.sort(key=frames, reverse=True)
     print(len(ids), 'scripts', flush=True)

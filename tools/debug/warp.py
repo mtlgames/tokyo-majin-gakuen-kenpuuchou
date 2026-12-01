@@ -110,6 +110,7 @@ def main():
     ap.add_argument('--run', type=int, metavar='FRAMES', help='then boot it headless for FRAMES, tapping through')
     ap.add_argument('--markers', action='store_true', help='marker rows in the untranslated tables (tools/markers.py)')
     ap.add_argument('-o', '--out', default=str(build.OUT / 'debug.nds'))
+    ap.add_argument('--name', help='shots dir work/qa/warp/NAME (default: the script or --at id)')
     a = ap.parse_args()
     rom, p = build.load()
     if a.list or not (a.script or a.cards):
@@ -121,7 +122,7 @@ def main():
     rom.saveToFile(a.out)
     print('wrote', a.out)
     if a.run:
-        run(a.out, 'cards' if a.cards else a.at or a.script, a.run)
+        run(a.out, a.name or ('cards' if a.cards else a.at or a.script), a.run)
 
 
 if __name__ == '__main__':

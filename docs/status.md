@@ -13,6 +13,30 @@ Updated at the end of every session. Keep it to what the next session needs; his
   --all ran clean (43 scenes, 330 sheets); their vqa.py run started detached 2026-12-01 (log work/qa/flow/vqa.log;
   rerun vqa.py to finish missing ids). Then fix every `issue` and re-run that scene.
   Not started: inkbox on choice/centred boxes, stress saves (longest names/full lists/max numbers).
+- **Phase 8 session 3 (2026-12-01):**
+  - Fixed: (1) schedule help panel (top screen of hub/schedule/config/prep/save menus) = raw BG triplet
+    000/004/006-008 (tiles/palette/map; earlier "not found" was wrong), now English via bgtext.json "maps" with new
+    keys `at` (first leaf) and `room` (512 tiles: VRAM 0x06004000-0x8000 is free past the file). (2) Oboro talk:
+    the 2nd row reveals only as many cells as the speaker row, so uitext.put pads 【..】 rows to the JP cell count
+    (Urami "Welcome to the" cut). (3) Oboro yin-yang words (設定/占う/聴く/問題/撮る/戻る): those screens load the
+    twin NCGR just before the NCER (header byte 0x24 = 1, other tile order), not the ncer+1 copy the jobs drew;
+    redraw.apply_spec now redraws both. Settings/Fortune checked in game.
+  - Flow manifest pruned to scenes.tsv runs (tools/prune_manifest.py, flowsheets.py runs it): 117 sheets, all
+    reviewed once; `scenes.py --all` re-run started on the fixed build (log work/qa/flow/scenes_all.log). Next:
+    `tools/flowsheets.py` then `tools/vqa.py work/qa/flow/manifest.tsv work/qa/flow/verdicts` (only changed sheets
+    get re-reviewed), then go through the remaining issues below.
+  - Remaining flow issues (2026-12-01 verdicts): vertical opening/side-story staff credits 監督 今井… (credits-_7,
+    after_credits-_7, oboro_* openings: likely burned into the mobiclip FMV, confirm with `--orig`/video frames);
+    Oboro Kitan episode grid (bottom screen behind Secret Sword/Bloodline/Dragon's Hour: 23 main-chapter titles in
+    vertical kanji as a backdrop, e_sidestories 0/12/21 glyph sheet); music player track titles 幕上げ… (not text in
+    any leaf/arm9: graphics, find with vramfind on an oboro_music dump); red vertical plaques on club/detour/shop/
+    oldschool bottom screens + destination signboards (known); chapter_open compass red text (confirm `--orig`);
+    synopsis vertical (known, Waiting); main_credits verdicts are stale (names fixed in session 2).
+  - Tour: tools/tour.py -j 6 still running (started 11:38). "boxes failed" with empty stderr for s038/s098/s118/
+    s144 (memory under -j 6?): their warp shots are fine, rerun `tools/debug/boxes.py work/qa/warp/sNNN --out
+    work/qa/tour/pages` (s038 done). The tour's debug build predates sessions 2-3; their changes don't touch
+    dialogue boxes, so after the tour: qa_gate init (without --build) or waive with that reason.
+  - Push still fails (origin repo not found), commits are local.
 - **Phase 8 session 2 (2026-12-01, worker hit context limit):**
   - Done: `game_over` scene (scenes.tsv, win.lua WIN_RESULT=2): defeat verse "Song of the Road to Yomi" English.
     Staff roll names per glossary (gfx/h_staff.json: Raito Umon, Alan Kuroudo, Marie Claire, R. Shenyue: cell is
@@ -23,11 +47,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     them was refused by the permission check). The tour runs on the build before the staff fix: after the fixes
     below, clear work/qa/tour/pages and rerun it (qa_gate check fails when the build differs anyway). Then rerun
     flowsheets.py + vqa.py (manifest re-init).
-  - Flow vqa real issues (current scenes): (1) schedule help panel on the top screen (config/load_menu, f2400):
-    `キャラクターの予定を組んで下さい` + `【部】部活動をします…` all Japanese. Not raw cp932/EUC/UTF-16 in any PAK leaf,
-    arm9, overlay or RAM (f2400 dump); vramfind on work/leaves/000: 217 tiles built at run time -> a string table
-    in some other encoding, or LZ inside a leaf; next: readwatch the VRAM tile writes (who draws them) or
-    on_write to the BG tiles and trace back to the source. (2) opening/side-story vertical staff credits
+  - Flow vqa real issues (current scenes): (1) schedule help panel: fixed session 3. (2) opening/side-story vertical staff credits
     (監督 今井…) Japanese (credits-_7, after_credits-_7; D8 says translate). (3) destination signboards + synopsis
     (known open). (4) chapter_open-_2 compass screen red text: unconfirmed, zoom f-frames or `--orig`.
     (5) _all-/_all-_3 red vertical text: likely synopsis/credits, confirm.

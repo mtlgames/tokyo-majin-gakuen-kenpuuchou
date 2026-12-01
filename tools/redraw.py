@@ -201,19 +201,31 @@ def apply_spec(p, spec: dict):
     import pak
     for f in spec['files']:
         ncer = nitro.NCER(pak.read(p, _path(f['ncer'])))
-        ncgr = nitro.NCGR(pak.read(p, _path(f['ncgr'])))
-        for c, rows in f['cells'].items():
-            cell = ncer.cells[int(c)]
-            if isinstance(rows, str):
-                style = _style(f['style'])
-                rows = [{'box': auto_box(ncer, ncgr, cell, style), 'text': rows}]
-            for r in rows:
-                style = _style({**f['style'], **r.get('style', {})})
-                try:
-                    draw(ncer, ncgr, cell, tuple(r['box']), r['text'], r.get('align', 'c'), style)
-                except AssertionError as ex:
-                    raise AssertionError(f"{f['ncer']} #{c}: {ex}") from None
-        pak.write(p, _path(f['ncgr']), bytes(ncgr.raw))
+        old = pak.read(p, _path(f['ncgr']))
+        targets = [_path(f['ncgr'])]
+        # twin copy of the same image just before the NCER (same size, header byte 0x24 = 1, other tile order):
+        # some screens load that one (Oboro yin-yang words 0/13/21 vs 0/13/23), so it is redrawn too
+        twin = _path(f['ncer'])[:-1] + (_path(f['ncer'])[-1] - 1,)
+        try:
+            t = pak.read(p, twin)
+        except (IndexError, KeyError, ValueError):
+            t = b''
+        if twin not in targets and t[:4] == b'RGCN' and len(t) == len(old) and t[0x24] == 1 and old[0x24] == 0:
+            targets.append(twin)
+        for g in targets:
+            ncgr = nitro.NCGR(pak.read(p, g))
+            for c, rows in f['cells'].items():
+                cell = ncer.cells[int(c)]
+                if isinstance(rows, str):
+                    style = _style(f['style'])
+                    rows = [{'box': auto_box(ncer, ncgr, cell, style), 'text': rows}]
+                for r in rows:
+                    style = _style({**f['style'], **r.get('style', {})})
+                    try:
+                        draw(ncer, ncgr, cell, tuple(r['box']), r['text'], r.get('align', 'c'), style)
+                    except AssertionError as ex:
+                        raise AssertionError(f"{f['ncer']} #{c}: {ex}") from None
+            pak.write(p, g, bytes(ncgr.raw))
 
 
 def _style(s: dict) -> dict:

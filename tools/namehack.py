@@ -1022,9 +1022,13 @@ SET_TEXT, SLOT_SUR, SLOT_GIV = 0x0210A160, 0x0211A2FC, 0x0211A318
 # to 3 cells (36 px) with 　 in a 7-byte buffer, 2 per line 5 cells apart (conv_hook swallows the pads after a
 # marker). A player surname wider than PARTY_PX ran over Lv: `party_pad` swaps it for its first pair codes (at most
 # 3 cells, PARTY_CUT px) padded to 3 cells in p_pbuf. Shorter names keep the marker: raw pair codes there moved the
-# gray save panel's name a cell right (it lays out by cells; the green prep panel right-aligns by px).
-# Measured (scenes save_menu/prep _stress): a cut name starts at x 60 in the gray panel, Lv at 89 -> PARTY_CUT 26.
-PARTY_CALL, PARTY_SPRINTF, PARTY_PX, PARTY_CUT = 0x020CE5A4, 0x02003954, 36, 26
+# gray save panel's name a cell right (raw codes draw as 12 px cells): a cut name starts at x 60, Lv at 89 -> PARTY_CUT
+# 26 (scenes save_menu/prep _stress). The green prep cards (this->vtable PREP_VTABLE; one text drawn twice, the
+# second name 9 cells on, popups.py) need the name to fill exactly 3 cells: the marker (drawn 27 px, pads swallowed)
+# put "Hiyuu" 9 px left under the sprite and the first name into the right card's view. There every surname is cut
+# (PREP_CUT px, 3 cells). party_pad tail-calls sprintf, so its lr shows 0x020CE5A8.
+PARTY_CALL, PARTY_SPRINTF, PARTY_PX, PARTY_CUT, PREP_CUT = 0x020CE5A4, 0x02003954, 36, 26, 36
+PREP_VTABLE = 0x02173AF4   # gray save/load/schedule panel: 0x021739E8 (both this 0x021D4554, tools/debug/regs.lua REGS_HI)
 TYPEWRITER_X = {0x0209E11C: 'tw_x1', 0x0209E360: 'tw_x2'}   # smulbb r4, r4, r2 (r2 = 12): x of the next character
 
 
@@ -1217,10 +1221,17 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
         ldr     r1, k_msur
         cmp     r0, r1
         bne     pp_next
+        mov     r9, #{PARTY_CUT}
+        ldr     r0, [r10]
+        ldr     r1, k_prepvt
+        cmp     r0, r1
+        moveq   r9, #{PREP_CUT}
+        beq     pp_cut
         mov     r0, r4
         bl      px_of
         cmp     r0, #{PARTY_PX}
         bls     pp_next
+    pp_cut:
         ldr     r4, lit_sur
         mov     r5, #0
     pp_sur:
@@ -1238,7 +1249,7 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
         strb    r0, [r8, r5]
         mov     r0, r8
         bl      px_of
-        cmp     r0, #{PARTY_CUT}
+        cmp     r0, r9
         bls     pp_sur
         sub     r5, r5, #2
         mov     r0, #0
@@ -1281,6 +1292,7 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
     k_ncount:     .word {len(ntab) // 4}
     k_smask:      .word {SCRATCH - 1}
     k_panelpx:    .word {PANEL_PX - 6}
+    k_prepvt:     .word {PREP_VTABLE:#x}
     k_gallerypx:  .word {GALLERY_PX - 6}
     k_ffff:       .word 0xffff
     k_ff41:       .word 0xff41

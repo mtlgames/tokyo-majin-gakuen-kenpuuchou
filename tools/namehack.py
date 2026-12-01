@@ -1018,6 +1018,13 @@ GALLERY_NAME, GALLERY_PX = 0x0214105C, 76
 # surname and moves it to 6 px after the given name. Both use the markers, which expand to the loaded profile's
 # name as the slot fields did.
 SET_TEXT, SLOT_SUR, SLOT_GIV = 0x0210A160, 0x0211A2FC, 0x0211A318
+# Party panels (save/prep bottom screen, 0x020CE464): sprintf (0x02003954, fmt 0x02173C18) of 6 names, each padded
+# to 3 cells (36 px) with 　 in a 7-byte buffer, 2 per line 5 cells apart (conv_hook swallows the pads after a
+# marker). A player surname wider than PARTY_PX ran over Lv: `party_pad` swaps it for its first pair codes (at most
+# 3 cells, PARTY_CUT px) padded to 3 cells in p_pbuf. Shorter names keep the marker: raw pair codes there moved the
+# gray save panel's name a cell right (it lays out by cells; the green prep panel right-aligns by px).
+# Measured (scenes save_menu/prep _stress): a cut name starts at x 60 in the gray panel, Lv at 89 -> PARTY_CUT 26.
+PARTY_CALL, PARTY_SPRINTF, PARTY_PX, PARTY_CUT = 0x020CE5A4, 0x02003954, 36, 26
 TYPEWRITER_X = {0x0209E11C: 'tw_x1', 0x0209E360: 'tw_x2'}   # smulbb r4, r4, r2 (r2 = 12): x of the next character
 
 
@@ -1046,12 +1053,14 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
         'p_empty': bytes(4),
         'p_slotgiv': MARKERS['giv'].encode('cp932') + b'\0',
         'p_slotsur': MARKERS['sur'].encode('cp932') + b'\0',
+        'p_pbuf': bytes(6 * 16),
     }
     msur, mgiv = (int.from_bytes(MARKERS[k].encode('cp932'), 'big') for k in ('sur', 'giv'))
     # keystone: no `ldr rX, =imm` pools and no `@` comments, so literals are labelled words. Data whose
     # address the code needs sits after the code at offsets computed in a first pass.
     entries = ('enter_sur', 'enter_giv', 'enter_nick', 'get_target', 'prefill', 'done_wrap', 'del_hook',
-               'find_hook', 'conv_hook', 'tw_x1', 'tw_x2', 'panel_name', 'gallery_name', 'slot_first', 'slot_second')
+               'find_hook', 'conv_hook', 'tw_x1', 'tw_x2', 'panel_name', 'gallery_name', 'slot_first', 'slot_second',
+               'party_pad')
 
     def source(addr):
         lits = '\n'.join(f'    {k}: .word {addr.get(k, 0):#x}' for k in data)
@@ -1191,6 +1200,69 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
         add     r1, r1, r0
         str     r1, [r4, #0x150]
         pop     {{r4-r6, pc}}
+    party_pad:
+        push    {{r0-r11, lr}}
+        mov     r6, #0
+    pp_loop:
+        cmp     r6, #2
+        addlo   r7, sp, #8
+        addhs   r7, sp, #44
+        add     r7, r7, r6, lsl #2
+        ldr     r8, p_pbuf
+        add     r8, r8, r6, lsl #4
+        ldr     r4, [r7]
+        ldrb    r0, [r4]
+        ldrb    r1, [r4, #1]
+        orr     r0, r1, r0, lsl #8
+        ldr     r1, k_msur
+        cmp     r0, r1
+        bne     pp_next
+        mov     r0, r4
+        bl      px_of
+        cmp     r0, #{PARTY_PX}
+        bls     pp_next
+        ldr     r4, lit_sur
+        mov     r5, #0
+    pp_sur:
+        cmp     r5, #6
+        bhs     pp_pad
+        ldrb    r0, [r4, r5]
+        cmp     r0, #0
+        beq     pp_pad
+        strb    r0, [r8, r5]
+        add     r1, r5, #1
+        ldrb    r0, [r4, r1]
+        strb    r0, [r8, r1]
+        add     r5, r5, #2
+        mov     r0, #0
+        strb    r0, [r8, r5]
+        mov     r0, r8
+        bl      px_of
+        cmp     r0, #{PARTY_CUT}
+        bls     pp_sur
+        sub     r5, r5, #2
+        mov     r0, #0
+        strb    r0, [r8, r5]
+    pp_pad:
+        cmp     r5, #6
+        bhs     pp_set
+        mov     r2, #0x81
+        strb    r2, [r8, r5]
+        add     r5, r5, #1
+        mov     r2, #0x40
+        strb    r2, [r8, r5]
+        add     r5, r5, #1
+        mov     r2, #0
+        strb    r2, [r8, r5]
+        b       pp_pad
+    pp_set:
+        str     r8, [r7]
+    pp_next:
+        add     r6, r6, #1
+        cmp     r6, #6
+        blo     pp_loop
+        pop     {{r0-r11, lr}}
+        b       {PARTY_SPRINTF:#x}
     target:       .word {NICK:#x}
     slot_ctr:     .word 0
     swapped:      .word 0
@@ -1380,6 +1452,7 @@ def patch_arm9(rom):
         'addgt r3, sp, #0x1b\nldrle r3, [pc, #0x7cc]\nldr r1, [pc, #0x7cc]\nadd r0, sp, #0x64\nmov r2, r5')
     call(SLOT_SUR, SET_TEXT, s['slot_first'])
     call(SLOT_GIV, SET_TEXT, s['slot_second'])
+    call(PARTY_CALL, PARTY_SPRINTF, s['party_pad'])
     for addr, sym in TYPEWRITER_X.items():
         _code(data, addr, bl(addr, s[sym]), asm('smulbb r4, r4, r2', addr))
     for (addr, old), k in zip(KANJI_DEFAULTS.items(), ('sur', 'giv')):

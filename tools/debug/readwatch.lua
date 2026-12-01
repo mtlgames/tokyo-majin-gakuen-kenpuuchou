@@ -1,12 +1,19 @@
--- Debug: log each address in RW_LO..RW_HI read between frames RW_FROM and RW_TO (first read only, with pc).
---   emu.py ... --script tools/debug/readwatch.lua --var RW_LO=0x02188614 --var RW_HI=0x0218991A --var RW_FROM=10300 --var RW_TO=10400
+-- Debug: who reads RW_LO..RW_HI? Like the skill's watch.lua, plus lr and the code addresses on the stack (callers
+-- of a hook in the blob). One line per distinct pc+lr, from frame RW_FROM.
+--   scenes.py NAME --script tools/debug/readwatch.lua --var RW_LO=0x0218BA03 --var RW_HI=0x0218BA0F --var RW_FROM=2000
 local frame, seen = 0, {}
 L.on_frame(function(f) frame = f end)
-L.on_read(RW_LO, RW_HI, function(addr)
-  if frame < RW_FROM or frame > RW_TO then return end
-  local pc = memory.getregister('arm9.r15')
-  local k = addr * 1 .. ':' .. pc
-  if seen[k] then return end
-  seen[k] = true
-  L.log(string.format('f%d read %08X pc %08X', frame, addr, pc))
+local function reg(n) return memory.getregister('arm9.r' .. n) end
+L.on_read(RW_LO, RW_HI or RW_LO, function(a)
+  if frame < (RW_FROM or 0) then return end
+  local key = string.format('%08X%08X', reg(15), reg(14))
+  if seen[key] then return end
+  seen[key] = true
+  local sp, st = reg(13), {}
+  for i = 0, 31 do
+    local w = memory.readdword(sp + 4 * i)
+    if w >= 0x02000000 and w < 0x02190000 and w % 2 == 0 then st[#st + 1] = string.format('%08X', w) end
+  end
+  L.log(string.format('f%d read %08X pc %08X lr %08X r0 %08X stack %s', frame, a or 0, reg(15), reg(14), reg(0),
+    table.concat(st, ' ')))
 end)

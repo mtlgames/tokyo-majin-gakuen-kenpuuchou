@@ -3,6 +3,18 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01).
+- **Phase 8 session 9 (2026-12-01, context limit):**
+  - Party panel (save/load/prep bottom screen, sprintf 0x020CE5A4 fmt 0x02173C18, 6 names padded to 3 cells):
+    namehack `party_pad` cuts a player surname wider than 36 px to its first pair codes (<=26 px, 3 cells).
+    Stress zoom: gray save panel name x 60-83, Lv at 89; prep 40-63. Default names unchanged (marker path).
+    Measure tool: work's ink runs via a throwaway PIL script (rows 234-246); tools/debug/readwatch.lua (read watch
+    with lr + stack callers) found the caller.
+  - **Open bug (pre-existing, not from stress):** green prep panel (`scenes.py prep`, final) with default name:
+    "Hiyuu" at x 33-55 (JP 48) partly under the sprite, plus a stray "Hi" at x 244-255 (the label's hidden second
+    column copy). Prep panel right-aligns the line by px; marker + swallowed pads makes it 15 px wider than JP.
+    Fix idea: give prep the cut path too (raw pair codes, no pad: gray then starts at x 60, 27 px Hiyuu ends 87,
+    2 px before Lv: tight) or find the label's alignment field (labels via 0x020AA460 hash 0x721A2A40/46).
+  - Tour run4 still running (s028 boxes failed in log). Rest of NEXT below unchanged.
 - **Phase 8 session 8 (2026-12-01, context limit):**
   - Tour run3 lost 91/96 warps to rc 0xC0000142 (DLL init failed: python/DeSmuME could not start; 6 hung DeSmuME
     from run1-3 still alive, pids 68996 63664 90784 41640 77128 77088, kill refused). tour.py now retries that rc

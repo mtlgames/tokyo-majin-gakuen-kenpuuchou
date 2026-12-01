@@ -12,12 +12,14 @@ import argparse
 import json
 import subprocess
 import sys
-from concurrent.futures import ThreadPoolExecutor
+import threading
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'work/qa/tour'
 TAP = 180                                   # warp.TAP
+BOXES = threading.Lock()
 
 
 def frames(sid):
@@ -32,10 +34,11 @@ def tour(sid):
                        cwd=ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace')
     if r.returncode:
         return sid, 'warp failed: ' + (r.stdout + r.stderr)[-300:]
-    r = subprocess.run([*py, ROOT / 'tools/debug/boxes.py', ROOT / 'work/qa/warp' / sid, '--out', OUT / 'pages'],
-                       cwd=ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace')
     rom.unlink(missing_ok=True)
-    return sid, 'ok' if not r.returncode else 'boxes failed: ' + r.stderr[-300:]
+    with BOXES:     # boxes.py failed silently when several ran at once (s098/s118/s144 passed alone)
+        r = subprocess.run([*py, ROOT / 'tools/debug/boxes.py', ROOT / 'work/qa/warp' / sid, '--out', OUT / 'pages'],
+                           cwd=ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace')
+    return sid, 'ok' if not r.returncode else 'boxes failed: ' + (r.stdout + r.stderr)[-300:]
 
 
 def main():
@@ -51,8 +54,8 @@ def main():
     ids.sort(key=frames, reverse=True)
     print(len(ids), 'scripts', flush=True)
     with ThreadPoolExecutor(a.j) as ex:
-        for sid, res in ex.map(tour, ids):
-            print(sid, res, flush=True)
+        for f in as_completed([ex.submit(tour, i) for i in ids]):   # log in finish order
+            print(*f.result(), flush=True)
 
 
 if __name__ == '__main__':

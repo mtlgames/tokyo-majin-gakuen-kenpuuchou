@@ -27,7 +27,7 @@
 24 | | Knocked-out units | can't be controlled!
 25 | | This Combo was already used | and can't be used again!
 26 | | Place your reinforcements. |
-27 | Equipment bag full! Discard this | item or something in the bag. |
+27 | | Equipment bag full! Discard this | item or something in the bag.
 28 | Choose where to move. | Skills usable from there are | shown at top left of the lower screen.
 29 | | Choose a facing. |
 30 | | Choose where to use it. |
@@ -86,5 +86,5 @@
 84 | Move as close as you can without | being attacked. Save the Shiryuu | Reikou Houjin as your trump card.
 85 | Make full use of the three Big Bang | Attacks. Where and when you use them | is key. Nerima Spirits, full power!!
 86 | Move without waste, and gather | the three in one place | as quickly as you can.
-87 | | Carry some data over and | play the next round?
+87 | Carry some data over and | play the next round? |
 88 | The Epilogue Flag can now be | changed in the Occult Club! |

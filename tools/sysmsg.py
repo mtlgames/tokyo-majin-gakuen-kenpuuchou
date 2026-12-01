@@ -48,12 +48,18 @@ def patch(p):
     old = bytearray(pak.read(p, PATH))
     assert len(old) == 267 * SLOT and old[SLOT:2 * SLOT].split(b'\0')[0].decode('cp932').strip('　') \
         == 'この位置でよろしいですか？', 'system dialog table moved'
+    bad = []
     for n, rows in load().items():
         for k, text in enumerate(rows):
             s = 3 * n + k
+            jp = old[s * SLOT:(s + 1) * SLOT].split(b'\0')[0].decode('cp932').strip('　')
+            # Yes/No buttons sit on a blank JP row: text there hides under them (dialog 87)
+            if not jp and text:
+                bad.append(f'{n}: row {k + 1} is blank in the Japanese')
             line = encode_line(text, glyphs.pair_code) if text else '　'.encode('cp932') * CELLS
             assert len(line) < SLOT
             old[s * SLOT:(s + 1) * SLOT] = line.ljust(SLOT, b'\0')
+    assert not bad, 'sysmsg_en.txt: ' + '; '.join(bad)
     pak.write(p, PATH, bytes(old))
 
 

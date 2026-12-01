@@ -211,6 +211,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Names over 8 letters still reach the Lv icon.
   - pair codes stored in saves (birthplace name at SAVE+0x3416) still move when scenario text adds pairs earlier on
 - **Waiting on the user:**
+  - Opening-movie staff credits (監督 今井… in vertical red over the dragon art) are burned into the Mobiclip videos
+    majin_kenpuu.mods / majin_oboro.mods (the only video files); no Mobiclip encoder is available, so they stay
+    Japanese despite D8. Default: waive them in the flow gate as native video.
   - Push access: origin github.com/mtlgames/tokyo-majin-gakuen-kenpuuchou does not exist or is invisible to the `gh`
     login nathantonsoniq (not in `gh repo list mtlgames`, 2026-12-01); work is committed locally. Create the repo or
     grant access.

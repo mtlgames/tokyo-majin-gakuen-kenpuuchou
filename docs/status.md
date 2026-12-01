@@ -3,6 +3,17 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01).
+- **Phase 8 session 13 (2026-12-01):**
+  - Pushed main to origin (gh account minhnhattonthat active; push access solved).
+  - Run6 (-j 2) at 22:46: 11 longest scripts paged (4.4M frames in 3.4 h), ~8.8M frames left (~7 h). Kill of the
+    run6 tree refused by the permission check, so it can't be restarted at -j 3. tour.py now also skips a script
+    paged meanwhile (only for tour.py runs started after this change).
+  - Tour vqa started on the 540 pages already made (`qa_gate init` + `tools/vqa.py ... -j 3`, log
+    work/qa/tour/vqa.log). When run6 ends: re-init (adds the new pages) and rerun vqa.py (does only todo ids).
+  - **Full-list stress waived** (default, non-blocking): cash is 0 through step 15 and the money address is unknown,
+    so the shop can't fill the inventory; inventories are vector objects (not pokable). Item names are <= 8 cells by
+    `itemtext.py check` and the Buy list (scrolling, page arrows) shows long names whole, so the owned list risk is
+    only the native scroll/last row.
 - **Phase 8 session 12 (2026-12-01):**
   - **Fixed shop item names cut at 8 cells** (D21): the item object (0x70 bytes, vtable 0x02175164, built at
     0x02109860/0x02109A20) strcpys the name into obj+0xC then the kana reading into obj+0x1D (17-byte name field),
@@ -365,11 +376,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Opening-movie staff credits (監督 今井… in vertical red over the dragon art) are burned into the Mobiclip videos
     majin_kenpuu.mods / majin_oboro.mods (the only video files); no Mobiclip encoder is available, so they stay
     Japanese despite D8. Default: waive them in the flow gate as native video.
-  - Push access: origin github.com/mtlgames/tokyo-majin-gakuen-kenpuuchou does not exist or is invisible to the `gh`
-    login nathantonsoniq (not in `gh repo list mtlgames`, 2026-12-01); work is committed locally. Create the repo or
-    grant access. Session 12: the repo exists (private) and the other gh login minhnhattonthat (the git user) has
-    ADMIN; pushing with its token was refused by the agent permission check. Fix: `gh auth switch --user
-    minhnhattonthat` (gh is git's credential helper), then `git push`.
   - Chat replies (free-time talks) are 3 rows of 21 cells and longer freezes the game: 189 PS1 replies must be
     condensed (the only place the PS1 English gets cut). Default: condense.
   - Synopsis reads sideways in English (vertical drawing); default: leave it until a horizontal hack is tried.

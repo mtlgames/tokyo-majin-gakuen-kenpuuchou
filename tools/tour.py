@@ -55,6 +55,8 @@ def warp(py, sid, rom):
 def tour(sid):
     py = [sys.executable, '-X', 'utf8']
     rom = OUT / 'roms' / f'{PRE}{sid}.nds'
+    if any((OUT / 'pages').glob(f'{PRE}{sid}-*.png')):  # paged meanwhile by another tour.py
+        return sid, 'ok (already paged)'
     for attempt in range(4):
         rc, out = warp(py, sid, rom)
         # 0xC0000142 STATUS_DLL_INIT_FAILED: python/DeSmuME could not start (desktop heap full while hung

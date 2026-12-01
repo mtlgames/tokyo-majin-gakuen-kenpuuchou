@@ -13,6 +13,28 @@ Updated at the end of every session. Keep it to what the next session needs; his
   --all ran clean (43 scenes, 330 sheets); their vqa.py run started detached 2026-12-01 (log work/qa/flow/vqa.log;
   rerun vqa.py to finish missing ids). Then fix every `issue` and re-run that scene.
   Not started: inkbox on choice/centred boxes, stress saves (longest names/full lists/max numbers).
+- **Phase 8 session 6 (2026-12-01):**
+  - Music player done: all 1406 voice lines English (tools/musictodo.py: todo TSV with hints from scripts/combo/
+    skills, `--merge` checks 3 rows x 22 letters; my drafts in work/tl/music_en_*.tsv), labels BGM/Cast/Line/Back
+    (ui.json "0/18/0": F_* layout defaults in the module; "Voice" clipped, label column fits 4 letters). Checked in
+    game (scenes oboro_music, music_long = Kisaragi 11/145 line 19, 3 rows).
+  - Tour run2 (13:28) lost 93/99 scripts to "warp failed" with empty output (the same warps pass alone and 2 in
+    parallel; cause unknown, tour.py now logs rc). Run3 started ~14:40: `tools/tour.py -j 4 $(cat
+    work/qa/tour/run3.ids)` (96 scripts, log work/qa/tour/run3.log). s022/s028/s086 were still held by stale run2/run1
+    emulators (killing them is refused): tour them alone afterwards.
+  - Flow gate: 18 scenes rerun on the current build, flowsheets.py + vqa.py: 116/117 ok (triage in
+    work/qa/flow/verdicts/zz_triage.tsv: FMV credits waived; 明日香學園 nameplate in oboro_episode/movie is a photo
+    background CG, not FMV: left as in-world art; Kitan grid backdrop checked full size). Only `synopsis-` fails:
+    synopsis (0,26,25) is still Japanese (no script/en/synopsis.json; PS1 English in S0x_A.json). NEXT for it: the
+    text is drawn sideways (the player name shows rotated letters, so the canvas/font is rotated, not stacked
+    cells); try a horizontal hack (find the drawer: 16 columns x 13 cells -> 16 rows of 26 letters at <=12 px fits
+    256x192), else insert English as sideways text and ask.
+  - **Next (phase 8):** (1) when run3 ends: tour s022 s028 s086 alone, then `qa_gate.py init
+    work/qa/tour/manifest.tsv work/qa/tour/pages --glob "*.png"` + `tools/vqa.py work/qa/tour/manifest.tsv
+    work/qa/tour/verdicts`, fix issues. (2) inkbox on choice boxes: find choice frames in tour shots (s146/s147,
+    quizzes s205-s209) and Yes/No prompts. (3) stress saves: no save editor yet; save struct 0x02188614 (money,
+    items, names offsets unknown: RAM-diff with ramdump.lua), then party/items/shop sheets. (4) synopsis (above).
+    (5) textcover (textlog.lua WIP).
 - **Phase 8 session 5 (2026-12-01, context limit):**
   - Oboro episode-grid backdrop (0/12/21 cell 0 + twin 0/12/20: gray kanji crossword of main chapter titles) now
     gray English chapter titles in rows clear of the button gaps (gfx/e_sidestories.json); checked in game.

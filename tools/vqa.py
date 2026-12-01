@@ -24,7 +24,7 @@ Read docs/visual-qa-brief.md first, then glossary.md (in parts, offset/limit abo
 name tables matter here). Then read EVERY sheet below. End your reply with one line per sheet, exactly
 `id<TAB>ok|issue<TAB>what and where` (a real tab), and nothing after those lines.
 
-Sheets (id<TAB>path):
+{note}Sheets (id<TAB>path):
 {chunk}
 """
 LINE = re.compile(r'^(\S+)\t(ok|issue)\t?(.*)$', re.M)
@@ -47,11 +47,11 @@ def parse(reply, ids):
     return {m[1]: (m[2], m[3].strip()) for m in LINE.finditer(reply) if m[1] in ids}
 
 
-def run(chunk, verdicts, agent):
+def run(chunk, verdicts, agent, note=''):
     first = chunk[0].split('\t')[0]
     rep = verdicts.parent / 'vqa_reports' / f'{first}.md'
     r = subprocess.run([sys.executable, '-X', 'utf8', f'{SKILL}/scripts/review_agent.py', agent, '--out', str(rep)],
-                       input=PROMPT.format(chunk='\n'.join(chunk)), capture_output=True, text=True,
+                       input=PROMPT.format(chunk='\n'.join(chunk), note=note + '\n\n' if note else ''), capture_output=True, text=True,
                        encoding='utf-8', cwd=ROOT)
     if r.returncode or not rep.exists():
         return first, f'failed {r.stderr[-200:]}'
@@ -70,13 +70,14 @@ def main():
     ap.add_argument('--agent', default='claude')
     ap.add_argument('--size', type=int, default=6)
     ap.add_argument('-j', type=int, default=3)
+    ap.add_argument('--note', default='', help='extra context for the reviewer (e.g. what a stress run pokes)')
     a = ap.parse_args()
     a.verdicts.mkdir(parents=True, exist_ok=True)
     (a.verdicts.parent / 'vqa_reports').mkdir(exist_ok=True)
     chunks = todo(a.manifest, a.verdicts, a.size)
     print(len(chunks), 'chunks', flush=True)
     with ThreadPoolExecutor(a.j) as ex:
-        for first, res in ex.map(lambda c: run(c, a.verdicts, a.agent), chunks):
+        for first, res in ex.map(lambda c: run(c, a.verdicts, a.agent, a.note), chunks):
             print(first, res, flush=True)
 
 

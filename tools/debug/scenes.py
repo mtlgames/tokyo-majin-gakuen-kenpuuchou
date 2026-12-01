@@ -113,6 +113,7 @@ def main():
     ap.add_argument('--orig', action='store_true', help='untranslated ROM (build/debug_orig.nds), out dirs NAME_orig')
     ap.add_argument('--swap', action='append', default=[], metavar='KEY=FACTORY',
                     help='hex: screen KEY builds FACTORY\'s screen (e.g. 9270c54e=0212a714: a Kitan place -> Old School place)')
+    ap.add_argument('--suffix', default='', help='appended to every out dir name (stress runs: tools/debug/stress.py)')
     a = ap.parse_args()
     table = scenes()
     if a.all:
@@ -126,6 +127,7 @@ def main():
     rom = build.OUT / ('debug_orig.nds' if a.orig else 'debug.nds')
     if a.orig:
         jobs = [(n + '_orig', *rest) for n, *rest in jobs]
+    jobs = [(n + a.suffix, *rest) for n, *rest in jobs]
     if a.spare_first:
         build.glyphs.KEEP_FREE = 10 ** 6   # free[:-KEEP_FREE] is empty: SPARE comes first
     if not a.no_build:

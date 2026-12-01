@@ -3,6 +3,32 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01).
+- **Phase 8 session 8 (2026-12-01, context limit):**
+  - Tour run3 lost 91/96 warps to rc 0xC0000142 (DLL init failed: python/DeSmuME could not start; 6 hung DeSmuME
+    from run1-3 still alive, pids 68996 63664 90784 41640 77128 77088, kill refused). tour.py now retries that rc
+    after 60/120/180 s. **Run4 started 16:20 detached** (`tools/tour.py -j 3`, log work/qa/tour/run4.log, 97
+    scripts longest first, est. 3-5 h). When it ends: rerun tour.py for any failed ids, then `qa_gate.py init
+    work/qa/tour/manifest.tsv work/qa/tour/pages --glob "*.png"` + `tools/vqa.py work/qa/tour/manifest.tsv
+    work/qa/tour/verdicts`, fix issues.
+  - Inkbox on scenario choices: tools/debug/choiceink.py over work/qa/warp/s*: 36 choice frames, 0 off-centre
+    (inkbox margins checked by hand on 4 frames). Rerun on the tour's warp dirs after run4.
+  - Stress saves (names): tools/debug/stress.py pokes 12-letter surname/given/nickname (Wmwm.., Mwmw.., Wwww..)
+    and runs 7 scenes into work/qa/scenes/*_stress, then `--collect` -> work/qa/stress/manifest.tsv (vqa.py got
+    `--note` for the reviewer context). The last worker's run had idled: `--var POKES=` was unquoted Lua (fixed).
+    vqa said 10/10 ok but can't read names at sheet scale; my zoom (work/qa/stress/z3.png) shows the **party status
+    panel** (bottom screen of save/schedule/load/synopsis menus, f002400 at 0,230,130,30) printing the surname over
+    "Lv" and the level digit: room before Lv ~40 px = 6 letters, JP names are max 3 cells (we allow 12 letters).
+    Override verdicts in work/qa/stress/verdicts/zz_zoom.tsv (4 issue). NEXT: find the panel's name draw (not
+    namehack `panel_name`, that's the map boss panel D12) and either shrink the name (narrow letters) or move Lv,
+    or cap the drawn letters; re-run `stress.py save_menu` and zoom. Still to stress: full item lists, max money/
+    numbers (save struct 0x02188614 offsets unknown; RAM-diff with ramdump.lua).
+  - Textcover: the scenario leaf is never whole in RAM (only its first ~100 bytes at 0x02194190; streamed), so
+    pointer reads can't work (textlog.lua dead end). New probe tools/debug/glyphlog.lua logs every glyph code at
+    NNS_G2dFontFindGlyphIndex 0x0201060C (r1) per frame (works: work/qa/tc/g004/log.txt, pair codes E0xx, typed
+    text logs one code per frame). NEXT: tools/textcover_tl.py: encode each message's English like the build
+    (glyphs pairs) and count it shown when its first ~6 codes appear in order in a run's log; add glyphlog.lua to
+    tour.py/warp.py runs (`--script`), emit `TEXT <id>` for textcover.py or report directly.
+  - Flow gate still green (118 sheets, 0 not ok).
 - **Phase 8 progress (2026-12-01):** `tools/tour.py` (warp each script, tap through, boxes.py pages into
   work/qa/tour/pages/sNNN-NN.png; resumable: skips scripts whose pages exist; log work/qa/tour/run.log). Full run
   started 2026-12-01 detached (-j 6, est. 3-4 h; check `tasklist | grep DeSmuME`, rerun tour.py to resume). When

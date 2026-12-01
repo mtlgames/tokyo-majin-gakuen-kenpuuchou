@@ -13,6 +13,7 @@ import json
 import subprocess
 import sys
 import threading
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
@@ -30,8 +31,14 @@ def frames(sid):
 def tour(sid):
     py = [sys.executable, '-X', 'utf8']
     rom = OUT / 'roms' / f'{sid}.nds'
-    r = subprocess.run([*py, ROOT / 'tools/debug/warp.py', sid, '-o', rom, '--run', str(frames(sid))],
-                       cwd=ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace')
+    for attempt in range(4):
+        r = subprocess.run([*py, ROOT / 'tools/debug/warp.py', sid, '-o', rom, '--run', str(frames(sid))],
+                           cwd=ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace')
+        # 0xC0000142 STATUS_DLL_INIT_FAILED: python/DeSmuME could not start (desktop heap full while hung
+        # emulators linger; run3 lost 91/96 scripts to it). Transient: wait and retry.
+        if r.returncode != 0xC0000142:
+            break
+        time.sleep(60 * (attempt + 1))
     if r.returncode:
         return sid, f'warp failed rc={r.returncode}: ' + (r.stdout + r.stderr)[-300:]
     rom.unlink(missing_ok=True)

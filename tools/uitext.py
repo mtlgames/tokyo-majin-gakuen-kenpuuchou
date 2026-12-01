@@ -35,6 +35,9 @@ def put(buf: bytearray, o: int, ja: str, en: str, where: str):
     old = bytes(buf[o:end]).decode('cp932')
     assert old == ja, f'{where}: found {old!r}, expected {ja!r}'
     new = encode(en)
+    if ja.startswith('【') and ja.endswith(WIDE) and '\n' not in ja:
+        # Oboro talk: the 2nd row reveals only as many cells as the speaker row has, so keep the JP cell count
+        new += WIDE.encode('cp932') * max(0, (len(ja.encode('cp932')) - len(new)) // 2)
     if '\n' in ja:
         for a, b in zip(ja.split('\n'), new.split(b'\n'), strict=True):
             assert len(b) == len(a.encode('cp932')), f'{where}: row {b!r} is not {len(a)} cells'

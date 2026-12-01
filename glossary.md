@@ -90,6 +90,7 @@ Speaker tags as the Japanese tag names them.
 | 明 | Akira |
 | 六道 | Rikudou |
 | 来須 | Kurusu |
+| 狩夜 | Karuya |
 | 少年 | Boy |
 | 摩紀 | Maki |
 | 帯脇 | Tatewaki |

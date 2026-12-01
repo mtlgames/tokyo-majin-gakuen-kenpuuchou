@@ -11,6 +11,7 @@ import choicetext
 import check_rom
 import combotext
 import fixedtext
+import musictext
 import emotions
 import encyclopedia
 import itemcards
@@ -102,6 +103,7 @@ def patch(p, markers: bool = False):
     combotext.patch(p)                                               # combo cut-in captions
     chattext.patch(p)                                                # free-time chats
     fixedtext.patch(p)                                               # Old School cards/briefs, synopses
+    musictext.patch(p)                                               # Oboro music player titles/names/lines
     choicetext.patch(p)                                              # choice words in the flow bytecode
     if markers:
         import markers as m

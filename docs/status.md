@@ -13,6 +13,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
   --all ran clean (43 scenes, 330 sheets); their vqa.py run started detached 2026-12-01 (log work/qa/flow/vqa.log;
   rerun vqa.py to finish missing ids). Then fix every `issue` and re-run that scene.
   Not started: inkbox on choice/centred boxes, stress saves (longest names/full lists/max numbers).
+- **Phase 8 session 5 (2026-12-01, context limit):**
+  - Oboro episode-grid backdrop (0/12/21 cell 0 + twin 0/12/20: gray kanji crossword of main chapter titles) now
+    gray English chapter titles in rows clear of the button gaps (gfx/e_sidestories.json); checked in game.
+  - Music player text found: plain SJIS in PAK 0/18 (050 BGM titles, 196 voice owners, 051-195 voice lines; font
+    0/18/45 gets pairs). New tools/musictext.py (extract -> script/ja/music.json, build step, tests/test_musictext.py;
+    English wraps at 22 letters, 3 rows). script/en/music.json: all 43 BGM titles + 145 names (checked in game),
+    voice lines only 001-003 (96 of 1406). NEXT: translate the other voice lines (owners 004-145; skill names from
+    script/en/skills.json names, combo names from choices.json; many are grunts), labels BGM/音声/セリフ/戻る on that
+    screen are still Japanese (graphics or module text: find them), then rerun `scenes.py oboro_music`.
+  - Fixed s178-0428 Kariya -> Karuya Kurusu (furigana かるや; glossary row).
+  - Flow gate left: rerun club/detour/shop/oboro_* scenes on the current build (signboards, grid) + flowsheets.py +
+    vqa.py; waive oboro_episode-_3/oboro_movie-_3 (Mobiclip FMV credits; check the 明日香學園 sign is FMV too);
+    oldschool_history red plaques (zoom; maybe signboards); synopsis = Waiting (vertical). Tour run2 still running.
 - **Phase 8 session 4 (2026-12-01, context limit):**
   - Fixed: carry-over prompt (sysmsg 87) sat under Yes/No (EN used rows 2-3, JP rows 1-2); sysmsg.patch now
     asserts EN leaves blank every row the JP leaves blank (also moved 27). Destination signboards English:

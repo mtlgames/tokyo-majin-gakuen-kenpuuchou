@@ -65,9 +65,14 @@ def tour(sid):
     if rc:
         return sid, f'warp failed rc={rc}: ' + out[-300:]
     rom.unlink(missing_ok=True)
-    with BOXES:     # boxes.py failed silently when several ran at once (s098/s118/s144 passed alone)
-        r = subprocess.run([*py, ROOT / 'tools/debug/boxes.py', ROOT / 'work/qa/warp' / (PRE + sid), '--out', OUT / 'pages'],
-                           cwd=ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace')
+    for attempt in range(4):    # boxes.py "failed silently" = the same 0xC0000142 (passes when rerun)
+        with BOXES:
+            r = subprocess.run([*py, ROOT / 'tools/debug/boxes.py', ROOT / 'work/qa/warp' / (PRE + sid), '--out',
+                                OUT / 'pages'], cwd=ROOT, capture_output=True, text=True, encoding='utf-8',
+                               errors='replace')
+        if r.returncode != 0xC0000142:
+            break
+        time.sleep(60 * (attempt + 1))
     return sid, 'ok' if not r.returncode else 'boxes failed: ' + (r.stdout + r.stderr)[-300:]
 
 

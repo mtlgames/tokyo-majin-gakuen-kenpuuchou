@@ -3,6 +3,17 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01).
+- **Phase 8 session 12 (2026-12-01):**
+  - **Fixed shop item names cut at 8 cells** (D21): the item object (0x70 bytes, vtable 0x02175164, built at
+    0x02109860/0x02109A20) strcpys the name into obj+0xC then the kana reading into obj+0x1D (17-byte name field),
+    and the Buy list column ends at the price anyway. Table names now <= 8 cells (`itemtext.LIST_BYTES`, enforced by
+    `itemtext.py check`): 43 equipment `short`s, 11 goods names shortened; LEAD dropped when it would not fit.
+    Shot `scenes.py --step 15 --name buyN --route "@shop;6 a;300 -"`: "Yanqing Gauntlet" whole in list and header.
+    readwatch.lua `--var RW_WRITE=1` watches writes (logs r1/r2 too).
+  - Tour run5 (-j 5) lost almost every script to rc 0xC0000142 (DLL init failed: desktop heap) in warp and in
+    boxes.py ("boxes failed:" with empty output was the same); killed it and the orphan run4 tree. tour.py retries
+    boxes on that rc too. s144/s038/s054 paged by hand. **Run6 started 19:20** (`tools/tour.py -j 2`, log
+    work/qa/tour/run6.log). When it ends: rerun failed ids, then qa_gate init / vqa.py / textcover_tl.py (below).
 - **Phase 8 session 11 (2026-12-01, context limit):**
   - Tour run5 started 18:00 (`tools/tour.py -j 5`, log work/qa/tour/run5.log): tour.py now has its own dirs
     (work/qa/warp/tour-sNNN, pages work/qa/tour/pages/tour-sNNN-NN.png, roms tour-sNNN.nds; per-script warp output
@@ -17,7 +28,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     panel not re-shot. Stress gate 18/18 ok.
   - Money/inventory: no money in save struct found (SAVE+0x33D8 is a timer); inventories are vector objects at
     SAVE+0x1124/0x11D4 (vtable 0x02170D24/44, empty), not pokable arrays: full-list stress still open.
-  - **Open bug: shop item names cut at 8 cells** (`scenes.py --step 15 --name buyN --route "@shop;6 a;300 -"`):
+  - **(fixed session 12) shop item names cut at 8 cells** (`scenes.py --step 15 --name buyN --route "@shop;6 a;300 -"`):
     "Yan Qing Gauntl", "Wu Song Gauntle", "Lu Zhishen Gaun" in the Buy list and the info header. 80 names are over
     8 cells (43 equip even without LEAD, 26 only with LEAD, 11 goods; JP max is 7). The name is cut in RAM:
     0x022DAB20 holds name bytes with a NUL at +17 written by the LZ backref copy at 0x02014930 (a decompressor;

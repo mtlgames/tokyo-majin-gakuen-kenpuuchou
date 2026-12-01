@@ -22,6 +22,7 @@
  },
  "005": {
   "name": "Onimaru Kunitsuna",
+  "short": "Onimaru",
   "desc": "The sword that slew a demon possessing Houjou Tokiyori in the Kamakura period. Forged by Touroku Sakon Kunitsuna of Kyoto."
  },
  "006": {
@@ -30,6 +31,7 @@
  },
  "007": {
   "name": "Juzumaru Tsunetsugu",
+  "short": "Juzumaru",
   "desc": "Given to Saint Nichiren by local villagers when he founded his temple on Mount Minobu. Prayer beads are wound around its hilt."
  },
  "008": {
@@ -38,6 +40,7 @@
  },
  "009": {
   "name": "Doujigiri Yasutsuna",
+  "short": "Doujigiri",
   "desc": "Forged in the mid-Heian period. Minamoto no Yorimitsu used it to slay Shuten Douji of Mount Ooe."
  },
  "010": {
@@ -58,10 +61,12 @@
  },
  "014": {
   "name": "Seven-Branched Sword",
+  "short": "7-Branched Sword",
   "desc": "A sword presented by Silla, recorded in the Nihon Shoki. Its blade bears an inscription that wards off evil."
  },
  "015": {
   "name": "Fusehime's Katana",
+  "short": "Fusehime Katana",
   "desc": "From the Hakkenden: a katana holding the power of <Justice>, one of the eight spirit beads of Fusehime, Satomi Yoshizane's daughter."
  },
  "016": {
@@ -74,6 +79,7 @@
  },
  "018": {
   "name": "White Spindle Bow",
+  "short": "Spindle Bow",
   "desc": "A simple bow made from a single piece of plain white spindle-tree wood."
  },
  "019": {
@@ -118,6 +124,7 @@
  },
  "029": {
   "name": "Ame no Makako Bow",
+  "short": "Makako Bow",
   "desc": "The bow given to Ame no Wakahiko when he was sent down from heaven. It pierces those with evil hearts."
  },
  "030": {
@@ -130,6 +137,7 @@
  },
  "032": {
   "name": "Guan Sheng's Blade",
+  "short": "Guan Sheng Blade",
   "desc": "The crescent-moon glaive of Guan Sheng the Great Blade, a fierce Liangshan general descended from Guan Yu."
  },
  "033": {
@@ -187,10 +195,12 @@
  },
  "046": {
   "name": "Hirumaki Naginata",
+  "short": "Hirumaki Glaive",
   "desc": "A naginata whose carved oak haft is wrapped in a spiral of thin iron strips. It is somewhat heavy."
  },
  "047": {
   "name": "Lord Guan's Glaive",
+  "short": "Lord Guan Glaive",
   "desc": "A glaive said to have been used in battle by Guan Yu of Three Kingdoms fame."
  },
  "048": {
@@ -211,6 +221,7 @@
  },
  "052": {
   "name": "Akou Ronin's Spear",
+  "short": "Akou Ronin Spear",
   "desc": "Used by Hazama Shinroku of the Akou ronin in the raid, then offered to Tsukiji Gobou. A loyal retainer's soul dwells in it."
  },
  "053": {
@@ -223,6 +234,7 @@
  },
  "055": {
   "name": "Kamiizumi's Spear",
+  "short": "Kamiizumi Spear",
   "desc": "The spear of master swordsman Kamiizumi Nobutsuna, vassal of Nagano Narimasa, called the First Spear of Kouzuke."
  },
  "056": {
@@ -235,6 +247,7 @@
  },
  "058": {
   "name": "Bishamonten's Spear",
+  "short": "Bishamon Spear",
   "desc": "A spirit spear holding the power of Bishamonten, the war god of the Seven Lucky Gods."
  },
  "059": {
@@ -247,6 +260,7 @@
  },
  "061": {
   "name": "Lionheart's Sword",
+  "short": "Lionheart Sword",
   "desc": "A sword said to have been wielded by Richard I of England, the Lionheart."
  },
  "062": {
@@ -291,6 +305,7 @@
  },
  "072": {
   "name": "White Feather Fan",
+  "short": "White Plume Fan",
   "desc": "A fan of white bird feathers beloved by Zhuge Liang, strategist of Shu in the Three Kingdoms era."
  },
  "073": {
@@ -327,6 +342,7 @@
  },
  "081": {
   "name": "Ichiganbou's Whip",
+  "short": "Ichiganbou Whip",
   "desc": "Long whip of Shiba Ichiganbou, one of the Ashina band led by Ashina Douhaku."
  },
  "082": {
@@ -355,6 +371,7 @@
  },
  "088": {
   "name": "Yan Qing Gauntlet",
+  "short": "Yanqing Gauntlet",
   "desc": "Gauntlets of Yan Qing the Prodigy, master grappler of Liangshan Marsh."
  },
  "089": {
@@ -363,10 +380,12 @@
  },
  "090": {
   "name": "Lu Zhishen Gauntlet",
+  "short": "Zhishen Gauntlet",
   "desc": "Gauntlets of Lu Zhishen, the Flowery Monk of Liangshan Marsh, famed for his mighty fists."
  },
  "091": {
   "name": "Washinosu Gauntlet",
+  "short": "Eyrie Gauntlet",
   "desc": "Gauntlets of Washinosu Rensuke of Aizu, whose fists could smash a sturdy castle gate. Blows foes away."
  },
  "092": {
@@ -399,6 +418,7 @@
  },
  "099": {
   "name": "Four Gods Gauntlet",
+  "short": "Shijin Gauntlet",
   "desc": "Gauntlets engraved with the Four Gods of the Five Elements: Seiryuu, Byakko, Suzaku and Genbu."
  },
  "100": {
@@ -583,6 +603,7 @@
  },
  "145": {
   "name": "Hero Training Bat",
+  "short": "Hero Trainer Bat",
   "desc": "The bat Takeshi Kurenai's father gave him for his birthday."
  },
  "146": {
@@ -591,6 +612,7 @@
  },
  "147": {
   "name": "Kurosaki Store Bat",
+  "short": "Kurosaki Bat",
   "desc": "A bat bought at Kurosaki Store, a sporting goods shop in Nerima. For some reason it bears the owner's autograph."
  },
  "148": {
@@ -603,6 +625,7 @@
  },
  "150": {
   "name": "Kurosaki Store Shoes",
+  "short": "Kurosaki Shoes",
   "desc": "Kurosaki Store's own original shoes."
  },
  "151": {
@@ -756,10 +779,12 @@
  },
  "188": {
   "name": "Fusehime's Uniform",
+  "short": "Fusehime Uniform",
   "desc": "A uniform holding the power of <Benevolence>, one of the eight spirit beads of Fusehime, daughter of Satomi Yoshizane in the Hakkenden."
  },
  "189": {
   "name": "Celestial Uniform",
+  "short": "Heavenly Uniform",
   "desc": "A uniform said to be made from the feather robe a celestial maiden left behind."
  },
  "190": {
@@ -768,10 +793,12 @@
  },
  "191": {
   "name": "Ototachibana Uniform",
+  "short": "Ototachibana",
   "desc": "Made from the kimono sleeve of Ototachibana-hime, who threw herself into the sea for her husband Yamato Takeru."
  },
  "192": {
   "name": "Madonna's Uniform",
+  "short": "Madonna Uniform",
   "desc": "A uniform said to be made from the white robe of the Virgin Mary, called the Queen of Angels."
  },
  "193": {
@@ -812,6 +839,7 @@
  },
  "202": {
   "name": "Lapis Lazuli Ring",
+  "short": "Lapis Ring",
   "desc": "A ring set with a deep blue stone of lazurite that Kuukai used as a charm. Raises critical rate."
  },
  "203": {
@@ -888,6 +916,7 @@
  },
  "221": {
   "name": "Fire Ward Talisman",
+  "short": "Fire Ward Charm",
   "desc": "Bears a water-quells-fire spell to calm raging fire gods. Raises defense against fire."
  },
  "222": {
@@ -896,7 +925,7 @@
  },
  "223": {
   "name": "Five Dragons Talisman",
-  "short": "Five Dragon Talisman",
+  "short": "Goryuu Charm",
   "desc": "Shows the five dragons of the five phases: Azure in the east, Red south, White west, Black north, Yellow center."
  },
  "224": {
@@ -909,10 +938,12 @@
  },
  "226": {
   "name": "Big Dipper Talisman",
+  "short": "Big Dipper Charm",
   "desc": "Holds the power of the star spirit that rules over weapons. Reduces damage taken."
  },
  "227": {
   "name": "Yasakani no Magatama",
+  "short": "Yasakani Jewel",
   "desc": "One of the Three Sacred Treasures, the seal of the throne. Nullifies fire, water, freeze, lightning, darkness, disable."
  },
  "228": {
@@ -929,6 +960,7 @@
  },
  "231": {
   "name": "Five Thunders Tablet",
+  "short": "5 Thunder Tablet",
   "desc": "A wooden tablet inscribed with charms to command thunder and summon spirits, and the 28 lunar mansions. Nullifies lightning."
  },
  "232": {
@@ -949,6 +981,7 @@
  },
  "236": {
   "name": "Feng Shui Compass",
+  "short": "Luopan Compass",
   "desc": "Used to read feng shui. A magnetic needle at its center points north and south."
  },
  "237": {
@@ -969,20 +1002,22 @@
  },
  "241": {
   "name": "Soul Recall Talisman",
+  "short": "Soul-Call Charm",
   "desc": "Bears a soul-calling spell. It calls a dead soul back to this world, then vanishes. Restores a little HP on revival."
  },
  "242": {
   "name": "Celestial Master Talisman",
-  "short": "Celestial Talisman",
+  "short": "Celestial Charm",
   "desc": "Shows Zhang Daoling, founder of the Five Pecks of Rice. Wards off the five poisons. Nullifies poison."
  },
  "243": {
   "name": "South-Pointing Chariot",
-  "short": "South-Point Chariot",
+  "short": "Compass Chariot",
   "desc": "A two-wheeled cart whose central figure always points the way. Knocks back enemies you hit."
  },
  "244": {
   "name": "Bagua Immortal Robe",
+  "short": "Bagua Robe",
   "desc": "Chi Jingzi wore this treasure to break Yao Tianjun's Ten Absolute Arrays in Fengshen Yanyi. Nullifies foes' light, lightning."
  },
  "245": {
@@ -1039,6 +1074,7 @@
  },
  "258": {
   "name": "Golden Mist Crown",
+  "short": "Gold Mist Crown",
   "desc": "A crown of shining gold worn by Holy Mother Huoling in Fengshen Yanyi. Nullifies darkness."
  },
  "259": {
@@ -1047,6 +1083,7 @@
  },
  "260": {
   "name": "Deity-Beast Mirror",
+  "short": "God-Beast Mirror",
   "desc": "A mirror of Yamatai cast from a shared mold, carved with gods and sacred beasts. Reflects confusion and charm."
  },
  "261": {
@@ -1059,10 +1096,12 @@
  },
  "263": {
   "name": "Heaven-Opening Pearl",
+  "short": "Sky-Opener Pearl",
   "desc": "A treasure owned by Yang Sen in Fengshen Yanyi. Your skills hit the enemy's whole body."
  },
  "264": {
   "name": "Womb Realm Mandala",
+  "short": "Womb Mandala",
   "desc": "Shows how Buddha's compassion bears the fruit of enlightenment. Nullifies darkness and grants Blessing."
  },
  "265": {
@@ -1116,6 +1155,7 @@
  },
  "277": {
   "name": "Philosopher's Stone",
+  "short": "Savant's Stone",
   "desc": "A legendary blood-red stone of Europe that reflects the light of the sun. Greatly raises Spirit."
  },
  "278": {

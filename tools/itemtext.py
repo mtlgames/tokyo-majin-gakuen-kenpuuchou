@@ -26,6 +26,9 @@ GOODS_JA, GOODS_EN = ROOT / 'script' / 'ja' / 'goods.json', ROOT / 'script' / 'e
 EQUIP, EQUIP_DESC = (3, 4, 0), (0, 6, 230)
 GOODS, GOODS_REC, GOODS_DESC = (3, 6, 0), 56, (0, 6, 229)
 NAME_BYTES = 22
+# Shop/inventory item objects (0x70 bytes, vtable 0x02175164) strcpy the name into a 17-byte field at +0xC and the
+# kana reading over +0x1D after it, and the shop list's name column ends at the price: 8 cells.
+LIST_BYTES = 16
 DESC_CELLS, DESC_ROWS = 17, 3
 LEAD = ' '                          # hair space, 1 px blank (font/latin.txt)
 _NAME = re.compile(rb'(?<=\x00)[\x81-\x9f\xe0-\xfc][\x40-\xfc]')
@@ -55,9 +58,9 @@ def goods_desc(table: bytes, rec: int) -> int:
 
 def name_field(text: str) -> bytes:
     b = glyphs.encode(LEAD + text)            # Info and drop cards draw the name at screen x 0: start 1 px in
-    if len(b) >= NAME_BYTES:
+    if len(b) > LIST_BYTES:
         b = glyphs.encode(text)
-    assert len(b) < NAME_BYTES, f'name {text!r}: {len(b) // 2} cells > {(NAME_BYTES - 1) // 2}'
+    assert len(b) <= LIST_BYTES, f'name {text!r}: {len(b) // 2} cells > {LIST_BYTES // 2}'
     return b.ljust(NAME_BYTES, b'\0')
 
 

@@ -33,7 +33,7 @@ def tour(sid):
     r = subprocess.run([*py, ROOT / 'tools/debug/warp.py', sid, '-o', rom, '--run', str(frames(sid))],
                        cwd=ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace')
     if r.returncode:
-        return sid, 'warp failed: ' + (r.stdout + r.stderr)[-300:]
+        return sid, f'warp failed rc={r.returncode}: ' + (r.stdout + r.stderr)[-300:]
     rom.unlink(missing_ok=True)
     with BOXES:     # boxes.py failed silently when several ran at once (s098/s118/s144 passed alone)
         r = subprocess.run([*py, ROOT / 'tools/debug/boxes.py', ROOT / 'work/qa/warp' / sid, '--out', OUT / 'pages'],

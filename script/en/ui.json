@@ -150,6 +150,12 @@
   "0x1d64": ["カー　ル移動速度　　　　フレーム\n【リピート速度】　　　　フレーム\nオートロード　　　　　　　　　　\n味方の演出　　　　　　　　　　　\n敵の演出　　　　　　　　　　　　\n初心者用説明　　　　　　　　　　\n敵の演出　　　　　　　　　　　　\n初心者用説明　　　　　　　　　　\nプレイ時間　　　時間　　分　　秒\n",
              "Cursor Speed　　　　　　frames　\nRepeat Speed　　　　　　frames　\nAuto Load　　　　　　　　　　　\nAlly FX　　　　　　　　　　　　\nEnemy FX　　　　　　　　　　　　\nBeginner Tips　　　　　　　　　\nEnemy FX　　　　　　　　　　　　\nBeginner Tips　　　　　　　　　\nPlay Time　　　h　　　m　　s\n"]
  },
+ "0/18/0": {
+  "0x2b9c": ["ＢＧＭ", "BGM"],
+  "0x2be4": ["音声", "Cast"],
+  "0x2c2c": ["セリフ", "Line"],
+  "0x2c84": ["戻る", "Back"]
+ },
  "2/9/6/35": {
   "0x1c1c": ["「%s」を覚えた！！", "Learned %s!!"]
  }

@@ -59,17 +59,36 @@ def unparse(recs: dict, cells: int, tag: int, per: int) -> bytes:
     return out
 
 
+NAME = 12  # letters a player-name %s can take (name fields hold 12)
+
+
+def wrap(text: str, width: int, per: int) -> list:
+    """Greedy word wrap of one paragraph into `per` rows of `width` letters (a %s counts as NAME letters)."""
+    rows = ['']
+    for w in text.split():
+        cand = (rows[-1] + ' ' + w).strip()
+        if len(cand.replace('%s', '#' * NAME)) > width:
+            rows.append(w)
+        else:
+            rows[-1] = cand
+    assert len(rows) <= per, f'{len(rows)} rows > {per}: {text[:40]!r}'
+    return rows + [''] * (per - len(rows))
+
+
 def english(recs: dict, cells: int, tag: int, per: int, ja: dict) -> bytes:
     """English records over the Japanese ones (tags kept from ja; leading full-width spaces in a row centre it)."""
     out = b''
     for k in sorted(ja):
-        rows = recs.get(k, ja[k])['text'].split('\n')
+        rows = wrap(recs[k]['text'], cells * 2, per) if k in recs and '\n' not in recs[k]['text'] \
+            else recs.get(k, ja[k])['text'].split('\n')
         assert len(rows) == per, (k, len(rows))
         tags = ja[k].get('tags', {})
         for i, r in enumerate(rows):
             body = r.lstrip(FW)
             lead = FW * (len(r) - len(body))
-            b = r.encode('cp932') if k not in recs else lead.encode('cp932') + glyphs.encode(glyphs.normalize(body))
+            # %s (synopsis player name) stays raw ASCII: pairing it would hide it from the game's printf
+            b = r.encode('cp932') if k not in recs else lead.encode('cp932') + b'%s'.join(
+                glyphs.encode(glyphs.normalize(s)) for s in body.split('%s'))
             assert len(b) <= cells * 2, f'{k} row {i}: {len(b) // 2} cells > {cells}: {r!r}'
             b += FW.encode('cp932') * (cells - len(b) // 2)
             out += b + (tags[str(i)].encode('ascii') if str(i) in tags else BLANK_TAG)[:tag] + b'\n'

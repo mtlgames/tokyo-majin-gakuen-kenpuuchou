@@ -8,6 +8,8 @@ import json
 import sys
 from pathlib import Path
 
+import fixedtext
+
 ROOT = Path(__file__).resolve().parent.parent
 FW = '　'
 # arm9 strings whose screen is known (tools/debug/strwatch.lua); the rest stay in the unmeasured 'arm9' group
@@ -40,8 +42,12 @@ def rows():
             yield f'{sid}@{o}', 'choice', t, en.get(sid, {}).get(o, '')
     for name, group in (('synopsis', 'synopsis'), ('oldschool', 'oldschool'), ('briefs', 'briefs')):
         en = load('en', name)
+        path, cells, _, per = fixedtext.TABLES[name]
         for k, rec in load('ja', name).items():
-            yield f'{name}{k}', group, rec['text'], en.get(k, {}).get('text', '')
+            e = en.get(k, {}).get('text', '')
+            if e and '\n' not in e:   # a paragraph: the build wraps it the same way
+                e = '\n'.join(fixedtext.wrap(e, cells * 2, per)).rstrip('\n')
+            yield f'{name}{k}', group, rec['text'], e
     en = load('en', 'combo')
     for k, t in load('ja', 'combo').items():
         if t.strip(FW + '｜'):

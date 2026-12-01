@@ -30,5 +30,14 @@ def test_english_keeps_lead_tags_and_untranslated_records():
     glyphs.reset()
 
 
+def test_paragraph_wraps_and_keeps_name_raw():
+    import glyphs
+    glyphs.reset()
+    assert F.wrap('ab %s cd ef', 14, 3) == ['ab', '%s', 'cd ef']   # %s counts as 12 letters
+    d = F.english({'000': {'text': 'Hi %s'}}, 13, 8, 2, {'000': {'text': 'あ\n', 'tags': {}}})
+    assert b'%s' in d.split(b'\n')[0]
+    glyphs.reset()
+
+
 if __name__ == '__main__':
     util.run(globals())

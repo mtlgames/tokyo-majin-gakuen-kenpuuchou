@@ -18,7 +18,7 @@ Tick each line when fixed or ruled out. Release needs none unticked (phase 9).
 - [ ] Garbled-JP lines (game data, never fixed in Japanese): s040-0677 `ドイン（京一・怒・夏）`, s046-0353 `尅I択`, s074-1583 `美里 ]`, s090-0115, s170-0745, s032-0576, s044-1353, s154-1463, s160-0778, s174-0297, s172-0125: check whether any shows in game (warp `--at`)
 
 ## Untranslated player-visible text carried past phase 6
-- [ ] Synopsis (22 entries; PS1 English in S0x_A.json; vertical display, see status "Waiting on the user")
+- [x] Synopsis (22 entries, script/en/synopsis.json, condensed PS1 English, sideways columns: D20)
 - [ ] Oboro Kitan music-player titles: not extracted yet
 
 ## Chat / combo tables (2026-12-01, translator UNSUREs; tabletl.py batches)

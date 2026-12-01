@@ -13,6 +13,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   --all ran clean (43 scenes, 330 sheets); their vqa.py run started detached 2026-12-01 (log work/qa/flow/vqa.log;
   rerun vqa.py to finish missing ids). Then fix every `issue` and re-run that scene.
   Not started: inkbox on choice/centred boxes, stress saves (longest names/full lists/max numbers).
+- **Phase 8 session 7 (2026-12-01):**
+  - Synopsis English (D20): script/en/synopsis.json (22 condensed PS1 synopses as paragraphs; fixedtext.wrap
+    wraps them to 16 x 26, `%s` kept raw = player surname). Checked in game (`scenes.py synopsis`, route now runs to
+    the full two-screen page, f9128). Flow sheet `synopsis-` needs re-review (flowsheets.py + vqa.py).
+  - Tour run3 (started 14:36, -j 4) still running at 15:20 (s074, s080 done); stale run1/run2 emulators still hold
+    s022/s028/s086.
 - **Phase 8 session 6 (2026-12-01):**
   - Music player done: all 1406 voice lines English (tools/musictodo.py: todo TSV with hints from scripts/combo/
     skills, `--merge` checks 3 rows x 22 letters; my drafts in work/tl/music_en_*.tsv), labels BGM/Cast/Line/Back

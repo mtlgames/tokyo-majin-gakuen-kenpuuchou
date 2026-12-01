@@ -1,0 +1,59 @@
+"""Phase-8 dialogue tour: warp to every scenario script, tap through it headless, page the box crops for visual QA.
+
+    .venv/Scripts/python -X utf8 tools/tour.py [-j 4] [sNNN ..]      # default: every script but s000
+    python -X utf8 $SKILL/scripts/qa_gate.py init work/qa/tour/manifest.tsv work/qa/tour/pages --glob "*.png"
+
+Per script: tools/debug/warp.py sNNN -o work/qa/tour/roms/sNNN.nds --run F (F from the message count), shots in
+work/qa/warp/sNNN, then tools/debug/boxes.py pages into work/qa/tour/pages/sNNN-NN.png. The flow bytecode picks
+branches, so a run shows the taken path only (textcover lists the rest). A script whose pages exist is skipped
+unless named. Debug ROMs only; never ship them.
+"""
+import argparse
+import json
+import subprocess
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / 'work/qa/tour'
+TAP = 180                                   # warp.TAP
+
+
+def frames(sid):
+    n = sum(1 for m in json.loads((ROOT / 'script/ja' / f'{sid}.json').read_text('utf-8')) if m['text'].strip(' \n　'))
+    return int(n * 1.4 * TAP) + 6000        # paged lines and effects take extra taps; warp start ~3000 frames
+
+
+def tour(sid):
+    py = [sys.executable, '-X', 'utf8']
+    rom = OUT / 'roms' / f'{sid}.nds'
+    r = subprocess.run([*py, ROOT / 'tools/debug/warp.py', sid, '-o', rom, '--run', str(frames(sid))],
+                       cwd=ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace')
+    if r.returncode:
+        return sid, 'warp failed: ' + (r.stdout + r.stderr)[-300:]
+    r = subprocess.run([*py, ROOT / 'tools/debug/boxes.py', ROOT / 'work/qa/warp' / sid, '--out', OUT / 'pages'],
+                       cwd=ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace')
+    rom.unlink(missing_ok=True)
+    return sid, 'ok' if not r.returncode else 'boxes failed: ' + r.stderr[-300:]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('ids', nargs='*')
+    ap.add_argument('-j', type=int, default=4)
+    a = ap.parse_args()
+    (OUT / 'roms').mkdir(parents=True, exist_ok=True)
+    (OUT / 'pages').mkdir(parents=True, exist_ok=True)
+    ids = a.ids or [f.stem for f in sorted((ROOT / 'script/ja').glob('s[0-9][0-9][0-9].json'))
+                    if f.stem != 's000' and not any((OUT / 'pages').glob(f'{f.stem}-*.png'))]
+    # longest first, so the pool doesn't end on one long script
+    ids.sort(key=frames, reverse=True)
+    print(len(ids), 'scripts', flush=True)
+    with ThreadPoolExecutor(a.j) as ex:
+        for sid, res in ex.map(tour, ids):
+            print(sid, res, flush=True)
+
+
+if __name__ == '__main__':
+    main()

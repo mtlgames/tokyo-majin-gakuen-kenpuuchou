@@ -96,6 +96,7 @@ def run(rom: str, name: str, frames: int):
     emu = (Path.home() / '.claude' / 'plugins' / 'marketplaces' / 'retro-translation' / 'skills'
            / 'translate-retro-game' / 'scripts' / 'emu.py')
     subprocess.run([sys.executable, '-X', 'utf8', str(emu), rom, '--out', str(out), '--route', str(route),
+                    '--script', str(Path(__file__).with_name('glyphlog.lua')),   # text coverage (textcover_tl.py)
                     '--shot-every', str(TAP), '--sheet', '--timeout', str(max(300, frames // 40))],  # >=40 fps even at -j 6; a hung emulator (s086) dies sooner
                    check=True, cwd=build.ROOT)   # one shot per box, just before its tap
 

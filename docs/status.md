@@ -3,6 +3,24 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01).
+- **Phase 8 session 10 (2026-12-01, context limit):**
+  - Fixed the prep-panel bug below: the green prep party cards (this->vtable 0x02173AF4; gray save/load/schedule
+    panel 0x021739E8, same this) now always take party_pad's cut path at 36 px = 3 cells; "Hiyuu" at x 40 clear
+    of the sprite and Lv, stray "Hi" gone. Gray panel unchanged (marker <=36 px, cut at 26). party_pad tail-calls
+    sprintf, so its lr shows 0x020CE5A8 (exec hooks at 0x020CE464 did not fire in prep; log at sprintf instead,
+    regs.lua `--var REGS_HI=1` adds r4-r12 + [r10]).
+  - Stress names gate green: `qa_gate.py check work/qa/stress/manifest.tsv work/qa/stress/verdicts` 10/10 ok
+    (zz_zoom.tsv now ok verdicts from zoom work/qa/stress/z4.png). Still to stress: full item lists, max money.
+  - Textcover: tools/textcover_tl.py (LOGDIRs default work/qa/warp + work/qa/scenes; encodes each script/en line
+    like build.patch, matches its first 8 codes (UTF-16; PUA F040 -> E000) contiguously in glyphlog streams;
+    writes work/qa/textcover/{shown,missing}.tsv, exit 1 on unwaived missing; waive file
+    work/qa/textcover/waive.tsv). warp.py `--run` now loads glyphlog.lua, so every tour warp logs glyphs. Test:
+    s004 6000-frame warp -> 24/100 s004 lines shown. Lines with the same opening ("{pr20}...") count together.
+  - Tour run4 (started 16:20, -j 3, older warp.py without glyphlog) had only s028 done (boxes failed) by 18:00;
+    stale run1/run3 trees (pids 83800, 76872 and children) still hold s086/s012/s122/s050 and run3 shares
+    work/qa/warp/s012 with run4. Killing them is refused by the permission check. Pages: 8 scripts.
+    NEXT: when the machine is free, rerun `tools/tour.py -j 3` (now logs glyphs; rerun ids already paged too, or
+    their warp logs lack G lines: textcover needs every run), then qa_gate init + vqa.py, then textcover_tl.py.
 - **Phase 8 session 9 (2026-12-01, context limit):**
   - Party panel (save/load/prep bottom screen, sprintf 0x020CE5A4 fmt 0x02173C18, 6 names padded to 3 cells):
     namehack `party_pad` cuts a player surname wider than 36 px to its first pair codes (<=26 px, 3 cells).

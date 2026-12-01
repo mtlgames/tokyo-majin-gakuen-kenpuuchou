@@ -123,10 +123,10 @@
       "box": [
        -126,
        -31,
-       -104,
+       -113,
        -11
       ],
-      "text": "RESIST",
+      "text": "RES\nIST",
       "style": {"tiny": true}
      }
     ]

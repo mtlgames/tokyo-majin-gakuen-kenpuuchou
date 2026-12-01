@@ -62,7 +62,7 @@
                      {"box": [8, -75, 21, -75], "text": "", "style": {"erase": [1, 13]}},
                      {"box": [-92, -64, -46, -55], "text": "Weak", "style": {"ink": 2, "shadow": null, "outline": null, "erase": [1, 2, 3, 4, 8]}},
                      {"box": [-126, -66, -115, -36], "text": "RANGE", "style": {"ink": 2, "shadow": null, "outline": null, "erase": [1, 2, 3, 4, 8], "tiny": true, "vertical": true}},
-                     {"box": [-126, -31, -104, -11], "text": "RESIST", "style": {"ink": 2, "shadow": null, "outline": null, "erase": [1, 2, 3, 4, 8], "tiny": true}}]}},
+                     {"box": [-126, -31, -113, -11], "text": "RES\nIST", "style": {"ink": 2, "shadow": null, "outline": null, "erase": [1, 2, 3, 4, 8], "tiny": true}}]}},
     {"ncer": "0/8/7/1", "ncgr": "0/8/7/2", "nclr": "0/8/7/6",
      "style": {"ink": 15, "outline": 1, "erase": [1, 10, 15]},
      "cells": {"0": [{"box": [2, 3, 45, 13], "text": "Back"}],

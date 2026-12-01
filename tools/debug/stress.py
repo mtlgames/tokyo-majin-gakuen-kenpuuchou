@@ -2,7 +2,8 @@
 profile every frame (tools/debug/pokes.lua), then the named scenes into work/qa/scenes/<scene>_stress.
 
     .venv/Scripts/python -X utf8 tools/debug/stress.py [scene ..] [-j 4]   (default: the scenes that show names)
-    .venv/Scripts/python -X utf8 tools/debug/stress.py --collect          (sheets + manifest only; run ends with it)
+    .venv/Scripts/python -X utf8 tools/debug/stress.py --numbers [scene ..] (every unit's HP/stats = 999; *_max_stress)
+    .venv/Scripts/python -X utf8 tools/debug/stress.py --collect         (sheets + manifest only; run ends with it)
     .venv/Scripts/python -X utf8 tools/vqa.py work/qa/stress/manifest.tsv work/qa/stress/verdicts \
         --note "$(.venv/Scripts/python -X utf8 -c 'import sys; sys.path.insert(0,"tools/debug"); import stress; print(stress.NOTE)')"
 
@@ -32,6 +33,16 @@ def pokes() -> str:
     return ','.join(f'0x{SAVE + off + i:08X}={c}' for off, name in FIELDS.items() for i, c in enumerate(field(name)))
 
 
+# --numbers: unit records SAVE+0x84, stride 0x70, 38 of them (byte 0 = unit id); +0xC..+0x19 = 7 u16 (HP, stats)
+UNITS = range(0x84, 0x1124, 0x70)
+NUM_SCENES = ['prep', 'equip', 'equip_list', 'skills', 'battle', 'save_menu']
+
+
+def number_pokes() -> str:
+    return ','.join(f'0x{SAVE + r + 0xC + 2 * i + j:08X}={b}' for r in UNITS for i in range(7)
+                    for j, b in enumerate((999).to_bytes(2, 'little')))
+
+
 def collect():
     """Copy the stress sheets to work/qa/stress/sheets/<scene>-<n>.png and init its qa_gate manifest."""
     sys.path.insert(0, str(ROOT / 'tools'))
@@ -57,9 +68,12 @@ if __name__ == '__main__':
     args = sys.argv[1:]
     if args[:1] == ['--collect']:
         sys.exit(collect())
+    nums = '--numbers' in args
+    args = [a for a in args if a != '--numbers']
     if not any(not a.startswith('-') and not a.isdigit() for a in args):
-        args = SCENES + args
+        args = (NUM_SCENES if nums else SCENES) + args
     rc = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'tools/debug/scenes.py'), *args,
-                         '--suffix', '_stress', '--script', 'tools/debug/pokes.lua',
-                         '--var', f'POKES="{pokes()}"', '--var', 'POKE_FROM=600'], cwd=ROOT).returncode
+                         '--suffix', '_max_stress' if nums else '_stress', '--script', 'tools/debug/pokes.lua',
+                         '--var', f'POKES="{number_pokes() if nums else pokes()}"', '--var', 'POKE_FROM=600'],
+                        cwd=ROOT).returncode
     sys.exit(rc or collect())

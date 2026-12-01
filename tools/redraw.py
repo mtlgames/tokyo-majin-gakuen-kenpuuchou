@@ -110,8 +110,13 @@ TINY = {k: ''.join(rows.split()) for k, rows in {        # 3 columns x 5 rows
 
 
 def tiny_pixels(text, box, vertical):
-    """3x5 capitals with 1-px gaps, centred in the box; vertical stacks the letters top to bottom."""
+    """3x5 capitals with 1-px gaps, centred in the box; vertical stacks the letters top to bottom; '\\n' = rows."""
     x0, y0, x1, y1 = box
+    if '\n' in text:                               # each row centred, 2-px gap, the block centred in the box
+        rows = text.split('\n')
+        top = y0 + (y1 - y0 + 1 - (7 * len(rows) - 2)) // 2
+        return set().union(*(tiny_pixels(r, (x0, top + 7 * i, x1, top + 7 * i + 4), False)
+                             for i, r in enumerate(rows)))
     n = len(text)
     w, h = (3, 6 * n - 1) if vertical else (4 * n - 1, 5)
     ox, oy = x0 + (x1 - x0 + 1 - w) // 2, y0 + (y1 - y0 + 1 - h) // 2

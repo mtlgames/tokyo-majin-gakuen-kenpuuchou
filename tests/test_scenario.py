@@ -50,6 +50,14 @@ def test_two_rows_use_r_and_indent():
     assert lines[1].endswith(b'wc')
 
 
+def test_balanced_wrap_no_lone_word():
+    text = "Lately, dead patients' bodies keep vanishing from Tokyo hospitals."
+    w = scenario.ROW_PX - 60
+    greedy, rows = glyphs.wrap(text, w), scenario.balanced_wrap(text, w)
+    assert greedy[-1] == 'hospitals.' and len(rows) == len(greedy)
+    assert ' '.join(rows) == text and max(map(glyphs.width, rows)) <= w and ' ' in rows[-1]
+
+
 def test_too_long_raises():
     m = scenario.parse(SAMPLE, 's999')[0]
     try:

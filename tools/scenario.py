@@ -84,6 +84,21 @@ def parse(data: bytes, sid: str) -> list:
     return msgs
 
 
+def balanced_wrap(text: str, max_px: int) -> list:
+    """glyphs.wrap at the narrowest width that keeps the row count, so no row or extra page holds a lone word
+    (tour vqa 2026-12-01). Greedy wrap rows only grow as the width shrinks, so binary search."""
+    rows = glyphs.wrap(text, max_px)
+    lo, hi = 1, max_px
+    while lo < hi:
+        mid = (lo + hi) // 2
+        try:
+            ok = len(glyphs.wrap(text, mid)) == len(rows)
+        except ValueError:      # a word wider than mid
+            ok = False
+        lo, hi = (lo, mid) if ok else (mid + 1, hi)
+    return glyphs.wrap(text, hi) if len(rows) > 1 else rows
+
+
 def encode(m: Message, en: str, speakers: dict) -> list:
     if m.kind == 'caption':
         if glyphs.width(en) > CAPTION_PX:
@@ -102,7 +117,7 @@ def encode(m: Message, en: str, speakers: dict) -> list:
             indent += glyphs.pair_code(' ' + glyphs.PAD).encode('cp932')
     centred = m.text.startswith(CENTRE)
     try:
-        rows = glyphs.wrap(en, CENTRE_PX - 2 * glyphs.FW_PX if centred else ROW_PX - tag_px)   # JP rows <= 18 cells
+        rows = balanced_wrap(en, CENTRE_PX - 2 * glyphs.FW_PX if centred else ROW_PX - tag_px)   # JP rows <= 18 cells
     except ValueError as e:
         raise ValueError(f'{m.id}: {e}') from None
     if len(rows) > MAX_ROWS * MAX_PAGES:

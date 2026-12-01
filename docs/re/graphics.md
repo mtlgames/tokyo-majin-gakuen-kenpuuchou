@@ -60,7 +60,8 @@ Pairing note: an NCER uses the NCGR right after it, else the one right before it
 before/after of every cell in the touched files): ~700 cells. Checked in game: title menu, field command menu,
 party screen buttons, battle start banner, battle command menu, Left counter, Warning titles, Yes/No.
 Not redrawn (need art or a decision):
-- Destination signboards 000/007/007-075: vertical calligraphy on photo art.
+- Destination signboards 000/007/007-075: vertical calligraphy on photo art. Done 2026-12-01 by
+  tools/signboards.py (3 stacked 64x64 cells per sign, own palette each; stacked 2x capitals).
 - Quiz grade seals 000/019/007, 011, 015 (不可 可 優); activity chips 000/004/019 (13 px: Cb St Re Py Tk).
 - Vertical text: battle victory/defeat titles and verses, 鬪戦之間, map banners (002/004), status-panel 射界 /
   耐性 and the 強/弱 icons (000/008/006/105), epilogue and gallery name plates, chapter-title kanji sheet

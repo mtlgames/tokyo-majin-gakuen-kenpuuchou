@@ -13,6 +13,24 @@ Updated at the end of every session. Keep it to what the next session needs; his
   --all ran clean (43 scenes, 330 sheets); their vqa.py run started detached 2026-12-01 (log work/qa/flow/vqa.log;
   rerun vqa.py to finish missing ids). Then fix every `issue` and re-run that scene.
   Not started: inkbox on choice/centred boxes, stress saves (longest names/full lists/max numbers).
+- **Phase 8 session 4 (2026-12-01, context limit):**
+  - Fixed: carry-over prompt (sysmsg 87) sat under Yes/No (EN used rows 2-3, JP rows 1-2); sysmsg.patch now
+    asserts EN leaves blank every row the JP leaves blank (also moved 27). Destination signboards English:
+    tools/signboards.py (build step; NEWSPAPER/CLUB, ANTIQUES/KISARAGI, OLD SCHOOL/MAGAMI stacked, bright+dim
+    sets), checked in game (scenes.py detour). Restored tools/debug/cellsheet.py (deleted uncommitted).
+  - Flow triage verdicts in work/qa/flow/verdicts/zz_triage.tsv (FMV credits waived as Mobiclip video incl.
+    chapter_open compass = opening FMV per `--orig`; credits-_6 typewriter frames; ending-_5 native speaker;
+    prep header = blank furigana row; save_quit fixed). Still open from the flow gate: Oboro Kitan kanji grid
+    (oboro_episode-_2, oboro_kitan-_2, oboro_movie-_2: 000/012/021 chapter-title kanji sheet), music player titles
+    (oboro_music-_2/_3), red vertical plaques on club/oldschool_history bottom screens (check if they are the
+    signboards, now fixed, or another sheet), oboro_episode-_3/oboro_movie-_3 (FMV credits + 明日香學園 sign:
+    check if the sign is FMV), synopsis (Waiting). Then rerun `tools/flowsheets.py` + `tools/vqa.py
+    work/qa/flow/manifest.tsv work/qa/flow/verdicts` (signboard/save_quit sheets changed).
+  - Tour: old run hung on s086 (DeSmuME pid 68996 froze at f105480; killing refused, it dies at its 6 h emu
+    timeout ~17:40). tour.py now logs in finish order and runs boxes.py one at a time (they failed silently in
+    parallel); warp timeout frames/40. Restarted `tools/tour.py -j 6` 13:40 (log work/qa/tour/run2.log); pages
+    for s004 s038 s054 s098 s118 s144 exist (s144 only 31 boxes: likely stuck in a battle, check its sheet).
+    Rerun tour.py to resume if it dies; then qa_gate init + vqa.py as below.
 - **Phase 8 session 3 (2026-12-01):**
   - Fixed: (1) schedule help panel (top screen of hub/schedule/config/prep/save menus) = raw BG triplet
     000/004/006-008 (tiles/palette/map; earlier "not found" was wrong), now English via bgtext.json "maps" with new

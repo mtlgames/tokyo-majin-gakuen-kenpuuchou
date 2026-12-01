@@ -21,6 +21,7 @@ import namehack
 import pak
 import popups
 import scenario
+import signboards
 import skills
 import sysmsg
 import uitext
@@ -109,6 +110,7 @@ def patch(p, markers: bool = False):
     popups.patch(p)                                                  # popup lines (arm9 ones in namehack)
     scratch = namehack.reserve_pairs()                               # player-name pairs, scratch glyph codes
     namehack.patch_pak(p)                                            # keyboard pages, profile sprites, birthplace
+    signboards.patch(p)                                              # destination signboards (vertical)
     # letter pairs get no font glyphs (fonts sit in RAM): namehack's find hook draws them at run time
     fonts = font.patch_all(p, dict.fromkeys(glyphs.PAIRS, ()), scratch, namehack.font_extra())
     print(f'{len(glyphs.PAIRS)} letter pairs; patched fonts:', fonts)

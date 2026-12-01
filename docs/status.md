@@ -3,6 +3,31 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01).
+- **Phase 8 session 11 (2026-12-01, context limit):**
+  - Tour run5 started 18:00 (`tools/tour.py -j 5`, log work/qa/tour/run5.log): tour.py now has its own dirs
+    (work/qa/warp/tour-sNNN, pages work/qa/tour/pages/tour-sNNN-NN.png, roms tour-sNNN.nds; per-script warp output
+    work/qa/tour/logs/sNNN.txt) because orphan runs 1/4 (pids 76872, 82752 trees, kill refused) still write sNNN dirs;
+    and a stall watchdog (no new shot for 600 s -> taskkill the warp tree, retry). warp.py `--name`. s188 done
+    alone (2m45). **s086 failed** (my redraw edit mid-run): rerun `tools/tour.py s086` after run5. When run5 ends:
+    rerun failed ids, `qa_gate.py init work/qa/tour/manifest.tsv work/qa/tour/pages --glob "tour-*.png"`, `tools/vqa.py
+    work/qa/tour/manifest.tsv work/qa/tour/verdicts`, then `tools/textcover_tl.py` (default dirs include tour-*).
+  - Stress numbers: `stress.py --numbers` (all 38 unit records SAVE+0x84 stride 0x70, 7 u16 at +0xC = HP/stats ->
+    999; game clamps 999/255/99, fits). Found + fixed: "RESIST" label ran under the resist icons (status + battle
+    unit panels): now two tiny rows RES/IST in the JP label's 13 px column (redraw tiny text takes `\n`); battle
+    panel not re-shot. Stress gate 18/18 ok.
+  - Money/inventory: no money in save struct found (SAVE+0x33D8 is a timer); inventories are vector objects at
+    SAVE+0x1124/0x11D4 (vtable 0x02170D24/44, empty), not pokable arrays: full-list stress still open.
+  - **Open bug: shop item names cut at 8 cells** (`scenes.py --step 15 --name buyN --route "@shop;6 a;300 -"`):
+    "Yan Qing Gauntl", "Wu Song Gauntle", "Lu Zhishen Gaun" in the Buy list and the info header. 80 names are over
+    8 cells (43 equip even without LEAD, 26 only with LEAD, 11 goods; JP max is 7). The name is cut in RAM:
+    0x022DAB20 holds name bytes with a NUL at +17 written by the LZ backref copy at 0x02014930 (a decompressor;
+    record `08 00 00 00 01 00 00 00 <name> 00 00 aa 55 99..` = range grid after). Source not yet found: the bytes
+    are only in (3,4,0) in the pak, but this record layout differs, so the buffer is built elsewhere (watch writes
+    before f3511: pc 0x0204D5E4/0x0204D688 wrote it first). Not the label size: shop labels from module (0,6,0)
+    (loaded 0x02199910, `mov r2,#8` at leaf 0x35E4/0x64B4) set to 10 changed nothing (reverted). NEXT: watch
+    0x022DAB20-0x022DAB31 from f3400 with readwatch-style lr (who copies 17 bytes); if no engine fix, give the 80
+    names a "short" (<=8 cells incl. LEAD, or drop LEAD) and add an item-name group to docs/boxes.tsv.
+  - Build 2026-12-01 85b0df2e62bdcd33a56af26f9716f6be5c0e93a6, smoke ok.
 - **Phase 8 session 10 (2026-12-01, context limit):**
   - Fixed the prep-panel bug below: the green prep party cards (this->vtable 0x02173AF4; gray save/load/schedule
     panel 0x021739E8, same this) now always take party_pad's cut path at 36 px = 3 cells; "Hiyuu" at x 40 clear

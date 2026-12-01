@@ -12,9 +12,28 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Flow gate work/qa/flow (tools/flowsheets.py: scenes.py --all sheets + chapter cards): cards 5/5 ok; scenes.py
   --all ran clean (43 scenes, 330 sheets); their vqa.py run started detached 2026-12-01 (log work/qa/flow/vqa.log;
   rerun vqa.py to finish missing ids). Then fix every `issue` and re-run that scene.
-  Not started: textcover (no per-message text log yet: needs a hook logging `TEXT <id>` from the scenario reader,
-  address not found yet), a game-over scene (none in scenes.tsv: battle lost), inkbox on choice/centred boxes,
-  stress saves (longest names/full lists/max numbers).
+  Not started: inkbox on choice/centred boxes, stress saves (longest names/full lists/max numbers).
+- **Phase 8 session 2 (2026-12-01, worker hit context limit):**
+  - Done: `game_over` scene (scenes.tsv, win.lua WIN_RESULT=2): defeat verse "Song of the Road to Yomi" English.
+    Staff roll names per glossary (gfx/h_staff.json: Raito Umon, Alan Kuroudo, Marie Claire, R. Shenyue: cell is
+    68 px). flowsheets.py now takes only scenes.tsv runs + cards (work/qa/scenes still holds Nov-15/28 probe dirs:
+    bs1-4, det*, hub_*, kitan_*, chat_try, main_end; their vqa "issues" were stale builds, ignore them).
+    Build 2026-12-01 ea2ee3ab45fd1b905f7d35a11198766e4003d6a6, smoke ok.
+  - The tour (tools/tour.py -j 6) and flow vqa.py started 11:38 were still running from the last worker (killing
+    them was refused by the permission check). The tour runs on the build before the staff fix: after the fixes
+    below, clear work/qa/tour/pages and rerun it (qa_gate check fails when the build differs anyway). Then rerun
+    flowsheets.py + vqa.py (manifest re-init).
+  - Flow vqa real issues (current scenes): (1) schedule help panel on the top screen (config/load_menu, f2400):
+    `キャラクターの予定を組んで下さい` + `【部】部活動をします…` all Japanese. Not raw cp932/EUC/UTF-16 in any PAK leaf,
+    arm9, overlay or RAM (f2400 dump); vramfind on work/leaves/000: 217 tiles built at run time -> a string table
+    in some other encoding, or LZ inside a leaf; next: readwatch the VRAM tile writes (who draws them) or
+    on_write to the BG tiles and trace back to the source. (2) opening/side-story vertical staff credits
+    (監督 今井…) Japanese (credits-_7, after_credits-_7; D8 says translate). (3) destination signboards + synopsis
+    (known open). (4) chapter_open-_2 compass screen red text: unconfirmed, zoom f-frames or `--orig`.
+    (5) _all-/_all-_3 red vertical text: likely synopsis/credits, confirm.
+  - textcover: script text pointer 0x0218F5D8 -> buffer 0x02194160 (s004 warp), but only the leaf's first ~160
+    bytes stay there (overwritten after), so the reader parses/streams elsewhere. tools/debug/textlog.lua (WIP)
+    follows the pointer and logs line-start reads; needs the real per-message reader before it's useful.
 - **Phase 7 done (2026-12-01):** build.py now ends with `tools/romcheck.py` (fails the build): only main.pak and
   arm9 change; arm9 main bytes only inside logged writes (build/arm9_writes.txt via namehack.log_write, overlaps
   assert; plus ndspy's module params for the hook block), pak tree/flags unchanged, changed leaves only under

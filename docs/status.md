@@ -8,8 +8,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Run6 (-j 2) at 22:46: 11 longest scripts paged (4.4M frames in 3.4 h), ~8.8M frames left (~7 h). Kill of the
     run6 tree refused by the permission check, so it can't be restarted at -j 3. tour.py now also skips a script
     paged meanwhile (only for tour.py runs started after this change).
-  - Tour vqa started on the 540 pages already made (`qa_gate init` + `tools/vqa.py ... -j 3`, log
-    work/qa/tour/vqa.log). When run6 ends: re-init (adds the new pages) and rerun vqa.py (does only todo ids).
+  - Tour vqa on the first 216 pages: 89 issue, nearly all a lone word on row 2 or alone on an extra page (D17
+    paging + greedy wrap). Fixed at the root: `scenario.balanced_wrap` (narrowest width with the same row count).
+    Stopped vqa; old pages/verdicts moved to work/qa/tour/pages_old, verdicts_old. warp.py builds per script, so
+    run6 scripts started after commit 3047967 use the new wrap; the 17 scripts paged before
+    (work/qa/tour/redo.ids) rerun in **run7** (`tour.py -j 1 <ids>`, log run7.log). s044 and s146 were in flight
+    in run6 at the change: re-tour them after run6 (move their pages out first). Then `qa_gate init
+    work/qa/tour/manifest.tsv work/qa/tour/pages --glob "tour-*.png"`, `tools/vqa.py ... -j 3`, fix issues.
+  - Other vqa finds: s022-0643 "Director", s022-0670 grammar (fixed); s038-34 dark cell after 】 (check in the
+    re-tour); s022-15 row 1 breaks early after a {prNN} name (wrap reserves 7 cells per name token: native limit).
+  - choiceink over the tour warp dirs: 64 choice frames, 1 flag = a mid-fade frame (s012 f084600), text centred.
   - **Full-list stress waived** (default, non-blocking): cash is 0 through step 15 and the money address is unknown,
     so the shop can't fill the inventory; inventories are vector objects (not pokable). Item names are <= 8 cells by
     `itemtext.py check` and the Buy list (scrolling, page arrows) shows long names whole, so the owned list risk is

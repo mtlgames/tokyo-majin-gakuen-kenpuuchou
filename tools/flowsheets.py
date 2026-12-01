@@ -14,7 +14,12 @@ from skill import SKILL
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'work/qa/flow/sheets'
 OUT.mkdir(parents=True, exist_ok=True)
-for run in [*sorted((ROOT / 'work/qa/scenes').glob('*/')), ROOT / 'work/qa/warp/cards']:
+for f in OUT.glob('*.png'):
+    f.unlink()
+# only scenes still in scenes.tsv: work/qa/scenes also holds old probe runs from earlier builds
+names = [l.split('\t')[0] for l in (ROOT / 'tools/debug/scenes.tsv').read_text(encoding='utf-8').splitlines()
+         if l and not l.startswith('#')]
+for run in [*(ROOT / 'work/qa/scenes' / n for n in names), ROOT / 'work/qa/warp/cards']:
     for f in sorted(run.glob('sheet*.png')):
         shutil.copyfile(f, OUT / f'{run.name}-{f.stem[5:]}.png')
 sys.exit(subprocess.run([sys.executable, '-X', 'utf8', f'{SKILL}/scripts/qa_gate.py', 'init',

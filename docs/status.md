@@ -3,6 +3,16 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01).
+- **Phase 8 session 15 (2026-12-06):** run8 had lost all 100 warps to 0xC0000142; orphan trees gone now and a
+  test warp (s200) pages fine. **Run9** = run8 relaunched (`tools/tour.py -j 3 --pre t8- $(cat
+  work/qa/tour/run8.ids)`, log work/qa/tour/run9.log). Then qa_gate init / vqa.py / textcover_tl.py as below.
+- **Phase 8 session 14 (2026-12-02):**
+  - Run6/run7 tour.py trees (pids 74736, 90548) still alive but every warp child dies at start with 0xC0000142
+    (their console is gone; a warp from a live session runs fine). Kill refused again; they idle in retry sleeps.
+  - **Run8** 02:50 (`tools/tour.py -j 3 --pre t8- $(cat work/qa/tour/run8.ids)`, log work/qa/tour/run8.log): all
+    100 scripts not yet paged on the balanced wrap (tour-s038/086/098/118/144 are). New `--pre` keeps its shots and
+    pages (t8-sNNN) clear of the orphan runs. Manifest: `qa_gate init work/qa/tour/manifest.tsv work/qa/tour/pages
+    --glob "t*-s*.png"` (old unprefixed s004.. pages are pre-wrap: ignore). vqa on the 171 new-wrap pages started.
 - **Phase 8 session 13 (2026-12-01):**
   - Pushed main to origin (gh account minhnhattonthat active; push access solved).
   - Run6 (-j 2) at 22:46: 11 longest scripts paged (4.4M frames in 3.4 h), ~8.8M frames left (~7 h). Kill of the

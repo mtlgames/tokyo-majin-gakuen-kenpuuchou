@@ -79,10 +79,13 @@ def tour(sid):
 
 
 def main():
+    global PRE
     ap = argparse.ArgumentParser()
     ap.add_argument('ids', nargs='*')
     ap.add_argument('-j', type=int, default=4)
+    ap.add_argument('--pre', default=PRE, help='shot/page prefix; a new one keeps clear of tours still running')
     a = ap.parse_args()
+    PRE = a.pre
     (OUT / 'roms').mkdir(parents=True, exist_ok=True)
     (OUT / 'pages').mkdir(parents=True, exist_ok=True)
     ids = a.ids or [f.stem for f in sorted((ROOT / 'script/ja').glob('s[0-9][0-9][0-9].json'))

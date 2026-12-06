@@ -244,7 +244,7 @@ Speaker tags as the Japanese tag names them.
 | 謎の声 | Mysterious Voice |
 | 見物人 | Onlooker |
 | 本郷の声 | Hongou's Voice |
-| 晴明 | Haruaki / Seimei |
+| 晴明 | Haruaki |
 | 岩山の声 | Iwayama's Voice |
 | 不気味な声 | Eerie Voice |
 | 黒崎・本郷 | Kurosaki & Hongou |

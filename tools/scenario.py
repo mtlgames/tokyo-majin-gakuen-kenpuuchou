@@ -142,6 +142,8 @@ def paged_wrap(text: str, max_px: int) -> list:
                 r = balanced_wrap(' '.join(words[start:end]), max_px)
                 if len(r) > MAX_ROWS:
                     break               # chunks only grow from here
+                if len(r) < MAX_ROWS and score(end) < 2:
+                    continue            # a short page only at a sentence/clause end ("If" | ...: no)
                 # a 1-row page gets a blank row: the encoder closes a page every MAX_ROWS rows
                 fill(end, left - 1, chunks + [r + [''] * (MAX_ROWS - len(r))], scores + [score(end)])
 

@@ -3,6 +3,10 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01).
+- **Phase 8 session 19 (2026-12-07 08:55):** run12 paged 37/88, then its console died (~05:45: 50 warps + s070
+  boxes failed 0xC0000142). **Run13** = those 51 (work/qa/tour/run13.ids) from this session: `tour.py -j 3 --pre
+  t12- $(cat work/qa/tour/run13.ids)`, log work/qa/tour/run13.log. Then qa_gate init (`--glob "t1[12]-s*.png"`),
+  vqa.py, triage, textcover_tl.py.
 - **Phase 8 session 18 (2026-12-07 01:45):** run11 alive (started by session 17's console, 3 emulators): 15/105
   scripts ok by 01:37, ~40 min/script/worker. 02:00 its children stopped starting (console of the old worker
   gone: every spawn fails 0xC0000142; kill of the orphan t10/t11 tour.py pids 29012/32164/15480/29984 denied by

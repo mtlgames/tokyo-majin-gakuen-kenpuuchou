@@ -3,6 +3,21 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01).
+- **Phase 8 session 17 (2026-12-06 22:10):** run10 (same tree) 21/96 paged by 21:30, then s160/s094/s174 failed
+  0xC0000142 while vqa10b (3 claude procs) + a test warp ran: keep emulators + vqa <= 3 procs total.
+  - Superseded pages moved to work/qa/tour/pages_old10 (t10 s012/022/038/054/086/098, all t8, tour-s118/144);
+    manifest re-inited (`--glob "t*-s*.png"`, missing rows dropped). vqa10b: 419 sheets, 47 issue, ~40 a mid-phrase
+    page break even after 6686dff.
+  - **paged_wrap** (61e4776 + next): a page may hold one row (blank 2nd row) when it ends a sentence/clause; checked
+    in game (warp `--at s018-0006`: "Those uniforms..." alone, then 2 rows). Strict mid-phrase breaks 1952 -> 1067
+    of 3220 paged lines (scratch metric: page ends without `.!?,;:` etc.). 13 lines reworded, 晴明 tag = Haruaki.
+  - False alarms: s038-1534 "dark cell" = black chair back in the classroom art (pixel 080000, not a font colour,
+    shows because "......" has no tall glyphs); s154-16 tag (frame was s154-1299); s074 y'know, s166 Akebi tag fine.
+    Not fixed (by design): {prNN} 7-cell reserve leaves "with us." / "Hiyuu," pages (s104-0293, s166-0809, s104-0961).
+  - **Wrap changed at 22:09: every t10 page made before is stale.** After run10: move out all t10 pages of scripts
+    finished before 22:10 (s002 s012 s016 s018 s022 s026 s038 s044 s050 s054 s074 s086 s098 s104 s106 s110 s116 s122
+    s138 s154 s166 + in-flight s060) and re-tour them with s160 s094 s174 (failed) and s028 s068 s076 s080 s092 s146
+    s200 s118 s144 (old wrap) under a new `--pre t11-`; then qa_gate init, vqa.py, textcover_tl.py.
 - **Phase 8 session 16 (2026-12-06 17:45):** run9 tree (pids 20544/12952, prior worker's console gone) lost 59
   warps to 0xC0000142 after 18 scripts; kill refused, it idles. Redo pages (list below + tour-s038/086/098) moved to
   work/qa/tour/pages_old8. **Run10** = the 96 ids still to page (work/qa/tour/run10.ids) from this session:

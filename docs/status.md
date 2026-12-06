@@ -14,6 +14,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - False alarms: s038-1534 "dark cell" = black chair back in the classroom art (pixel 080000, not a font colour,
     shows because "......" has no tall glyphs); s154-16 tag (frame was s154-1299); s074 y'know, s166 Akebi tag fine.
     Not fixed (by design): {prNN} 7-cell reserve leaves "with us." / "Hiyuu," pages (s104-0293, s166-0809, s104-0961).
+  - 22:15: run10 tree's console died with the last worker (s170/s174 0xC0000142 at once; kill refused): it idles.
+    **Run11** = full tour on the new wrap from this session: `tools/tour.py -j 3 --pre t11-` (log
+    work/qa/tour/run11.log; resumable: rerun skips paged scripts). Then move all t10 pages out, qa_gate init
+    (`--glob "t11-s*.png"` on a fresh manifest), vqa.py, textcover_tl.py. The plan below is superseded by it.
   - **Wrap changed at 22:09: every t10 page made before is stale.** After run10: move out all t10 pages of scripts
     finished before 22:10 (s002 s012 s016 s018 s022 s026 s038 s044 s050 s054 s074 s086 s098 s104 s106 s110 s116 s122
     s138 s154 s166 + in-flight s060) and re-tour them with s160 s094 s174 (failed) and s028 s068 s076 s080 s092 s146

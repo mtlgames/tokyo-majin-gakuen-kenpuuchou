@@ -7,6 +7,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   0xC0000142 at 09:43; kill refused, orphan idles). **Run14** = the 33 left (work/qa/tour/run14.ids), new prefix so
   the orphan can't clear its shots: `tour.py -j 3 --pre t13- $(cat work/qa/tour/run14.ids)`, log run14.log. This
   worker stays alive until it ends. Then qa_gate init (`--glob "t1[123]-s*.png"`), vqa.py, triage, textcover_tl.py.
+  - 11:xx: run14 32/33 + s132 rerun (emulator hung at f2000, rc 124): **every script paged** on the current wrap
+    (1544 pages t11/t12/t13). t10 pages/verdicts/manifest moved to pages_old10, verdicts_old10, manifest_old10.tsv;
+    fresh manifest (1544). **vqa14** running (`tools/vqa.py ... -j 3 --agent claude`, log work/qa/tour/vqa14.log;
+    rerun = only sheets without verdicts).
 - **Phase 8 session 19 (2026-12-07 08:55):** run12 paged 37/88, then its console died (~05:45: 50 warps + s070
   boxes failed 0xC0000142). **Run13** = those 51 (work/qa/tour/run13.ids) from this session: `tour.py -j 3 --pre
   t12- $(cat work/qa/tour/run13.ids)`, log work/qa/tour/run13.log. Then qa_gate init (`--glob "t1[12]-s*.png"`),

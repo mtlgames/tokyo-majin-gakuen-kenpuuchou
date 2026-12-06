@@ -4,7 +4,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01).
 - **Phase 8 session 18 (2026-12-07 01:45):** run11 alive (started by session 17's console, 3 emulators): 15/105
-  scripts ok by 01:37, ~40 min/script/worker. Waiting for it to end, then the run11 steps below.
+  scripts ok by 01:37, ~40 min/script/worker. 02:00 its children stopped starting (console of the old worker
+  gone: every spawn fails 0xC0000142; kill of the orphan t10/t11 tour.py pids 29012/32164/15480/29984 denied by
+  auto mode, they idle harmlessly). s044/s154 boxes rerun by hand (t11 pages ok). The other 88 scripts re-run as
+  **run12**: `tour.py -j 3 --pre t12- <ids>` (log work/qa/tour/run12.log). Pages are t11-* + t12-*: qa_gate init
+  with `--glob "t1[12]-s*.png"`. A tour must run from a live console; a dead worker's tour can't be resumed.
 - **Phase 8 session 17 (2026-12-06 22:10):** run10 (same tree) 21/96 paged by 21:30, then s160/s094/s174 failed
   0xC0000142 while vqa10b (3 claude procs) + a test warp ran: keep emulators + vqa <= 3 procs total.
   - Superseded pages moved to work/qa/tour/pages_old10 (t10 s012/022/038/054/086/098, all t8, tour-s118/144);

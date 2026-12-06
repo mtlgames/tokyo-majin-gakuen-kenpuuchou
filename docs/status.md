@@ -9,6 +9,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - 13:45: run9 17/100 paged (s050 stalled: rerun after). vqa8 had failed on the claude weekly limit (works again).
     Manifest re-inited (`--glob "t*-s*.png"`, 689 sheets); **vqa9** running (log work/qa/tour/vqa9.log). Re-run init
     + vqa.py after run9 for the rest (only sheets without verdicts are sent).
+  - vqa9 done (689 sheets): 37 issue. Triage: 24 lines reworded so page breaks fall at a phrase end (commit
+    da0053b; explicit `\n` places rows; `tools/rows.py ID..` prints rows/pages as encode wraps them). Not bugs
+    (verdicts/zz-triage-run9a.tsv): lone {prNN} on row 2 (wrap reserves 7 cells per player-name token, names run
+    to 12 letters + honorific: by design), row clipped at the right = advance cursor over a full last row (native),
+    big 園 on transition panels (art), zoom false alarms.
+  - **Redo after run9:** move out the t8 pages of s002 s012 s022 s026 s038 s044 s054 s074 s086 s098 s106 s116 s122
+    s154 (+ tour-s038/086/098 pages, superseded) and s050 (stalled), drop their manifest rows, `tour.py --pre t8-
+    <ids>`, qa_gate init, vqa.py. Story-pass verdicts of those chapters are stale (phase 9 re-check).
 - **Phase 8 session 14 (2026-12-02):**
   - Run6/run7 tour.py trees (pids 74736, 90548) still alive but every warp child dies at start with 0xC0000142
     (their console is gone; a warp from a live session runs fine). Kill refused again; they idle in retry sleeps.

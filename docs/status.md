@@ -3,6 +3,11 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01).
+- **Phase 8 session 16 (2026-12-06 17:45):** run9 tree (pids 20544/12952, prior worker's console gone) lost 59
+  warps to 0xC0000142 after 18 scripts; kill refused, it idles. Redo pages (list below + tour-s038/086/098) moved to
+  work/qa/tour/pages_old8. **Run10** = the 96 ids still to page (work/qa/tour/run10.ids) from this session:
+  `tools/tour.py -j 3 --pre t10- $(cat work/qa/tour/run10.ids)`, log run10.log. Then qa_gate init (`--glob
+  "t*-s*.png"`), vqa.py, triage, textcover_tl.py.
 - **Phase 8 session 15 (2026-12-06):** run8 had lost all 100 warps to 0xC0000142; orphan trees gone now and a
   test warp (s200) pages fine. **Run9** = run8 relaunched (`tools/tour.py -j 3 --pre t8- $(cat
   work/qa/tour/run8.ids)`, log work/qa/tour/run9.log). Then qa_gate init / vqa.py / textcover_tl.py as below.

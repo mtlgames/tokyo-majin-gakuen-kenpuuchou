@@ -99,6 +99,55 @@ def balanced_wrap(text: str, max_px: int) -> list:
     return glyphs.wrap(text, hi) if len(rows) > 1 else rows
 
 
+SENTENCE_END = re.compile(r'[.!?…~―—」』）)"”\']$')
+CLAUSE_END = re.compile(r'[,;:、]$')
+# weakest page break: before one of these, unless the page would end on a GLUE word ("next to | us")
+STARTERS = set('and but or so because since if when while though although until unless where who which that '
+               'to for with without in on at from about into like as after before than then just even'.split())
+GLUE = set("a an the my your his her its our their this that these those to of for with in on at from by "
+           "about into and but or i i'm i'll i'd i've you'll we'll it's he's she's not no very so too".split())
+
+
+def paged_wrap(text: str, max_px: int) -> list:
+    """balanced_wrap, but a line on extra pages (D17) breaks each page after a sentence or clause end, so no
+    phrase runs over a page break (tour vqa 2026-12-06). Same page count; every page but the last keeps 2 rows
+    (the paging code counts rows). Explicit '\\n' rows, or no such break, keep balanced_wrap."""
+    rows = balanced_wrap(text, max_px)
+    if len(rows) <= MAX_ROWS or '\n' in text:
+        return rows
+    words = glyphs.normalize(text).split()
+    best = None
+
+    def score(end):     # page ends after words[end - 1]
+        w, nxt = words[end - 1], words[end].lower()
+        if SENTENCE_END.search(w):
+            return 3
+        if CLAUSE_END.search(w):
+            return 2
+        return 1 if nxt in STARTERS and w.lower() not in GLUE else 0
+
+    def fill(start, left, chunks, scores):
+        nonlocal best
+        if left == 1:
+            r = balanced_wrap(' '.join(words[start:]), max_px)
+            if len(r) <= MAX_ROWS and (len(words) - start > 1 or scores[-1] == 3):  # "school, | right?" alone: no
+                rows = [row for c in chunks + [r] for row in c]
+                key = (min(scores), -sum(' ' not in row for row in rows), sum(scores))
+                if best is None or key > best[0]:
+                    best = key, rows
+            return
+        for end in range(start + 1, len(words)):
+            if score(end):
+                r = balanced_wrap(' '.join(words[start:end]), max_px)
+                if len(r) > MAX_ROWS:
+                    break               # chunks only grow from here
+                if len(r) == MAX_ROWS:
+                    fill(end, left - 1, chunks + [r], scores + [score(end)])
+
+    fill(0, -(-len(rows) // MAX_ROWS), [], [])
+    return best[1] if best else rows
+
+
 def tag_width(m: Message, speakers: dict) -> int:
     # an odd name ends on a 6 px PAD cell: row 2 gets the same half cell (' ' + PAD) to stay aligned
     return TAG_EXTRA_PX + glyphs.FW_PX // 2 * len(glyphs.normalize(speakers[m.speaker])) if m.kind == 'dialog' else 0
@@ -107,7 +156,7 @@ def tag_width(m: Message, speakers: dict) -> int:
 def wrap_rows(m: Message, en: str, tag_px: int) -> list:
     centred = m.text.startswith(CENTRE)
     try:
-        return balanced_wrap(en, CENTRE_PX - 2 * glyphs.FW_PX if centred else ROW_PX - tag_px)   # JP rows <= 18 cells
+        return paged_wrap(en, CENTRE_PX - 2 * glyphs.FW_PX if centred else ROW_PX - tag_px)   # JP rows <= 18 cells
     except ValueError as e:
         raise ValueError(f'{m.id}: {e}') from None
 

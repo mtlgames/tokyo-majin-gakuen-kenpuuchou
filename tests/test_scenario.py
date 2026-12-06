@@ -58,6 +58,17 @@ def test_balanced_wrap_no_lone_word():
     assert ' '.join(rows) == text and max(map(glyphs.width, rows)) <= w and ' ' in rows[-1]
 
 
+def test_paged_wrap_breaks_pages_at_phrase_end():
+    text = ("What happened to Kyouichi-kun? Before bed last night, he was there. "
+            "I'm so worried that I couldn't sleep at all.")
+    w = scenario.ROW_PX - 60
+    old, rows = scenario.balanced_wrap(text, w), scenario.paged_wrap(text, w)
+    assert (len(rows) + 1) // 2 == (len(old) + 1) // 2 and len(old) > 2
+    assert ' '.join(rows) == text and max(map(glyphs.width, rows)) <= w
+    for k in range(1, len(rows) - 1, 2):    # every page ends a sentence or clause
+        assert rows[k][-1] in '.,?!', rows
+
+
 def test_too_long_raises():
     m = scenario.parse(SAMPLE, 's999')[0]
     try:

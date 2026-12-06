@@ -110,8 +110,8 @@ GLUE = set("a an the my your his her its our their this that these those to of f
 
 def paged_wrap(text: str, max_px: int) -> list:
     """balanced_wrap, but a line on extra pages (D17) breaks each page after a sentence or clause end, so no
-    phrase runs over a page break (tour vqa 2026-12-06). Same page count; every page but the last keeps 2 rows
-    (the paging code counts rows). Explicit '\\n' rows, or no such break, keep balanced_wrap."""
+    phrase runs over a page break (tour vqa 2026-12-06). Same page count; a page that ends a sentence early gets a
+    blank second row (the encoder counts rows). Explicit '\\n' rows, or no such break, keep balanced_wrap."""
     rows = balanced_wrap(text, max_px)
     if len(rows) <= MAX_ROWS or '\n' in text:
         return rows
@@ -132,7 +132,8 @@ def paged_wrap(text: str, max_px: int) -> list:
             r = balanced_wrap(' '.join(words[start:]), max_px)
             if len(r) <= MAX_ROWS and (len(words) - start > 1 or scores[-1] == 3):  # "school, | right?" alone: no
                 rows = [row for c in chunks + [r] for row in c]
-                key = (min(scores), -sum(' ' not in row for row in rows), sum(scores))
+                key = (min(scores), -sum(' ' not in row and row != '' for row in rows), sum(scores),
+                       -rows.count(''))
                 if best is None or key > best[0]:
                     best = key, rows
             return
@@ -141,8 +142,8 @@ def paged_wrap(text: str, max_px: int) -> list:
                 r = balanced_wrap(' '.join(words[start:end]), max_px)
                 if len(r) > MAX_ROWS:
                     break               # chunks only grow from here
-                if len(r) == MAX_ROWS:
-                    fill(end, left - 1, chunks + [r], scores + [score(end)])
+                # a 1-row page gets a blank row: the encoder closes a page every MAX_ROWS rows
+                fill(end, left - 1, chunks + [r + [''] * (MAX_ROWS - len(r))], scores + [score(end)])
 
     fill(0, -(-len(rows) // MAX_ROWS), [], [])
     return best[1] if best else rows

@@ -8,6 +8,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   work/qa/tour/pages_old8. **Run10** = the 96 ids still to page (work/qa/tour/run10.ids) from this session:
   `tools/tour.py -j 3 --pre t10- $(cat work/qa/tour/run10.ids)`, log run10.log. Then qa_gate init (`--glob
   "t*-s*.png"`), vqa.py, triage, textcover_tl.py.
+  - vqa10a (s038/086/098, 150 sheets): 25 issue, nearly all a page break mid-phrase. Root fix `scenario.paged_wrap`
+    (commit 6686dff): a line on extra pages breaks each page after a sentence/clause end or before a
+    conjunction/preposition (never after a GLUE word); 2523 -> ~660 such breaks of 3220 paged lines. Scripts warped
+    before 18:30 used the old wrap: **re-tour after run10** s012 s022 s038 s054 s086 s098 (t10) + s028 s068 s076
+    s080 s092 s146 s200 (t8) + s118 s144 (tour-): move their pages out, drop manifest rows (sha1 `missing`).
+    s086-34 "scooop" = false alarm; s154-0835 already reworded. s038-34 dark cell before "......" (s038-1534)
+    still there in t10: checking with a warp `--at s038-1530`.
 - **Phase 8 session 15 (2026-12-06):** run8 had lost all 100 warps to 0xC0000142; orphan trees gone now and a
   test warp (s200) pages fine. **Run9** = run8 relaunched (`tools/tour.py -j 3 --pre t8- $(cat
   work/qa/tour/run8.ids)`, log work/qa/tour/run9.log). Then qa_gate init / vqa.py / textcover_tl.py as below.

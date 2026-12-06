@@ -3,6 +3,8 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01).
+- **Phase 8 session 18 (2026-12-07 01:45):** run11 alive (started by session 17's console, 3 emulators): 15/105
+  scripts ok by 01:37, ~40 min/script/worker. Waiting for it to end, then the run11 steps below.
 - **Phase 8 session 17 (2026-12-06 22:10):** run10 (same tree) 21/96 paged by 21:30, then s160/s094/s174 failed
   0xC0000142 while vqa10b (3 claude procs) + a test warp ran: keep emulators + vqa <= 3 procs total.
   - Superseded pages moved to work/qa/tour/pages_old10 (t10 s012/022/038/054/086/098, all t8, tour-s118/144);

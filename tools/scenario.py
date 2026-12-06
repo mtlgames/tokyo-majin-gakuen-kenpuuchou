@@ -99,6 +99,19 @@ def balanced_wrap(text: str, max_px: int) -> list:
     return glyphs.wrap(text, hi) if len(rows) > 1 else rows
 
 
+def tag_width(m: Message, speakers: dict) -> int:
+    # an odd name ends on a 6 px PAD cell: row 2 gets the same half cell (' ' + PAD) to stay aligned
+    return TAG_EXTRA_PX + glyphs.FW_PX // 2 * len(glyphs.normalize(speakers[m.speaker])) if m.kind == 'dialog' else 0
+
+
+def wrap_rows(m: Message, en: str, tag_px: int) -> list:
+    centred = m.text.startswith(CENTRE)
+    try:
+        return balanced_wrap(en, CENTRE_PX - 2 * glyphs.FW_PX if centred else ROW_PX - tag_px)   # JP rows <= 18 cells
+    except ValueError as e:
+        raise ValueError(f'{m.id}: {e}') from None
+
+
 def encode(m: Message, en: str, speakers: dict) -> list:
     if m.kind == 'caption':
         if glyphs.width(en) > CAPTION_PX:
@@ -110,16 +123,12 @@ def encode(m: Message, en: str, speakers: dict) -> list:
     if m.kind == 'dialog':
         name = speakers[m.speaker]
         tag = b'[ ' + glyphs.encode(name) + b' ]'
-        # an odd name ends on a 6 px PAD cell: row 2 gets the same half cell (' ' + PAD) to stay aligned
-        tag_px = TAG_EXTRA_PX + glyphs.FW_PX // 2 * len(glyphs.normalize(name))
+        tag_px = tag_width(m, speakers)
         indent = (FW_SPACE * (tag_px // glyphs.FW_PX)).encode('cp932')
         if tag_px % glyphs.FW_PX:
             indent += glyphs.pair_code(' ' + glyphs.PAD).encode('cp932')
     centred = m.text.startswith(CENTRE)
-    try:
-        rows = balanced_wrap(en, CENTRE_PX - 2 * glyphs.FW_PX if centred else ROW_PX - tag_px)   # JP rows <= 18 cells
-    except ValueError as e:
-        raise ValueError(f'{m.id}: {e}') from None
+    rows = wrap_rows(m, en, tag_px)
     if len(rows) > MAX_ROWS * MAX_PAGES:
         raise ValueError(f'{m.id}: needs {len(rows)} rows, {MAX_PAGES} pages hold {MAX_ROWS * MAX_PAGES}')
     if len(rows) > MAX_ROWS and not re.fullmatch(r'wc_?|w\d+c', m.end):

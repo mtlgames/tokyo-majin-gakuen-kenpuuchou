@@ -6,6 +6,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase 8 session 15 (2026-12-06):** run8 had lost all 100 warps to 0xC0000142; orphan trees gone now and a
   test warp (s200) pages fine. **Run9** = run8 relaunched (`tools/tour.py -j 3 --pre t8- $(cat
   work/qa/tour/run8.ids)`, log work/qa/tour/run9.log). Then qa_gate init / vqa.py / textcover_tl.py as below.
+  - 13:45: run9 17/100 paged (s050 stalled: rerun after). vqa8 had failed on the claude weekly limit (works again).
+    Manifest re-inited (`--glob "t*-s*.png"`, 689 sheets); **vqa9** running (log work/qa/tour/vqa9.log). Re-run init
+    + vqa.py after run9 for the rest (only sheets without verdicts are sent).
 - **Phase 8 session 14 (2026-12-02):**
   - Run6/run7 tour.py trees (pids 74736, 90548) still alive but every warp child dies at start with 0xC0000142
     (their console is gone; a warp from a live session runs fine). Kill refused again; they idle in retry sleeps.

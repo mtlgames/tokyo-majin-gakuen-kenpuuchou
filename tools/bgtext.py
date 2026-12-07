@@ -201,6 +201,82 @@ def pixel_box(flat, b, bold=True):
             flat[y * W + x] = ink
 
 
+CAPTIONS = SCREENS + (13,)
+# 【 as the cut-in captions draw it (11 rows; the shadow is added like the letters'); 】 is its mirror
+BRACKET = ['####', '###.', '##..', '##..', '#...', '#...', '#...', '##..', '##..', '###.', '####']
+
+
+def caption_pic(p, item, en):
+    """An Oboro combo cut-in picture with its caption baked in (white letters, grey shadow 1 px right and below,
+    a 16 px row pitch). Caption pixels are filled from their neighbours; English rows go on the same rows."""
+    import unicodedata
+    import glyphs
+    import redraw
+    n = item['img']
+    cols, px, th, bh = load(p, CAPTIONS, n)
+    white = {i for i, c in enumerate(cols) if c == (255, 255, 255)}
+    grey = {i for i, c in enumerate(cols) if c == (131, 131, 131)}
+    assert white and grey, f'cut-in {n}: no caption colours'
+    ink = lambda x, y: px[y * W + x] in white
+    shade = lambda x, y: px[y * W + x] in grey
+    # letters: white pixels with a grey right or lower neighbour, 8-grown over white/grey
+    seed = {(x, y) for y in range(96, H - 1) for x in range(W - 1)
+            if ink(x, y) and (shade(x + 1, y) or shade(x, y + 1))}
+    gone, todo = set(seed), list(seed)
+    while todo:
+        x, y = todo.pop()
+        for dx in (-1, 0, 1):
+            for dy in (-1, 0, 1):
+                q = (x + dx, y + dy)
+                if q not in gone and 0 <= q[0] < W and 96 <= q[1] < H and (ink(*q) or shade(*q)):
+                    gone.add(q)
+                    todo.append(q)
+    rows = sorted({y for _, y in seed})
+    tops = [y for y in rows if y - 1 not in rows and y - 2 not in rows]
+    # rows the table leaves Japanese (Marie's English) are used as they are, made half-width
+    lines = [en.get(f'{k:04}') or unicodedata.normalize('NFKC', combotext_ja(p, k)).strip('| ') for k in item['recs']]
+    lines = [t for t in lines if t]
+    assert len(tops) == len(lines), f'cut-in {n}: {len(tops)} rows in the picture, {len(lines)} lines'
+    # fill: each caption pixel takes the commonest kept index around it, growing inward
+    while gone:
+        nxt = {}
+        for x, y in gone:
+            near = [px[(y + dy) * W + x + dx] for dx in (-1, 0, 1) for dy in (-1, 0, 1)
+                    if (x + dx, y + dy) not in gone and 0 <= x + dx < W and 0 <= y + dy < H]
+            if near:
+                nxt[(x, y)] = max(set(near), key=near.count)
+        assert nxt, f'cut-in {n}: fill stuck'
+        for (x, y), v in nxt.items():
+            px[y * W + x] = v
+        gone -= set(nxt)
+    w_i, g_i = min(white), min(grey)
+    for t, top in zip(lines, tops):
+        tag = t.startswith('【') and t.endswith('】')
+        body = glyphs.normalize(t[1:-1] if tag else t)
+        width = redraw.text_width(body) + (2 * (len(BRACKET[0]) + 2) if tag else 0)
+        assert width <= W - 4, f'cut-in {n}: {t!r} is {width} px'
+        x = (W - width) // 2
+        pts = set()
+        if tag:
+            pts |= {(x + c, top + r) for r, row in enumerate(BRACKET) for c, ch in enumerate(row) if ch == '#'}
+            x += len(BRACKET[0]) + 2
+        pts |= redraw.text_pixels(body, x, top - 1)
+        if tag:
+            x += redraw.text_width(body) + 2
+            pts |= {(x + 3 - c, top + r) for r, row in enumerate(BRACKET) for c, ch in enumerate(row) if ch == '#'}
+        for x, y in {(x + 1, y) for x, y in pts} | {(x, y + 1) for x, y in pts}:
+            px[y * W + x] = g_i
+        for x, y in pts:
+            px[y * W + x] = w_i
+    save(p, CAPTIONS, n, px, th, bh)
+    return CAPTIONS, n
+
+
+def combotext_ja(p, k):
+    import combotext
+    return combotext.decode(combotext.records(pak.read(p, combotext.TABLE))[k])
+
+
 def cell_pic(p, item):
     """A picture drawn as one sprite cell (battle victory/defeat, banners): 4bpp, palette 0, leaves 1-3 of
     item['dir']. Boxes are in screen pixels (cell x + 128, y + 96); each is wiped to its most common colour."""
@@ -428,6 +504,8 @@ def patch(p):
     done += [screen(p, item, spec['poems']) for item in spec['screens']]
     done += [(cell_pic(p, item), None) for item in spec['cells']]
     done += [(map_pic(p, item), ('map', item.get('at', 0))) for item in spec['maps']]
+    en = json.loads((ROOT / 'script' / 'en' / 'combo.json').read_text('utf-8'))
+    done += [caption_pic(p, item, en) for item in spec['captions']]
     return done
 
 

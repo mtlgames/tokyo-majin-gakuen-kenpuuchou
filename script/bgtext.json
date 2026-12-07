@@ -419,5 +419,16 @@
           "erase": [6, 7, 8, 10, 11, 13], "grad": [[74, 180, 82], [189, 230, 24]]},
    "57": {"ja": "旧真神学園 地下洞窟", "left": ["Old", "Magami", "Academy", "", "Under-", "ground", "Cave"]}
   }
- }
+ },
+ "captions_note": "Oboro combo cut-in pictures (1,5,13,n) with the caption baked in; recs = combo.json records (tag, rows), English from script/en/combo.json",
+ "captions": [
+  {"img": 19, "recs": [496, 499, 500]}, {"img": 20, "recs": [504, 507, 508, 509]}, {"img": 21, "recs": [513, 515]},
+  {"img": 23, "recs": [558, 561, 562]}, {"img": 24, "recs": [566, 569, 570]}, {"img": 25, "recs": [574, 576]},
+  {"img": 26, "recs": [580, 582]}, {"img": 28, "recs": [417, 420]}, {"img": 29, "recs": [424, 427]},
+  {"img": 30, "recs": [431, 433]}, {"img": 32, "recs": [1215, 1218, 1219]}, {"img": 33, "recs": [1223, 1226, 1227]},
+  {"img": 34, "recs": [1231, 1234]}, {"img": 35, "recs": [1238, 1240, 1241]}, {"img": 36, "recs": [1245, 1247]},
+  {"img": 37, "recs": [1251, 1254, 1255]}, {"img": 38, "recs": [1259, 1261]}, {"img": 40, "recs": [525, 528]},
+  {"img": 41, "recs": [532, 535]}, {"img": 42, "recs": [539, 542]}, {"img": 43, "recs": [546, 548]},
+  {"img": 45, "recs": [262, 264]}, {"img": 46, "recs": [1011, 1013]}
+ ]
 }

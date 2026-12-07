@@ -105,7 +105,15 @@ Preview: `.venv/Scripts/python -X utf8 tools/bgtext.py` -> before/after sheets i
 - Save/load chapter cards 000/009: tile sheets 023..275, two per slot (bright 23+8k, dim 27+8k;
   015/019 = blank plaque); the text band (cell y 46-95; the kanji header starts at ~47) is covered with palette colour 1 and relettered with font/latin.txt (`redraw` style `fill`).
 Left as art: 鬼 seal (1,5,5/5, 6/0, 10/59), talisman CGs in (1,6,90), stroke-by-stroke 完 (1,6,90/313-349).
-Not surveyed: text over bright pictures in (1,5,*) (the scan picked mostly-black pictures only).
+- Oboro combo cut-ins (found 2026-12-07 from the s206 bug): the PS1-style cut-in frames are (1, 5, 13) pictures
+  with the caption baked in (white 248 letters, grey 128 shadow 1 px right/below, 【tag】 + rows at a 16 px pitch).
+  The game alternates 3D between the screens (POWCNT swap every frame, display capture -> engine B bitmap OBJs),
+  so the top screen is a 3D quad textured with the picture: no text, glyph lookups or BG/OBJ map to find. Its rows
+  are the same combo table rows (2,13,0) the normal cut-ins draw as text. 23 pictures (13/19-46), mapped to their
+  records in bgtext.json `captions`; `bgtext.caption_pic` fills the caption pixels from neighbours and draws the
+  English rows of script/en/combo.json in font/latin.txt.
+Surveyed 2026-12-07 for caption-coloured text (white/grey shadow pairs) over all 1085 (1,5,*) pictures: only the
+23 cut-ins. Other text over bright pictures (other colours) not surveyed.
 
 ## Item cards (done 2026-10-21)
 (1,3) items 0-147 and (1,4) items 148-282: 256x128 8bpp pictures (rows 0-75 show) + 32-colour palettes.

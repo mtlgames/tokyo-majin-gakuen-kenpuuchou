@@ -49,6 +49,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - **lin1 finished 02:07 (2026-12-08):** 97 scripts paged; 8 failed (work/qa/tour/rerun_lin.ids: s050 s076 s104
     s110 stalled/ctrl-C, s128 s186 s190 s194 emu timeout at ~7 fps around 02:00). Relaunched the same detach line
     02:10 (only unpaged scripts run). Then: stuck fix (stuck.ids, 10), relin (relin.ids), textcover.
+  - s076/s104 hang again at ~f84-85k (same frames as before: deterministic, not load). tour.py retries a stall 4x
+    then gives no pages; the shots before the hang stay in work/qa/warp/lin-sNNN. After the rerun, page them by hand:
+    `boxes.py work/qa/warp/lin-sNNN --out work/qa/tour/pages` for s050 s076 s104 s110.
+  - 03:10: done by hand for s050 (f76k, 421 boxes) and s076 (f85k, 469 boxes), 38 pages, vqa69. **tour.py: a stall
+    after >50 shots (LATE_STALL) no longer retries; it pages the partial run ("ok (stalled after N shots,
+    partial)")**; early hangs still retry. Rerun killed (cmd 3416) and relaunched detached for
+    `s128 s186 s190 s194 s104 s110`.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

@@ -23,6 +23,7 @@ TAP = 180                                   # warp.TAP
 BOXES = threading.Lock()
 PRE = 'tour-'                               # own shot dirs/ROMs: orphan runs of older tours still write sNNN
 STALL = 600                                # s without a new shot = hung emulator
+LATE_STALL = 50                            # more shots than this before a stall: a fixed in-game hang, no retry
 LINEAR = []                                # ['--linear']: blocks run on into every branch (text coverage)
 
 
@@ -58,11 +59,16 @@ def tour(sid):
     rom = OUT / 'roms' / f'{PRE}{sid}.nds'
     if any((OUT / 'pages').glob(f'{PRE}{sid}-*.png')):  # paged meanwhile by another tour.py
         return sid, 'ok (already paged)'
+    partial = ''
     for attempt in range(4):
         rc, out = warp(py, sid, rom)
         # 0xC0000142 STATUS_DLL_INIT_FAILED: python/DeSmuME could not start (desktop heap full while hung
         # emulators linger; run3 lost 91/96 scripts to it). Transient: wait and retry. A stall retries at once.
         if rc not in (0xC0000142, 'stalled'):
+            break
+        shots = len(list((ROOT / 'work/qa/warp' / (PRE + sid)).glob('f*.png')))
+        if rc == 'stalled' and shots > LATE_STALL:  # same hang every retry (s076 s104 ~f84k): page what we have
+            rc, partial = 0, f' (stalled after {shots} shots, partial)'
             break
         time.sleep(60 * (attempt + 1) if rc != 'stalled' else 5)
     if rc:
@@ -76,7 +82,7 @@ def tour(sid):
         if r.returncode != 0xC0000142:
             break
         time.sleep(60 * (attempt + 1))
-    return sid, 'ok' if not r.returncode else 'boxes failed: ' + (r.stdout + r.stderr)[-300:]
+    return sid, 'ok' + partial if not r.returncode else 'boxes failed: ' + (r.stdout + r.stderr)[-300:]
 
 
 def main():

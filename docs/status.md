@@ -33,6 +33,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - vqa27-29 (s062 s066 s108 s046): 1 issue: s046-0044 ran to 3 rows, now 2 explicit rows. s046 stuck too (4 pages);
     relin.ids += s046. s110 stalled a 3rd time.
   - vqa30 (s100): 1 issue: s100-0262/0295 "Enten Gousoku / Method" split; now 4 explicit rows. relin.ids += s100.
+  - vqa31-34 (s180 s124 s158 s024 s152 s006): s006-0180 wrap fixed (2 explicit rows, relin.ids += s006);
+    s006-12 = prep-menu wallpaper (false). s124 stuck (4 pages). Manifest 2725.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

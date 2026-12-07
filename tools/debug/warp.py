@@ -46,12 +46,14 @@ def linear(data: bytes) -> bytes:
     on through every block: the flow bytecode never takes over mid-script (s112 hung there after a bare '_').
     'inNNN' (prep menu) lines become 'w1' too: taps never leave that menu (s148 stopped there)."""
     lines = data.split(b'\r\n')
-    last = max(i for i, l in enumerate(lines) if l.rstrip(b'\r') == b'_')
+    last = max(i for i, l in enumerate(lines) if l.rstrip(b'\r').endswith(b'_'))   # the script's own end stays
     def flat(i, l):
         body = l.rstrip(b'\r')
+        if i == last:
+            return l
         if l.endswith(b'wc_'):
             return l[:-1]
-        if body == b'_' and i < last or re.fullmatch(rb'in ?\d+', body):
+        if body == b'_' or re.fullmatch(rb'in ?\d+', body):
             return b'w1' + l[len(body):]
         return l
     return b'\r\n'.join(flat(i, l) for i, l in enumerate(lines))

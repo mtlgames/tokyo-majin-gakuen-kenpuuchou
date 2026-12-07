@@ -43,11 +43,18 @@ def skip_to(data: bytes, sid: str, mid: str | None) -> bytes:
 
 def linear(data: bytes) -> bytes:
     """Every block end 'wc_' becomes 'wc', and every bare '_' but the last 'w1' (same line count), so the text runs
-    on through every block: the flow bytecode never takes over mid-script (s112 hung there after a bare '_')."""
+    on through every block: the flow bytecode never takes over mid-script (s112 hung there after a bare '_').
+    'inNNN' (prep menu) lines become 'w1' too: taps never leave that menu (s148 stopped there)."""
     lines = data.split(b'\r\n')
     last = max(i for i, l in enumerate(lines) if l.rstrip(b'\r') == b'_')
-    return b'\r\n'.join(l[:-1] if l.endswith(b'wc_') else b'w1' + l[1:] if l.rstrip(b'\r') == b'_' and i < last
-                        else l for i, l in enumerate(lines))
+    def flat(i, l):
+        body = l.rstrip(b'\r')
+        if l.endswith(b'wc_'):
+            return l[:-1]
+        if body == b'_' and i < last or re.fullmatch(rb'in ?\d+', body):
+            return b'w1' + l[len(body):]
+        return l
+    return b'\r\n'.join(flat(i, l) for i, l in enumerate(lines))
 
 
 def warp(p, sid: str, mid: str | None = None, lin: bool = False):

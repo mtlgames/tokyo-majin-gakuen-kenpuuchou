@@ -15,6 +15,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
     s104 s110 stalled again (rerun after lin1).
   - lin1 died silently ~21:43 (no log line, no tour.py left; near the session-24 end, so the WMI launch may not
     outlive the session either). 22:25 relaunched with the same detach line (74 scripts left, 31 paged).
+  - 22:25 run died before any frame; 22:57 relaunch runs. Its first lanes s050 s104 s076 failed rc 0xC000013A
+    (ctrl-C exit, cause unknown; tour.py does not retry it): rerun after lin1. Monitor's liveness check had matched
+    its own command line (fixed: filter Name='python.exe').
+  - vqa20-22 (s134 s040 s032): 0 issue. Manifest 2552.
+  - **Linear tour stuck on the yin-yang emotion choice** for most frames in s016 s032 s038 s080 (2-4 pages for
+    600-2000 lines; work/qa/tour/stuck.ids). Their t1x pages (18-48 each) still cover them. Needs route handling of the
+    emotion prompt before a re-tour.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

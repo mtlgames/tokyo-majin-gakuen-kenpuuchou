@@ -74,6 +74,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - lin2 s122 "stalled after 688 shots, partial" (29 pages; lin1 had 74, no hang): a random late hang, so tour.py now
     takes the partial run only when two tries stall within 10 shots of each other, or on the 4th try. **Rerun s122
     after lin2** (move lin2-s122 pages aside first).
+  - lin2 so far: s118 s054 s106 s116 s076 s068 s104 clean (earlier rewordings confirmed in game); s076/s104 stall at
+    the same shot as lin1 (473/471), paged partial. s022-0301 and s166-0809 reworded again.
+  - **validate.py now flags an explicit '\n' row the encoder wraps again** (8f987e2): a name token reserves the
+    longest name, so "and vanished from {pr02}," took 3 rows. It caught 3 of this session's own fixes (s022-0301,
+    s100-0262/0295), all reworded. Re-tour after lin2: work/qa/tour/relin2.ids (s022 s166 s100) + s122.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

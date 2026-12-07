@@ -11,6 +11,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - 20:40: s068 s016 s026 s166 s018 paged (~25 min/script/lane: ~10 h left); s076 stalled (no pages: rerun after lin1
     by rerunning the same detach line, it resumes). vqa17 (104 pages): 5 issue: s068-0668, s166-0030, s166-0809
     given explicit rows; s166-16/26 false (zz-triage-s24.tsv). relin.ids += s068 s166. Gate: 2312, 24 not ok, all triaged.
+  - 21:50: vqa18 (s060 s174 etc., 182 pages, 1 issue fixed 4cb95a8), vqa19 (s120, 16 pages, 0 issue). Manifest 2510.
+    s104 s110 stalled again (rerun after lin1). lin1 still running.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

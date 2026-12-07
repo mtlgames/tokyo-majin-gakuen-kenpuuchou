@@ -69,6 +69,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     17 scripts (work/qa/tour/relin_run.ids), their 574 lin pages moved to pages_retour, `tour.py -j 3 --pre lin2-
     --linear <ids>` detached (log work/qa/tour/lin2.log). After it: drop moved ids from the manifest (they no longer
     exist), qa_gate init with glob `lin2-s*.png` too, vqa, triage.
+  - Manifest: moved ids dropped (backup manifest_prelin2.tsv); the default glob `[tl][1i]*` already matches lin2-.
+    vqa76-77: s118 s054 clean (earlier fixes confirmed), s144 4 two-dot endings -> "..." (7824f57).
+  - lin2 s122 "stalled after 688 shots, partial" (29 pages; lin1 had 74, no hang): a random late hang, so tour.py now
+    takes the partial run only when two tries stall within 10 shots of each other, or on the 4th try. **Rerun s122
+    after lin2** (move lin2-s122 pages aside first).
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

@@ -59,7 +59,7 @@ def tour(sid):
     rom = OUT / 'roms' / f'{PRE}{sid}.nds'
     if any((OUT / 'pages').glob(f'{PRE}{sid}-*.png')):  # paged meanwhile by another tour.py
         return sid, 'ok (already paged)'
-    partial = ''
+    partial, last = '', None
     for attempt in range(4):
         rc, out = warp(py, sid, rom)
         # 0xC0000142 STATUS_DLL_INIT_FAILED: python/DeSmuME could not start (desktop heap full while hung
@@ -67,9 +67,12 @@ def tour(sid):
         if rc not in (0xC0000142, 'stalled'):
             break
         shots = len(list((ROOT / 'work/qa/warp' / (PRE + sid)).glob('f*.png')))
-        if rc == 'stalled' and shots > LATE_STALL:  # same hang every retry (s076 s104 ~f84k): page what we have
+        # a fixed in-game hang (s076 s104 ~f84k) stalls at the same shot twice, or on the last try: page what we
+        # have. A random one (lin2 s122 at 688 of ~1700 shots) gets its retry.
+        if rc == 'stalled' and shots > LATE_STALL and (attempt == 3 or last is not None and abs(shots - last) <= 10):
             rc, partial = 0, f' (stalled after {shots} shots, partial)'
             break
+        last = shots if rc == 'stalled' else last
         time.sleep(60 * (attempt + 1) if rc != 'stalled' else 5)
     if rc:
         return sid, f'warp failed rc={rc}: ' + out[-300:]

@@ -79,6 +79,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - **validate.py now flags an explicit '\n' row the encoder wraps again** (8f987e2): a name token reserves the
     longest name, so "and vanished from {pr02}," took 3 rows. It caught 3 of this session's own fixes (s022-0301,
     s100-0262/0295), all reworded. Re-tour after lin2: work/qa/tour/relin2.ids (s022 s166 s100) + s122.
+  - **lin2 done 05:42**: all 17; clean or confirmed: s118 s054 s106 s116 s076 s068 s104 s046 s008 s144(+4 "..");
+    s060 cut short by a random stall (6 of 21 pages, old rule). vqa88: s102-0012 one box, s006-0244 rows as JP.
+  - **lin3 started ~05:55** (`--pre lin3-`, log lin3.log): s006 s022 s060 s100 s102 s122 s166 (relin3_run.ids); their
+    lin2 pages (168) in pages_retour, dropped from the manifest (backup manifest_prelin3.tsv). Runs the new stall
+    rule. After: vqa, then the stuck investigation (stuck.ids) and textcover.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

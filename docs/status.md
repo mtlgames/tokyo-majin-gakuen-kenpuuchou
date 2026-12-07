@@ -24,6 +24,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     emotion prompt before a re-tour. s008 too (3 pages, 574 lines).
   - vqa23 (s008): 2 issue = one split: s008-0040 "Old School / Building--." reworded in 2 explicit rows
     (zz-triage-s25.tsv). relin.ids += s008.
+  - vqa24-26 (s112 s178 s034): 1 issue, false (s178 f099000 = prep-menu wallpaper title logo). s112 stuck too
+    (2 pages). **Stuck cause, s112:** text stops at f5650 after s112-0023 (raw line 59), then `ef08..ie`,
+    `ef01..co3/bo3`, `w90`, `_` (block end, flow bytecode takes over): top black, bottom plain dialogue yin-yang,
+    no box, CPU busy, for 145k frames. Not a choice screen. Probe (work/qa/probe112: same ROM, route + `6 a` every
+    3rd beat) hung at boot beside the 3 tour lanes (0 shots); rerun it after lin1. Compare t12-s112 (17 pages):
+    the non-linear run got past this point.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

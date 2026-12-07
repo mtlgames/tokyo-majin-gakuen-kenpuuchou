@@ -59,6 +59,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - vqa69 (s050 s076 partial): s076-0401/0404 paged badly for the long 【Old Villager】 tag (mid-phrase page break,
     lone "Yes,"): now 2 explicit rows; relin.ids += s076. Cut row ends at f080640/f081720 = still typing (4786 rows
     end past 244 px and draw fine).
+  - 03:27 rerun done: s128 s186 s190 s194 ok, s110 "ok (stalled after 295 shots, partial)" (LATE_STALL works);
+    s104 crashed tour.py at rom.unlink (killed emulator still held the ROM): unlink now ignores PermissionError;
+    s104 paged by hand (469 boxes, 20 pages). **All 105 scripts now have lin pages** (s050 s076 s104 s110 partial,
+    up to a fixed in-game hang at ~f76-85k). Manifest 3042.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

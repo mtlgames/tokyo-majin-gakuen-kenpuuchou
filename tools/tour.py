@@ -73,7 +73,10 @@ def tour(sid):
         time.sleep(60 * (attempt + 1) if rc != 'stalled' else 5)
     if rc:
         return sid, f'warp failed rc={rc}: ' + out[-300:]
-    rom.unlink(missing_ok=True)
+    try:
+        rom.unlink(missing_ok=True)
+    except PermissionError:     # a just-killed emulator (stall) may still hold it; cleanup only
+        pass
     for attempt in range(4):    # boxes.py "failed silently" = the same 0xC0000142 (passes when rerun)
         with BOXES:
             r = subprocess.run([*py, ROOT / 'tools/debug/boxes.py', ROOT / 'work/qa/warp' / (PRE + sid), '--out',

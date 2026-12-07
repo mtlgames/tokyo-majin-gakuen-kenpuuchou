@@ -65,6 +65,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     up to a fixed in-game hang at ~f76-85k). Manifest 3042.
   - vqa70-75: one issue, s104-0370 term split: 3 explicit rows, "<Yin-Yang Five Elements>" (Theory dropped to fit
     one row). relin.ids += s104. **Next:** stuck fix (stuck.ids), relin, textcover.
+  - Gate check: 3042 sheets, 26 not ok = 25 reworded lines awaiting relin + s204-01 (user). 03:45 **relin started**:
+    17 scripts (work/qa/tour/relin_run.ids), their 574 lin pages moved to pages_retour, `tour.py -j 3 --pre lin2-
+    --linear <ids>` detached (log work/qa/tour/lin2.log). After it: drop moved ids from the manifest (they no longer
+    exist), qa_gate init with glob `lin2-s*.png` too, vqa, triage.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

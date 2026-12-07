@@ -41,6 +41,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - vqa43-46 (s048 s030 s036 s126 s142 s172): 0 real issue (s172-05 = red 完 calligraphy, art). s142 stuck at
     f3700 (1 lin page, 4 t1x pages: thin in both tours). stuck.ids now 10; t1x cover is thin for s046 s124 s148
     s142 (4-8 pages), so these most need the stuck fix.
+  - vqa47-51 (s206 s168 s042 s084 s140 s204): s204-04 "(oni)" = JA （鬼）, ok; s204-01 newspaper CG text: asked
+    the user (Waiting on the user). Manifest 2865.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:
@@ -571,6 +573,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     are now reachable (scenes `shop`, `equip`): check them there.
   - Activity chips: the schedule-screen chips only fit 2 letters (Cb / St / Re / Py / Tk). Icons, or leave them Japanese?
   - Quiz grade seals 不可 / 可 / 優: brush calligraphy. Draw a big F / C / A?
+  - Quiz s204 illustration: a newspaper CG (dense Japanese article + photo caption) behind Komaki's Jill Roses
+    question (work/qa/warp/lin-s204/f007740.png; lin-s204-01 left "issue"). Redraw headline only, whole article,
+    or leave as art? Default: leave (body text too dense to redraw legibly at 256 px).
   - Names to review: the 37 combo names and the side-story titles (romanized or rendered by agents); the shop tabs fit
     only ~5 letters ("Kyou."); 45 staff-roll names are shortened to an initial plus family name.
   - 方陣技 is "Combo"; it should go into the glossary.

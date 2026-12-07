@@ -100,6 +100,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     script's real end (30ceb99: only the script's last block end stays). lin5 (`--pre lin5-`) re-tours s148 s142;
     s124 s008 ran on the old ROM (check their ends). Then textcover: scripts paged before 30ceb99 may also have
     stopped at a prep menu.
+  - lin5: s148 (to s148-0206) and s142 (to its end) now complete; s124 (lin4) reached its last line; s008 fixes
+    88bc572 (s008-0113/0194), its lin5 re-tour running. **textcover** (all warp/scenes logs): 50855 of 59112
+    shown, 8257 missing; 29 scripts miss >15% (work/qa/tour/lin6.ids, old lin pages (550) moved out, backup
+    manifest_prelin6.tsv), re-touring with `--pre lin5-` (log lin5.log, -j 2). After: vqa, textcover again; the
+    75 scripts under 15% hold 2787 missing (check what kind: branch-only lines, typed text, match limits).
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

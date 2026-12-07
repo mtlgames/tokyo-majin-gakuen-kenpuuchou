@@ -21,7 +21,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - vqa20-22 (s134 s040 s032): 0 issue. Manifest 2552.
   - **Linear tour stuck on the yin-yang emotion choice** for most frames in s016 s032 s038 s080 (2-4 pages for
     600-2000 lines; work/qa/tour/stuck.ids). Their t1x pages (18-48 each) still cover them. Needs route handling of the
-    emotion prompt before a re-tour.
+    emotion prompt before a re-tour. s008 too (3 pages, 574 lines).
+  - vqa23 (s008): 2 issue = one split: s008-0040 "Old School / Building--." reworded in 2 explicit rows
+    (zz-triage-s25.tsv). relin.ids += s008.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

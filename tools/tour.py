@@ -23,6 +23,7 @@ TAP = 180                                   # warp.TAP
 BOXES = threading.Lock()
 PRE = 'tour-'                               # own shot dirs/ROMs: orphan runs of older tours still write sNNN
 STALL = 600                                # s without a new shot = hung emulator
+LINEAR = []                                # ['--linear']: blocks run on into every branch (text coverage)
 
 
 def frames(sid):
@@ -39,7 +40,7 @@ def warp(py, sid, rom):
     log.parent.mkdir(exist_ok=True)
     with open(log, 'w', encoding='utf-8') as fh:
         p = subprocess.Popen([*py, ROOT / 'tools/debug/warp.py', sid, '-o', rom, '--run', str(frames(sid)),
-                              '--name', PRE + sid],
+                              '--name', PRE + sid, *LINEAR],
                              cwd=ROOT, stdout=fh, stderr=subprocess.STDOUT)
         last = time.time()
         while p.poll() is None:
@@ -84,8 +85,10 @@ def main():
     ap.add_argument('ids', nargs='*')
     ap.add_argument('-j', type=int, default=4)
     ap.add_argument('--pre', default=PRE, help='shot/page prefix; a new one keeps clear of tours still running')
+    ap.add_argument('--linear', action='store_true', help="warp.py --linear: show every branch's lines")
     a = ap.parse_args()
     PRE = a.pre
+    LINEAR[:] = ['--linear'] if a.linear else []
     (OUT / 'roms').mkdir(parents=True, exist_ok=True)
     (OUT / 'pages').mkdir(parents=True, exist_ok=True)
     ids = a.ids or [f.stem for f in sorted((ROOT / 'script/ja').glob('s[0-9][0-9][0-9].json'))

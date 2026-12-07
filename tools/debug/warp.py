@@ -41,7 +41,12 @@ def skip_to(data: bytes, sid: str, mid: str | None) -> bytes:
     return b'\r\n'.join(lines)
 
 
-def warp(p, sid: str, mid: str | None = None):
+def linear(data: bytes) -> bytes:
+    """Every block end 'wc_' becomes 'wc' (same line count), so a branch block may run on into the next ones."""
+    return b'\r\n'.join(l[:-1] if l.endswith(b'wc_') else l for l in data.split(b'\r\n'))
+
+
+def warp(p, sid: str, mid: str | None = None, lin: bool = False):
     n = int(sid.lstrip('s'))
     assert n % 2 == 0, 'text scripts have even ids'
     for k in (0, 1):                # text, then its flow bytecode
@@ -49,7 +54,8 @@ def warp(p, sid: str, mid: str | None = None):
         dst = pak.entry(p, scenario.SCRIPTS + (START + k,))
         dst.flag, dst.data = src.flag, src.data
     path = scenario.SCRIPTS + (START,)
-    pak.write(p, path, skip_to(pak.read(p, path), sid, mid))
+    data = skip_to(pak.read(p, path), sid, mid)
+    pak.write(p, path, linear(data) if lin else data)
 
 
 CARDS = [b'ch%d' % n for n in (*range(10000, 10033), 10100)]   # chapter title cards, (1,6,90) (docs/re/graphics.md)
@@ -109,6 +115,7 @@ def main():
     ap.add_argument('--cards', action='store_true', help='instead of a script: every chapter title card in turn')
     ap.add_argument('--run', type=int, metavar='FRAMES', help='then boot it headless for FRAMES, tapping through')
     ap.add_argument('--markers', action='store_true', help='marker rows in the untranslated tables (tools/markers.py)')
+    ap.add_argument('--linear', action='store_true', help="block ends 'wc_' -> 'wc' (text coverage experiment)")
     ap.add_argument('-o', '--out', default=str(build.OUT / 'debug.nds'))
     ap.add_argument('--name', help='shots dir work/qa/warp/NAME (default: the script or --at id)')
     a = ap.parse_args()
@@ -117,7 +124,7 @@ def main():
         return scene_list(p)
     build.patch(p, a.markers)
     build.namehack.patch_arm9(rom)
-    cards(p) if a.cards else warp(p, a.script, a.at)
+    cards(p) if a.cards else warp(p, a.script, a.at, a.linear)
     rom.setFileByName('main.pak', pak.build(p))
     rom.saveToFile(a.out)
     print('wrote', a.out)

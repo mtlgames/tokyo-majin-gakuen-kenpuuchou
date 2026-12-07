@@ -2,7 +2,27 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01).
+- **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01). Session 21: linear tour lin1 running.
+- **Phase 8 session 21 (2026-12-07 13:40):** lin1's console died after 6 scripts (s098 s144 s038 s118 s054 s086;
+  then every spawn 0xC0000142); killed it, **lin1 restarted** from this console (same command, log lin1.log, old
+  log lin1a.log; resumes). lin pages of a script supersede its t1x pages: lin ROMs are built per script at its start,
+  after the 11:08/11:48 rewordings. So **no separate retour**: when lin reaches a retour.ids script, move its t1x
+  pages to work/qa/tour/pages_retour, `tools/qa_drop_missing.py work/qa/tour/manifest.tsv` (drops rows of moved
+  sheets), qa_gate init `--glob "[tl][1i]*-s*.png"`, vqa.py. Done for s086/s098 (102 pages moved); manifest 1714,
+  vqa15 on the 272 lin pages running (log vqa15.log).
+  - **lin-s038 stalled**: no new box from f18900 to f129960 (4 pages vs 48 normal); s054 25 vs 38. Linear mode can
+    hang a script: textcover_tl.py will list what it missed; rerun those with `--at`.
+  - Triage (work/qa/tour/verdicts/zz-triage-s21.tsv): s160-28 "soratch" = font c's lower tip met r's stem:
+    **font/latin.txt c opened** (no right tips; in game ok, work/qa/warp/cfix2); "!?" fine. s166-26, s056-00,
+    s204-00 = clean / one fade-in frame. s072-03/04 = Mobiclip FMV staff roll (waived as native video, Waiting on
+    the user); "Part One: The Kidou Arc" is our picture 7/45 from 第壱部 鬼道編, correct.
+  - **s206 combo caption (open):** not text at all as far as RAM shows. f9300-9900 every 20 frames (work/qa/combo206,
+    scripts search.py/idxsearch.py/codes.py there): no cp932, UTF-16 or u16 glyph-index (all 12 NFTR fonts) copy of
+    如月さん/お二人の力/壬生 in main RAM, no (2,13,0) record either; the glyph log shows no NNS find lookups while the
+    caption is up (the f9195 burst is the bottom menu); the built ROM has no cp932 copy, raw or in any LZ11 leaf; not
+    a .mods stream. So a picture (or a custom-encoded PS1-style table). vramfind gba4 vs decompressed leaves: no raw
+    source (2898 runtime/compressed tiles). Next: find the caption BG in ppu_009600 (io.bin BG regs), dump its tiles,
+    search nested-compressed images (LZ10/NARC/NCGR in leaves); or log card/pak reads at the cut-in start.
 - **Phase 8 session 20 (2026-12-07 09:50):** run13 paged 18/51, then session 19's console died (s204 emulator
   0xC0000142 at 09:43; kill refused, orphan idles). **Run14** = the 33 left (work/qa/tour/run14.ids), new prefix so
   the orphan can't clear its shots: `tour.py -j 3 --pre t13- $(cat work/qa/tour/run14.ids)`, log run14.log. This

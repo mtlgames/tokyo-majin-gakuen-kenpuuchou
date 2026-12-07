@@ -7,10 +7,30 @@ Updated at the end of every session. Keep it to what the next session needs; his
   0xC0000142 at 09:43; kill refused, orphan idles). **Run14** = the 33 left (work/qa/tour/run14.ids), new prefix so
   the orphan can't clear its shots: `tour.py -j 3 --pre t13- $(cat work/qa/tour/run14.ids)`, log run14.log. This
   worker stays alive until it ends. Then qa_gate init (`--glob "t1[123]-s*.png"`), vqa.py, triage, textcover_tl.py.
-  - 11:xx: run14 32/33 + s132 rerun (emulator hung at f2000, rc 124): **every script paged** on the current wrap
+  - 10:45: run14 32/33 + s132 rerun (emulator hung at f2000, rc 124): **every script paged** on the current wrap
     (1544 pages t11/t12/t13). t10 pages/verdicts/manifest moved to pages_old10, verdicts_old10, manifest_old10.tsv;
     fresh manifest (1544). **vqa14** running (`tools/vqa.py ... -j 3 --agent claude`, log work/qa/tour/vqa14.log;
     rerun = only sheets without verdicts).
+  - vqa14 done (1544 sheets): 35 issue. Triage in work/qa/tour/verdicts/zz-triage-run14.tsv (16 ok: {prNN} reserve,
+    screen shake, 完 stamp = left as art, 園 art, false alarms). Gate now 19 not ok:
+    - **Reworded, re-tour these** (work/qa/tour/retour.ids: s028 s086 s098 s060 s068 s104 s112 s126 s150 s180): move
+      their t1x pages out, `tour.py -j 3 --pre t14- $(cat work/qa/tour/retour.ids)`, qa_gate init with `--glob
+      "t1[1234]-s*.png"` after dropping the moved rows, vqa.py.
+    - **Still to check** (zoom the frame): s160-28 stray mark after "?" + "scratoh"?; s166-26 mark after Akebi in tag;
+      s056-00 thin 【】; s204-00 broken 【. s072-03/04 staff-roll names = Mobiclip FMV credits (default waive as native
+      video, Waiting on the user); s072-04 "Part One: The Kidou Arc" vs glossary 鬼道衆篇 (check which table holds it).
+    - **Real bug, open: combo cut-in captions Japanese in s206** (f009900: 【壬生】如月さん、村雨さん・・・ = combo.json
+      1218/1219). (2,13,0) is the only copy in the ROM (pak leaves decompressed, overlays, arm9, brute LZ scan of
+      main.pak) and a patched build holds the English pair codes there (scratch check), yet the game draws the
+      Japanese. Next: check a normal battle combo (are all combos Japanese?), then watch reads of the caption text
+      in RAM (readwatch.lua) to find where it comes from (save? cached copy? other record set?).
+  - **Text coverage:** textcover_tl.py over the normal tours: 40585/59112 shown, 18527 missing, all scattered =
+    untaken emotion branches (`/NN・愛` blocks ending `wc_`; only 39 are tail lines). New `warp.py/tour.py --linear`
+    turns block ends `wc_` into `wc` so the game runs on through every branch (tested: s002 0201-0233 all drawn).
+    **Linear tour lin1** started 11:45 (`tour.py -j 3 --pre lin- --linear`, log work/qa/tour/lin1.log; resumable,
+    skips scripts with lin- pages). After it: `textcover_tl.py` (default dirs include work/qa/warp/lin-*), rerun
+    leftovers with `--at`, waive only what can't be reached. Lin pages (work/qa/tour/pages/lin-*) show the branch
+    lines never reviewed: add them to the manifest (`--glob "lin-s*.png"`) and vqa them.
 - **Phase 8 session 19 (2026-12-07 08:55):** run12 paged 37/88, then its console died (~05:45: 50 warps + s070
   boxes failed 0xC0000142). **Run13** = those 51 (work/qa/tour/run13.ids) from this session: `tour.py -j 3 --pre
   t12- $(cat work/qa/tour/run13.ids)`, log work/qa/tour/run13.log. Then qa_gate init (`--glob "t1[12]-s*.png"`),

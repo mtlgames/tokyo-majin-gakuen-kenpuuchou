@@ -84,6 +84,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - **lin3 started ~05:55** (`--pre lin3-`, log lin3.log): s006 s022 s060 s100 s102 s122 s166 (relin3_run.ids); their
     lin2 pages (168) in pages_retour, dropped from the manifest (backup manifest_prelin3.tsv). Runs the new stall
     rule. After: vqa, then the stuck investigation (stuck.ids) and textcover.
+  - **lin3 done ~06:55**: all 7 ok, vqa89-94 clean (s006 13 pages, 0 issue). Stale t11/t12 issues triaged
+    (verdicts/zz-triage-s26.tsv): 9 already fixed, plus s180-0162 (3 rows -> "The future of {pr29}-- / of all
+    humanity--") and s150-0014 (break after "inhuman--"). Gate: 3042 sheets, 2 not ok = the newspaper CG
+    (s204-01, s060-10), waiting on the user. lone_name scan (522 lone {prNN} on row 2): by design (see run9 note).
+    Next: stuck.ids investigation (10 scripts freeze after a linear block), textcover.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

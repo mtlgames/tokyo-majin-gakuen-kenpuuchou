@@ -616,7 +616,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Quiz grade seals 不可 / 可 / 優: brush calligraphy. Draw a big F / C / A?
   - Quiz s204 illustration: a newspaper CG (dense Japanese article + photo caption) behind Komaki's Jill Roses
     question (work/qa/warp/lin-s204/f007740.png; lin-s204-01 left "issue"). Redraw headline only, whole article,
-    or leave as art? Default: leave (body text too dense to redraw legibly at 256 px).
+    or leave as art? Default: leave (body text too dense to redraw legibly at 256 px). Same question for the real
+    Sumida-ward street map in s022 (work/qa/warp/lin3-s022/f203940.png, dozens of tiny place labels); marked ok as art.
   - Names to review: the 37 combo names and the side-story titles (romanized or rendered by agents); the shop tabs fit
     only ~5 letters ("Kyou."); 45 staff-roll names are shortened to an initial plus family name.
   - 方陣技 is "Combo"; it should go into the glossary.

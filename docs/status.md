@@ -45,6 +45,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     the user (Waiting on the user). Manifest 2865.
   - vqa52-57 (s090 s078 s058 s004 s072 s096 s156 s088 s064 s014 s208): 0 real issue. s072-05/06 = FMV staff roll
     (waived, as t13); s014-00/03 = transient band over row 1 (same line clean in t13). Manifest 2923.
+  - vqa58-68 (s210 s020 s056 s136 s010 s132 s202 s182 s164 s052 s192 s130 s196 s200 s184 s198 s188): 0 issue.
+  - **lin1 finished 02:07 (2026-12-08):** 97 scripts paged; 8 failed (work/qa/tour/rerun_lin.ids: s050 s076 s104
+    s110 stalled/ctrl-C, s128 s186 s190 s194 emu timeout at ~7 fps around 02:00). Relaunched the same detach line
+    02:10 (only unpaged scripts run). Then: stuck fix (stuck.ids, 10), relin (relin.ids), textcover.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

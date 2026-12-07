@@ -24,7 +24,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     source (2898 runtime/compressed tiles). Next: find the caption BG in ppu_009600 (io.bin BG regs), dump its tiles,
     search nested-compressed images (LZ10/NARC/NCGR in leaves); or log card/pak reads at the cut-in start.
     Layout differs from a normal battle combo (docs/boxes/combo.png: bottom screen, no tag, (2,13,0) rows): s206 is
-    top screen, centred 【tag】 + 2 rows: another renderer. Push of 90d1a9d was refused by the auto-mode classifier.
+    top screen, centred 【tag】 + 2 rows: another renderer.
+  - vqa15 done (272 lin pages): 7 issue. Reworded s054-0208, s118-0378, s144-0235, s144-1189 (`..`); triage
+    zz-triage-s21b.tsv (s054-11 native row-2 layout, s144-05/06 {pr02} reserve). **Re-tour** work/qa/tour/relin.ids
+    (s054 s118 s144) linear after lin1: move their lin pages to pages_retour, `tour.py -j 3 --pre lin2- --linear
+    $(cat work/qa/tour/relin.ids)`, add glob `lin2-s*.png` at init. Push of 90d1a9d was refused by the auto-mode classifier.
 - **Phase 8 session 20 (2026-12-07 09:50):** run13 paged 18/51, then session 19's console died (s204 emulator
   0xC0000142 at 09:43; kill refused, orphan idles). **Run14** = the 33 left (work/qa/tour/run14.ids), new prefix so
   the orphan can't clear its shots: `tour.py -j 3 --pre t13- $(cat work/qa/tour/run14.ids)`, log run14.log. This

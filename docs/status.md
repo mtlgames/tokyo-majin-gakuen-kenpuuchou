@@ -56,6 +56,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     after >50 shots (LATE_STALL) no longer retries; it pages the partial run ("ok (stalled after N shots,
     partial)")**; early hangs still retry. Rerun killed (cmd 3416) and relaunched detached for
     `s128 s186 s190 s194 s104 s110`.
+  - vqa69 (s050 s076 partial): s076-0401/0404 paged badly for the long 【Old Villager】 tag (mid-phrase page break,
+    lone "Yes,"): now 2 explicit rows; relin.ids += s076. Cut row ends at f080640/f081720 = still typing (4786 rows
+    end past 244 px and draw fine).
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

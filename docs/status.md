@@ -38,6 +38,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - vqa35-38 (s176 s070 s114 s102): s102-0082/0096 lone {pr00} on row 2, now rows as JP; relin.ids += s102.
   - vqa39-42 (s148 s150 s082 s162): 0 real issue; s148-03 wallpaper again, s148 stuck (4 pages, ends on prep
     menu). vqa runs now pass `--note "$(cat work/qa/tour/vqa_note.txt)"` (wallpaper = native logo). Manifest 2793.
+  - vqa43-46 (s048 s030 s036 s126 s142 s172): 0 real issue (s172-05 = red 完 calligraphy, art). s142 stuck at
+    f3700 (1 lin page, 4 t1x pages: thin in both tours). stuck.ids now 10; t1x cover is thin for s046 s124 s148
+    s142 (4-8 pages), so these most need the stuck fix.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

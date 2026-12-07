@@ -43,6 +43,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     s142 (4-8 pages), so these most need the stuck fix.
   - vqa47-51 (s206 s168 s042 s084 s140 s204): s204-04 "(oni)" = JA （鬼）, ok; s204-01 newspaper CG text: asked
     the user (Waiting on the user). Manifest 2865.
+  - vqa52-57 (s090 s078 s058 s004 s072 s096 s156 s088 s064 s014 s208): 0 real issue. s072-05/06 = FMV staff roll
+    (waived, as t13); s014-00/03 = transient band over row 1 (same line clean in t13). Manifest 2923.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01). Session 21: linear tour lin1 running.
+- **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01). Session 21: linear tour lin1 running;
+  that worker stays alive until it ends, then hands back (next: qa_gate init + vqa on lin pages, relin, textcover).
 - **Phase 8 session 21 (2026-12-07 13:40):** lin1's console died after 6 scripts (s098 s144 s038 s118 s054 s086;
   then every spawn 0xC0000142); killed it, **lin1 restarted** from this console (same command, log lin1.log, old
   log lin1a.log; resumes). lin pages of a script supersede its t1x pages: lin ROMs are built per script at its start,

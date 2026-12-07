@@ -31,7 +31,12 @@ def check(ja: list, en: dict, speakers: dict) -> list:
             problems.append(f'{mid}: speaker {m["speaker"]} missing from glossary.md')
             continue
         try:
-            scenario.encode(scenario.Message(**m), text, speakers)
+            msg = scenario.Message(**m)
+            scenario.encode(msg, text, speakers)
+            if '\n' in text and m['kind'] == 'dialog':   # an explicit row too wide wraps again (s166-0809, vqa 2026-12-08)
+                rows = [r for r in scenario.wrap_rows(msg, text, scenario.tag_width(msg, speakers)) if r]
+                if len(rows) > text.count('\n') + 1:
+                    problems.append(f'{mid}: explicit row too wide, wraps to {rows}')
         except ValueError as e:
             problems.append(f'{mid}: {e}'.replace(f'{mid}: {mid}: ', f'{mid}: '))
     return problems

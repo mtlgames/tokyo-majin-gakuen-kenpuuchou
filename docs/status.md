@@ -4,6 +4,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01). Linear tour lin1 running **detached**
   (no worker console needed; next: as pages land, qa_gate init + vqa on lin pages; after lin1: relin, textcover).
+- **Phase 8 session 24 (2026-12-07 18:35):** session 23's hidden-console lin1 died with that worker at 18:34
+  (Start-Process children share the worker's job object). Relaunched with **`pwsh -NoProfile -File tools/detach.ps1
+  work\qa\tour\lin1.log tools/tour.py -j 3 --pre lin- --linear`** (WMI Win32_Process.Create: parent is WmiPrvSE, so
+  it survives any worker). Its DeSmuME may not show in Get-Process; check progress by frame times in work/qa/warp/lin-*.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

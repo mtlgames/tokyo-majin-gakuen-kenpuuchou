@@ -12,6 +12,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (alt.lua = 2-frame PPU dump, texup.lua = LCDC VRAM write/DMA source log).
   - lin pages so far added to the manifest (2208; 494 new); **vqa16** on them (`tools/vqa.py ... -j 2 --agent
     claude`, log work/qa/tour/vqa16.log). Then triage; repeat init + vqa as lin1 adds pages.
+  - vqa16 done: 7 issue of 494. Reworded with explicit rows s022-0510, s106-1055, s116-0716/0726, s122-0305,
+    s122-0478 (term/name splits, lone word); s022-41 "Dops" = false alarm (zz-triage-s22.tsv). relin.ids now
+    s054 s118 s144 s022 s106 s116 s122 (re-tour linear after lin1, see session 21).
+  - Push to main refused by the auto-mode classifier again: commits since 53df468 are local only.
 - **Phase 8 session 21 (2026-12-07 13:40):** lin1's console died after 6 scripts (s098 s144 s038 s118 s054 s086;
   then every spawn 0xC0000142); killed it, **lin1 restarted** from this console (same command, log lin1.log, old
   log lin1a.log; resumes). lin pages of a script supersede its t1x pages: lin ROMs are built per script at its start,

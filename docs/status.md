@@ -89,6 +89,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
     humanity--") and s150-0014 (break after "inhuman--"). Gate: 3042 sheets, 2 not ok = the newspaper CG
     (s204-01, s060-10), waiting on the user. lone_name scan (522 lone {prNN} on row 2): by design (see run9 note).
     Next: stuck.ids investigation (10 scripts freeze after a linear block), textcover.
+  - **Stuck fix (bb69227):** `warp --linear` now also turns every bare `_` block end but the last into `w1`, so
+    the text runs straight through and the flow bytecode never takes over mid-script (s112 hung there: flow after
+    `w90 _`). Probe work/qa/warp/probe-s112: text runs on to f40k. lin4 (`--pre lin4-`, lin4.log) re-tours the 10
+    stuck.ids; their old lin pages (30) moved to pages_retour (backup manifest_prelin4.tsv).
+  - lin4 results: s016 50 pages (was 2), s038, s032 22, s080 57, s112, s046 now run to the end; vqa95-101 triaged
+    in verdicts/zz-triage-s27.tsv; fixes c3d9666 (s016 Auburn-Haired Girl rows), 13258a1 (s038-0868), c258cc6
+    (empty-text s032-0078/s008-0263 had no EN entry, tag stayed 【京一】), b9b1e5d (s080-0258/0262).
+    s148 and s142 still stopped on the prep menu: `inNNN` lines (b86a147, now w1) and a last bare `_` before the
+    script's real end (30ceb99: only the script's last block end stays). lin5 (`--pre lin5-`) re-tours s148 s142;
+    s124 s008 ran on the old ROM (check their ends). Then textcover: scripts paged before 30ceb99 may also have
+    stopped at a prep menu.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

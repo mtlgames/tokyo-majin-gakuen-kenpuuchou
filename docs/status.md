@@ -63,6 +63,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     s104 crashed tour.py at rom.unlink (killed emulator still held the ROM): unlink now ignores PermissionError;
     s104 paged by hand (469 boxes, 20 pages). **All 105 scripts now have lin pages** (s050 s076 s104 s110 partial,
     up to a fixed in-game hang at ~f76-85k). Manifest 3042.
+  - vqa70-75: one issue, s104-0370 term split: 3 explicit rows, "<Yin-Yang Five Elements>" (Theory dropped to fit
+    one row). relin.ids += s104. **Next:** stuck fix (stuck.ids), relin, textcover.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

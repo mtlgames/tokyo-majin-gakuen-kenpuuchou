@@ -42,8 +42,12 @@ def skip_to(data: bytes, sid: str, mid: str | None) -> bytes:
 
 
 def linear(data: bytes) -> bytes:
-    """Every block end 'wc_' becomes 'wc' (same line count), so a branch block may run on into the next ones."""
-    return b'\r\n'.join(l[:-1] if l.endswith(b'wc_') else l for l in data.split(b'\r\n'))
+    """Every block end 'wc_' becomes 'wc', and every bare '_' but the last 'w1' (same line count), so the text runs
+    on through every block: the flow bytecode never takes over mid-script (s112 hung there after a bare '_')."""
+    lines = data.split(b'\r\n')
+    last = max(i for i, l in enumerate(lines) if l.rstrip(b'\r') == b'_')
+    return b'\r\n'.join(l[:-1] if l.endswith(b'wc_') else b'w1' + l[1:] if l.rstrip(b'\r') == b'_' and i < last
+                        else l for i, l in enumerate(lines))
 
 
 def warp(p, sid: str, mid: str | None = None, lin: bool = False):

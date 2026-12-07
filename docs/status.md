@@ -4,6 +4,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01). Session 21: linear tour lin1 running;
   that worker stays alive until it ends, then hands back (next: qa_gate init + vqa on lin pages, relin, textcover).
+- **Phase 8 session 22 (2026-12-07 18:00):** lin1 (session 21's console, pids 11172/22396) at 15/99 by 18:00
+  (~20 min/script: ~25 h left); s050 stalled, s068 boxes failed: rerun both after lin1.
+  - **s206 combo caption fixed** (93c4e1f, checked in game work/qa/combo206/run8/f009900.png): the Oboro cut-ins
+    are pictures (1,5,13) with the caption baked in, shown as a 3D texture (notes docs/re/graphics.md). 23 redrawn
+    by `bgtext.caption_pic` (bgtext.json `captions`; English from combo.json). Probe scripts: work/qa/combo206
+    (alt.lua = 2-frame PPU dump, texup.lua = LCDC VRAM write/DMA source log).
+  - lin pages so far added to the manifest (2208; 494 new); **vqa16** on them (`tools/vqa.py ... -j 2 --agent
+    claude`, log work/qa/tour/vqa16.log). Then triage; repeat init + vqa as lin1 adds pages.
 - **Phase 8 session 21 (2026-12-07 13:40):** lin1's console died after 6 scripts (s098 s144 s038 s118 s054 s086;
   then every spawn 0xC0000142); killed it, **lin1 restarted** from this console (same command, log lin1.log, old
   log lin1a.log; resumes). lin pages of a script supersede its t1x pages: lin ROMs are built per script at its start,

@@ -119,6 +119,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (`wc_\r` ends, prompts). tour.py budget now +30000 frames (s202 ran out at 15.6k in cutscenes).
     **Next, user's call:** re-tour the ~90 older scripts (~12 h emulator, vqa on ~3000 pages again) or only the
     worst (>10% missing), or accept 93% shown.
+  - **lin8 done (D22, worst 16)**, + lin10 s202 (full, 236 shots). s098 froze at s098-0592 (lin8) and the emulator
+    died at s098-1073 (lin9 `--at s098-0593`); lin11 `--at s098-1074` reached the last line (s098-1759). All pages
+    vqa'd + triaged: fixes 27d6caf (s018-0204/0619/0812), 8147763 (s060-0836), 50c0175 (s202-0010). s008's lin8 run
+    left no log line but paged 26 sheets, all ok. New CG with Japanese: s060 document picture (lin8-s060-30,
+    f131400-f134100, left "issue" with the newspaper). **textcover3**: 55933 of 59112 shown (94.6%), 3179 missing,
+    65 scripts >5% (mostly small branch-only scripts: s192 s196 s186 s090...). Next, user's call: accept, or
+    re-tour the older-rule scripts. Gotcha: a watcher matching a process by command line matches itself.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:
@@ -654,6 +661,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     or leave as art? Default: leave (body text too dense to redraw legibly at 256 px). Same question for the real
     Sumida-ward street map in s022 (work/qa/warp/lin3-s022/f203940.png, dozens of tiny place labels); marked ok as art.
     The same newspaper also shows zoomed in s060 (lin3-s060-10, f046260-f047880; left "issue" with s204-01).
+    Also an s060 document picture behind Amano's human-experiments lines (lin8-s060-30, f131400-f134100).
   - Names to review: the 37 combo names and the side-story titles (romanized or rendered by agents); the shop tabs fit
     only ~5 letters ("Kyou."); 45 staff-roll names are shortened to an initial plus family name.
   - 方陣技 is "Combo"; it should go into the glossary.

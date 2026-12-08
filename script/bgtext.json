@@ -191,7 +191,19 @@
   {"img": "14/9", "ja": "1997年 12月16日", "boxes": [{"lines": ["December 16, 1997"], "size": 18}]},
   {"img": "14/10", "ja": "1997年 12月17日", "boxes": [{"lines": ["December 17, 1997"], "size": 18}]},
   {"img": "14/11", "ja": "1997年 12月18日", "boxes": [{"lines": ["December 18, 1997"], "size": 18}]},
-  {"img": "14/12", "ja": "1997年 12月19日", "boxes": [{"lines": ["December 19, 1997"], "size": 18}]}
+  {"img": "14/12", "ja": "1997年 12月19日", "boxes": [{"lines": ["December 19, 1997"], "size": 18}]},
+  {"img": "14/16", "ja": "3ヵ月後", "boxes": [{"lines": ["Three months later"], "size": 18}]},
+  {"img": "7/42", "ja": "企画 斎藤力 (picture above)", "boxes": [{"box": [126, 128, 250, 168], "lines": ["Planning", "Chikara Saito"], "size": 12, "gap": 4}]},
+  {"img": "7/44", "ja": "キャラクターデザイン 小林美智", "boxes": [{"box": [100, 130, 250, 168], "lines": ["Character Design", "M. Kobayashi"], "size": 12, "gap": 4}]},
+  {"img": "7/46", "ja": "クリーチャーデザイン 南志安永 (reading unsure)", "boxes": [{"box": [8, 17, 134, 54], "lines": ["Creature Design", "Y. Minamishi"], "size": 12, "gap": 4}]},
+  {"img": "7/47", "ja": "音楽 新田高史", "boxes": [{"box": [126, 128, 250, 166], "lines": ["Music", "Takashi Nitta"], "size": 12, "gap": 4}]},
+  {"img": "7/48", "ja": "音響 日比野則彦 鈴木克崇", "boxes": [{"box": [20, 12, 132, 68], "lines": ["Sound", "Norihiko Hibino", "Katsutaka Suzuki"], "size": 12, "gap": 4}]},
+  {"img": "7/49", "ja": "グラフィックデザイン 坪川祥子 山代朱美 小島有加里 亀甲弥生 前崎由圭 奥田奈美 河端英文", "boxes": [{"box": [143, 64, 250, 178], "top": 66, "lh": 14, "lines": ["Graphic Design", "S. Tsubokawa", "A. Yamashiro", "Yukari Kojima", "Yayoi Kikko", "Yuka Maesaki", "Nami Okuda", "H. Kawabata"], "size": 11}]},
+  {"img": "7/50", "ja": "プログラム 宮邊直樹 門口知弥 永井孝 松井岳史 中本貴文 田邊裕二", "boxes": [{"box": [12, 13, 112, 120], "top": 16, "lh": 14, "lines": ["Programming", "Naoki Miyabe", "T. Kadoguchi", "T. Nagai", "T. Matsui", "T. Nakamoto", "Yuji Tanabe"], "size": 11}]},
+  {"img": "7/51", "ja": "プロデューサー 大渕善久 大西淑文 アシスタントプロデューサー 高木謙一郎", "boxes": [{"box": [96, 114, 245, 186], "top": 116, "lh": 14, "lines": ["Producers", "Y. Obuchi", "Y. Onishi", "Assistant Producer", "Kenichiro Takaki"], "size": 11}]},
+  {"img": "7/52", "ja": "エグゼクティブプロデューサー 和田康宏", "boxes": [{"box": [14, 19, 196, 57], "lines": ["Executive Producer", "Y. Wada"], "size": 12, "gap": 4}]},
+  {"img": "7/54", "ja": "製作 マーベラスエンターテイメント", "boxes": [{"box": [14, 33, 240, 51], "lines": ["Production: Marvelous Entertainment Inc."], "size": 12}]},
+  {"img": "7/55", "ja": "監督 今井秋芳", "boxes": [{"box": [126, 127, 232, 163], "lines": ["Director", "Akiyoshi Imai"], "size": 12, "gap": 4}]}
  ],
  "cells": [
   {"dir": "2/4/5", "ja": "勝関之祝詠 八千代の闇に咲く花を 誉れ讃えし詠なれば 虚空の月の響きあり (獲得金 報奨金 合計: gfx)", "cells": {"0": [
@@ -430,5 +442,72 @@
   {"img": 37, "recs": [1251, 1254, 1255]}, {"img": 38, "recs": [1259, 1261]}, {"img": 40, "recs": [525, 528]},
   {"img": 41, "recs": [532, 535]}, {"img": 42, "recs": [539, 542]}, {"img": 43, "recs": [546, 548]},
   {"img": 45, "recs": [262, 264]}, {"img": 46, "recs": [1011, 1013]}
+ ],
+ "photos_note": "text in photo-like pictures (1,5,g)/n, bgtext.photo_pic (PS1 repo photo()/redraw(); options in its docstring). The same pictures the PS1 repo redrew; the newspaper's body print, place labels on the maps, the other stall signs, school plaques and logos stay as art",
+ "photos": [
+  {"img": "8/28", "ja": "墨田区 (s022 street map)", "photo": [
+   {"box": [104, 79, 145, 94], "lines": ["SUMIDA"], "size": 13, "blur": 0, "ink": [0, 0, 0]}]},
+  {"img": "8/30", "ja": "墨田区 (street map, faded edges)", "photo": [
+   {"box": [104, 79, 145, 94], "lines": ["SUMIDA"], "size": 13, "blur": 0, "ink": [0, 0, 0]}]},
+  {"img": "1/51", "ja": "中華料理 (暖簾)", "photo": [
+   {"box": [118, 73, 194, 97], "inpaint": "red", "ratio": 0.55, "lines": ["CHINESE FOOD"], "size": 15, "ink": [222, 8, 0]}]},
+  {"img": "1/52", "ja": "中華料理 (暖簾)", "photo": [
+   {"box": [118, 73, 194, 97], "inpaint": "red", "ratio": 0.55, "lines": ["CHINESE FOOD"], "size": 15, "ink": [222, 8, 0]}]},
+  {"img": "1/53", "ja": "中華料理 (暖簾)", "photo": [
+   {"box": [118, 73, 194, 97], "inpaint": "red", "ratio": 0.55, "lines": ["CHINESE FOOD"], "size": 15, "ink": [222, 8, 0]}]},
+  {"img": "7/63", "ja": "料理 | 中華 (暖簾, close up; reads right to left)", "photo": [
+   {"box": [36, 20, 110, 72], "inpaint": "red", "ratio": 0.3, "text_box": [47, 20, 107, 72], "lines": ["CHINESE"], "size": 16, "ink": [148, 8, 0]},
+   {"box": [124, 12, 204, 68], "inpaint": "red", "ratio": 0.3, "lines": ["FOOD"], "size": 26, "ink": [148, 8, 0]}]},
+  {"img": "1/21", "ja": "池袋駅", "photo": [
+   {"box": [72, 48, 168, 72], "inpaint": "light", "lines": ["IKEBUKURO STN"], "size": 16, "ink": [215, 215, 210]}]},
+  {"img": "1/22", "ja": "池袋駅", "photo": [
+   {"box": [72, 48, 168, 72], "inpaint": "light", "lines": ["IKEBUKURO STN"], "size": 16, "ink": [215, 215, 210]}]},
+  {"img": "1/23", "ja": "池袋駅", "photo": [
+   {"box": [72, 48, 168, 72], "inpaint": "light", "lines": ["IKEBUKURO STN"], "size": 16, "ink": [215, 215, 210]}]},
+  {"img": "11/15", "ja": "おみくじ", "photo": [
+   {"box": [98, 60, 160, 78], "lines": ["FORTUNES"], "size": 14, "ink": [25, 25, 40]}]},
+  {"img": "0/57", "ja": "氷 (屋台の旗)", "photo": [
+   {"box": [0, 44, 32, 76], "inpaint": "red", "lines": ["ICE"], "size": 18, "ink": [225, 30, 30]},
+   {"box": [37, 50, 57, 75], "inpaint": "red", "lines": ["ICE"], "size": 12, "ink": [225, 30, 30]}]},
+  {"img": "0/58", "ja": "氷 (屋台の旗)", "photo": [
+   {"box": [0, 44, 32, 76], "inpaint": "red", "lines": ["ICE"], "size": 18, "ink": [225, 30, 30]},
+   {"box": [37, 50, 57, 75], "inpaint": "red", "lines": ["ICE"], "size": 12, "ink": [225, 30, 30]}]},
+  {"img": "0/59", "ja": "氷 (屋台の旗)", "photo": [
+   {"box": [0, 44, 32, 76], "inpaint": "red", "lines": ["ICE"], "size": 18, "ink": [225, 30, 30]},
+   {"box": [37, 50, 57, 75], "inpaint": "red", "lines": ["ICE"], "size": 12, "ink": [225, 30, 30]}]},
+  {"img": "12/5", "ja": "氷 (屋台の旗, Hinano in front)", "photo": [
+   {"box": [0, 44, 32, 76], "inpaint": "red", "lines": ["ICE"], "size": 18, "ink": [225, 30, 30]},
+   {"box": [37, 50, 57, 75], "inpaint": "red", "lines": ["ICE"], "size": 12, "ink": [225, 30, 30]}]},
+  {"img": "6/58", "ja": "北 西 東 南 (四神の図)", "photo": [
+   {"disc": [127, 18, 11], "inpaint": "white", "fill": [0, 0, 16], "lines": ["N"], "size": 18, "font": "texgyrepagella-bold.otf", "blur": 0, "ink": [255, 255, 255]},
+   {"disc": [50, 94, 11], "fill": [255, 255, 255], "lines": ["W"], "size": 18, "font": "texgyrepagella-bold.otf", "blur": 0, "ink": [0, 0, 0]},
+   {"disc": [202, 94, 11], "inpaint": "white", "fill": [0, 16, 205], "lines": ["E"], "size": 18, "font": "texgyrepagella-bold.otf", "blur": 0, "ink": [255, 255, 255]},
+   {"disc": [127, 174, 11], "inpaint": "white", "fill": [238, 82, 0], "lines": ["S"], "size": 18, "font": "texgyrepagella-bold.otf", "blur": 0, "ink": [255, 255, 255]}]},
+  {"img": "6/17", "ja": "ルポライター 天野絵莉 Amano Eri office/HOME / 東京都新宿区… TEL / 03-3235-○△○× (名刺, tilted)", "photo": [
+   {"box": [36, 10, 215, 165], "within": [[82, 15], [210, 83], [170, 160], [41, 92]], "text_box": [79, 56, 199, 70], "angle": -27.9, "lines": ["Freelance Reporter"], "size": 11, "font": "LiberationSansNarrow-Regular.ttf", "blur": 0, "ink": [40, 40, 40]},
+   {"box": [36, 10, 215, 165], "within": [[82, 15], [210, 83], [170, 160], [41, 92]], "text_box": [70, 68, 190, 90], "angle": -27.9, "lines": ["Eri Amano"], "size": 20, "font": "texgyrepagella-bold.otf", "blur": 0, "ink": [30, 30, 30]},
+   {"box": [36, 10, 215, 165], "within": [[82, 15], [210, 83], [170, 160], [41, 92]], "text_box": [60, 91, 180, 105], "angle": -27.9, "lines": ["Office/Home: Shinjuku, Tokyo"], "size": 10, "font": "LiberationSansNarrow-Regular.ttf", "blur": 0, "ink": [40, 40, 40]},
+   {"box": [36, 10, 215, 165], "within": [[82, 15], [210, 83], [170, 160], [41, 92]], "text_box": [53, 104, 173, 117], "angle": -27.9, "lines": ["TEL: 03-3235-XXXX"], "size": 10, "font": "LiberationSansNarrow-Regular.ttf", "blur": 0, "ink": [40, 40, 40]}]},
+  {"img": "7/62", "ja": "果たし状 (醍醐雄矢、美里葵、桜井小蒔 以上四名で必ず来られたし; folded, photo on top)", "photo": [
+   {"box": [30, 28, 160, 155], "within": [[80, 36], [118, 30], [93, 72], [152, 109], [138, 128], [110, 148], [35, 128], [43, 95], [78, 72]], "text_box": [60, 48, 152, 138], "angle": -22, "font": "PatrickHand-Regular.ttf", "size": 9, "gap": -2, "blur": 0, "ink": [30, 30, 40], "lines": ["Tonight, 25:00--", "at the feet of Taishakuten,", "under the execution ground,", "we await. Yuuya Daigo,", "Tatsuma Hiyuu, Aoi Misato,", "Komaki Sakurai: these four,", "without fail. Do so, and", "the girl will be safe--"]}]},
+  {"img": "12/24", "ja": "卒業おめでとう 黒板の落書き (相合傘 アオイ stays)", "photo": [
+   {"box": [18, 30, 80, 62], "inpaint": "chalk", "lines": ["See ya!!"], "size": 16, "font": "PatrickHand-Regular.ttf", "blur": 0, "ink": [230, 110, 170]},
+   {"box": [83, 30, 129, 61], "inpaint": "chalk", "lines": ["You two", "are dumb"], "size": 13, "gap": -5, "font": "PatrickHand-Regular.ttf", "blur": 0, "ink": [225, 225, 200]},
+   {"box": [143, 18, 198, 47], "inpaint": "chalk", "lines": ["I'll miss you"], "size": 14, "font": "PatrickHand-Regular.ttf", "blur": 0, "ink": [100, 160, 230]},
+   {"box": [130, 48, 193, 63], "inpaint": "chalk", "lines": ["Love ya, Sensei"], "size": 13, "font": "PatrickHand-Regular.ttf", "blur": 0, "ink": [230, 110, 170]},
+   {"box": [40, 64, 207, 87], "inpaint": "chalk", "lines": ["Happy Graduation!"], "size": 24, "font": "PatrickHand-Regular.ttf", "blur": 0, "ink": [235, 235, 235]},
+   {"box": [17, 87, 113, 111], "inpaint": "chalk", "lines": ["3-C forever!"], "size": 18, "font": "PatrickHand-Regular.ttf", "blur": 0, "ink": [200, 210, 90]},
+   {"box": [117, 88, 153, 116], "inpaint": "chalk", "lines": ["Ramen", "4 life"], "size": 12, "gap": -4, "font": "PatrickHand-Regular.ttf", "blur": 0, "ink": [100, 160, 230]},
+   {"box": [166, 95, 238, 113], "inpaint": "chalk", "lines": ["Love you all!"], "size": 14, "font": "PatrickHand-Regular.ttf", "blur": 0, "ink": [235, 235, 235]},
+   {"box": [196, 82, 226, 95], "inpaint": "chalk", "lines": []}]},
+  {"img": "7/20", "ja": "東都新聞 / 大田区ローゼンクロイツ学院 院長・ジル・ローゼスさん (s060, s204)", "photo": [
+   {"box": [12, 15, 80, 23], "dark": 110, "lines": ["TOUTO NEWS"], "size": 13, "font": "texgyrepagella-bold.otf", "ink": [16, 16, 16]},
+   {"box": [150, 137, 236, 149], "dark": 110, "lines": ["Rosenkreuz Academy, Ota Ward:", "Headmaster Jill Roses"], "size": 7, "lh": 6, "blur": 0, "ink": [24, 24, 24]}]}
+ ],
+ "ransom_note": "Dr. Faust's collage letters (s028?), bgtext.ransom_pic; wording from the PS1 repo (same as the dialogue). {X:word} = RANSOM style, {rep:W}/{repr:W} = tiny-print block",
+ "ransom": [
+  {"img": "6/34", "ja": "Dr.ファウストの手紙 1", "ransom": ["{rep:INCIDENT} I have heard the {Y:rumors} about you since you {B:transferred}.", "The {r:crows} of {K:Shibuya}, the battle atop the {g:high} steel beams... It must have been {r:very} {G:hard} on you.", "And when a girl from your {b:class} was admitted to {G:Sakuragaoka} Hospital, {K:my heart} ached {p:as} well. {rep:YOU}", "You confronted even incidents that powerless people could do nothing about.", "I envy your {R:<Power>}."]},
+  {"img": "6/35", "ja": "Dr.ファウストの手紙 2", "size": 12, "lh": 18, "ransom": ["{Y:Five} meters to the {G:right} of this {g:building}, you will find a {R:rusted} iron {r:door}. {rep:DOOR}", "Open that door and come in {b:through} {G:there}. Once you are {B:inside}, lock it from the inside.", "Well then, hoping we can meet as {W:soon} as possible--"]},
+  {"img": "6/36", "ja": "Dr.ファウストの手紙 3", "ransom": ["I {G:salute} the sense of {B:justice} and the courage that brought you this far. {b:Splendid}.", "That is how you have {g:overcome} and {K:fought} your way through every hardship until now, together with your friends. {rep:HARDSHIP}", "But all that time, you were only {r:borrowing} the help of others, getting by in your cozy little circle.", "People are always {W:alone}. And {R:alone}, people are always powerless. {repr:ALONE} {repr:POWERLESS}"]}
  ]
 }

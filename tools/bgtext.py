@@ -13,11 +13,14 @@ palette, so palettes stay untouched.
     .venv/Scripts/python -X utf8 tools/bgtext.py [OUT_DIR]   -> before/after PNG sheets for review
 """
 import json
+import math
+import random
+import re
 import struct
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pak  # noqa: E402
@@ -100,10 +103,10 @@ def layout(lines, font_name, size, width):
         size -= 1
 
 
-def render(lines, fonts, box, top=None, gap=0, align='c'):
-    """Greyscale mask (W x H) with lines inside box. fonts: one (font, line height) per line."""
+def render(lines, fonts, box, top=None, gap=0, align='c', size=(W, H)):
+    """Greyscale mask (size) with lines inside box. fonts: one (font, line height) per line."""
     x0, y0, x1, y1 = box
-    mask = Image.new('L', (W, H), 0)
+    mask = Image.new('L', size, 0)
     d = ImageDraw.Draw(mask)
     total = sum(lh for _, lh in fonts) + gap * (len(lines) - 1)
     y = top if top is not None else (y0 + y1 + 1 - total) // 2
@@ -168,6 +171,169 @@ def screen(p, item, poems):
         for y in range(y0, y1 + 1):
             px[y * W + x0:y * W + x1 + 1] = bytes([black]) * (x1 - x0 + 1)
         paint(cols, px, mask, ink, allowed)
+    save(p, path, n, px, th, bh)
+    return path, n
+
+
+# Letter colour tests for photo_pic boxes (PS1 repo TEXT): 'dark' print on paper or a map (every channel <= the
+# box's 'dark', default 150); 'red' red letters (green and blue <= the box's 'ratio' x red, default 0.45: lower
+# on a cloth that is itself reddish); 'light' grey/white letters on a mid colour; 'white' white letters on
+# bright art; 'chalk' any chalk colour on a dark blackboard.
+TEXT = {'light': lambda r, g, b: g >= 100 <= b, 'white': lambda *c: min(c) >= 170, 'chalk': lambda *c: sum(c) >= 180}
+
+
+def _poly(pts):
+    m = Image.new('L', (W, H), 0)
+    ImageDraw.Draw(m).polygon([tuple(q) for q in pts], fill=255)
+    return m
+
+
+def photo_pic(p, item):
+    """Text in a photo-like picture (signs, maps, a newspaper, cards, letters, a blackboard; ported from the PS1
+    repo's photo() and redraw()). Each box: its letters (colour test 'inpaint', TEXT or 'dark', inside 'within'
+    when given: a polygon, e.g. a tilted card's outline) are filled by diffusion from the edge, which matches the
+    art's blur, or with a flat 'fill' colour; then 'lines' are drawn in 'ink' inside 'text_box' (default box),
+    turned 'angle' degrees anticlockwise about its centre, softened by 'blur' px and clipped to 'within'.
+    Changed pixels take the nearest palette colour."""
+    g, n = map(int, item['img'].split('/'))
+    path = SCREENS + (g,)
+    cols, px, th, bh = load(p, path, n)
+    img = to_image(cols, px)
+    hole, filled = Image.new('L', (W, H), 0), Image.new('L', (W, H), 0)
+    for b in item['photo']:
+        if 'disc' in b:         # [cx, cy, r]: a round label (compass); box and within from it
+            cx, cy, r = b['disc']
+            b['box'] = [cx - r, cy - r, cx + r, cy + r]
+            b['within'] = [(cx + r * math.cos(a * math.pi / 16), cy + r * math.sin(a * math.pi / 16)) for a in range(32)]
+        x0, y0, x1, y1 = b['box']
+        m = Image.new('L', (W, H), 0)
+        m.paste(255, (x0, y0, x1 + 1, y1 + 1))
+        if 'within' in b:
+            m = ImageChops.multiply(_poly(b['within']), m)
+        kind, dark, ratio = b.get('inpaint', 'dark'), b.get('dark', 150), b.get('ratio', 0.45)
+        test = TEXT.get(kind) or (lambda r, g, bl: r >= 100 and max(g, bl) <= r * ratio if kind == 'red'
+                                  else max(r, g, bl) <= dark)
+        letters = Image.new('L', (W, H), 0)
+        letters.putdata([255 if test(*cols[v]) else 0 for v in px])
+        m = ImageChops.multiply(letters.filter(ImageFilter.MaxFilter(3)), m)
+        if 'fill' in b:         # sharp drawn art (compass discs): one flat colour, diffusion would smudge it
+            img.paste(tuple(b['fill']), mask=m)
+            filled.paste(255, mask=m)
+        else:
+            hole.paste(255, mask=m)
+    for _ in range(300):
+        img.paste(img.filter(ImageFilter.BoxBlur(1)), mask=hole)
+    text = Image.new('L', (W, H), 0)
+    for b in item['photo']:
+        if not b.get('lines'):
+            continue
+        tb = b.get('text_box', b['box'])
+        name = b.get('font', 'LiberationSansNarrow-Bold.ttf')
+        f, lh = layout(b['lines'], name, b.get('size', 12), tb[2] - tb[0] + 1)
+        lh = b.get('lh', lh)
+        if 'angle' in b:        # drawn 4x, turned, then shrunk, so slanted strokes stay smooth and whole
+            S = 4
+            big = render(b['lines'], [(_font(name, f.size * S), lh * S)] * len(b['lines']), [v * S for v in tb],
+                         gap=b.get('gap', 0) * S, size=(W * S, H * S))
+            mask = big.rotate(b['angle'], Image.BICUBIC, center=((tb[0] + tb[2] + 1) * S / 2,
+                                                                 (tb[1] + tb[3] + 1) * S / 2)).resize((W, H), Image.BOX)
+        else:
+            mask = render(b['lines'], [(f, lh)] * len(b['lines']), tb, gap=b.get('gap', 0))
+        if b.get('blur', 0.3):
+            mask = mask.filter(ImageFilter.GaussianBlur(b.get('blur', 0.3)))
+        if 'within' in b:
+            mask = ImageChops.multiply(mask, _poly(b['within']))
+        img.paste(Image.new('RGB', (W, H), tuple(b['ink'])), mask=mask)
+        text.paste(255, mask=mask.point(lambda a: 255 if a else 0))
+    hole = ImageChops.lighter(hole, filled)
+    changed, cache, allowed = ImageChops.lighter(hole, text).tobytes(), {}, range(len(cols))
+    for i, rgb in enumerate(img.getdata()):
+        if changed[i]:
+            if rgb not in cache:
+                cache[rgb] = nearest(cols, rgb, allowed)
+            px[i] = cache[rgb]
+    save(p, path, n, px, th, bh)
+    return path, n
+
+
+def paper(img):
+    """Lit paper under a page that is nearly all text (Dr. Faust letters), as greys: the light is a high-rank local
+    filter of the luminance (letters are darker than the paper), black patches pulled out over a few passes."""
+    small = img.convert('L').resize((W // 2, H // 2), Image.BILINEAR)
+    for _ in range(3):
+        env = small.filter(ImageFilter.RankFilter(15, 15 * 15 * 3 // 4)).filter(ImageFilter.GaussianBlur(4))
+        small.putdata([e if v < e - 25 else v for v, e in zip(small.getdata(), env.getdata())])
+    env = env.resize((W, H), Image.BILINEAR).filter(ImageFilter.GaussianBlur(2))
+    rnd = random.Random(0)
+    return env, [(c, c, c) for v in env.getdata() for c in [max(0, min(255, v + rnd.randint(-6, 6)))]]
+
+
+RANSOM = {      # style code -> (text colour, patch colour or None); patches are cut-out letters glued on
+    '': ((40, 40, 40), None), 'r': ((215, 30, 30), None), 'g': ((30, 140, 40), None), 'b': ((40, 50, 190), None),
+    'p': ((140, 40, 150), None), 'B': ((240, 240, 240), (10, 10, 10)), 'K': ((60, 200, 60), (10, 10, 10)),
+    'R': ((230, 40, 40), (10, 10, 10)), 'G': ((25, 25, 25), (150, 150, 150)), 'Y': ((30, 30, 30), (240, 235, 190)),
+    'W': ((30, 30, 30), (250, 250, 250))}
+
+
+def ransom_pic(p, item):
+    """A ransom-note collage over regenerated paper (PS1 repo ransom(), wording shared): item['ransom'] lines of
+    words flowing left to right; {X:words} styles them (RANSOM codes: colour, or a tilted patch in a random font),
+    {rep:WORD} / {repr:WORD} a block of the word in tiny print (red), as the Japanese pages' 事件事件 grids."""
+    g, n = map(int, item['img'].split('/'))
+    path = SCREENS + (g,)
+    cols, px, th, bh = load(p, path, n)
+    light, grey = paper(to_image(cols, px))
+    page = Image.new('RGB', (W, H))
+    page.putdata(grey)
+    layer = Image.new('RGBA', (W, H))
+    rnd = random.Random(item['img'])
+    size, lh, x0 = item.get('size', 9), item.get('lh', 13), item.get('x', 6)
+    body = _font('texgyrepagella-bold.otf', size)
+    tiny = _font('LiberationSansNarrow-Regular.ttf', 7)
+    x, y = x0, item.get('y', 6)
+    for line in item['ransom']:
+        # a styled run's trailing punctuation ("{B:word}.") follows it with no space, in body print
+        for m in re.finditer(r'\{(\w+):([^}]*)\}([^\s{]*)|\S+', line):
+            style, text = (m[1], m[2]) if m[1] is not None else ('', m[0])
+            tail = m[3] if m[1] is not None else ''
+            if style in ('rep', 'repr'):
+                row = ' '.join([text] * item.get('rep', 3))
+                tile = Image.new('RGBA', (round(tiny.getlength(row)) + 1, 2 * 6 + 2))    # 2 rows fit the line pitch
+                d = ImageDraw.Draw(tile)
+                d.fontmode = '1'
+                for k in range(2):
+                    d.text((0, k * 6 - 1), row, font=tiny, fill=RANSOM['r' if style == 'repr' else ''][0])
+            elif RANSOM[style][1] is None:
+                tile = Image.new('RGBA', (round(body.getlength(text)) + 1, lh))
+                ImageDraw.Draw(tile).text((0, lh // 2), text, font=body, fill=RANSOM[style][0], anchor='lm')
+            else:
+                f = _font(rnd.choice(['Anton-Regular.ttf', 'texgyrepagella-bold.otf', 'LiberationSansNarrow-Bold.ttf']),
+                          size + rnd.choice((1, 2, 4)))
+                tw, (a, b) = round(f.getlength(text)), (f.getbbox('Hg')[1], f.getbbox('Hg')[3])
+                tile = Image.new('RGBA', (tw + 4, b - a + 4), RANSOM[style][1] + (255,))
+                ImageDraw.Draw(tile).text((2, 2 - a), text, font=f, fill=RANSOM[style][0])
+                tile = tile.rotate(rnd.uniform(-7, 7), Image.BICUBIC, expand=True)
+            if tail:
+                both = Image.new('RGBA', (tile.width + round(body.getlength(tail)) + 1, max(tile.height, lh)))
+                both.alpha_composite(tile, (0, (both.height - tile.height) // 2))
+                ImageDraw.Draw(both).text((tile.width, both.height // 2), tail, font=body, fill=RANSOM[''][0],
+                                          anchor='lm')
+                tile = both
+            if x + tile.width > W - 4 and x > x0:
+                x, y = x0, y + lh
+            layer.alpha_composite(tile, (x, y + (lh - tile.height) // 2))
+            x += tile.width + round(body.getlength(' '))
+        x, y = x0, y + lh
+    assert y <= item.get('bottom', 150), (item['img'], y)     # the dialogue box covers the rest
+    peak = max(light.getdata())
+    shade = light.point(lambda v: min(255, v * 255 // peak + 40))      # ink and patches dim in the dark corners
+    lit = ImageChops.multiply(layer.convert('RGB'), Image.merge('RGB', [shade] * 3))
+    page.paste(lit, mask=layer.getchannel('A'))
+    cache, allowed = {}, range(len(cols))
+    for i, rgb in enumerate(page.getdata()):
+        if rgb not in cache:
+            cache[rgb] = nearest(cols, rgb, allowed)
+        px[i] = cache[rgb]
     save(p, path, n, px, th, bh)
     return path, n
 
@@ -502,6 +668,8 @@ def patch(p):
     redraw.apply_spec(p, save_card_spec(spec['cards']))
     done = [card(p, n, item, spec['card_style']) for n, item in enumerate(spec['cards'])]
     done += [screen(p, item, spec['poems']) for item in spec['screens']]
+    done += [photo_pic(p, item) for item in spec['photos']]
+    done += [ransom_pic(p, item) for item in spec['ransom']]
     done += [(cell_pic(p, item), None) for item in spec['cells']]
     done += [(map_pic(p, item), ('map', item.get('at', 0))) for item in spec['maps']]
     en = json.loads((ROOT / 'script' / 'en' / 'combo.json').read_text('utf-8'))

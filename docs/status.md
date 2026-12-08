@@ -4,6 +4,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01). Linear tour lin1 running **detached**
   (no worker console needed; next: as pages land, qa_gate init + vqa on lin pages; after lin1: relin, textcover).
+- **Phase 8 session 25 (2026-12-08): pictures with Japanese, as the PS1 repo (D23).** Surveyed all 1085 (1,5,*)
+  pictures (contact sheets; agent list). New in tools/bgtext.py: `photo_pic` (bgtext.json `photos`: PS1 photo()/
+  redraw() port: letters found by colour test, diffusion fill or flat `fill`, `within` polygon / `disc`, `angle`,
+  PatrickHand added to font/) and `ransom_pic` (`ransom`: Dr. Faust collage letters 6/34-36, PS1 wording).
+  Redrawn: newspaper 7/20 (masthead TOUTO NEWS + photo caption; body print stays art, PS1 left its clipping too),
+  street maps 8/28 8/30 (SUMIDA), 中華料理 noren 1/51-53 + close-up 7/63, 池袋駅 1/21-23, おみくじ 11/15, 氷 flags
+  0/57-59 + 12/5, compass 6/58, Amano's card 6/17, kidnapper's letter 7/62, graduation blackboard 12/24 (its own
+  scribbles, Claude's English), "Three months later" 14/16, ending credit stills 7/42-55 (names as gfx/h_staff.json;
+  only 43/45/53 were done). In game so far only the newspaper (work/qa/warp/pic-s204/f013140.png); the rest
+  checked as before/after sheets (scratch). Review: credit 7/46 南志安永 = "Y. Minamishi" (reading guessed),
+  blackboard wording. Left as art (PS1 did the same or has no such picture): school name plates (真神学園,
+  明日香學園, 拳武館), 陸軍戸山学校 gate, 五輪塔 空風火水地, the long letter 7/57, magazine 7/61, talisman 7/59,
+  文化祭のお知らせ 12/45, ソース焼そば and other blurry stall/street signs, map place labels, logo 12/31.
 - **Phase 8 session 24 (2026-12-07 18:35):** session 23's hidden-console lin1 died with that worker at 18:34
   (Start-Process children share the worker's job object). Relaunched with **`pwsh -NoProfile -File tools/detach.ps1
   work\qa\tour\lin1.log tools/tour.py -j 3 --pre lin- --linear`** (WMI Win32_Process.Create: parent is WmiPrvSE, so
@@ -656,12 +669,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     are now reachable (scenes `shop`, `equip`): check them there.
   - Activity chips: the schedule-screen chips only fit 2 letters (Cb / St / Re / Py / Tk). Icons, or leave them Japanese?
   - Quiz grade seals 不可 / 可 / 優: brush calligraphy. Draw a big F / C / A?
-  - Quiz s204 illustration: a newspaper CG (dense Japanese article + photo caption) behind Komaki's Jill Roses
-    question (work/qa/warp/lin-s204/f007740.png; lin-s204-01 left "issue"). Redraw headline only, whole article,
-    or leave as art? Default: leave (body text too dense to redraw legibly at 256 px). Same question for the real
-    Sumida-ward street map in s022 (work/qa/warp/lin3-s022/f203940.png, dozens of tiny place labels); marked ok as art.
-    The same newspaper also shows zoomed in s060 (lin3-s060-10, f046260-f047880; left "issue" with s204-01).
-    Also an s060 document picture behind Amano's human-experiments lines (lin8-s060-30, f131400-f134100).
+  - Newspaper CG (s204, s060: the "document picture" is the same one) and the s022 street map: done per D23
+    (masthead + caption, SUMIDA; body print and place labels stay art). Re-run vqa on s204-01 / s060-10 / s060-30.
   - Names to review: the 37 combo names and the side-story titles (romanized or rendered by agents); the shop tabs fit
     only ~5 letters ("Kyou."); 45 staff-roll names are shortened to an initial plus family name.
   - 方陣技 is "Combo"; it should go into the glossary.

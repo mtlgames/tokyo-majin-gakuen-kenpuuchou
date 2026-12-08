@@ -44,17 +44,31 @@ def skip_to(data: bytes, sid: str, mid: str | None) -> bytes:
 def linear(data: bytes) -> bytes:
     """Every block end 'wc_' becomes 'wc', and every bare '_' but the last 'w1' (same line count), so the text runs
     on through every block: the flow bytecode never takes over mid-script (s112 hung there after a bare '_').
-    'inNNN' (prep menu) lines become 'w1' too: taps never leave that menu (s148 stopped there)."""
+    'inNNN' (prep menu) lines become 'w1' too: taps never leave that menu (s148 stopped there).
+    A block that ends on text with no 'wc' (flow clears that box) gets 'wc' instead, or the next text draws over it
+    (s146-0833/0984)."""
     lines = data.split(b'\r\n')
-    last = max(i for i, l in enumerate(lines) if l.rstrip(b'\r').endswith(b'_'))   # the script's own end stays
+    def ends(l):         # ends in a real '_' (not the 0x5F trail byte of a kanji such as 神); labels never end blocks
+        b = l.rstrip(b'\r')
+        return not b.startswith(b'/') and b.decode('cp932', 'replace').endswith('_')
+    last = max((i for i, l in enumerate(lines) if ends(l)), default=-1)   # the script's own end stays
+    def unwaited(l):     # a text line (tag or full-width indent) without its own wait
+        return l.startswith((b'[', b'\x81\x40')) and not l.rstrip(b'\r_').endswith(b'wc')
     def flat(i, l):
         body = l.rstrip(b'\r')
-        if i == last:
+        tail = l[len(body):]
+        if i == last or body.startswith(b'/'):
             return l
-        if l.endswith(b'wc_'):
-            return l[:-1]
-        if body == b'_' or re.fullmatch(rb'in ?\d+', body):
-            return b'w1' + l[len(body):]
+        if re.fullmatch(rb'in ?\d+_?', body):
+            return b'w1' + tail
+        if not ends(l):
+            return l
+        if body.endswith(b'wc_'):
+            return body[:-1] + tail
+        if body != b'_' and unwaited(body):                                 # '...だ。_'
+            return body[:-1] + b'wc' + tail
+        if body == b'_':
+            return (b'wc' if i and unwaited(lines[i - 1]) else b'w1') + tail
         return l
     return b'\r\n'.join(flat(i, l) for i, l in enumerate(lines))
 

@@ -112,6 +112,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
     unwaited text before `_` gets `wc`, s146 overdraw). Scripts toured before ab748ab may still miss branches:
     textcover again after lin5, re-tour what stays low. Reviewer note (vqa_note.txt) now also waives the advance
     cursor, lone {prNN}, row-2 indent under a long tag.
+  - **lin5 done** (29 + s146 + s008): all vqa'd and triaged (zz-triage-s27.tsv); more fixes 04c3408 (s114-0005),
+    cbf80e6 (s080-0741). Gate: 3925 sheets, 2 not ok = newspaper CG (waiting on the user). **textcover2**: 54910 of
+    59112 shown (was 50855), 4202 missing over 72 scripts with >5%. Only 13 scripts were toured after ab748ab (s138
+    s120 s112 s024 s152 s114 s206 s088 s202 s182 s192 s196 s186); the rest last ran on older linear rules
+    (`wc_\r` ends, prompts). tour.py budget now +30000 frames (s202 ran out at 15.6k in cutscenes).
+    **Next, user's call:** re-tour the ~90 older scripts (~12 h emulator, vqa on ~3000 pages again) or only the
+    worst (>10% missing), or accept 93% shown.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

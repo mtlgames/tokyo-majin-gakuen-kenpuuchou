@@ -29,7 +29,8 @@ LINEAR = []                                # ['--linear']: blocks run on into ev
 
 def frames(sid):
     n = sum(1 for m in json.loads((ROOT / 'script/ja' / f'{sid}.json').read_text('utf-8')) if m['text'].strip(' \n　'))
-    return int(n * 1.4 * TAP) + 6000        # paged lines and effects take extra taps; warp start ~3000 frames
+    return int(n * 1.4 * TAP) + 30000       # paged lines and effects take extra taps; warp start ~3000 frames;
+                                            # s202's cutscenes ate 10k of a 15.6k budget (a stall ends a done run early)
 
 
 def warp(py, sid, rom):

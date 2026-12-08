@@ -105,6 +105,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
     shown, 8257 missing; 29 scripts miss >15% (work/qa/tour/lin6.ids, old lin pages (550) moved out, backup
     manifest_prelin6.tsv), re-touring with `--pre lin5-` (log lin5.log, -j 2). After: vqa, textcover again; the
     75 scripts under 15% hold 2787 missing (check what kind: branch-only lines, typed text, match limits).
+  - lin5 so far: s054 s118 s028 s012 s074 s002 s154 s050 s092 s044 s076 s068 s104 s146 s008 paged + vqa'd,
+    triage in zz-triage-s27.tsv, fixes 4791afb 0e82938 26f4402 2449e39 4811fb7 647acdf 65fada8 (one-box rewords,
+    glossary Girl A / Destiny Star). warp fixes: ffe653d (s146 nickname prompt `oaあだ名入力画面へ`), ab748ab
+    (block ends on decoded text: 35 scripts had `wc_\r` lines kept as block ends, `in000_`, 神's 0x5F trail byte;
+    unwaited text before `_` gets `wc`, s146 overdraw). Scripts toured before ab748ab may still miss branches:
+    textcover again after lin5, re-tour what stays low. Reviewer note (vqa_note.txt) now also waives the advance
+    cursor, lone {prNN}, row-2 indent under a long tag.
 - **Phase 8 session 23 (2026-12-07 18:35):** lin1's parent console (session 21/22 worker) died again: after s106
   every spawn failed 0xC0000142 (s026 s104 s166 s110 s018 warp failed, s016 boxes failed, all without pages).
   Killed it and relaunched in its own hidden console so it outlives any worker:

@@ -24,7 +24,7 @@ import scenario
 START = 2       # New Game's script slot in PAK (1,10)
 TAP = 180       # frames per tap in --run; 120 cut long lines off mid-typing
 WAIT = re.compile(rb'ws?\d+')
-PROMPT = re.compile(rb'o[nrapb]')     # player profile prompts (name, nickname...); defaults are prefilled
+PROMPT = re.compile(rb'o[nrapb](?:[\x81-\xfc].*)?')   # player profile prompts (name, nickname...), maybe a JP comment (s146 'oaあだ名入力画面へ'); defaults are prefilled
 
 
 def skip_to(data: bytes, sid: str, mid: str | None) -> bytes:

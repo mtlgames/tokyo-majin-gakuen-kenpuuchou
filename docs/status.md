@@ -4,6 +4,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01). Linear tour lin1 running **detached**
   (no worker console needed; next: as pages land, qa_gate init + vqa on lin pages; after lin1: relin, textcover).
+- **Phase 8 session 26 (2026-12-08): cross-version consistency (D24).** Same Japanese line -> same English in this
+  repo, the PS1 Kenpuuchou and the PS1 Oboro Kitan: 952 conflicts (6+ kana/kanji, captions skipped) judged by 8 review
+  agents, the winner written to all 3 (686 NDS / 598 PS1 / 92 Oboro lines). Reviewer flags still open (fix by hand):
+  s086-0298 "Sorry we're late" (Misato alone?), s100-0124 lowercase after a full stop, s116-0726 leading "but" after
+  "......", s060-0625 仕事《ビジネス》 = "Business", s038-0328 "It is." -> "It does.", PS1 S18_1-0509 "Yeah, right."
+  -> "Yeah, let's.". 31 D24 lines had lost their manual `\n`: 14 got it back (JA break point, or all rows explicit
+  when 2 pages: s008-0113 s012-1246 s022-0301 s044-0141 s114-0005); the rest left to auto wrap (a forced break
+  there orphaned a word on page 2 or the validator flags an explicit row that still wraps). Of the 516 revised lines that never had a `\n` (JA has one), 74 two-row lines got
+  a break after punctuation where auto wrap split mid-phrase ("Mm.\nLooks like..."); 1-row and multi-page lines left
+  to auto wrap. Not unified: short interjections (<6 kana/kanji, context-dependent) and laugh spelling (Maria
+  フフフ: "Hee hee" vs "Fufufu", no ruling). Changed lines not yet seen in game (re-tour later; check.py ok).
 - **Phase 8 session 25 (2026-12-08): pictures with Japanese, as the PS1 repo (D23).** Surveyed all 1085 (1,5,*)
   pictures (contact sheets; agent list). New in tools/bgtext.py: `photo_pic` (bgtext.json `photos`: PS1 photo()/
   redraw() port: letters found by colour test, diffusion fill or flat `fill`, `within` polygon / `disc`, `angle`,

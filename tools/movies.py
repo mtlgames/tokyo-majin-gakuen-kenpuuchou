@@ -148,6 +148,97 @@ def card_frames(frame, card):
     return out
 
 
+def patch_fill(im, hole, step):
+    """Fill hole pixels with the pixel step, 2*step ... px away (left, right, up, down, in turn) that is not in the
+    hole: keeps a texture (foliage) where inpaint would smear; the rest falls back to inpaint."""
+    img = im.astype(np.float64)
+    todo = hole.copy()
+    for n in range(1, 6):
+        for dy, dx in ((0, -1), (0, 1), (-1, 0), (1, 0)):
+            sy, sx = dy * step * n, dx * step * n
+            src = np.roll(np.roll(img, sy, 0), sx, 1)
+            ok = np.roll(np.roll(~hole, sy, 0), sx, 1) & todo
+            img[ok] = src[ok]
+            todo &= ~ok
+    return inpaint(img, todo) if todo.any() else img
+
+
+def static_frames(frame, card):
+    """Card for still text over moving footage (majin_oboro): the letters are the pixels that pass the colour
+    test in >= "stable" (0.5) of the "letters_from" frames, so footage of the same colour that moves is not wiped.
+    Per frame only the letters lit in it are wiped ("reveal": the Japanese types in column by column, the English
+    lines appear in order with it). Optional "test" [min r-max(g,b), min r] for red / [min channel] for white,
+    "grow" (px around letters, 2), "fade" [[frame, alpha], ...] (else letter count / peak), "ink", "glow_ink",
+    "glow" (blur px), "glow_alpha", "align", "fill" (flat colour instead of inpaint)."""
+    first, last = card['frames']
+    la, lb = card['letters_from']
+    x0, y0, x1, y1 = card.get('box', (0, 0, W - 1, H - 1))
+    kind = card.get('kind', 'red')
+    th = card.get('test', [40, 90] if kind == 'red' else [150])
+    test = ((lambda r, g, b: (r - np.maximum(g, b) >= th[0]) & (r >= th[1])) if kind == 'red'
+            else (lambda r, g, b: np.minimum(np.minimum(r, g), b) >= th[0]))
+    inbox = np.zeros((H, W), bool)
+    inbox[y0:y1 + 1, x0:x1 + 1] = True
+    imgs = {k: frame(k) for k in range(min(first, la), max(last, lb) + 1)}
+    lit = {k: test(*im.transpose(2, 0, 1)) & inbox for k, im in imgs.items()}
+    stable = (sum(lit[k].astype(np.int32) for k in range(la, lb + 1)) >= card.get('stable', .5) * (lb - la + 1))
+    grow = card.get('grow', 2)
+    hole_all = dilate(stable, grow) & inbox
+    for ex0, ey0, ex1, ey1 in card.get('erase', ()):
+        hole_all[ey0:ey1 + 1, ex0:ex1 + 1] = True
+    energy = {k: int((lit[k] & stable).sum()) for k in imgs}
+    peak_e = float(np.median([energy[k] for k in range(la, lb + 1)]))
+    full = next((k for k in range(first, last + 1) if energy[k] >= .97 * peak_e), la)
+    if 'ink' in card:
+        ink = np.array(card['ink'], np.float64)
+    else:
+        pk = np.concatenate([imgs[k][lit[k] & stable] for k in range(la, lb + 1)])
+        lum = pk.sum(axis=1)
+        ink = pk[lum >= np.percentile(lum, 90)].mean(axis=0)
+    glow_ink = np.array(card['glow_ink'], np.float64) if 'glow_ink' in card else ink * .45
+    tb = card.get('text_box', card.get('box', (0, 0, W - 1, H - 1)))
+    lines, fl = card['lines'], None
+    fl = [bgtext.layout(lines, card.get('font', 'texgyrepagella-bold.otf'), card.get('size', 14), tb[2] - tb[0] + 1)]
+    fl = fl * len(lines)
+
+    def alphas(only=None):
+        ls = lines if only is None else [t if i == only else '' for i, t in enumerate(lines)]
+        m = bgtext.render(ls, fl, tb, top=card.get('top'), gap=card.get('gap', 0), align=card.get('align', 'c'),
+                          size=(W, H))
+        a = np.asarray(m, np.float64) / 255
+        g = np.clip(np.asarray(m.filter(ImageFilter.GaussianBlur(card.get('glow', 2))), np.float64) / 255 * 1.6,
+                    0, 1) * card.get('glow_alpha', .55)
+        return a, g
+    whole = alphas()
+    per_line = [alphas(i) for i in range(len(lines))] if card.get('reveal') else None
+    fade = card.get('fade')
+    out = {}
+    for k in range(first, last + 1):
+        im = imgs[k]
+        hole = (dilate(lit[k] & stable, grow + 1) & hole_all) if card.get('reveal') else hole_all
+        if card.get('fill'):
+            base = im.astype(np.float64)
+            base[hole] = np.median(im[~hole], axis=0)
+        elif card.get('copy'):
+            base = patch_fill(im, hole, card['copy'])
+        else:
+            base = inpaint(im, hole)
+        t = (float(np.interp(k, [f for f, _ in fade], [v for _, v in fade])) if fade
+             else min(1.0, energy[k] / peak_e) if peak_e else 0)
+        if per_line and k < full:
+            n = len(lines)
+            ts = [min(1.0, max(0.0, t * n - j)) for j in range(n)]
+            a_txt = sum(a * tj for (a, _), tj in zip(per_line, ts))
+            a_glow = sum(g * tj for (_, g), tj in zip(per_line, ts))
+        else:
+            a_txt, a_glow = whole[0] * t, whole[1] * t
+        for a, col in ((a_glow, glow_ink), (a_txt, ink)):
+            a = np.clip(a, 0, 1)[..., None]
+            base = base * (1 - a) + col * a
+        out[k] = np.clip(base.round(), 0, 255).astype(np.uint8)
+    return out
+
+
 def redrawn(name, entry):
     d = orig(name)
     raw = np.memmap(d / 'orig.yuv', np.uint8, 'r')
@@ -156,7 +247,7 @@ def redrawn(name, entry):
     def frame(k):
         return edited[k].astype(np.int32) if k in edited else to_rgb(raw[k * FS:(k + 1) * FS])
     for card in entry['cards']:
-        edited.update(card_frames(frame, card))
+        edited.update((static_frames if 'letters_from' in card else card_frames)(frame, card))
     return d, raw, edited, frame
 
 
@@ -201,7 +292,11 @@ def make(name, entry):
             f.write(enc_input(*planes))
     ff('-f', 'rawvideo', '-pix_fmt', 'yuv420p', '-s', f'{W}x{H}', '-r', 15, '-i', d / 'new.yuv',
        '-i', d / 'orig.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'mobiclip', '-mobiclip', 2, '-moflex', 0,
-       '-bf', 0, '-refs', 1, '-g', 42, '-b:v', BITRATE, '-mo_audio', 'codebook', d / 'patched.mods')
+       '-bf', 0, '-refs', 1, '-g', 42, '-sc_threshold', 0, '-mo_audio', 'codebook', d / 'patched.mods')
+    # header u32 at 0x20 = largest packet: the player's buffer seems sized for the originals (Oboro at 0x6CB4 crashed
+    # the game as the movie started; scene-cut keyframes made those packets)
+    big = [int.from_bytes((d / f).read_bytes()[0x20:0x24], 'little') for f in ('orig.mods', 'patched.mods')]
+    assert big[1] <= big[0], f'{name}: largest packet {big[1]:#x} > original {big[0]:#x}'
     (d / 'patched.stamp').write_text(stamp(name, entry))
     print(name, len(edited), 'frames redrawn,', (d / 'patched.mods').stat().st_size, 'bytes')
 

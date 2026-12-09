@@ -667,10 +667,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     work/qa/scenes/var_fit, Director..Artists seen; logo + Produced by checked on the sheet only). Fast test:
     `scenes.py --step 236 --route "30 -;3500 -"` (movie from ~f3700). Notes in movies.make docstring.
     Note: mobipeg's ffmpeg has Sentry crash reporting built in (.sentry-native/ appears).
-    **Next: majin_oboro.mods** (3998 frames): company credits 60-210, red vertical narration over moving footage
-    300-900 (PS1 MAJINPRM feng-shui card wording), 4 name captions with furigana 2535-3385 (PS1 fmv_kou.json),
-    kanji montage 2850-3500 (PS1 left single kanji as art), 剣風帖 logo over trees 3885-. Needs PS1 fmv.py's
-    letters_from / reveal / quotes logic ported.
+    **majin_oboro.mods DONE 2026-12-10**: company credits, feng-shui narration (PS1 MAJINPRM wording), 4 name
+    captions, logo; kanji montage left as art (as PS1). Whole movie plays in game to the end (work/qa/scenes/
+    oboro_full, oboro_en; zoom work/qa/oboro_zoom.png). Crash fix: the player buffer is sized from the header max
+    packet (u32 at 0x20); a patched file with a bigger packet crashed at movie start, so make uses
+    `-sc_threshold 0` and asserts max packet <= original. Kenpuu re-made with it, rechecked in game
+    (work/qa/scenes/kenpuu_final). Weak spot: red narration on bright foliage is soft (320k bitrate).
   - Synopsis (sideways English): screenshot work/qa/scenes/synopsis/final.png sent to the user for review.
   - Chat replies (free-time talks) are 3 rows of 21 cells and longer freezes the game: 189 PS1 replies must be
     condensed (the only place the PS1 English gets cut). Default: condense.

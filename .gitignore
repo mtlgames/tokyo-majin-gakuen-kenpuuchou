@@ -1,4 +1,5 @@
 rom/
+.sentry-native/
 build/
 work/
 dist/

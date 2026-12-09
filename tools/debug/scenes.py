@@ -55,6 +55,7 @@ def make_rom(out: Path, translate: bool = True, markers: bool = False, swap: dic
     if translate:   # --orig: the warp alone, to tell the game's own behaviour from ours
         build.patch(p, markers)
         build.namehack.patch_arm9(rom)
+        build.movies.swap(rom)
     warp.warp(p, 's004', 's004-0099')
     if swap:   # screen KEY opens FACTORY's screen instead (reach screens the warp can't)
         a9, done = bytearray(rom.arm9), set()

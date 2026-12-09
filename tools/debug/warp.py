@@ -151,6 +151,7 @@ def main():
         return scene_list(p)
     build.patch(p, a.markers)
     build.namehack.patch_arm9(rom)
+    build.movies.swap(rom)
     cards(p) if a.cards else warp(p, a.script, a.at, a.linear)
     rom.setFileByName('main.pak', pak.build(p))
     rom.saveToFile(a.out)

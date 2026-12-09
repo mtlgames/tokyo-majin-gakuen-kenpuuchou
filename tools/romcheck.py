@@ -2,7 +2,7 @@
 
     python -X utf8 tools/romcheck.py [build/tmgk-en.nds]
 
-- NDS level: only main.pak and arm9 change (arm7, overlays, other files, banner stay byte-identical); arm9's main
+- NDS level: only main.pak, arm9 and the re-encoded movies (script/movies.json) change (arm7, overlays, other files, banner stay byte-identical); arm9's main
   section changes only inside logged writes (build.py writes build/arm9_writes.txt; namehack.check_writes fails the
   build on overlaps and unlogged bytes), and its only new section is the hook blob at namehack.MAIN_ARENA_LO.
 - main.pak: same tree (every leaf path, compression flag), and every changed leaf (decompressed) lies under a
@@ -93,7 +93,12 @@ def main():
     if len(o.files) != len(n.files):
         errs.append('file count changed')
     pak_id = o.filenames.idOf('main.pak')
-    errs += [f'file {i} changed' for i in range(len(o.files)) if i != pak_id and o.files[i] != n.files[i]]
+    import movies    # re-encoded movies (tools/movies.py) may differ, as built
+    owned = {pak_id} | {o.filenames.idOf(m) for m in movies.spec()}
+    errs += [f'file {i} changed' for i in range(len(o.files)) if i not in owned and o.files[i] != n.files[i]]
+    for m in movies.spec():
+        if n.files[o.filenames.idOf(m)] != (movies.WORK / m / 'patched.mods').read_bytes():
+            errs.append(f'{m}: not the patched movie')
     for k in ('arm9OverlayTable', 'arm7OverlayTable', 'iconBanner', 'name', 'idCode', 'arm9EntryAddress'):
         if getattr(o, k) != getattr(n, k):
             errs.append(f'header {k} changed')

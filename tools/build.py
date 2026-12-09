@@ -11,6 +11,7 @@ import choicetext
 import check_rom
 import combotext
 import fixedtext
+import movies
 import musictext
 import emotions
 import encyclopedia
@@ -125,6 +126,7 @@ def main():
     rom, p = load()
     patch(p)
     namehack.patch_arm9(rom)
+    movies.swap(rom)                                                 # movie credits (tools/movies.py make)
     rom.setFileByName('main.pak', pak.build(p))
     OUT.mkdir(exist_ok=True)
     (OUT / 'arm9_writes.txt').write_text('\n'.join(namehack.ARM9['log']) + '\n', 'utf-8')

@@ -661,13 +661,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Names over 8 letters still reach the Lv icon.
   - pair codes stored in saves (birthplace name at SAVE+0x3416) still move when scenario text adds pairs earlier on
 - **Waiting on the user:**
-  - Movie credits (D27: translate). majin_kenpuu.mods (2306 frames, 15 fps) is the PS1 MAJINOP video: credit cards
-    at frames 840-887 Director, 982-1027, 1053-1112, 1138-1182, 1252-1290, 1543-1592, 1637-1677, 1739-1788 Music,
-    logo 2075-2232, Produced by ~2251-2305 (PS1 fmv.json cards map x0.8). majin_oboro.mods (3998): company credits
-    60-210, narration 300-900, 4 name captions 2535-3385, kanji montage, logo 3885-. Decode: ffmpeg mobiclip ->
-    yuv420p (YCgCo) -> work/mods/yuv2png.py. Encoder: mobipeg (github.com/quatric/mobipeg, downloaded to
-    work/mods/dl/mobipeg/); running it needs the user's OK. Untested: output playing in the game's SDK 1.0.2 player.
-    Fallback: patch the VRAM framebuffer after decode (~0x0205961C, display mode 2: no BG/OBJ overlay possible).
+  - **Movie credits (D27), majin_kenpuu.mods DONE 2026-12-09**: tools/movies.py + script/movies.json (10 cards as
+    the PS1 MAJINOP, x0.8), re-encoded with mobipeg (user OK'd; tools/mobipeg/, gitignored: fetch the Windows zip from
+    github.com/quatric/mobipeg/releases). Plays in game in sync, colours match the original (in-game shots
+    work/qa/scenes/var_fit, Director..Artists seen; logo + Produced by checked on the sheet only). Fast test:
+    `scenes.py --step 236 --route "30 -;3500 -"` (movie from ~f3700). Notes in movies.make docstring.
+    Note: mobipeg's ffmpeg has Sentry crash reporting built in (.sentry-native/ appears).
+    **Next: majin_oboro.mods** (3998 frames): company credits 60-210, red vertical narration over moving footage
+    300-900 (PS1 MAJINPRM feng-shui card wording), 4 name captions with furigana 2535-3385 (PS1 fmv_kou.json),
+    kanji montage 2850-3500 (PS1 left single kanji as art), 剣風帖 logo over trees 3885-. Needs PS1 fmv.py's
+    letters_from / reveal / quotes logic ported.
   - Synopsis (sideways English): screenshot work/qa/scenes/synopsis/final.png sent to the user for review.
   - Chat replies (free-time talks) are 3 rows of 21 cells and longer freezes the game: 189 PS1 replies must be
     condensed (the only place the PS1 English gets cut). Default: condense.

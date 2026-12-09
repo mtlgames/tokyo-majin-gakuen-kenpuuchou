@@ -1,0 +1,17 @@
+{
+ "_": "Mobiclip movie frames redrawn in English (tools/movies.py, D27). Cards as the PS1 repo's script/fmv.json (MAJINOP.STR = majin_kenpuu.mods), scaled x0.8 (320x240 -> 256x192); frames measured on the NDS video.",
+ "files": {
+  "majin_kenpuu.mods": {"cards": [
+   {"frames": [840, 887], "box": [28, 28, 228, 136], "fill": true, "erase": [[28, 28, 228, 136]], "role": "Director", "lines": ["Akiyoshi Imai"], "size": 24},
+   {"frames": [982, 1027], "box": [180, 40, 248, 186], "text_box": [165, 56, 253, 152], "role": "Planning", "lines": ["Chikara Saito"], "size": 14},
+   {"frames": [1053, 1112], "box": [160, 32, 248, 186], "text_box": [165, 56, 253, 152], "role": "Script", "lines": ["Akiyoshi Imai", "A. Kawasaki"], "size": 14},
+   {"frames": [1138, 1182], "box": [158, 32, 246, 186], "text_box": [165, 56, 253, 152], "role": "Artists", "lines": ["Hitoshi Aoki", "Yoshiyuki Hirano"], "size": 14},
+   {"frames": [1252, 1290], "box": [84, 30, 176, 166], "fill": true, "erase": [[84, 30, 176, 166]], "text_box": [76, 48, 184, 152], "role": "Programmers", "lines": ["A. Kouno", "T. Ueshima"], "size": 14},
+   {"frames": [1543, 1592], "box": [36, 24, 104, 178], "text_box": [6, 48, 132, 152], "role": "Character Design", "lines": ["M. Kobayashi"], "size": 14},
+   {"frames": [1637, 1677], "box": [110, 50, 152, 131], "erase": [[134, 58, 148, 104]], "text_box": [80, 76, 168, 120], "role": "Movie Supervisor", "lines": ["Tetsu Suzuki"], "size": 12},
+   {"frames": [1739, 1788], "box": [96, 28, 164, 178], "fill": true, "erase": [[96, 28, 164, 178]], "text_box": [72, 48, 188, 152], "role": "Music", "lines": ["Takashi Nitta"], "size": 14},
+   {"frames": [2075, 2232], "kind": "white", "fill": true, "box": [28, 0, 232, 188], "erase": [[28, 0, 232, 188]], "text_box": [24, 32, 232, 148], "lines": ["TOKYO", "MAJIN GAKUEN", "KENPUUCHOU"], "font": "Anton-Regular.ttf", "size": 35, "gap": 3},
+   {"frames": [2251, 2305], "kind": "white", "fill": true, "box": [62, 64, 194, 117], "erase": [[62, 66, 194, 117]], "text_box": [48, 66, 208, 115], "role": "Produced by", "lines": ["SHOUT! DESIGNWORKS Co., Ltd.", "Majin Project"], "font": "LiberationSansNarrow-Regular.ttf", "size": 9, "role_size": 8, "glow": 1}
+  ]}
+ }
+}

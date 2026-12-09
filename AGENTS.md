@@ -12,6 +12,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Scenes:   `.venv/Scripts/python -X utf8 tools/debug/scenes.py --list | NAME.. | --all -j 4 | --step N [--route R]` -> work/qa/scenes/<name>/ (menus, endings, credits, Oboro Kitan by story step; list in tools/debug/scenes.tsv, notes docs/re/debug-tool.md). `--orig` runs the same on an untranslated ROM: our bug or the game's? `--markers` = marker build (tools/markers.py; widths in docs/boxes.tsv).
 - Review a run: `.venv/Scripts/python -X utf8 tools/debug/boxes.py work/qa/warp/<id>` -> pages of deduped text-box crops labelled by frame.
 - Release:  not built yet; never publish without the user.
+- Movies:   `.venv/Scripts/python -X utf8 tools/movies.py make|sheet [NAME]` (credits in the Mobiclip movies, script/movies.json; needs tools/mobipeg/ffmpeg.exe from github.com/quatric/mobipeg; build refuses a stale movie)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths

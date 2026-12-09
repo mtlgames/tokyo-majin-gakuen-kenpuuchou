@@ -13,8 +13,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   when 2 pages: s008-0113 s012-1246 s022-0301 s044-0141 s114-0005); the rest left to auto wrap (a forced break
   there orphaned a word on page 2 or the validator flags an explicit row that still wraps). Of the 516 revised lines that never had a `\n` (JA has one), 74 two-row lines got
   a break after punctuation where auto wrap split mid-phrase ("Mm.\nLooks like..."); 1-row and multi-page lines left
-  to auto wrap. Not unified: short interjections (<6 kana/kanji, context-dependent) and laugh spelling (Maria
-  フフフ: "Hee hee" vs "Fufufu", no ruling). Changed lines not yet seen in game (re-tour later; check.py ok).
+  to auto wrap. Not unified: short interjections (<6 kana/kanji, context-dependent). Maria's laugh = "Fufufu" in all 3 (D25). Changed lines not yet seen in game (re-tour later; check.py ok).
 - **Phase 8 session 25 (2026-12-08): pictures with Japanese, as the PS1 repo (D23).** Surveyed all 1085 (1,5,*)
   pictures (contact sheets; agent list). New in tools/bgtext.py: `photo_pic` (bgtext.json `photos`: PS1 photo()/
   redraw() port: letters found by colour test, diffusion fill or flat `fill`, `within` polygon / `disc`, `angle`,

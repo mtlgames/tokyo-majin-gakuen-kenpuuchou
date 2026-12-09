@@ -7,6 +7,7 @@ tools/validate.py and tools/build.py read the Speakers table (first two columns)
 
 - Anime-fansub style (user ruling 2026-10-20): keep address terms as romaji: nee-chan, onee-san, onii-chan, -chan, Senpai, sensei, honorifics on nicknames (転校生クン = Transfer-kun); family nouns stay English (お姉さんか妹 = older or younger sister). Keep Japanese flavor: honorifics (-kun/-san/-senpai/-sensei), given name first (Tatsuma Hiyuu), anime romanization (Kyouichi, Daigo). Characters address each other as in Japanese (Misato is called by surname, Komaki by given name). Technique names romanized, English gloss when helpful. Speaker tags keep the name the Japanese tag uses.
 - ネエちゃん / ネーちゃん / お姉ちゃん as a noun for women = "nee-chan(s)", same as the address (user ruling 2026-12-06 in the PS1 repo, its D35; replaces "babes"); オネェ様 = "onee-sama". Shared with both PS1 repos (D24).
+- Maria's laugh (user ruling 2026-12-09, D25): フフフ / フフフッ = "Fufufu", フフ = "Fufu", ウフフ = "Ufufu".
 
 ## Speakers
 Speaker tags as the Japanese tag names them.

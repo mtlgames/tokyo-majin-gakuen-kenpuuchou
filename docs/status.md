@@ -6,10 +6,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (no worker console needed; next: as pages land, qa_gate init + vqa on lin pages; after lin1: relin, textcover).
 - **Phase 8 session 26 (2026-12-08): cross-version consistency (D24).** Same Japanese line -> same English in this
   repo, the PS1 Kenpuuchou and the PS1 Oboro Kitan: 952 conflicts (6+ kana/kanji, captions skipped) judged by 8 review
-  agents, the winner written to all 3 (686 NDS / 598 PS1 / 92 Oboro lines). Reviewer flags still open (fix by hand):
-  s086-0298 "Sorry we're late" (Misato alone?), s100-0124 lowercase after a full stop, s116-0726 leading "but" after
-  "......", s060-0625 仕事《ビジネス》 = "Business", s038-0328 "It is." -> "It does.", PS1 S18_1-0509 "Yeah, right."
-  -> "Yeah, let's.". 31 D24 lines had lost their manual `\n`: 14 got it back (JA break point, or all rows explicit
+  agents, the winner written to all 3 (686 NDS / 598 PS1 / 92 Oboro lines). The 6 reviewer flags were fixed by hand
+  (s086-0298, s100-0124, s116-0726 + PS1 S21_1-0726, s060-0625, s038-0328, PS1 S18_1-0509). 31 D24 lines had lost their manual `\n`: 14 got it back (JA break point, or all rows explicit
   when 2 pages: s008-0113 s012-1246 s022-0301 s044-0141 s114-0005); the rest left to auto wrap (a forced break
   there orphaned a word on page 2 or the validator flags an explicit row that still wraps). Of the 516 revised lines that never had a `\n` (JA has one), 74 two-row lines got
   a break after punctuation where auto wrap split mid-phrase ("Mm.\nLooks like..."); 1-row and multi-page lines left

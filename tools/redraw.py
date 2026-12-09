@@ -231,6 +231,44 @@ def apply_spec(p, spec: dict):
                     except AssertionError as ex:
                         raise AssertionError(f"{f['ncer']} #{c}: {ex}") from None
             pak.write(p, g, bytes(ncgr.raw))
+        if 'swap' in f or 'move' in f:      # 第 N ターン -> Turn N: "Turn" into 第's cell, digits moved right
+            d = pak.read(p, _path(f['ncer']))
+            if 'swap' in f:
+                a, b, dx = f['swap']
+                d = move_cells(swap_cells(d, a, b), [a], dx)
+            if 'move' in f:
+                d = move_cells(d, f['move']['cells'], f['move']['dx'])
+            pak.write(p, _path(f['ncer']), d)
+
+
+def _ncer_table(d):
+    import struct
+    n, bank, toff = struct.unpack_from('<HHI', d, 0x18)
+    base, es = 0x18 + toff, (16 if bank == 1 else 8)
+    return base, es, base + n * es
+
+
+def swap_cells(d: bytes, a: int, b: int) -> bytes:
+    """Swap the table entries of NCER cells a and b: the game draws b's art where it drew a."""
+    d = bytearray(d)
+    base, es, _ = _ncer_table(d)
+    ea, eb = base + a * es, base + b * es
+    d[ea:ea + es], d[eb:eb + es] = d[eb:eb + es], d[ea:ea + es]
+    return bytes(d)
+
+
+def move_cells(d: bytes, cells, dx: int) -> bytes:
+    """Shift every OAM of the given cells by dx px (cells sharing OAMs would move twice: not checked)."""
+    import struct
+    d = bytearray(d)
+    base, es, oam = _ncer_table(d)
+    for c in cells:
+        cnt, _, off = struct.unpack_from('<HHI', d, base + c * es)
+        for k in range(cnt):
+            o = oam + off + 6 * k + 2
+            a1 = struct.unpack_from('<H', d, o)[0]
+            struct.pack_into('<H', d, o, (a1 & ~0x1FF) | ((a1 + dx) & 0x1FF))
+    return bytes(d)
 
 
 def _style(s: dict) -> dict:

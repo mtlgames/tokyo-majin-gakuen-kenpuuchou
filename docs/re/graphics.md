@@ -62,7 +62,8 @@ party screen buttons, battle start banner, battle command menu, Left counter, Wa
 Not redrawn (need art or a decision):
 - Destination signboards 000/007/007-075: vertical calligraphy on photo art. Done 2026-12-01 by
   tools/signboards.py (3 stacked 64x64 cells per sign, own palette each; stacked 2x capitals).
-- Quiz grade seals 000/019/007, 011, 015 (不可 可 優); activity chips 000/004/019 (13 px: Cb St Re Py Tk).
+- Done 2026-12-09 (D27): quiz grade seals 000/019/007, 011, 015 (不可 可 優) = F / C / A (tools/seals.py); activity
+  chips 000/004/019 (13 px) = Cl St Re Pl Ta as the PS1.
 - Vertical text: battle victory/defeat titles and verses, 鬪戦之間, map banners (002/004), status-panel 射界 /
   耐性 and the 強/弱 icons (000/008/006/105), epilogue and gallery name plates, chapter-title kanji sheet
   000/012/021.
@@ -72,7 +73,9 @@ Not redrawn (need art or a decision):
 Done 2026-10-20: emotion-input cubes (3D, bottom screen during choices) show icons instead of 愛 同 怒 悲 悩 冷 友 喜
 (user ruling: icons). Faces are 16x16 2bpp textures (1, 9, 097-122, 1, 5 or 6), three copies each; tools/emotions.py
 draws heart, rings, flame, drop, spiral, snowflake, two figures, smiley.
-Known layout limits: turn counter reads "1 Turn"; status panel name order is surname first; staff roll uses
+Turn counter 2/4/15 (第 #10, digits #0-9, ターン #11) reads "Turn 1": g_battle_ui.json `swap` puts the Turn
+art in 第's cell (-10 px) and `move` shifts the digit cells 18 px right (NCER edits, redraw.py).
+Known layout limits: status panel name order is surname first; staff roll uses
 "G. Family" where a name doesn't fit the Japanese cell width; shop tabs hold ~5 letters.
 
 ## Font-drawn text outside the scenario scripts

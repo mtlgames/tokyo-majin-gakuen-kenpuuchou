@@ -22,6 +22,7 @@ import namehack
 import pak
 import popups
 import scenario
+import seals
 import signboards
 import skills
 import sysmsg
@@ -96,6 +97,7 @@ def patch(p, markers: bool = False):
     emotions.patch(p)                                                # emotion-cube icons
     bgtext.patch(p)                                                  # chapter title cards, transition screens
     banners.patch(p)                                                 # flaming battle-start banners
+    seals.patch(p)                                                   # quiz grade seals F / C / A
     itemcards.patch(p)                                               # item cards (name + description pictures)
     itemtext.patch(p)                                                # item names + descriptions as text
     skills.patch(p)                                                  # technique names + descriptions

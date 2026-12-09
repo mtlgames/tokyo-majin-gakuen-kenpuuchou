@@ -57,7 +57,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 93, 19], "text": "Combo No. 1", "align": "l"},
-         {"box": [39, 32, 111, 33], "text": "\"Shijin Houjin\"", "align": "l"},
+         {"box": [39, 32, 151, 33], "text": "\"Four Gods Formation\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -67,7 +67,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 95, 19], "text": "Combo No. 2", "align": "l"},
-         {"box": [39, 32, 167, 33], "text": "\"Youma Shakubuku Houjin\"", "align": "l"},
+         {"box": [39, 32, 172, 33], "text": "\"Demon-Subdue Formation\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -77,7 +77,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 95, 19], "text": "Combo No. 3", "align": "l"},
-         {"box": [39, 32, 132, 33], "text": "\"Satomi Happoujin\"", "align": "l"},
+         {"box": [39, 32, 165, 33], "text": "\"Satomi Eight Formation\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -87,7 +87,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 95, 19], "text": "Combo No. 4", "align": "l"},
-         {"box": [39, 32, 128, 33], "text": "\"Youka Sanpoujin\"", "align": "l"},
+         {"box": [39, 32, 164, 33], "text": "\"Mystic Bloom Formation\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -97,7 +97,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 95, 19], "text": "Combo No. 5", "align": "l"},
-         {"box": [39, 32, 162, 33], "text": "\"Kusanagi Ryuusatsujin\"", "align": "l"},
+         {"box": [39, 32, 167, 33], "text": "\"Kusanagi Dragon Slayer\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -107,7 +107,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 95, 19], "text": "Combo No. 6", "align": "l"},
-         {"box": [39, 32, 146, 33], "text": "\"Ashura Kassatsujin\"", "align": "l"},
+         {"box": [39, 32, 136, 33], "text": "\"Asura Life-Death\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -117,7 +117,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 95, 19], "text": "Combo No. 7", "align": "l"},
-         {"box": [39, 32, 153, 33], "text": "\"Kasen: Sakura Fubuki\"", "align": "l"},
+         {"box": [39, 32, 148, 33], "text": "\"Poet: Blossom Storm\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -127,7 +127,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 95, 19], "text": "Combo No. 8", "align": "l"},
-         {"box": [39, 32, 147, 33], "text": "\"Fudou Kinjinkyuujin\"", "align": "l"},
+         {"box": [39, 32, 145, 33], "text": "\"Acala Sealed Palace\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -147,7 +147,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 98, 19], "text": "Combo No. 10", "align": "l"},
-         {"box": [39, 32, 126, 33], "text": "\"Onmyou Reifujin\"", "align": "l"},
+         {"box": [39, 32, 163, 33], "text": "\"Yin-Yang Talisman Ring\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -167,7 +167,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 99, 19], "text": "Combo No. 12", "align": "l"},
-         {"box": [39, 32, 152, 33], "text": "\"Reika: Tsurugi no Mai\"", "align": "l"},
+         {"box": [39, 32, 137, 33], "text": "\"Hymn: Sword Dance\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -177,7 +177,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 99, 19], "text": "Combo No. 13", "align": "l"},
-         {"box": [39, 32, 155, 33], "text": "\"Reihou Goshiki Houjin\"", "align": "l"},
+         {"box": [39, 32, 149, 33], "text": "\"Five Hues Formation\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -197,7 +197,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 99, 19], "text": "Combo No. 15", "align": "l"},
-         {"box": [39, 32, 171, 33], "text": "\"Shin Ashura Kassatsujin\"", "align": "l"},
+         {"box": [39, 32, 163, 33], "text": "\"True Asura Life-Death\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -207,7 +207,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 99, 19], "text": "Combo No. 16", "align": "l"},
-         {"box": [39, 32, 127, 33], "text": "\"Dragon Platinas\"", "align": "l"},
+         {"box": [39, 32, 128, 33], "text": "\"Dragon Platinus\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -217,7 +217,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 99, 19], "text": "Combo No. 17", "align": "l"},
-         {"box": [39, 32, 120, 33], "text": "\"Hisen Mahoujin\"", "align": "l"},
+         {"box": [39, 32, 150, 33], "text": "\"Secret Oracle Circle\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -227,7 +227,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 99, 19], "text": "Combo No. 18", "align": "l"},
-         {"box": [39, 32, 141, 33], "text": "\"Ura Hisen Mahoujin\"", "align": "l"},
+         {"box": [39, 32, 139, 33], "text": "\"Dark Oracle Circle\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -237,7 +237,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 99, 19], "text": "Combo No. 19", "align": "l"},
-         {"box": [39, 32, 142, 33], "text": "\"Bushin Ryuugekijin\"", "align": "l"},
+         {"box": [39, 32, 160, 33], "text": "\"War God Dragon Strike\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -247,7 +247,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 100, 19], "text": "Combo No. 20", "align": "l"},
-         {"box": [39, 32, 146, 33], "text": "\"Tougen Gokurakujin\"", "align": "l"},
+         {"box": [39, 32, 162, 33], "text": "\"Peach Garden Paradise\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -257,7 +257,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 99, 19], "text": "Combo No. 21", "align": "l"},
-         {"box": [39, 32, 167, 33], "text": "\"Youma Shakubuku Houjin\"", "align": "l"},
+         {"box": [39, 32, 172, 33], "text": "\"Demon-Subdue Formation\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -267,7 +267,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 101, 19], "text": "Combo No. 22", "align": "l"},
-         {"box": [39, 32, 155, 33], "text": "\"Reihou Goshiki Houjin\"", "align": "l"},
+         {"box": [39, 32, 149, 33], "text": "\"Five Hues Formation\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -277,7 +277,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 101, 19], "text": "Combo No. 23", "align": "l"},
-         {"box": [39, 32, 146, 33], "text": "\"Tougen Gokurakujin\"", "align": "l"},
+         {"box": [39, 32, 162, 33], "text": "\"Peach Garden Paradise\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -287,7 +287,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 101, 19], "text": "Combo No. 24", "align": "l"},
-         {"box": [39, 32, 146, 33], "text": "\"Kouryuu Bosatsujin\"", "align": "l"},
+         {"box": [39, 32, 154, 33], "text": "\"Kouryuu Bodhisattva\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -297,7 +297,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 101, 19], "text": "Combo No. 25", "align": "l"},
-         {"box": [39, 32, 138, 33], "text": "\"M. Big Bang Attack\"", "align": "l"},
+         {"box": [39, 32, 130, 33], "text": "\"Mexican Big Bang\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -307,7 +307,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 101, 19], "text": "Combo No. 26", "align": "l"},
-         {"box": [39, 32, 149, 33], "text": "\"Souryuu Rasenkyaku\"", "align": "l"},
+         {"box": [39, 32, 141, 33], "text": "\"Twin Dragon Spiral\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -327,7 +327,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 101, 19], "text": "Combo No. 28", "align": "l"},
-         {"box": [39, 32, 223, 33], "text": "\"Onmyou Reifujutsu: Juuni Shinshou\"", "align": "l"},
+         {"box": [39, 32, 153, 33], "text": "\"12 Heavenly Generals\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -337,7 +337,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 101, 19], "text": "Combo No. 29", "align": "l"},
-         {"box": [39, 32, 134, 33], "text": "\"Rokubou Mahoujin\"", "align": "l"},
+         {"box": [39, 32, 157, 33], "text": "\"Hexagram Magic Circle\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -347,7 +347,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 100, 19], "text": "Combo No. 30", "align": "l"},
-         {"box": [39, 32, 118, 33], "text": "\"Shunrai no Mai\"", "align": "l"},
+         {"box": [39, 32, 156, 33], "text": "\"Spring Thunder Dance\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -357,7 +357,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 99, 19], "text": "Combo No. 31", "align": "l"},
-         {"box": [39, 32, 157, 33], "text": "\"Shiryuu Reikou Houjin\"", "align": "l"},
+         {"box": [39, 32, 145, 33], "text": "\"Purple Dragon Dawn\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -367,7 +367,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 101, 19], "text": "Combo No. 32", "align": "l"},
-         {"box": [39, 32, 126, 33], "text": "\"Jugon Koureijin\"", "align": "l"},
+         {"box": [39, 32, 143, 33], "text": "\"Spell Seance Circle\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -377,7 +377,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 101, 19], "text": "Combo No. 33", "align": "l"},
-         {"box": [39, 32, 132, 33], "text": "\"Honoo no Tsurugi\"", "align": "l"},
+         {"box": [39, 32, 116, 33], "text": "\"Flaming Sword\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -387,7 +387,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 101, 19], "text": "Combo No. 34", "align": "l"},
-         {"box": [39, 32, 112, 33], "text": "\"Yomi Meifujin\"", "align": "l"},
+         {"box": [39, 32, 141, 33], "text": "\"Yomi Maze Talisman\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -407,7 +407,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 101, 19], "text": "Combo No. 36", "align": "l"},
-         {"box": [39, 32, 133, 33], "text": "\"Big Bang Attack I\"", "align": "l"},
+         {"box": [39, 32, 149, 33], "text": "\"Big Bang Attack Intl\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},
@@ -417,7 +417,7 @@
        "0": [
          {"box": [33, 12, 237, 51], "text": ""},
          {"box": [39, 18, 101, 19], "text": "Combo No. 37", "align": "l"},
-         {"box": [39, 32, 143, 33], "text": "\"Rouou Yuuka Houjin\"", "align": "l"},
+         {"box": [39, 32, 150, 33], "text": "\"Friendship Blossoms\"", "align": "l"},
          {"box": [39, 46, 198, 47], "text": "Activation conditions learned!", "align": "l"}
        ]
      }},

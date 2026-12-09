@@ -12,8 +12,7 @@
   "desc": "An uchigatana with a blade about 2 shaku (60 cm) long. No one knows who forged it or who wielded it."
  },
  "003": {
-  "name": "Yamato no Kami Yasusada",
-  "short": "Yamato Yasusada",
+  "name": "Yamato Yasusada",
   "desc": "Forged by the Edo-period smith Yasusada. The beloved sword of Okita Souji of the Shinsengumi."
  },
  "004": {
@@ -56,7 +55,7 @@
   "desc": "A cursed sword said to bring ruin on the Tokugawa. Loyalist rebels out to topple the shogunate prized it."
  },
  "013": {
-  "name": "Kutune Shirka",
+  "name": "Kutuneshirka",
   "desc": "A spirit sword with a blade like a frozen lake, sung of in the Ainu epic songs, the yukar."
  },
  "014": {
@@ -65,12 +64,11 @@
   "desc": "A sword presented by Silla, recorded in the Nihon Shoki. Its blade bears an inscription that wards off evil."
  },
  "015": {
-  "name": "Fusehime's Katana",
-  "short": "Fusehime Katana",
+  "name": "Fusehime Katana",
   "desc": "From the Hakkenden: a katana holding the power of <Justice>, one of the eight spirit beads of Fusehime, Satomi Yoshizane's daughter."
  },
  "016": {
-  "name": "Ame no Murakumo",
+  "name": "Murakumo",
   "desc": "The spirit sword Susanoo took from the body of Yamata no Orochi after slaying it."
  },
  "017": {
@@ -99,7 +97,7 @@
   "desc": "A vermilion-lacquered bow said to be a form taken by Oomononushi, the god of Mount Miwa."
  },
  "023": {
-  "name": "Hangaku's Bow",
+  "name": "Hangaku Bow",
   "desc": "The mighty bow of Hangaku, a woman warrior and aunt of Jou Kotarou Sukemori, a powerful clan lord of Echigo."
  },
  "024": {
@@ -107,11 +105,11 @@
   "desc": "Made to symbolize man as the sacred and woman as the impure. It charms its target."
  },
  "025": {
-  "name": "Yoichi's Bow",
+  "name": "Yoichi Bow",
   "desc": "Bow of Genji archer Nasu no Yoichi. At the Battle of Yashima, on a Heike challenge, he shot a fan off a boat."
  },
  "026": {
-  "name": "Hua Rong's Bow",
+  "name": "Hua Rong Bow",
   "desc": "The bow of Hua Rong, called Little Li Guang, of Liangshan Marsh."
  },
  "027": {
@@ -119,7 +117,7 @@
   "desc": "The spirit bow Hoori (Yamasachihiko) lent his older brother Hoderi, also called Umisachihiko."
  },
  "028": {
-  "name": "Fusehime's Bow",
+  "name": "Fusehime Bow",
   "desc": "From the Hakkenden: a bow holding the power of <Brotherhood>, one of the eight spirit beads of Fusehime, Satomi Yoshizane's daughter."
  },
  "029": {
@@ -136,12 +134,11 @@
   "desc": "A lavish sword the Ming emperors granted to commanders leading armies on campaign. It is beautifully decorated."
  },
  "032": {
-  "name": "Guan Sheng's Blade",
-  "short": "Guan Sheng Blade",
+  "name": "Guan Sheng Blade",
   "desc": "The crescent-moon glaive of Guan Sheng the Great Blade, a fierce Liangshan general descended from Guan Yu."
  },
  "033": {
-  "name": "Wu Zixu's Sword",
+  "name": "Wu Zixu Sword",
   "desc": "A sword cursed by Wu Zixu, who served the state of Wu and was driven to suicide for a crime he did not commit."
  },
  "034": {
@@ -153,7 +150,7 @@
   "desc": "The blade of the hero god Erlang Shen. Its tip splits in three, so it is also called the three-pointed blade."
  },
  "036": {
-  "name": "Fusehime's Tachi",
+  "name": "Fusehime Tachi",
   "desc": "From the Hakkenden: a tachi holding the power of <Courtesy>, one of the eight spirit beads of Fusehime, Satomi Yoshizane's daughter."
  },
  "037": {
@@ -169,7 +166,7 @@
   "desc": "One of the treasures of Golden Horn and Silver Horn in Journey to the West. The Big Dipper is carved on its hilt."
  },
  "040": {
-  "name": "White-Hafted Naginata",
+  "name": "White-Haft Naginata",
   "short": "White Naginata",
   "desc": "A naginata with a white haft carved from oak."
  },
@@ -199,8 +196,7 @@
   "desc": "A naginata whose carved oak haft is wrapped in a spiral of thin iron strips. It is somewhat heavy."
  },
  "047": {
-  "name": "Lord Guan's Glaive",
-  "short": "Lord Guan Glaive",
+  "name": "Lord Guan Glaive",
   "desc": "A glaive said to have been used in battle by Guan Yu of Three Kingdoms fame."
  },
  "048": {
@@ -220,12 +216,11 @@
   "desc": "A spear of the Houzouin school, an Edo-period style of spearmanship. Also called a crescent cross spear."
  },
  "052": {
-  "name": "Akou Ronin's Spear",
-  "short": "Akou Ronin Spear",
+  "name": "Akou Ronin Spear",
   "desc": "Used by Hazama Shinroku of the Akou ronin in the raid, then offered to Tsukiji Gobou. A loyal retainer's soul dwells in it."
  },
  "053": {
-  "name": "Gen'emon's Spear",
+  "name": "Gen'emon Spear",
   "desc": "Amano Gen'emon's oomi-yari, its head over 70 cm long. It dealt Oda Nobunaga a mortal wound at Honnouji."
  },
  "054": {
@@ -233,8 +228,7 @@
   "desc": "Given to Ashikaga Yoshiaki by Emperor Oogimachi in the Muromachi period. It later passed to Nobunaga and Hideyoshi."
  },
  "055": {
-  "name": "Kamiizumi's Spear",
-  "short": "Kamiizumi Spear",
+  "name": "Kamiizumi Spear",
   "desc": "The spear of master swordsman Kamiizumi Nobutsuna, vassal of Nagano Narimasa, called the First Spear of Kouzuke."
  },
  "056": {
@@ -246,7 +240,7 @@
   "desc": "The spear legendary knight Saint George, patron of England, used to slay a dragon."
  },
  "058": {
-  "name": "Bishamonten's Spear",
+  "name": "Bishamonten Spear",
   "short": "Bishamon Spear",
   "desc": "A spirit spear holding the power of Bishamonten, the war god of the Seven Lucky Gods."
  },
@@ -259,8 +253,7 @@
   "desc": "A large knife said to have belonged to Jack the Ripper. The blood on its blade never washes off."
  },
  "061": {
-  "name": "Lionheart's Sword",
-  "short": "Lionheart Sword",
+  "name": "Lionheart Sword",
   "desc": "A sword said to have been wielded by Richard I of England, the Lionheart."
  },
  "062": {
@@ -280,7 +273,7 @@
   "desc": "A famed sword said to have been used by Cu Chulainn, the Irish hero raised by four sages."
  },
  "066": {
-  "name": "Fusehime's Sword",
+  "name": "Fusehime Sword",
   "desc": "From the Hakkenden: a sword holding the power of <Loyalty>, one of the eight spirit beads of Fusehime, Satomi Yoshizane's daughter."
  },
  "067": {
@@ -341,8 +334,7 @@
   "desc": "A crimson whip covered all over in thorns like a briar."
  },
  "081": {
-  "name": "Ichiganbou's Whip",
-  "short": "Ichiganbou Whip",
+  "name": "Ichiganbou Whip",
   "desc": "Long whip of Shiba Ichiganbou, one of the Ashina band led by Ashina Douhaku."
  },
  "082": {
@@ -466,7 +458,7 @@
   "desc": "The gun of Sir Francis Drake, England's pirate lord."
  },
  "111": {
-  "name": "Six Realms",
+  "name": "Rikudou Rinne",
   "desc": "A repeating gun made in the Edo period. It fires while spinning its six barrels."
  },
  "112": {
@@ -590,7 +582,7 @@
   "desc": "A wooden bat named Wonderboy, cut from a lightning-struck tree and swung by a legendary slugger."
  },
  "142": {
-  "name": "Plastic Bat",
+  "name": "Toy Bat",
   "desc": "A hollow plastic bat that comes in all sorts of colors."
  },
  "143": {
@@ -602,8 +594,7 @@
   "desc": "A bat about 7-8 cm longer than a normal one. Extends range by one square."
  },
  "145": {
-  "name": "Hero Training Bat",
-  "short": "Hero Trainer Bat",
+  "name": "Hero-Maker Bat",
   "desc": "The bat Takeshi Kurenai's father gave him for his birthday."
  },
  "146": {
@@ -611,8 +602,7 @@
   "desc": "A bat thought to have belonged to a famous boy baseball prodigy. Soaked in the blood and sweat of all who aim to be true stars."
  },
  "147": {
-  "name": "Kurosaki Store Bat",
-  "short": "Kurosaki Bat",
+  "name": "Kurosaki Bat",
   "desc": "A bat bought at Kurosaki Store, a sporting goods shop in Nerima. For some reason it bears the owner's autograph."
  },
  "148": {
@@ -624,16 +614,15 @@
   "desc": "Legendary shoes said to have been worn by a once-in-a-generation genius player."
  },
  "150": {
-  "name": "Kurosaki Store Shoes",
-  "short": "Kurosaki Shoes",
+  "name": "Kurosaki Shoes",
   "desc": "Kurosaki Store's own original shoes."
  },
  "151": {
-  "name": "Nike's Shoes",
+  "name": "Nike Shoes",
   "desc": "Brand-name shoes with Air inside."
  },
  "152": {
-  "name": "Fusehime's Shoes",
+  "name": "Fusehime Shoes",
   "desc": "Shoes holding the power of <Filial Piety>, one of the eight spirit beads of Fusehime, daughter of Satomi Yoshizane in the Hakkenden."
  },
  "153": {
@@ -649,7 +638,7 @@
   "desc": "Amazing shoes that draw out the wearer's full potential and make every shot a sure goal."
  },
  "156": {
-  "name": "Hermes's Shoes",
+  "name": "Hermes Shoes",
   "desc": "The winged shoes the messenger god Hermes gave Perseus when he set out to slay Medusa."
  },
  "157": {
@@ -693,8 +682,7 @@
   "desc": "A smooth, light ribbon made of silk."
  },
  "167": {
-  "name": "Kurosaki Store Ribbon",
-  "short": "Kurosaki Ribbon",
+  "name": "Kurosaki Ribbon",
   "desc": "A ribbon bought at Kurosaki Store, a sporting goods shop in Nerima. Its selling points: light! fast! cheap!"
  },
  "168": {
@@ -730,11 +718,11 @@
   "desc": "A black belt embroidered with Fuurinkazan (Wind, Forest, Fire, Mountain), worn by Takeda Shingen in the Warring States era."
  },
  "176": {
-  "name": "Fusehime's Belt",
+  "name": "Fusehime Belt",
   "desc": "A belt holding the power of <Faith>, one of the eight spirit beads of Fusehime, daughter of Satomi Yoshizane in the Hakkenden."
  },
  "177": {
-  "name": "Ame-no-Tajikarao",
+  "name": "Tajikarao",
   "desc": "A belt holding the spirit of Ame-no-Tajikarao, who in the Kojiki pulled Amaterasu back out of the Heavenly Rock Cave."
  },
  "178": {
@@ -758,7 +746,7 @@
   "desc": "A belt made of the rope Omizunu used to haul islands in from other lands and enlarge his country."
  },
  "183": {
-  "name": "Angel's Uniform",
+  "name": "Angel Uniform",
   "desc": "A uniform said to be made of holy cloth baptized by the seraphim, angels of love. Grants Blessing."
  },
  "184": {
@@ -770,7 +758,7 @@
   "desc": "The legendary uniform said to have been worn by the peerless nurse called the Angel of the Crimea."
  },
  "186": {
-  "name": "Nurse's Uniform",
+  "name": "Nurse Uniform",
   "desc": "A perfectly ordinary nurse's uniform, issued at Sakuragaoka Central Hospital."
  },
  "187": {
@@ -778,8 +766,7 @@
   "desc": "A luxurious uniform made of finely woven lace."
  },
  "188": {
-  "name": "Fusehime's Uniform",
-  "short": "Fusehime Uniform",
+  "name": "Fusehime Uniform",
   "desc": "A uniform holding the power of <Benevolence>, one of the eight spirit beads of Fusehime, daughter of Satomi Yoshizane in the Hakkenden."
  },
  "189": {
@@ -797,8 +784,7 @@
   "desc": "Made from the kimono sleeve of Ototachibana-hime, who threw herself into the sea for her husband Yamato Takeru."
  },
  "192": {
-  "name": "Madonna's Uniform",
-  "short": "Madonna Uniform",
+  "name": "Madonna Uniform",
   "desc": "A uniform said to be made from the white robe of the Virgin Mary, called the Queen of Angels."
  },
  "193": {
@@ -838,8 +824,7 @@
   "desc": "A ring set with a beautiful deep green stone loved by Cleopatra. Reflects petrification."
  },
  "202": {
-  "name": "Lapis Lazuli Ring",
-  "short": "Lapis Ring",
+  "name": "Lapis Ring",
   "desc": "A ring set with a deep blue stone of lazurite that Kuukai used as a charm. Raises critical rate."
  },
  "203": {
@@ -855,11 +840,11 @@
   "desc": "A ring set with a beautiful deep violet stone said to protect love. Reflects charm and confusion."
  },
  "206": {
-  "name": "Hawk's Eye Ring",
+  "name": "Hawkeye Ring",
   "desc": "A ring set with an indigo stone that shows a pattern under light. Extends the range of all techniques."
  },
  "207": {
-  "name": "Fusehime's Ring",
+  "name": "Fusehime Ring",
   "desc": "A ring holding the power of <Wisdom>, one of the eight spirit beads of Fusehime, daughter of Satomi Yoshizane in the Hakkenden."
  },
  "208": {
@@ -942,8 +927,7 @@
   "desc": "Holds the power of the star spirit that rules over weapons. Reduces damage taken."
  },
  "227": {
-  "name": "Yasakani no Magatama",
-  "short": "Yasakani Jewel",
+  "name": "Yasakani Jewel",
   "desc": "One of the Three Sacred Treasures, the seal of the throne. Nullifies fire, water, freeze, lightning, darkness, disable."
  },
  "228": {
@@ -976,7 +960,7 @@
   "desc": "Sayaka Maizono's single, a million-seller in its first week. Her voice soothes the heart."
  },
  "235": {
-  "name": "Sayaka Snapshot",
+  "name": "Sayaka Photo",
   "desc": "A candid photo of Sayaka in everyday life, showing off her adorable smile."
  },
  "236": {
@@ -1001,13 +985,11 @@
   "desc": "Sacred stones shaped like male and female genitals, recorded in the Unkonshi. Nullifies charm."
  },
  "241": {
-  "name": "Soul Recall Talisman",
-  "short": "Soul-Call Charm",
+  "name": "Hangon Charm",
   "desc": "Bears a soul-calling spell. It calls a dead soul back to this world, then vanishes. Restores a little HP on revival."
  },
  "242": {
-  "name": "Celestial Master Talisman",
-  "short": "Celestial Charm",
+  "name": "Tianshi Charm",
   "desc": "Shows Zhang Daoling, founder of the Five Pecks of Rice. Wards off the five poisons. Nullifies poison."
  },
  "243": {
@@ -1016,8 +998,7 @@
   "desc": "A two-wheeled cart whose central figure always points the way. Knocks back enemies you hit."
  },
  "244": {
-  "name": "Bagua Immortal Robe",
-  "short": "Bagua Robe",
+  "name": "Bagua Robe",
   "desc": "Chi Jingzi wore this treasure to break Yao Tianjun's Ten Absolute Arrays in Fengshen Yanyi. Nullifies foes' light, lightning."
  },
  "245": {
@@ -1029,7 +1010,7 @@
   "desc": "A jade mask worn by a noble buried in Mexico's Temple of the Inscriptions. Nullifies petrify."
  },
  "247": {
-  "name": "Skull of Doom",
+  "name": "Doom Skull",
   "desc": "A skull of pure crystal dug up from ancient Maya temple ruins. Nullifies drain and light."
  },
  "248": {
@@ -1049,7 +1030,7 @@
   "desc": "An occult grimoire by the mad Arab Abdul Alhazred. Its original title: Kitab al-Azif. Reflects light."
  },
  "252": {
-  "name": "Maiden's Mirror",
+  "name": "Maiden Mirror",
   "desc": "King Zein of Basra's heart-revealing mirror, a gift from an old man. Reflects charm, confusion, sleep, paralysis."
  },
  "253": {
@@ -1082,8 +1063,7 @@
   "desc": "108 beads for chanting. The mother bead stands for Amida, the cord for Kannon. Nullifies ki."
  },
  "260": {
-  "name": "Deity-Beast Mirror",
-  "short": "God-Beast Mirror",
+  "name": "Shinjuukyou",
   "desc": "A mirror of Yamatai cast from a shared mold, carved with gods and sacred beasts. Reflects confusion and charm."
  },
  "261": {
@@ -1091,7 +1071,7 @@
   "desc": "A book of prophecy in verse written by Nostradamus. Greatly raises Spirit."
  },
  "262": {
-  "name": "Naughty Magazine",
+  "name": "Smut Mag",
   "desc": "A delightfully shady magazine from a bookshop in Kabukicho, Shinjuku. Raises Spirit."
  },
  "263": {
@@ -1100,13 +1080,11 @@
   "desc": "A treasure owned by Yang Sen in Fengshen Yanyi. Your skills hit the enemy's whole body."
  },
  "264": {
-  "name": "Womb Realm Mandala",
-  "short": "Womb Mandala",
+  "name": "Womb Mandala",
   "desc": "Shows how Buddha's compassion bears the fruit of enlightenment. Nullifies darkness and grants Blessing."
  },
  "265": {
-  "name": "Diamond Realm Mandala",
-  "short": "Diamond Mandala",
+  "name": "Diamond Mandala",
   "desc": "Shows how the human heart reaches the Buddha. Nullifies foes' darkness and curse."
  },
  "266": {
@@ -1138,7 +1116,7 @@
   "desc": "A popular weekly bought at a station kiosk. Nullifies sleep and charm."
  },
  "273": {
-  "name": "Robe of Feathers",
+  "name": "Hagoromo",
   "desc": "A shining robe of sheer silk worn by celestial maidens. Nullifies fire and lightning."
  },
  "274": {

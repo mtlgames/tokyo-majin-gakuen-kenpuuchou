@@ -412,7 +412,7 @@ Speaker tags as the Japanese tag names them.
 | 宿星 | Destiny Star |  |
 | 氣 | ki |  |
 | 陰陽師 | onmyouji |  |
-| 方陣技 | Combo |  |
+| 方陣技 | Combo | combo names = PS1 English (EVENT tech): unlock popups in full, skill menu shortened to 10 cells where needed (2026-12-09) |
 | 拳武館 | Kenbukan |  |
 | 神代高 | Kamishiro High |  |
 | 鎧扇寺 | Gaisenji | 鎧扇寺高 = Gaisenji High |
@@ -624,8 +624,8 @@ Speaker tags as the Japanese tag names them.
 | 飛水流 | the Hisui clan | Hisui-ryuu where a school name is needed |
 | 御神体 | sacred object |  |
 | 陰陽五行の大極 | the Great Pole of Yin-Yang | combo chant |
-| 呪言降霊陣 | Cursed Word Seance Circle | combo |
-| 六芒魔法陣 | Hexagram Magic Circle | combo |
+| 呪言降霊陣 | Spell Seance Circle | combo (PS1 name) |
+| 六芒魔法陣 | Hexagram Magic Circle | combo; skill menu "Hexagram Circle" (10-cell field) |
 | 黒帝水龍印 / 赤帝火龍符 | Black Emperor Water Dragon Seal / Red Emperor Fire Dragon Charm | combo |
 | エロイムエッサイム | Eloim Essaim |  |
 | 火之迦具土 | Kagutsuchi |  |

@@ -1,5 +1,5 @@
 {
-  "screen": "Unlock dialog 019/003 (警告 + 講堂で閲覧できる画像が追加されました。). Quiz grade stamps 007/011/015 (不可 可 優) are brush seals, not redrawn.",
+  "screen": "Unlock dialog 019/003 (警告 + 講堂で閲覧できる画像が追加されました。). Quiz grade stamps 007/011/015 (不可 可 優) are brush seals, redrawn F / C / A by tools/seals.py.",
   "files": [
     {"ncer": "0/19/3", "ncgr": "0/19/4", "nclr": "0/19/5",
      "style": {"ink": 1, "shadow": 15, "bold": false, "erase": [1, 15]},

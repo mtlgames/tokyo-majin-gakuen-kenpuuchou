@@ -655,32 +655,36 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Battle prep + prologue battle playtest 2026-10-25:** checklist in docs/bugs.md (techniques incl. enemy ones,
   equipment texts, config, save cards, s004 post-battle scene). s004 English is Claude's: review.
 - **Open bugs:**
-  - the turn counter reads "1 Turn"
   - status panel: fixed by namehack `panel_name` ("Tatsuma Hiyuu", long names given alone; `prep` 2026-11-15).
     Party cards fixed 2026-10-24: name texts 8 px left (popups.py), second name column moved to 9
     (namehack.CARD_FMT); an expanded marker no longer pushes the next card's name onto its Lv icon (conv_hook).
     Names over 8 letters still reach the Lv icon.
   - pair codes stored in saves (birthplace name at SAVE+0x3416) still move when scenario text adds pairs earlier on
 - **Waiting on the user:**
-  - Push: github.com/mtlgames/tokyo-majin-gakuen-kenpuuchou is not visible to the active gh account (nathantonsoniq);
-    commits since 2a44eab are local. Run `gh auth switch -u minhnhattonthat` (or `! git push origin main`).
-  - Opening-movie staff credits (監督 今井… in vertical red over the dragon art) are burned into the Mobiclip videos
-    majin_kenpuu.mods / majin_oboro.mods (the only video files); no Mobiclip encoder is available, so they stay
-    Japanese despite D8. Default: waive them in the flow gate as native video.
+  - Movie credits (D27: translate). majin_kenpuu.mods (2306 frames, 15 fps) is the PS1 MAJINOP video: credit cards
+    at frames 840-887 Director, 982-1027, 1053-1112, 1138-1182, 1252-1290, 1543-1592, 1637-1677, 1739-1788 Music,
+    logo 2075-2232, Produced by ~2251-2305 (PS1 fmv.json cards map x0.8). majin_oboro.mods (3998): company credits
+    60-210, narration 300-900, 4 name captions 2535-3385, kanji montage, logo 3885-. Decode: ffmpeg mobiclip ->
+    yuv420p (YCgCo) -> work/mods/yuv2png.py. Encoder: mobipeg (github.com/quatric/mobipeg, downloaded to
+    work/mods/dl/mobipeg/); running it needs the user's OK. Untested: output playing in the game's SDK 1.0.2 player.
+    Fallback: patch the VRAM framebuffer after decode (~0x0205961C, display mode 2: no BG/OBJ overlay possible).
+  - Synopsis (sideways English): screenshot work/qa/scenes/synopsis/final.png sent to the user for review.
   - Chat replies (free-time talks) are 3 rows of 21 cells and longer freezes the game: 189 PS1 replies must be
     condensed (the only place the PS1 English gets cut). Default: condense.
-  - Synopsis reads sideways in English (vertical drawing); default: leave it until a horizontal hack is tried.
   - Chapter titles and transition-screen verses (script/bgtext.json) are Claude's translations: review.
-  - Item cards (script/en/items.json, 283): review. Unsure: 孔雀/祝福/金剛/羅刹 status names (Peacock, Blessing, Adamant,
-    Rasetsu), 伏姫 = Fusehime, 白衣 = Uniform, 足甲 = Greaves, readings guessed for 172 越後呪歌, 182 意美豆怒, 211 大羅仙,
-    045 亀次, 048 舎人鬼武; 261 創世記 = Genesis but describes Nostradamus (as in the Japanese). Shop/equip screens
-    are now reachable (scenes `shop`, `equip`): check them there.
-  - Activity chips: the schedule-screen chips only fit 2 letters (Cb / St / Re / Py / Tk). Icons, or leave them Japanese?
-  - Quiz grade seals 不可 / 可 / 優: brush calligraphy. Draw a big F / C / A?
+  - **Names: done per D26 (2026-12-09, follow the PS1 repo; uncommitted, not built yet).** Items 50 names, goods 15
+    names + 13 newspaper headlines, 37 combo popups (gfx/e_popups.json) + 25 skill-menu combo names (9 shortened to
+    10 cells: "Demon-Subdue Form." etc.), music-player names (combos, genin), 傑作 Masterwork, 呪言降霊陣 Spell Seance
+    Circle (combo.json 1290 + glossary), side-story cards (bgtext: Hour of the Dragon / Moonlight and Rain / Flower
+    Under the Moon / Unlucky Day, from the PS1 Oboro repo; the 0/12 menu cells keep the short labels), staff roll
+    "Music: Takashi Nitta". Status names, 伏姫, 白衣, 足甲, the guessed readings and the four unit names already matched
+    the PS1. Kept: goods 078 Sage's Stone / 277 Philosopher's Stone (PS1 swaps them; Philosopher's Stone does not fit the
+    goods list), Holy W. / Yatagarasu Plume / Sea-Calm Pearl / Thunder God Orb / Grab Bag X (PS1 forms too wide),
+    Magami News #N (PS1 ITEM uses #N too), 44 staff names (NDS-port staff, no PS1 counterpart; full names do not fit
+    the OBJ cells). Rebuild + check shop/equip/combo popups (`scenes.py shop equip`) and an Oboro card.
+    Open: skills.json names (152 techniques romanized per D4, PS1 uses English): ask the user.
+  - Done 2026-12-09 (D27): chips Cl St Re Pl Ta, quiz seals F / C / A (seen as cells only, not in game), turn
+    counter "Turn 1" (seen in game, work/qa/scenes/turn2/final.png).
   - Newspaper CG (s204, s060: the "document picture" is the same one) and the s022 street map: done per D23
     (masthead + caption, SUMIDA; body print and place labels stay art). Re-run vqa on s204-01 / s060-10 / s060-30.
-  - Names to review: the 37 combo names and the side-story titles (romanized or rendered by agents); the shop tabs fit
-    only ~5 letters ("Kyou."); 45 staff-roll names are shortened to an initial plus family name.
-  - 方陣技 is "Combo"; it should go into the glossary.
-  - Goods (script/en/goods.json) and unit names (script/en/units.json, incl. enemies and youkai): review. Unsure:
-    劉弦月 = Ryuu Shenyue (from the ｼｪﾝﾕｴ reading), 渦王須 = Kaosu, 鳧蹊 = Fukei, 馬絆 = Bahan, newspaper headlines.
+  - The shop tabs fit only ~5 letters ("Kyou.").

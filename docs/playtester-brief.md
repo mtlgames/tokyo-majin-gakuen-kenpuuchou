@@ -91,6 +91,6 @@ Controls and screens learned (which button confirms, how to end a turn), for the
   load must be a tap on a real button, or the shot stays grey. A grey shot is not a bug: `--back 1` and redo the step
   starting with a tap on the button you want.
 - Known, don't report: chapter title art on the load slot (第壱話 転校生); status-panel 射界/耐性 labels and 強/弱 icons,
-  terrain names, battle victory/defeat titles (still Japanese art, scheduled); turn counter "1 Turn"; status panel
+  terrain names, battle victory/defeat titles (still Japanese art, scheduled); status panel
   shows surname first; names over 8 letters reach the Lv icon on party cards.
 - Name order in dialogue: given name first (Tatsuma Hiyuu). Romaji honorifics (-kun, -san, -sensei) are intended.

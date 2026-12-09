@@ -682,7 +682,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     goods list), Holy W. / Yatagarasu Plume / Sea-Calm Pearl / Thunder God Orb / Grab Bag X (PS1 forms too wide),
     Magami News #N (PS1 ITEM uses #N too), 44 staff names (NDS-port staff, no PS1 counterpart; full names do not fit
     the OBJ cells). Rebuild + check shop/equip/combo popups (`scenes.py shop equip`) and an Oboro card.
-    Open: skills.json names (152 techniques romanized per D4, PS1 uses English): ask the user.
+  - **Technique names: done per D28 (2026-12-09, user: "switch tech name to ps1 english"; uncommitted, not built
+    yet).** skills.json 159 menu names + 124 `others` (battle ribbon / enemy techniques) + 4 descriptions, 78 Oboro
+    voice subtitles (music.json), encyclopedia 活勁 = Huojin. 19 menu names shortened to 10 cells (list in D28).
+    Scenario dialogue already matched (D24). Still romanized, no PS1 counterpart: Suiroukaku, Zanyoushi, Fuujin
+    Messatsushou, Karatake Wari, Ekifu, Battou: Shiranui; too-long combos kept: Yasha Hiten no Ne, Bigen no Ne,
+    Juuou Metsujin. Rebuild + look at a status-screen Skills tab and a battle ribbon.
   - Done 2026-12-09 (D27): chips Cl St Re Pl Ta, quiz seals F / C / A (seen as cells only, not in game), turn
     counter "Turn 1" (seen in game, work/qa/scenes/turn2/final.png).
   - Newspaper CG (s204, s060: the "document picture" is the same one) and the s022 street map: done per D23

@@ -5,7 +5,7 @@ tools/validate.py and tools/build.py read the Speakers table (first two columns)
 
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
 
-- Anime-fansub style (user ruling 2026-10-20): keep address terms as romaji: nee-chan, onee-san, onii-chan, -chan, Senpai, sensei, honorifics on nicknames (転校生クン = Transfer-kun); family nouns stay English (お姉さんか妹 = older or younger sister). Keep Japanese flavor: honorifics (-kun/-san/-senpai/-sensei), given name first (Tatsuma Hiyuu), anime romanization (Kyouichi, Daigo). Characters address each other as in Japanese (Misato is called by surname, Komaki by given name). Technique names romanized, English gloss when helpful. Speaker tags keep the name the Japanese tag uses.
+- Anime-fansub style (user ruling 2026-10-20): keep address terms as romaji: nee-chan, onee-san, onii-chan, -chan, Senpai, sensei, honorifics on nicknames (転校生クン = Transfer-kun); family nouns stay English (お姉さんか妹 = older or younger sister). Keep Japanese flavor: honorifics (-kun/-san/-senpai/-sensei), given name first (Tatsuma Hiyuu), anime romanization (Kyouichi, Daigo). Characters address each other as in Japanese (Misato is called by surname, Komaki by given name). Technique names: PS1 English (D28, 2026-12-09, replaces the romanized names of D4). Speaker tags keep the name the Japanese tag uses.
 - ネエちゃん / ネーちゃん / お姉ちゃん as a noun for women = "nee-chan(s)", same as the address (user ruling 2026-12-06 in the PS1 repo, its D35; replaces "babes"); オネェ様 = "onee-sama". Shared with both PS1 repos (D24).
 - Maria's laugh (user ruling 2026-12-09, D25): フフフ / フフフッ = "Fufufu", フフ = "Fufu", ウフフ = "Ufufu".
 
@@ -413,6 +413,7 @@ Speaker tags as the Japanese tag names them.
 | 氣 | ki |  |
 | 陰陽師 | onmyouji |  |
 | 方陣技 | Combo | combo names = PS1 English (EVENT tech): unlock popups in full, skill menu shortened to 10 cells where needed (2026-12-09) |
+| 技 (technique names) | PS1 English (D28) | match by Japanese in the PS1 repo's script/tm_ps1.json tech keys; glossary proper nouns stay (Kouryuu, Four Gods names, Hakkei, Kikei, Hisui, Kusanagi, Genjou); 奥義 = "Secret:", 秘拳 = "Secret Fist:", 剣掌 = "Sword Palm", 掌底・発剄 = "Palm Heel: Hakkei", 活剄 = "Huojin", 四神覚醒・X変 = "Four Gods: X", 鳴弦 = "Bowstring:", 式役 = "Familiar:", 式招来 = "Summon:"; skill menu 10 cells: prefix dropped or shortened where the PS1 name does not fit (D28 list); voice subtitles use the full name |
 | 拳武館 | Kenbukan |  |
 | 神代高 | Kamishiro High |  |
 | 鎧扇寺 | Gaisenji | 鎧扇寺高 = Gaisenji High |
@@ -467,7 +468,7 @@ Speaker tags as the Japanese tag names them.
 | 《塔》 | <Tower> |  |
 | 白蛾翁 | Hakuga-ou |  |
 | 須佐乃男命 | Susanoo-no-Mikoto | 熊野 = Kumano |
-| 諸手上段 | Morote Joudan / Two-Hand Overhead | technique list: Two-Hand Overhead (D26) |
+| 諸手上段 | Two-Hand Overhead | technique name (D28) |
 | 骨董屋 | antique shop | Kisaragi's |
 | 北区 | Kita Ward |  |
 | 鬼道五人衆 | Kidou Five | "the Kidou Five" |

@@ -30,7 +30,10 @@ def _triple(first):
 
 
 TRIPLE_ROWS = {'shi': _triple(_S), 'chi': _triple(_C)}
-TRIPLES = {}                  # 'shi'/'chi' -> code char, set by patch_pak
+TRIPLES = {}                  # 'shi'/'chi' -> code char, set by pin
+# Saves hold the picked entry's codes and the stat bonus memcmps them with the table, so these keep the codes
+# they had in build 213a824 (cp932 bytes; the letter pairs are pinned in font/name_pairs.json).
+PINNED = {'  ': '9d8c', 'shi': '9dd0', 'chi': '9dd3'}
 
 
 def units(name: str) -> list:
@@ -73,16 +76,20 @@ def table() -> bytes:
     return out
 
 
-def patch_pak(p):
-    """Writes the grid (its pairs are drawn at run time like all pairs); the triples get two free codes."""
-    import namehack
-    import pak
-    for pr in pairs():
-        glyphs.pair_code(pr)
-    used = set(glyphs.PAIRS.values()) | set(namehack.SCRATCH_CODES)
-    free = (c for c in glyphs.free_codes() if c not in used)
-    TRIPLES.update({k: next(free) for k in TRIPLE_ROWS})
+def pin():
+    """Claim the PINNED codes; call with namehack.pin_pairs, before any text takes a pair code."""
+    codes = {k: bytes.fromhex(v).decode('cp932') for k, v in PINNED.items()}
+    assert set(codes.values()) <= set(glyphs.free_codes()), 'a pinned birthplace code is no longer free'
+    assert not set(codes.values()) & set(glyphs.PAIRS.values()), 'a pinned birthplace code is taken'
+    glyphs.PAIRS['  '] = codes['  ']
+    TRIPLES.update({k: codes[k] for k in TRIPLE_ROWS})
     glyphs.TAKEN.update(TRIPLES.values())           # later pairs skip them
+
+
+def patch_pak(p):
+    """Writes the grid (its pairs are drawn at run time like all pairs)."""
+    import pak
+    assert TRIPLES, 'birthplace.pin not called'
     old = pak.read(p, GRID)
     assert old.count(b'\n') == 12, 'birthplace grid moved'
     pak.write(p, GRID, grid())

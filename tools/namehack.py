@@ -105,6 +105,7 @@ def pin_pairs():
     pinned = {k: chr(int(v, 16)) for k, v in json.loads(NAME_PAIRS.read_text('utf-8')).items()}
     assert not {ord(c) for c in pinned.values()} & glyphs.RESERVED, 'a pinned name pair is now a real glyph'
     glyphs.PAIRS.update(pinned)
+    birthplace.pin()
 
 
 def reserve_pairs() -> list:

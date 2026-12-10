@@ -27,4 +27,3 @@ arm9_0x02177DC4	number format
 arm9_0x02177DCC	number format
 arm9_0x02177DD4	number format
 arm9_0x021781C0	dashes
-synopsis*	not translated yet: waits on the vertical display question (docs/status.md, Waiting on the user); remove before phase 9

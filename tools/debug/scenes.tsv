@@ -8,7 +8,7 @@ schedule_menu	15	schedule -> Back: menu Schedule/Synopsis/Detour/Save/Load/Confi
 prep_menu	17	prep -> Back: menu Party/Synopsis/Save/Load/Config/Battle	30 -;6 t208,16;300 -
 story	15	schedule -> Continue starts step 16 (type 3 ch3): story script, Japanese (a direct jump to 16 goes black)	30 -;6 t208,16;200 -;6 t128,163;60 -;6 t128,163;120 -;6 a;120 -;6 a;600 -;6 t128,96;240 -;6 t128,96;300 -
 encyclopedia	15	story -> cloud icon (right of the yin-yang, dialogue touch menu): encyclopedia, kana tabs + index	30 -;6 t208,16;200 -;6 t128,163;60 -;6 t128,163;120 -;6 a;120 -;6 a;600 -;6 t128,96;240 -;6 t128,96;300 -;6 t205,45;60 -;6 t205,45;400 -;6 t40,60;60 -;6 t40,60;400 -
-synopsis	15	hub -> Synopsis: chapter synopsis (001), sideways English columns over art, then the whole page on both screens	30 -;6 t208,16;200 -;6 t128,68;60 -;6 t128,68;5400 -
+synopsis	15	hub -> Synopsis: chapter synopsis (001), horizontal English rows over art, then the whole page on both screens	30 -;6 t208,16;200 -;6 t128,68;60 -;6 t128,68;5400 -
 detour	15	hub -> Detour: 3 destination signboards (Japanese art)	30 -;6 t208,16;200 -;6 t128,87;60 -;6 t128,87;400 -
 save_menu	15	hub -> Save: save slots	30 -;6 t208,16;200 -;6 t128,106;60 -;6 t128,106;400 -
 load_menu	15	hub -> Load: load slots	30 -;6 t208,16;200 -;6 t128,125;60 -;6 t128,125;400 -

@@ -104,6 +104,40 @@ def patch(p, en: dict = None):
             recs = json.loads(f.read_text('utf-8'))
         if recs:
             pak.write(p, path, english(recs, *shape, parse(pak.read(p, path), *shape)))
+    horizontal_synopsis(p)
+
+
+SYN_FONT = (0, 26, 24)
+# Synopsis page code (relocatable ARM, loaded at 0x02198918): a loop over the 16 lines makes one text widget each,
+# vtable +0x120 sets the box (r3 = w, [sp] = h: 16 x 182), +0x124 the centre (x = 216 - 24 * (k % 8),
+# y = 98 + 256 * (k / 8): bottom screen from line 8).
+SYN_CODE, SYN_BASE = (0, 26, 22), 0x02198918
+SYN_PATCH = (   # (offset, original, English): rows 182 x 16, centre x 128, y = 14 + 24 * (k % 8) (+256)
+    (0x10C, 'mov r3, #0xb6', 'mov r3, #0x10'),
+    (0x128, 'sub r3, r3, #0xa6', 'add r3, r3, #0xa6'),
+    (0x138, 'rsb r2, r8, r8, lsl #15; add r2, r8, r2, lsl #2; mov r1, #0x20000; lsl r2, r2, #0xf; '
+            'lsl r3, sb, #0x14; ldr ip, [r6]; add r2, r2, #0xd8000; add r3, r3, #0x62000',
+            'add r2, r8, r8, lsl #1; mov r1, #0x20000; lsl r2, r2, #0xf; lsl r3, sb, #0x14; '
+            'ldr ip, [r6]; add r3, r3, r2; add r3, r3, #0xe000; mov r2, #0x80000'),
+)
+
+
+def horizontal_synopsis(p):
+    """Synopsis as horizontal rows (D20): clear the font's CGLP flags bit 0 (vertical; the find hook then draws
+    pairs upright) and lay the 16 line widgets out as rows instead of right-to-left columns."""
+    import struct
+    from namehack import asm
+    x = bytearray(pak.read(p, SYN_FONT))
+    c = struct.unpack_from('<I', x, 0x20)[0] - 8        # FINF -> CGLP data (block start + 8)
+    assert (x[c + 8], x[c + 9], x[c + 0xF]) == (12, 14, 1), 'synopsis font changed'
+    x[c + 0xF] = 0
+    pak.write(p, SYN_FONT, bytes(x))
+    code = bytearray(pak.read(p, SYN_CODE))
+    for off, old, new in SYN_PATCH:
+        a, b = asm(old, SYN_BASE + off), asm(new, SYN_BASE + off)
+        assert code[off:off + len(a)] == a and len(a) == len(b), f'synopsis code +{off:#x} changed'
+        code[off:off + len(b)] = b
+    pak.write(p, SYN_CODE, bytes(code))
 
 
 def extract(p):

@@ -4,6 +4,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01). Linear tour lin1 running **detached**
   (no worker console needed; next: as pages land, qa_gate init + vqa on lin pages; after lin1: relin, textcover).
+- **Phase 8 session 27 (2026-12-10): synopsis horizontal (D20 revised, owner: sideways hard to read).**
+  fixedtext.horizontal_synopsis: font (0,26,24) vertical flag cleared (find hook draws pairs upright) and the
+  page code (0,26,22) (ARM, loaded 0x02198918) patched: 16 line widgets 182 x 16, centre x 128, y 14 + 24k
+  (lines 8-15 bottom screen). Checked `scenes.py synopsis` (over art + full page). Bottom rows wipe in left to right.
 - **Phase 8 session 26 (2026-12-08): cross-version consistency (D24).** Same Japanese line -> same English in this
   repo, the PS1 Kenpuuchou and the PS1 Oboro Kitan: 952 conflicts (6+ kana/kanji, captions skipped) judged by 8 review
   agents, the winner written to all 3 (686 NDS / 598 PS1 / 92 Oboro lines). The 6 reviewer flags were fixed by hand

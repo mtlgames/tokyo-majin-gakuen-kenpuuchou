@@ -8,18 +8,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
   follow PS1; fix all bugs).** Done: birthplace '  '/shi/chi codes pinned (7046d35, saves keep their birthplace);
   prep-panel bug was already fixed (session 10), Lv-icon gap ok in every card (scans); s076/s104/s110 hangs were
   warp artifacts (lin5 reached each script's last line). `scenes.py --all --suffix _s28` (44 scenes) scanned by 4
-  agents. Japanese left in game, to do (PS1 English where it has one):
-  - battle terrain badge (2/4/3, bottom-right on a move-target tap: route in work/qa/scenes/terr3, f005760): 12
-    2-kanji cells have a 16-px text OBJ (x 40-55, cell bounds maxX 55 at NCER table +8): 砂地 Sand 木床 Wood 草地 Turf
-    鉄骨 Iron 石床 Slab 岩場 Rock 土砂 Dirt 瓦礫 Rubble(33 px > 32) 荒地 Wild 結界 Ward 毒沼 Toxic 溶岩 Lava (PS1 EXE).
-    Plan: redraw.py `widen`: text OBJ -> 32x16 on tiles appended to the NCGR (244 tiles, full), bounds maxX 71
-    (attr low byte = (maxX+5)//4); check in game where the cell lands and that nothing else breaks. Existing 8 cells
-    say No Go/Cement/Mats/Vinyl/Asphalt/Void/Tar (PS1: No Entry/Concrete/...).
-  - Oboro quiz part menu: highlighted row 第壱部 <陽> / 第弐部 <陰> (plain rows English): oboro_quiz_s28 f009300.
-  - Oboro map labels: shadow layer still Japanese (オカルト部 in the blink-off phase, blobs around "3-C"):
-    spiral_cave_s28 f009900, oboro_quiz_s28 f006300.
-  Layout leads (check vs `--orig` first): Oboro save card "Tatsuma Hiyuu" last u clipped (oboro_3c_s28 f002400);
-  "Staff Room" m clipped (oboro_* f006300); oboro_gallery f010500 names run together ("Tatsuma HiyuuHyougo",
+  agents. Fixed: battle terrain badge (953fb4b: 12 two-kanji names, PS1 Sand/Wood/Turf/Iron/Slab/Rock/Dirt/Rubble/
+  Wild/Ward/Toxic/Lava; redraw.py `widen` grows the 16-px OBJ to 32x16 on appended NCGR tiles, game right-aligns by
+  cell bounds; seen in game: work/qa/scenes/terr4/f005760 "-3AP Turf"; Rubble's 64x32 cell not seen in game; "No
+  Go"/"Cement" kept, PS1 "No Entry"/"Concrete" do not fit). Oboro quiz highlighted row (4fc1b63: the selected row
+  is font text from module 0/23/0 0x13f0/0x1408/0x1420, now in ui.json; checked oboro_quiz_q1 f009300).
+  Still to do:
+  - Oboro map labels: dark Japanese under the English OBJ labels (オカルト研 shows in the label's blink-off phase,
+    blobs left/right of "3-C"): spiral_cave_s28 f009900/f009600. Not in any PAK copy of 0/11/23 (searched
+    decompressed): most likely painted into the map BG image -> find the BG (0/11/000-009.bin or the hub folder) and
+    erase the shadow pixels (row-nearest fill), or paint English shadows.
+  Layout leads (check vs `--orig` first): save card "Tatsuma Hiyuu" 2 px past the card edge (oboro_3c_s28 f002400,
+  save_menu_s28 f003900; which namehack path prints it is unknown: panel_name PANEL_PX 86 is the battle panel);
+  "Staff Room" m tight (oboro_* f006300); oboro_gallery f010500 names run together ("Tatsuma HiyuuHyougo",
   "Sayaka,"); oboro_movie f006600 word cloud crowded ("Blood/line"); battle header "1Tatsuma Hiyuu" (battle_s28
   f004500); config "2 0frames" (oboro_settings f009900); Old School "0/ 1" (oldschool_deep f006600); BGM "1/43".
   Kept as art (D23/D29): logos, 魔人學園 wallpaper, 明日香學園 plaque, 完, luopan movie disc.

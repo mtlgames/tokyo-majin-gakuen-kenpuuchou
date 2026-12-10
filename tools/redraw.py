@@ -202,9 +202,51 @@ def _path(leaf: str) -> tuple:
     return tuple(int(x) for x in leaf.split('/'))
 
 
+def widen(p, f):
+    """f['widen'] = {"cells": [...], "x": 40, "wide": {"cell": maxX}}: each cell's 16x16 OBJ at x becomes 32x16 on
+    8 blank tiles appended to the NCGR (it has no spare tiles), and the cell's bounds (maxX, radius) grow to match.
+    A "wide" cell gets a 64x32 OBJ (32 tiles; no 16-tall shape is wider than 32) and the given maxX. For 16-px
+    name slots."""
+    import struct
+    import pak
+    w = f['widen']
+    d, g = bytearray(pak.read(p, _path(f['ncer']))), bytearray(pak.read(p, _path(f['ncgr'])))
+    ncer = nitro.NCER(bytes(d))
+    ncgr = nitro.NCGR(bytes(g))
+    assert ncgr.bpp == 4 and not ncgr.linear and ncer.mapping in (1, 2, 3), 'widen: 1D 4bpp tiles only'
+    unit = ncer.tile_unit(4)
+    base, es, oam = _ncer_table(d)
+    assert es == 16, 'widen: no cell bounds'
+    for c in w['cells']:
+        cnt, attr, off = struct.unpack_from('<HHI', d, base + c * es)
+        ks = [k for k, o in enumerate(ncer.cells[c]) if (o.x, o.w, o.h) == (w['x'], 16, 16)]
+        assert len(ks) == 1, f'widen: cell {c} has no single 16x16 OBJ at x {w["x"]}'
+        a = oam + off + 6 * ks[0]
+        a0, a1, a2 = struct.unpack_from('<HHH', d, a)
+        n = (len(g) - ncgr.off) // 32                    # tiles now; new ones go at the end
+        assert n % unit == 0
+        big = str(c) in w.get('wide', {})
+        g += bytes((32 if big else 8) * 32)
+        a0, a1 = (a0 & 0x3FFF) | 1 << 14, (a1 & 0x3FFF) | (3 if big else 2) << 14   # horizontal: 64x32 / 32x16
+        struct.pack_into('<HHH', d, a, a0, a1, (a2 & ~0x3FF) | n // unit)
+        maxx = w['wide'][str(c)] if big else w['x'] + 31
+        mx, _ = struct.unpack_from('<hh', d, base + c * es + 8)
+        assert attr & 0xFF == (mx + 5) // 4, f'widen: cell {c} radius rule'   # seen: maxX 55/63/71/79 -> 15/17/19/21
+        struct.pack_into('<HHI', d, base + c * es, cnt, (attr & ~0xFF) | (maxx + 5) // 4, off)
+        struct.pack_into('<h', d, base + c * es + 8, max(mx, maxx))
+    size = len(g) - ncgr.off
+    struct.pack_into('<I', g, 0x08, len(g))
+    struct.pack_into('<I', g, 0x14, len(g) - 0x10)
+    struct.pack_into('<I', g, 0x28, size)
+    pak.write(p, _path(f['ncer']), bytes(d))
+    pak.write(p, _path(f['ncgr']), bytes(g))
+
+
 def apply_spec(p, spec: dict):
     import pak
     for f in spec['files']:
+        if 'widen' in f:
+            widen(p, f)
         ncer = nitro.NCER(pak.read(p, _path(f['ncer'])))
         old = pak.read(p, _path(f['ncgr']))
         targets = [_path(f['ncgr'])]
@@ -321,10 +363,11 @@ def preview(spec_file: str, out: str, zoom: int = 3):
     for f in spec['files']:
         nclr = nitro.NCLR(pak.read(p, _path(f['nclr']))) if f.get('nclr') else None
         ncer, ncgr0 = before[f['ncer']]
+        ncer1 = nitro.NCER(pak.read(p, _path(f['ncer'])))     # widen changes OBJs
         ncgr1 = nitro.NCGR(pak.read(p, _path(f['ncgr'])))
         for c in range(len(ncer.cells)):           # every cell: shared tiles can change cells not in the spec
             a = nitro.render_cell(ncer.cells[c], ncer, ncgr0, nclr)[0]
-            b = nitro.render_cell(ncer.cells[c], ncer, ncgr1, nclr)[0]
+            b = nitro.render_cell(ncer1.cells[c], ncer1, ncgr1, nclr)[0]
             mark = '' if str(c) in f['cells'] else '  (not in spec: must be unchanged)'
             rows.append((f"{f['ncer']} #{c}{mark}", a, b))
     W = max(a.width for _, a, _ in rows) * zoom

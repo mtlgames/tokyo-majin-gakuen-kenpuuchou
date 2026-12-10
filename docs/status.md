@@ -4,6 +4,25 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01). Linear tour lin1 running **detached**
   (no worker console needed; next: as pages land, qa_gate init + vqa on lin pages; after lin1: relin, textcover).
+- **Phase 8 session 28 (2026-12-11): D29 (review items accepted; Japanese left -> verify, logos stay, rest
+  follow PS1; fix all bugs).** Done: birthplace '  '/shi/chi codes pinned (7046d35, saves keep their birthplace);
+  prep-panel bug was already fixed (session 10), Lv-icon gap ok in every card (scans); s076/s104/s110 hangs were
+  warp artifacts (lin5 reached each script's last line). `scenes.py --all --suffix _s28` (44 scenes) scanned by 4
+  agents. Japanese left in game, to do (PS1 English where it has one):
+  - battle terrain badge (2/4/3, bottom-right on a move-target tap: route in work/qa/scenes/terr3, f005760): 12
+    2-kanji cells have a 16-px text OBJ (x 40-55, cell bounds maxX 55 at NCER table +8): 砂地 Sand 木床 Wood 草地 Turf
+    鉄骨 Iron 石床 Slab 岩場 Rock 土砂 Dirt 瓦礫 Rubble(33 px > 32) 荒地 Wild 結界 Ward 毒沼 Toxic 溶岩 Lava (PS1 EXE).
+    Plan: redraw.py `widen`: text OBJ -> 32x16 on tiles appended to the NCGR (244 tiles, full), bounds maxX 71
+    (attr low byte = (maxX+5)//4); check in game where the cell lands and that nothing else breaks. Existing 8 cells
+    say No Go/Cement/Mats/Vinyl/Asphalt/Void/Tar (PS1: No Entry/Concrete/...).
+  - Oboro quiz part menu: highlighted row 第壱部 <陽> / 第弐部 <陰> (plain rows English): oboro_quiz_s28 f009300.
+  - Oboro map labels: shadow layer still Japanese (オカルト部 in the blink-off phase, blobs around "3-C"):
+    spiral_cave_s28 f009900, oboro_quiz_s28 f006300.
+  Layout leads (check vs `--orig` first): Oboro save card "Tatsuma Hiyuu" last u clipped (oboro_3c_s28 f002400);
+  "Staff Room" m clipped (oboro_* f006300); oboro_gallery f010500 names run together ("Tatsuma HiyuuHyougo",
+  "Sayaka,"); oboro_movie f006600 word cloud crowded ("Blood/line"); battle header "1Tatsuma Hiyuu" (battle_s28
+  f004500); config "2 0frames" (oboro_settings f009900); Old School "0/ 1" (oldschool_deep f006600); BGM "1/43".
+  Kept as art (D23/D29): logos, 魔人學園 wallpaper, 明日香學園 plaque, 完, luopan movie disc.
 - **Phase 8 session 27 (2026-12-10): synopsis horizontal (D20 revised, owner: sideways hard to read).**
   fixedtext.horizontal_synopsis: font (0,26,24) vertical flag cleared (find hook draws pairs upright) and the
   page code (0,26,22) (ARM, loaded 0x02198918) patched: 16 line widgets 182 x 16, centre x 128, y 14 + 24k

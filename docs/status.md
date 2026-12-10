@@ -13,11 +13,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   cell bounds; seen in game: work/qa/scenes/terr4/f005760 "-3AP Turf"; Rubble's 64x32 cell not seen in game; "No
   Go"/"Cement" kept, PS1 "No Entry"/"Concrete" do not fit). Oboro quiz highlighted row (4fc1b63: the selected row
   is font text from module 0/23/0 0x13f0/0x1408/0x1420, now in ui.json; checked oboro_quiz_q1 f009300).
-  Still to do:
-  - Oboro map labels: dark Japanese under the English OBJ labels (オカルト研 shows in the label's blink-off phase,
-    blobs left/right of "3-C"): spiral_cave_s28 f009900/f009600. Not in any PAK copy of 0/11/23 (searched
-    decompressed): most likely painted into the map BG image -> find the BG (0/11/000-009.bin or the hub folder) and
-    erase the shadow pixels (row-nearest fill), or paint English shadows.
+  Session 29: Oboro map label shadows fixed: the dark Japanese is painted into the hub photo 0/11/001 (tiles, map
+  006, palette 005 sepia / 003 blue; main BG1, tiles at VRAM 0x8000). bgtext.json maps item: `inpaint` boxes
+  (dark <= 60, grow 3, diffusion fill; map_pic now takes `pal`/`map` leaves and any map length). Seen in game:
+  oboro_hub_s29 f006300-f006900. Not touched: 0/11/002 + map 004 (same photo with the labels, mosaic-looking;
+  not seen shown) and the blue palette 003 (when it shows is unknown).
   Layout leads (check vs `--orig` first): save card "Tatsuma Hiyuu" 2 px past the card edge (oboro_3c_s28 f002400,
   save_menu_s28 f003900; which namehack path prints it is unknown: panel_name PANEL_PX 86 is the battle panel);
   "Staff Room" m tight (oboro_* f006300); oboro_gallery f010500 names run together ("Tatsuma HiyuuHyougo",

@@ -366,7 +366,11 @@
     {"box": [33, 120, 62, 143], "wipe": false, "lines": ["[Pl]"], "align": "c", "top": 120},
     {"box": [64, 120, 224, 143], "wipe": false, "lines": ["Go out and play.", "Mainly changes AP."], "top": 120},
     {"box": [33, 148, 62, 183], "wipe": false, "lines": ["[Ta]"], "align": "c", "top": 148},
-    {"box": [64, 148, 224, 183], "wipe": false, "lines": ["Talk with a character.", "Talking with the one you", "pick changes emotions."], "top": 148}]}
+    {"box": [64, 148, 224, 183], "wipe": false, "lines": ["Talk with a character.", "Talking with the one you", "pick changes emotions."], "top": 148}]},
+  {"dir": "0/11", "at": 1, "pal": 5, "map": 6, "room": 768, "ja": "Oboro Kitan hub school map (main BG1: tiles at VRAM 0x8000, map at 0, nothing after the tiles): dark shadows of the room labels (3-C 生物室 講堂 / オカルト研 職員室 / 音楽室 弓道場 旧校舎) painted into the photo under the label OBJs (0/11/24); the 朧綺譚 logo shadow stays (logo kept)", "boxes": [
+    {"box": [8, 6, 86, 64], "inpaint": 60, "grow": 3},
+    {"box": [162, 6, 242, 44], "inpaint": 60, "grow": 3},
+    {"box": [8, 122, 86, 190], "inpaint": 60, "grow": 3}]}
  ],
  "banners": {
   "_": "battle-start banner textures (2,15,k), tools/banners.py; left = place, right = victory goal (default right below). Lines <= 51 px in the plain pixel font",

@@ -1013,10 +1013,12 @@ GLYPH_WIDTHS = 0x02010654     # NNS_G2dFontGetCharWidthsFromIndex (font*, index)
 PANEL_NAME, SPRINTF = 0x02117D78, 0x02019F78
 PANEL_PX = 86                 # Japanese name area: level digit to the panel's right edge
 # Oboro Kitan character gallery (0x0214105C): the same sprintf, 3 name columns 80 px apart; 4 px gap kept.
+# "Tatsuma Hiyuu" draws 78 px (2 px from "Hyougo"), but 74 also cut "Hisui Kisaragi" and "Sayo Hirasaka":
+# px_of does not follow the drawn pair cells.
 GALLERY_NAME, GALLERY_PX = 0x0214105C, 76
 # Save list (0x0211A2F0): two 64 px labels, surname at x 4, given name at x 40 (x: 20.12 fixed at label +0xCC,
 # copied at +0x128 / +0x150). `slot_first` gives the first label the given name, `slot_second` the second label the
-# surname and moves it to 6 px after the given name. Both use the markers, which expand to the loaded profile's
+# surname and moves it to 4 px after the given name (6 put "Tatsuma Hiyuu" on the save card's last pixel column). Both use the markers, which expand to the loaded profile's
 # name as the slot fields did.
 SET_TEXT, SLOT_SUR, SLOT_GIV = 0x0210A160, 0x0211A2FC, 0x0211A318
 # Party panels (save/prep bottom screen, 0x020CE464): sprintf (0x02003954, fmt 0x02173C18) of 6 names, each padded
@@ -1192,7 +1194,7 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
         bl      {SET_TEXT:#x}
         ldr     r0, p_slotgiv
         bl      px_of
-        add     r0, r0, #6
+        add     r0, r0, #4
         lsl     r0, r0, #12
         ldr     r5, slot_obj
         ldr     r1, [r5, #0xcc]

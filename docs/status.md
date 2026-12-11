@@ -18,11 +18,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (dark <= 60, grow 3, diffusion fill; map_pic now takes `pal`/`map` leaves and any map length). Seen in game:
   oboro_hub_s29 f006300-f006900. Not touched: 0/11/002 + map 004 (same photo with the labels, mosaic-looking;
   not seen shown) and the blue palette 003 (when it shows is unknown).
-  Layout leads (check vs `--orig` first): save card "Tatsuma Hiyuu" 2 px past the card edge (oboro_3c_s28 f002400,
-  save_menu_s28 f003900; which namehack path prints it is unknown: panel_name PANEL_PX 86 is the battle panel);
-  "Staff Room" m tight (oboro_* f006300); oboro_gallery f010500 names run together ("Tatsuma HiyuuHyougo",
-  "Sayaka,"); oboro_movie f006600 word cloud crowded ("Blood/line"); battle header "1Tatsuma Hiyuu" (battle_s28
-  f004500); config "2 0frames" (oboro_settings f009900); Old School "0/ 1" (oldschool_deep f006600); BGM "1/43".
+  Layout leads done: save card name (slot_second gap 6 -> 4 px, now flush with "0:00", save_menu_s29 f003900);
+  config "20 frames" (ui.json 0/13/0: "frames" one cell later, oboro_settings_s29). Native, not bugs (vs `--orig`):
+  battle header "1" before the name (orig "1緋勇龍麻"), gallery "Sayaka," (a speck in the art).
+  Left: gallery "Tatsuma Hiyuu" 2 px from "Hyougo" (GALLERY_PX 74 also cut Hisui Kisaragi / Sayo Hirasaka; px_of
+  does not follow drawn pair cells: a fix would measure drawn cells); play time seconds "5 7s" spaced wider than
+  orig "58"; still unchecked vs orig ( --orig routes land on other screens): "Staff Room" m tight (oboro_* f006300),
+  oboro_movie f006600 word cloud ("Blood/line"), Old School "0/ 1" (oldschool_deep f006600), BGM "1/43".
   Kept as art (D23/D29): logos, 魔人學園 wallpaper, 明日香學園 plaque, 完, luopan movie disc.
 - **Phase 8 session 27 (2026-12-10): synopsis horizontal (D20 revised, owner: sideways hard to read).**
   fixedtext.horizontal_synopsis: font (0,26,24) vertical flag cleared (find hook draws pairs upright) and the

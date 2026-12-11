@@ -122,9 +122,9 @@
  },
  "0/13/0": {
   "0x2818": ["カーソル移動速度　　　　フレーム\n【リピート速度】　　　　フレーム\nオートロード　　　　　　　　　　\n味方の演出　　　　　　　　　　　\n敵の演出　　　　　　　　　　　　\n初心者用説明　　　　　　　　　　\nプレイ時間　　　時間　　分　　秒\n",
-             "Cursor Speed　　　　　　frames　\nRepeat Speed　　　　　　frames　\nAuto Load　　　　　　　　　　　\nAlly FX　　　　　　　　　　　　\nEnemy FX　　　　　　　　　　　　\nBeginner Tips　　　　　　　　　\nPlay Time　　　h　　　m　　s\n"],
+             "Cursor Speed　　　　　　　frames\nRepeat Speed　　　　　　　frames\nAuto Load　　　　　　　　　　　\nAlly FX　　　　　　　　　　　　\nEnemy FX　　　　　　　　　　　　\nBeginner Tips　　　　　　　　　\nPlay Time　　　h　　　m　　s\n"],
   "0x2900": ["カーソル移動速度　　　　フレーム\n【リピート速度】　　　　フレーム\n味方の演出　　　　　　　　　　　\n敵の演出　　　　　　　　　　　　\n初心者用説明　　　　　　　　　　\nプレイ時間　　　時間　　分　　秒\n",
-             "Cursor Speed　　　　　　frames　\nRepeat Speed　　　　　　frames　\nAlly FX　　　　　　　　　　　　\nEnemy FX　　　　　　　　　　　　\nBeginner Tips　　　　　　　　　\nPlay Time　　　h　　　m　　s\n"],
+             "Cursor Speed　　　　　　　frames\nRepeat Speed　　　　　　　frames\nAlly FX　　　　　　　　　　　　\nEnemy FX　　　　　　　　　　　　\nBeginner Tips　　　　　　　　　\nPlay Time　　　h　　　m　　s\n"],
   "0x29ec": ["カーソル移動速度", "Cursor Speed"],
   "0x2a1c": ["【リピート速度】", "Repeat Speed"],
   "0x2a30": ["オートロード", "Auto Load"],
@@ -136,7 +136,7 @@
  },
  "2/9/1/23": {
   "0x2644": ["カーソル移動速度　　　　フレーム\n【リピート速度】　　　　フレーム\nオートロード　　　　　　　　　　\n味方の演出　　　　　　　　　　　\n敵の演出　　　　　　　　　　　　\n初心者用説明　　　　　　　　　　\nプレイ時間　　　時間　　分　　秒\n",
-             "Cursor Speed　　　　　　frames　\nRepeat Speed　　　　　　frames　\nAuto Load　　　　　　　　　　　\nAlly FX　　　　　　　　　　　　\nEnemy FX　　　　　　　　　　　　\nBeginner Tips　　　　　　　　　\nPlay Time　　　h　　　m　　s\n"],
+             "Cursor Speed　　　　　　　frames\nRepeat Speed　　　　　　　frames\nAuto Load　　　　　　　　　　　\nAlly FX　　　　　　　　　　　　\nEnemy FX　　　　　　　　　　　　\nBeginner Tips　　　　　　　　　\nPlay Time　　　h　　　m　　s\n"],
   "0x275c": ["カーソル移動速度", "Cursor Speed"],
   "0x278c": ["【リピート速度】", "Repeat Speed"],
   "0x27a0": ["オートロード", "Auto Load"],
@@ -148,7 +148,7 @@
  },
  "0/17/2": {
   "0x1d64": ["カー　ル移動速度　　　　フレーム\n【リピート速度】　　　　フレーム\nオートロード　　　　　　　　　　\n味方の演出　　　　　　　　　　　\n敵の演出　　　　　　　　　　　　\n初心者用説明　　　　　　　　　　\n敵の演出　　　　　　　　　　　　\n初心者用説明　　　　　　　　　　\nプレイ時間　　　時間　　分　　秒\n",
-             "Cursor Speed　　　　　　frames　\nRepeat Speed　　　　　　frames　\nAuto Load　　　　　　　　　　　\nAlly FX　　　　　　　　　　　　\nEnemy FX　　　　　　　　　　　　\nBeginner Tips　　　　　　　　　\nEnemy FX　　　　　　　　　　　　\nBeginner Tips　　　　　　　　　\nPlay Time　　　h　　　m　　s\n"]
+             "Cursor Speed　　　　　　　frames\nRepeat Speed　　　　　　　frames\nAuto Load　　　　　　　　　　　\nAlly FX　　　　　　　　　　　　\nEnemy FX　　　　　　　　　　　　\nBeginner Tips　　　　　　　　　\nEnemy FX　　　　　　　　　　　　\nBeginner Tips　　　　　　　　　\nPlay Time　　　h　　　m　　s\n"]
  },
  "0/18/0": {
   "0x2b9c": ["ＢＧＭ", "BGM"],

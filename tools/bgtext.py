@@ -616,18 +616,23 @@ def card(p, n, item, style):
         if b != a + 1:
             bands.append((start, a))
             start = b
-    head, reading, title = bands[0], bands[1], (bands[2][0], bands[-1][1])
+    head, title = bands[0], (bands[2][0], bands[-1][1])
     px[:] = bytes(len(px))
-    mask = Image.new('L', (W, H), 0)
+    # PS1 layout (D30): no romaji reading line; head just above the title (PS1 gap 26 of 240 px), the pair
+    # centred on the Japanese block
+    parts = []
     for text, band, font_name, size in ((item['head'], head, style['head_font'], style['head_size']),
-                                         (item.get('reading', ''), reading, style['reading_font'],
-                                          style['reading_size']),
                                          (item['title'], title, style['title_font'], style['title_size'])):
-        if not text:
-            continue
         f, lh = layout([text], font_name, size, 244)
         m = render([text], [(f, lh)], (0, band[0], W - 1, band[1]))
-        mask.paste(255, mask=m)
+        box = m.getbbox()
+        parts.append((m.crop((0, box[1], W, box[3])), box[3] - box[1]))
+    gap = round(26 * H / 240)
+    y = (head[0] + title[1] + 1 - parts[0][1] - gap - parts[1][1]) // 2
+    mask = Image.new('L', (W, H), 0)
+    for m, h in parts:
+        mask.paste(m, (0, y))
+        y += h + gap
     # dark outline, as on the Japanese cards, so the red reads over the moving art
     edge = mask.point(lambda a: 255 if a >= 40 else 0).filter(ImageFilter.MaxFilter(3))
     for i, a in enumerate(edge.tobytes()):

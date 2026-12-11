@@ -61,29 +61,42 @@ def _glyph_cols(ch):
     return g.rows, cols
 
 
+def _bold_x(rows, cols):
+    """x of each ink column in bold. A letter with three strokes 1 px apart in some row ("#.#.#": m, w, M, W),
+    which doubling would fill solid, is spread 1.5x: m's strokes at 0/3/6 stay apart."""
+    if any('#.#.#' in r for r in rows):
+        return [int(i * 1.5 + 0.5) for i in range(len(cols))]
+    return list(range(len(cols)))
+
+
 def text_width(text, bold=False):
     w = 0
     for ch in text:
-        w += SPACE if ch == ' ' else len(_glyph_cols(ch)[1]) + 1 + bold
+        if ch == ' ':
+            w += SPACE
+            continue
+        rows, cols = _glyph_cols(ch)
+        w += (_bold_x(rows, cols)[-1] + 1 if bold else len(cols)) + 1 + bold
     return w - 1
 
 
 def text_pixels(text, x, y, bold=False):
     """{(x, y)} of letter strokes; latin.txt rows are 12 tall with caps on rows 3-9. Bold doubles each
-    stroke one pixel to the right."""
+    stroke one pixel to the right (_bold_x keeps 1-px gaps open)."""
     out = set()
     for ch in text:
         if ch == ' ':
             x += SPACE
             continue
         rows, cols = _glyph_cols(ch)
-        for i, cx in enumerate(cols):
+        xs = _bold_x(rows, cols) if bold else list(range(len(cols)))
+        for i, cx in zip(xs, cols):
             for ry, r in enumerate(rows):
                 if r[cx] == '#':
                     out.add((x + i, y + ry))
                     if bold:
                         out.add((x + i + 1, y + ry))
-        x += len(cols) + 1 + bold
+        x += (xs[-1] + 1 if bold else len(cols)) + 1 + bold
     return out
 
 

@@ -1012,10 +1012,11 @@ GLYPH_WIDTHS = 0x02010654     # NNS_G2dFontGetCharWidthsFromIndex (font*, index)
 # alone; the surname alone when the given name is empty or the single space unit records use for "none".
 PANEL_NAME, SPRINTF = 0x02117D78, 0x02019F78
 PANEL_PX = 86                 # Japanese name area: level digit to the panel's right edge
-# Oboro Kitan character gallery (0x0214105C): the same sprintf, 3 name columns 80 px apart; 4 px gap kept.
-# "Tatsuma Hiyuu" draws 78 px (2 px from "Hyougo"), but 74 also cut "Hisui Kisaragi" and "Sayo Hirasaka":
-# px_of does not follow the drawn pair cells.
-GALLERY_NAME, GALLERY_PX = 0x0214105C, 76
+# Oboro Kitan character gallery (0x0214105C): the same sprintf, 3 name columns at x 12/92/172 (label +0x150, 20.12,
+# set before its SET_TEXT call GALLERY_TEXT). "Tatsuma Hiyuu" and "Hisui Kisaragi" draw ~78 px, 3 px from the next
+# column, closer than their own word space: `gallery_text` moves columns 1 and 2 to x 4/88 (column 3 ends <= 248).
+GALLERY_NAME, GALLERY_PX, GALLERY_TEXT = 0x0214105C, 76, 0x02141068
+GALLERY_X = ((12, 4), (92, 88))
 # Save list (0x0211A2F0): two 64 px labels, surname at x 4, given name at x 40 (x: 20.12 fixed at label +0xCC,
 # copied at +0x128 / +0x150). `slot_first` gives the first label the given name, `slot_second` the second label the
 # surname and moves it to 4 px after the given name (6 put "Tatsuma Hiyuu" on the save card's last pixel column). Both use the markers, which expand to the loaded profile's
@@ -1067,7 +1068,7 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
     # address the code needs sits after the code at offsets computed in a first pass.
     entries = ('enter_sur', 'enter_giv', 'enter_nick', 'get_target', 'prefill', 'done_wrap', 'del_hook',
                'find_hook', 'conv_hook', 'tw_x1', 'tw_x2', 'panel_name', 'gallery_name', 'slot_first', 'slot_second',
-               'party_pad')
+               'party_pad', 'gallery_text')
 
     def source(addr):
         lits = '\n'.join(f'    {k}: .word {addr.get(k, 0):#x}' for k in data)
@@ -1207,6 +1208,17 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
         add     r1, r1, r0
         str     r1, [r4, #0x150]
         pop     {{r4-r6, pc}}
+    gallery_text:
+        push    {{r4, lr}}
+        mov     r4, r0
+        bl      {SET_TEXT:#x}
+        ldr     r0, [r4, #0x150]
+        cmp     r0, #{GALLERY_X[0][0] << 12:#x}
+        moveq   r0, #{GALLERY_X[0][1] << 12:#x}
+        cmp     r0, #{GALLERY_X[1][0] << 12:#x}
+        moveq   r0, #{GALLERY_X[1][1] << 12:#x}
+        str     r0, [r4, #0x150]
+        pop     {{r4, pc}}
     party_pad:
         push    {{r0-r11, lr}}
         mov     r6, #0
@@ -1458,6 +1470,7 @@ def patch_arm9(rom):
     seq(0x0210A130, 'mov r4, r1', 'add r4, r1, #8')
     call(PANEL_NAME, SPRINTF, s['panel_name'])
     call(GALLERY_NAME, SPRINTF, s['gallery_name'])
+    call(GALLERY_TEXT, SET_TEXT, s['gallery_text'])
     # battle prep status (sprintf "%s~%s", surname, given at 0x020CFD08 and 0x0210452C): given name first; the
     # widest party name (Kyouichi Houraiji, 93 px) ends before the Lv mark. The player's markers then come
     # given-first too.

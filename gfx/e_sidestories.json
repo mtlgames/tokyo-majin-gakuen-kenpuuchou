@@ -50,18 +50,18 @@
        ]
      }},
     {"ncer": "0/12/21", "ncgr": "0/12/22", "nclr": "0/12/23",
-     "note": "episode-grid backdrop: a gray kanji crossword of the main chapter titles; English titles in rows, clear of the button gaps",
+     "note": "episode-grid backdrop: a gray kanji crossword of the main chapter titles; English titles in rows, clear of the button gaps; two titles in a row split by ' / ' (3 spaces read as one title)",
      "style": {"ink": 15, "erase": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]},
      "cells": {
        "0": [
          {"box": [-128, -96, 127, 95], "text": ""},
-         {"box": [-125, -85, 126, -73], "text": "A Strange Tale of Kyoto   Demon Beast March"},
-         {"box": [-125, -63, 13, -51], "text": "Sealed Land   Stirrings"},
+         {"box": [-125, -85, 126, -73], "text": "A Strange Tale of Kyoto / Demon Beast March"},
+         {"box": [-125, -63, 13, -51], "text": "Sealed Land / Stirrings"},
          {"box": [74, -63, 126, -51], "text": "Crows"},
          {"box": [-68, -40, 13, -28], "text": "Sakura Grove"},
          {"box": [74, -40, 126, -28], "text": "Roar"},
          {"box": [45, -18, 126, -6], "text": "Dream Demon"},
-         {"box": [-125, 4, -16, 16], "text": "Dragon Vein   Friends"},
+         {"box": [-127, 4, -16, 16], "text": "Dragon Vein / Friends"},
          {"box": [45, 4, 126, 16], "text": "The Uncanny"},
          {"box": [-125, 26, 41, 38], "text": "City of Forbidden Arts"},
          {"box": [74, 26, 126, 38], "text": "Love Song"},

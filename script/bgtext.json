@@ -494,6 +494,12 @@
    {"box": [36, 10, 215, 165], "within": [[82, 15], [210, 83], [170, 160], [41, 92]], "text_box": [53, 104, 173, 117], "angle": -27.9, "lines": ["TEL: 03-3235-XXXX"], "size": 10, "font": "LiberationSansNarrow-Regular.ttf", "blur": 0, "ink": [40, 40, 40]}]},
   {"img": "7/62", "ja": "果たし状 (醍醐雄矢、美里葵、桜井小蒔 以上四名で必ず来られたし; folded, photo on top)", "photo": [
    {"box": [30, 28, 160, 155], "within": [[80, 36], [118, 30], [93, 72], [152, 109], [138, 128], [110, 148], [35, 128], [43, 95], [78, 72]], "text_box": [60, 48, 152, 138], "angle": -22, "font": "PatrickHand-Regular.ttf", "size": 9, "gap": -2, "blur": 0, "ink": [30, 30, 40], "lines": ["Tonight, 25:00--", "at the feet of Taishakuten,", "under the execution ground,", "we await. Yuuya Daigo,", "Tatsuma Hiyuu, Aoi Misato,", "Komaki Sakurai: these four,", "without fail. Do so, and", "the girl will be safe--"]}]},
+  {"img": "13/86", "ja": "明日香學園高等学校 (school plaque, gold on black; Oboro PS1 redrew it)", "photo": [
+   {"box": [10, 50, 246, 146], "within": [[12, 75], [243, 53], [245, 124], [12, 143]], "inpaint": "gold", "text_box": [20, 74, 236, 124], "angle": 5, "lines": ["ASUKA ACADEMY", "HIGH SCHOOL"], "size": 26, "gap": 2, "font": "texgyrepagella-bold.otf", "blur": 0.5, "ink": [150, 120, 70]}]},
+  {"img": "13/91", "ja": "拳武館 (dojo sign; Oboro PS1 redrew it)", "photo": [
+   {"box": [76, 39, 122, 55], "lines": ["KENBUKAN"], "size": 11, "font": "LiberationSansNarrow-Bold.ttf", "blur": 0.5, "ink": [45, 38, 38]}]},
+  {"img": "12/45", "ja": "第8回王蘭學院高等学校 文化祭のお知らせ (flyer headline; body print stays, as in Oboro PS1)", "photo": [
+   {"box": [95, 0, 255, 84], "within": [[95, 0], [256, 0], [256, 66], [218, 84], [114, 34], [95, 14]], "dark": 70, "text_box": [100, 22, 250, 60], "angle": -25, "lines": ["8th Ouran Academy High", "Culture Festival Notice"], "size": 14, "gap": 1, "font": "texgyrepagella-bold.otf", "blur": 0.4, "ink": [35, 35, 35]}]},
   {"img": "12/24", "ja": "卒業おめでとう 黒板の落書き (相合傘 アオイ stays)", "photo": [
    {"box": [18, 30, 80, 62], "inpaint": "chalk", "lines": ["See ya!!"], "size": 16, "font": "PatrickHand-Regular.ttf", "blur": 0, "ink": [230, 110, 170]},
    {"box": [83, 30, 129, 61], "inpaint": "chalk", "lines": ["You two", "are dumb"], "size": 13, "gap": -5, "font": "PatrickHand-Regular.ttf", "blur": 0, "ink": [225, 225, 200]},

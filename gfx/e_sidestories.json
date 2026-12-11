@@ -15,14 +15,20 @@
        ],
        "3": [
          {"box": [0, 0, 31, 63], "text": ""},
-         {"box": [0, 14, 31, 26], "text": "Rain"},
-         {"box": [0, 27, 31, 39], "text": "Moon"}
+         {"box": [0, 2, 31, 14], "text": "Moon-"},
+         {"box": [0, 15, 31, 27], "text": "light"},
+         {"box": [0, 28, 31, 40], "text": "and"},
+         {"box": [0, 41, 31, 53], "text": "Rain"}
        ],
-       "4": "Moonlit Flower",
+       "4": [
+         {"box": [0, 0, 127, 31], "text": ""},
+         {"box": [0, 4, 127, 26], "text": "Flower Under the Moon"}
+       ],
        "5": [
          {"box": [0, 0, 31, 63], "text": ""},
-         {"box": [0, 14, 31, 26], "text": "Bad"},
-         {"box": [0, 27, 31, 39], "text": "Day"}
+         {"box": [0, 8, 31, 20], "text": "Un-"},
+         {"box": [0, 21, 31, 33], "text": "lucky"},
+         {"box": [0, 34, 31, 46], "text": "Day"}
        ],
        "6": [
          {"box": [0, 0, 31, 21], "text": "Scars"}
@@ -33,14 +39,16 @@
      "style": {"ink": 15, "outline": 1, "bold": true, "erase": "all"},
      "cells": {
        "0": [
-         {"box": [0, 0, 87, 23], "text": "Dragon's Hour"}
+         {"box": [0, 0, 87, 31], "text": ""},
+         {"box": [0, 2, 87, 14], "text": "Hour of the"},
+         {"box": [0, 16, 87, 28], "text": "Dragon"}
        ]
      }},
     {"ncer": "0/12/17", "ncgr": "0/12/16", "nclr": "0/12/18",
      "style": {"ink": 15, "outline": 1, "bold": true, "erase": "all"},
      "cells": {
        "0": [
-         {"box": [0, 0, 95, 25], "text": "Kitan"}
+         {"box": [0, 0, 95, 25], "text": "Tales"}
        ],
        "1": [
          {"box": [0, 0, 95, 25], "text": "Load"}

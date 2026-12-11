@@ -4,6 +4,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01). Linear tour lin1 running **detached**
   (no worker console needed; next: as pages land, qa_gate init + vqa on lin pages; after lin1: relin, textcover).
+- **D32 (2026-12-11):** Oboro PS1 graphics compared: plaque 13/86, dojo sign 13/91, flyer 12/45 redrawn (checked
+  in a before/after sheet only); side-story menu titles = card titles, "Tales" (Tales + grid header seen in game via
+  scenes oboro_biolab/oboro_kitan; titles 3-7 only in the redraw.py preview, they need unlocked side stories).
 - **D30 (2026-12-11):** chapter cards follow the PS1: romaji reading line dropped, head/title spacing as PS1
   (sheets work/qa/bgtext2, work/qa/card_compare.png); Ch 2 seen in game, other cards only in the sheets.
 - **D31 (2026-12-11):** save/load chapter cards: gray plate dropped, outlined English over the art (save_menu
@@ -32,7 +35,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   pairs split by " / " (e_sidestories.json, oboro_kitan_s29 f006600). Native: play time digits (orig "５８" uses
   the same two 12-px cells), BGM "1/43" (game's own digit glyphs). Not verified vs orig: Old School "0/ 1" (digit
   sprites untouched, only the "Party" art changed; the --orig route goes to the antique shop instead).
-  Kept as art (D23/D29): logos, 魔人學園 wallpaper, 明日香學園 plaque, 完, luopan movie disc.
+  Kept as art (D23/D29): logos, 魔人學園 wallpaper, 完, luopan movie disc.
 - **Phase 8 session 27 (2026-12-10): synopsis horizontal (D20 revised, owner: sideways hard to read).**
   fixedtext.horizontal_synopsis: font (0,26,24) vertical flag cleared (find hook draws pairs upright) and the
   page code (0,26,22) (ARM, loaded 0x02198918) patched: 16 line widgets 182 x 16, centre x 128, y 14 + 24k
@@ -55,8 +58,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   scribbles, Claude's English), "Three months later" 14/16, ending credit stills 7/42-55 (names as gfx/h_staff.json;
   only 43/45/53 were done). In game so far only the newspaper (work/qa/warp/pic-s204/f013140.png); the rest
   checked as before/after sheets (scratch). Review: credit 7/46 南志安永 = "Y. Minamishi" (reading guessed),
-  blackboard wording. Left as art (PS1 did the same or has no such picture): school name plates (真神学園,
-  明日香學園, 拳武館), 陸軍戸山学校 gate, 五輪塔 空風火水地, the long letter 7/57, magazine 7/61, talisman 7/59,
+  blackboard wording. Left as art (PS1 did the same or has no such picture): school name plates (真神学園;
+  明日香學園 and 拳武館 redrawn since, D32), 陸軍戸山学校 gate, 五輪塔 空風火水地, the long letter 7/57, magazine 7/61, talisman 7/59,
   文化祭のお知らせ 12/45, ソース焼そば and other blurry stall/street signs, map place labels, logo 12/31.
 - **Phase 8 session 24 (2026-12-07 18:35):** session 23's hidden-console lin1 died with that worker at 18:34
   (Start-Process children share the worker's job object). Relaunched with **`pwsh -NoProfile -File tools/detach.ps1

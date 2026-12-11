@@ -179,7 +179,8 @@ def screen(p, item, poems):
 # box's 'dark', default 150); 'red' red letters (green and blue <= the box's 'ratio' x red, default 0.45: lower
 # on a cloth that is itself reddish); 'light' grey/white letters on a mid colour; 'white' white letters on
 # bright art; 'chalk' any chalk colour on a dark blackboard.
-TEXT = {'light': lambda r, g, b: g >= 100 <= b, 'white': lambda *c: min(c) >= 170, 'chalk': lambda *c: sum(c) >= 180}
+TEXT = {'light': lambda r, g, b: g >= 100 <= b, 'white': lambda *c: min(c) >= 170, 'chalk': lambda *c: sum(c) >= 180,
+        'gold': lambda r, g, b: r >= 60}     # engraved letters on a black plaque
 
 
 def _poly(pts):

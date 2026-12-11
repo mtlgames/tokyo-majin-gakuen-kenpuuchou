@@ -648,6 +648,7 @@ def card(p, n, item, style):
 # The Japanese is painted into the art at cell y ~52-95.
 SAVE_ORDER = list(range(23)) + [26, 23, 24, 27, 29, 30, 28, 31, 25]
 SAVE_W = 78                                         # text width inside the 1-px card edge
+LIGHT = list(range(6, 16))                          # kanji ink on the save art
 
 
 def wrap(text, width):
@@ -674,12 +675,13 @@ def save_card_spec(cards):
         if redraw.text_width(head) > SAVE_W:
             head = head.replace('Chapter', 'Ch.')
         title = wrap(item.get('save', item['title']), SAVE_W)
-        rows = [{'box': [1, 46, 78, 95], 'text': '', 'style': {'fill': 1}},     # the kanji header starts ~y 47
+        # PS1 look (D31): no plate; the kanji (light values 6-15 over the art's 1-5) inpainted from the row
+        rows = [{'box': [1, 46, 78, 95], 'text': '', 'style': {'ink': 15, 'erase': LIGHT}},
                 {'box': [1, 53, 78, 65], 'text': head}]
         ys = [[1, 72, 78, 84]] if len(title) == 1 else [[1, 67, 78, 79], [1, 80, 78, 92]]
         rows += [{'box': b, 'text': t} for b, t in zip(ys, title)]
         for g in (23 + 8 * k, 27 + 8 * k):            # tile sheets: bright, dim (15/19 = the blank plaque)
-            files.append({'ncer': '0/9/26', 'ncgr': f'0/9/{g}', 'style': {'ink': 15, 'erase': [15]},
+            files.append({'ncer': '0/9/26', 'ncgr': f'0/9/{g}', 'style': {'ink': 15, 'outline': 1, 'erase': LIGHT},
                           'cells': {'0': rows}})       # every card cell has the same layout as 026
     return {'files': files}
 

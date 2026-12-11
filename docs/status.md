@@ -6,6 +6,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (no worker console needed; next: as pages land, qa_gate init + vqa on lin pages; after lin1: relin, textcover).
 - **D30 (2026-12-11):** chapter cards follow the PS1: romaji reading line dropped, head/title spacing as PS1
   (sheets work/qa/bgtext2, work/qa/card_compare.png); Ch 2 seen in game, other cards only in the sheets.
+- **D31 (2026-12-11):** save/load chapter cards: gray plate dropped, outlined English over the art (save_menu
+  seen in game; all 32 slots only in a scratch sheet).
 - **Phase 8 session 28 (2026-12-11): D29 (review items accepted; Japanese left -> verify, logos stay, rest
   follow PS1; fix all bugs).** Done: birthplace '  '/shi/chi codes pinned (7046d35, saves keep their birthplace);
   prep-panel bug was already fixed (session 10), Lv-icon gap ok in every card (scans); s076/s104/s110 hangs were

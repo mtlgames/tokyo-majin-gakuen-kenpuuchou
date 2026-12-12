@@ -15,10 +15,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   reverted (36f3b8c; warp s006 sheet). Rosenkreuz banner hyphen stays (59 px, box 53).
   Text fixes (a87e928). Not bugs: synopsis bottom rows wipe in over ~70 s (syn15 f010500 complete); location
   captions slide in from the left (caption.py); birthday grid ９１０１１１２ and 4 "A-Z" tabs as before; Tuesday
-  line is the Japanese; newspaper 8/11, Sumida labels, red brush kanji kept as art (D23). Not done: speaker-label
-  doubts (Kyouichi/Daigo ch02w 0043, Kyouko ch14w 0083, Maizono ch16w 0034: tags follow the Japanese), term
-  variants (Thunder Lord/Emperor, Thin Man/Boy, <Term> brackets), ch23 white text on dawn rooftop, ch6 black
-  screen (unconfirmed), stray "--." / dash runs pass.
+  line is the Japanese; newspaper 8/11, Sumida labels, red brush kanji kept as art (D23). Party popup
+  "Required to join." (5d24d75, scenes forced2). Style pass 99f501b (agent): no "--.", dash runs -> "--", ALL-CAPS
+  emphasis lowercased (~330), <Term> brackets follow JP 《》, [Paralyze]/[Confuse], Magami Academy banners (preview
+  work/qa/banners.png), "X -- Y" captions, Thunder Emperor, yearbook, US spelling: Thunder Emperor/yearbook/Five
+  Colors/headline now differ from the PS1 repo (D24). Kept: speaker tags follow the Japanese (ch02w 0043, ch14w
+  0083, ch16w 0034); Taiji/Taikyoku (different kanji); Thin Man/Boy, Old Woman/Villager (different JP tags); ch23
+  white text (JP same); Rosenkreuz/Katsushika banner hyphens. Not done: ch6 black screen (unconfirmed); dialogue
+  changes seen in game only by sample.
 - **D32 (2026-12-11):** Oboro PS1 graphics compared: plaque 13/86, dojo sign 13/91, flyer 12/45 redrawn (checked
   in a before/after sheet only); side-story menu titles = card titles, "Tales" (Tales + grid header seen in game via
   scenes oboro_biolab/oboro_kitan; titles 3-7 only in the redraw.py preview, they need unlocked side stories).

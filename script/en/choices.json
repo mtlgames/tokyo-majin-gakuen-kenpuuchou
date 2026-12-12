@@ -21,7 +21,7 @@
  },
  "s007": {
   "556": "Tell Kyouko about yesterday",
-  "596": "Don't tell Kyouko of yesterday"
+  "596": "Don't tell Kyouko about yesterday"
  },
  "s009": {
   "662": "Go to the staff room",
@@ -115,8 +115,8 @@
  "s027": {
   "1724": "Tell Anko about it",
   "1764": "Don't tell Anko about it",
-  "3246": "Tell Maria of the hospital",
-  "3286": "Keep the hospital from Maria",
+  "3246": "Tell Maria about the hospital",
+  "3286": "Hide the hospital news from Maria",
   "4806": "Kyouichi and Daigo",
   "4846": "Komaki and Aoi"
  },

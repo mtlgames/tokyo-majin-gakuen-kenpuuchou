@@ -9,7 +9,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   tools/credpages.py + script/en/credpages.json, drawn via bgtext.map_pic `clear`; seen in game at the ch3 end,
   work/qa/scenes/chend f021900/f022800; pages may use up to the biggest Japanese page's tile count, other pages
   only in a scratch sheet). Shop equipment type names (0,6,228) in English, PS1 forms, and "24 can fit." (4076a01,
-  scenes shop2 f006600). Page cursor: 19 lines whose page-end row hid a letter rewrap a cell narrower (e7870a9).
+  scenes shop2 f006600). Page-advance cursor moved from the end of row 2 to above the right end of
+  row 1 (namehack: `mov r0, #0xad000` at 0x020986D8, y 173 -> 135; fx32 X/Y passed to 0x0209903C, live at
+  0x02327D24/28): it covered a full row's last cell (~900 page-ends); e7870a9's rewrap
+  reverted (36f3b8c; warp s006 sheet). Rosenkreuz banner hyphen stays (59 px, box 53).
   Text fixes (a87e928). Not bugs: synopsis bottom rows wipe in over ~70 s (syn15 f010500 complete); location
   captions slide in from the left (caption.py); birthday grid ９１０１１１２ and 4 "A-Z" tabs as before; Tuesday
   line is the Japanese; newspaper 8/11, Sumida labels, red brush kanji kept as art (D23). Not done: speaker-label

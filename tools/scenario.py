@@ -158,10 +158,24 @@ def tag_width(m: Message, speakers: dict) -> int:
 
 def wrap_rows(m: Message, en: str, tag_px: int) -> list:
     centred = m.text.startswith(CENTRE)
+    w = CENTRE_PX - 2 * glyphs.FW_PX if centred else ROW_PX - tag_px
     try:
-        return paged_wrap(en, CENTRE_PX - 2 * glyphs.FW_PX if centred else ROW_PX - tag_px)   # JP rows <= 18 cells
+        rows = paged_wrap(en, w)   # JP rows <= 18 cells
     except ValueError as e:
         raise ValueError(f'{m.id}: {e}') from None
+
+    def hides_letter(rs):   # the page's advance cursor covers the right half of a full row's last cell (kp1 ch16)
+        return any(glyphs.width(r) == w and r[-1:].isalnum() and len(r) % 2 == 0 and not glyphs.TOKEN.search(r)
+                   for k, r in enumerate(rs) if k % MAX_ROWS == MAX_ROWS - 1 or k == len(rs) - 1)
+    if not centred and hides_letter(rows):
+        try:
+            alt = paged_wrap(en, w - glyphs.FW_PX)
+        except ValueError:
+            alt = []
+        pages_ok = len(alt) <= MAX_ROWS * MAX_PAGES and (len(alt) <= MAX_ROWS or re.fullmatch(r'wc_?|w\d+c', m.end))
+        if alt and pages_ok and not hides_letter(alt):
+            rows = alt
+    return rows
 
 
 def encode(m: Message, en: str, speakers: dict) -> list:

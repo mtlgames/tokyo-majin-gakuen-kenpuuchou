@@ -1,4 +1,8 @@
 {
+ "types": {"日本刀": "Katana", "弓矢": "Bow", "青龍刀": "Dao", "薙刀": "Naginata", "槍": "Spear", "西洋剣": "Sword",
+  "扇": "Fan", "ムチ": "Whip", "手甲": "Gauntlet", "銃": "Gun", "忍び刀": "Ninjato", "杖": "Staff", "鈴": "Bell",
+  "バット": "Bat", "シューズ": "Shoes", "リボン": "Ribbon", "花札": "Hanafuda", "帯": "Belt", "白衣": "Coat",
+  "指輪": "Ring", "足甲": "Legs", "装飾品": "Acc.", "味方用": "Ally", "攻撃用": "Attack"},
  "arm9": {
   "0x2173e88": ["装備", "Equip"],
   "0x2173e90": ["道具", "Items"],

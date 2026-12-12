@@ -55,6 +55,9 @@ def load() -> dict:
 def patch(p):
     """Module strings; run before namehack.reserve_pairs so their pairs are assigned before the scratch codes."""
     for leaf, strings in load().items():
+        if leaf == 'types':
+            patch_types(p, strings)
+            continue
         if leaf == 'arm9':
             for ja, en in strings.values():
                 encode(en)
@@ -64,6 +67,19 @@ def patch(p):
         for at, (ja, en) in strings.items():
             put(buf, int(at, 16), ja, en, f'{leaf} {at}')
         pak.write(p, path, bytes(buf))
+
+
+TYPES = (0, 6, 228)     # equipment type names (shop panel): 12-byte records, u8 id, name in bytes 1-8 (NUL-padded)
+
+
+def patch_types(p, names: dict):
+    buf = bytearray(pak.read(p, TYPES))
+    for o in range(0, len(buf), 12):
+        ja = bytes(buf[o + 1:o + 9]).rstrip(b'\0').decode('cp932')
+        new = encode(names[ja])
+        assert len(new) <= 8, f'type {ja}: {names[ja]!r} is {len(new)} bytes > 8'
+        buf[o + 1:o + 9] = new.ljust(8, b'\0')
+    pak.write(p, TYPES, bytes(buf))
 
 
 def patch_arm9(data: bytearray):

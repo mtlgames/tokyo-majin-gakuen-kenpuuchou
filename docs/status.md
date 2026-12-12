@@ -4,6 +4,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01). Linear tour lin1 running **detached**
   (no worker console needed; next: as pages land, qa_gate init + vqa on lin pages; after lin1: relin, textcover).
+- **Session 30 (2026-12-13): playtest kp1 fixes** (work/playtest/kp1/report.md). Done: chapter-end staff roll
+  (e28185c: 46 pre-rendered tile pages (0,15,12..59), not font text; (0,15,62) is their unused source text;
+  tools/credpages.py + script/en/credpages.json, drawn via bgtext.map_pic `clear`; seen in game at the ch3 end,
+  work/qa/scenes/chend f021900/f022800; pages may use up to the biggest Japanese page's tile count, other pages
+  only in a scratch sheet). Shop equipment type names (0,6,228) in English, PS1 forms, and "24 can fit." (4076a01,
+  scenes shop2 f006600). Page cursor: 19 lines whose page-end row hid a letter rewrap a cell narrower (e7870a9).
+  Text fixes (a87e928). Not bugs: synopsis bottom rows wipe in over ~70 s (syn15 f010500 complete); location
+  captions slide in from the left (caption.py); birthday grid ９１０１１１２ and 4 "A-Z" tabs as before; Tuesday
+  line is the Japanese; newspaper 8/11, Sumida labels, red brush kanji kept as art (D23). Not done: speaker-label
+  doubts (Kyouichi/Daigo ch02w 0043, Kyouko ch14w 0083, Maizono ch16w 0034: tags follow the Japanese), term
+  variants (Thunder Lord/Emperor, Thin Man/Boy, <Term> brackets), ch23 white text on dawn rooftop, ch6 black
+  screen (unconfirmed), stray "--." / dash runs pass.
 - **D32 (2026-12-11):** Oboro PS1 graphics compared: plaque 13/86, dojo sign 13/91, flyer 12/45 redrawn (checked
   in a before/after sheet only); side-story menu titles = card titles, "Tales" (Tales + grid header seen in game via
   scenes oboro_biolab/oboro_kitan; titles 3-7 only in the redraw.py preview, they need unlocked side stories).

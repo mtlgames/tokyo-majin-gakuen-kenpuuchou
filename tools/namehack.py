@@ -1468,6 +1468,9 @@ def patch_arm9(rom):
     # got 4 cells, so a 4-cell name ("Tatsuma") lost its NUL and the save list printed the next word as a stray
     # kanji. Every label gets 8 more cells (an expanded name is at most 7 cells + NUL).
     seq(0x0210A130, 'mov r4, r1', 'add r4, r1, #8')
+    # page-advance cursor (x 240, y 173 fx32): it covered the last cell of a full second row (kp1). Up to y 135,
+    # above the right end of row 1 (rows: y 152-163, 175-185; the cursor bobs over y+4..y+16)
+    seq(0x020986D8, 'mov r0, #0xad000', 'mov r0, #0x87000')
     call(PANEL_NAME, SPRINTF, s['panel_name'])
     call(GALLERY_NAME, SPRINTF, s['gallery_name'])
     call(GALLERY_TEXT, SET_TEXT, s['gallery_text'])

@@ -524,7 +524,10 @@ def map_pic(p, item):
     for b in item['boxes']:
         x0, y0, x1, y1 = b['box']
         box = [(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)]
-        if 'fill' in b:
+        if b.get('clear'):                             # to colour 0 (transparent)
+            for x, y in box:
+                rgb[y * W + x] = None
+        elif 'fill' in b:
             for x, y in box:
                 rgb[y * W + x] = tuple(b['fill'])
         elif 'inpaint' in b:
@@ -579,7 +582,9 @@ def map_pic(p, item):
                 rgb[v * W + u] = (248, 248, 248)
     cache = {}
     for k in range(W * H):
-        if rgb[k] != orig[k]:
+        if rgb[k] is None:
+            nib[k] = 0
+        elif rgb[k] != orig[k]:
             key = (pals[k], rgb[k])
             if key not in cache:
                 cache[key] = min(range(1, 16), key=lambda i: sum(
@@ -696,7 +701,9 @@ def patch(p):
     done += [photo_pic(p, item) for item in spec['photos']]
     done += [ransom_pic(p, item) for item in spec['ransom']]
     done += [(cell_pic(p, item), None) for item in spec['cells']]
-    done += [(map_pic(p, item), ('map', item.get('at', 0), item.get('pal'), item.get('map'))) for item in spec['maps']]
+    import credpages
+    done += [(map_pic(p, item), ('map', item.get('at', 0), item.get('pal'), item.get('map')))
+             for item in spec['maps'] + credpages.items(p)]
     en = json.loads((ROOT / 'script' / 'en' / 'combo.json').read_text('utf-8'))
     done += [caption_pic(p, item, en) for item in spec['captions']]
     return done

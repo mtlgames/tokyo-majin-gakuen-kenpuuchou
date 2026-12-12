@@ -25,6 +25,7 @@ import pak
 _ZERO = 'fonts, sysmsg, encyclopedia, emotions, bgtext/banners/itemcards graphics, gfx jobs, chat/combo/ui tables'
 ALLOWED = {
     **{(0, d): _ZERO for d in (*range(1, 10), 11, 12, 13, 14, *range(16, 27), 28)},   # not (0,0) (0,10) (0,15) (0,27)
+    **{(0, 15, k): 'chapter-end staff roll pages (credpages.py via bgtext)' for k in range(12, 60)},
     (1, 1): 'redrawn sprite text (redraw.py)',
     (1, 2): 'goods cards (itemcards.py)',
     (1, 3): 'item cards 0-147 (itemcards.py)',

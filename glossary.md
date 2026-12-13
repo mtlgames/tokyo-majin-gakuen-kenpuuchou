@@ -7,7 +7,29 @@ tools/validate.py and tools/build.py read the Speakers table (first two columns)
 
 - Anime-fansub style (user ruling 2026-10-20): keep address terms as romaji: nee-chan, onee-san, onii-chan, -chan, Senpai, sensei, honorifics on nicknames (転校生クン = Transfer-kun); family nouns stay English (お姉さんか妹 = older or younger sister). Keep Japanese flavor: honorifics (-kun/-san/-senpai/-sensei), given name first (Tatsuma Hiyuu), anime romanization (Kyouichi, Daigo). Characters address each other as in Japanese (Misato is called by surname, Komaki by given name). Technique names: PS1 English (D28, 2026-12-09, replaces the romanized names of D4). Speaker tags keep the name the Japanese tag uses.
 - ネエちゃん / ネーちゃん / お姉ちゃん as a noun for women = "nee-chan(s)", same as the address (user ruling 2026-12-06 in the PS1 repo, its D35; replaces "babes"); オネェ様 = "onee-sama". Shared with both PS1 repos (D24).
-- Maria's laugh (user ruling 2026-12-09, D25): フフフ / フフフッ = "Fufufu", フフ = "Fufu", ウフフ = "Ufufu".
+- Maria's laugh (user ruling 2026-12-09, D25): フフフ / フフフッ = "Fufufu", フフ = "Fufu", ウフフ = "Ufufu". Maria only: see Laughs.
+
+## Laughs (one table for the NDS, PS1 and Oboro repos; user ruling 2026-12-13, D25/D36)
+
+One spelling per character and kana, identical in all three repos. Count follows the kana roughly; trailing ッ/～ don't count. Mid-sentence laughs are lowercase.
+
+| Who | Japanese | English |
+|---|---|---|
+| Maria (also 女の声 when it is Maria) | フフフ(ッ) / フフ / ウフフ | Fufufu / Fufu / Ufufu (Maria only) |
+| everyone else | ふふ / ふふふ / ふふッ / うふふ | Hee hee (4+ ふ: Hee hee hee) |
+| Urami | うふふふ… / うふッ | Hee hee hee (+ one hee per extra ふ) / Hee, |
+| Jill | フフフ / ふふふ | Hee hee hee |
+| Mizuki (物静かな少年, 水岐の声) | フフフ | Heh heh heh |
+| Amano | フフフ | Hee hee hee |
+| Fujisaki (亜里沙), Kyouko, others | フフフ | Hee hee (フフフフ: Hee hee hee) |
+| Mikado | フフフ / フフ | Heh heh heh / Heh heh |
+| anyone | ククク / クク | Heh heh heh / Heh heh |
+| Obiwaki, Tony, Sakuma, thugs | ケケ / ケケケ | Keke / Kekeke |
+| Komaki, Marie, Takamizawa, Hirasaka, anyone | えへへ / エヘヘ (えへへへ) | Ehehe (Ehehehe) |
+| Kyouko | ヘヘヘ | Hehehe |
+| anyone | あはは / あははは | Ahaha / Ahahaha (count kept) |
+| Daigo, Inugami, Kyouichi, Amon, Benii, Kirishima, Yukino, Murasame, Narutaki, Kisaragi, Mikado, Akizuki, Mibu, Komaki, Kurosaki, Magatsu | はは / ははは / ハハハ | Haha / Hahaha (joined) |
+| Higa, Liu (中国人青年) | はは / ははは / ハハハ | Ha ha / Ha ha ha (spaced) |
 
 ## Speakers
 Speaker tags as the Japanese tag names them.

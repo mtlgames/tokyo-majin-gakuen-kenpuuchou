@@ -457,7 +457,7 @@
    },
    {
     "speaker": "雨紋",
-    "text": "Yeah, gets you kinda excited, huh.\n...Not that I'm thinkin' anything\nweird, got it?!"
+    "text": "Yeah, gets you kinda excited, huh.\n...Not that I'm thinking anything\nweird, got it?!"
    },
    {
     "speaker": "雨紋",
@@ -786,7 +786,7 @@
    },
    {
     "speaker": "美里",
-    "text": "...If I'm good enough, I'll be\nby your side anytime... So\nplease cheer up soon."
+    "text": "...If you'll have me, I'll be\nby your side anytime... So\nplease cheer up soon."
    },
    {
     "speaker": "美里",
@@ -845,7 +845,7 @@
   ],
   "choices": [
    "I did like her",
-   "Not that",
+   "That's not it",
    "......"
   ]
  },
@@ -1194,7 +1194,7 @@
    }
   ],
   "choices": [
-   "See your face!",
+   "See your face",
    "Just to talk",
    "I missed you"
   ]
@@ -1632,7 +1632,7 @@
    },
    {
     "speaker": "藤咲",
-    "text": "...It's fine. I mean, that's\nonly natural. Cheer... up,\nokay?"
+    "text": "...It's fine. 'Course I'd be\nhere for you. Cheer... up,\nokay?"
    },
    {
     "speaker": "藤咲",
@@ -1740,7 +1740,7 @@
    },
    {
     "speaker": "アラン",
-    "text": "...You believe in Daigo, yes. But\nthat is surely the most...\nimportant thing."
+    "text": "...You believe in Daigo, yes. And\nthat is surely the most...\nimportant thing."
    }
   ],
   "choices": [
@@ -1840,7 +1840,7 @@
    },
    {
     "speaker": "美里",
-    "text": "...You're right. But the rest is\nDaigo-kun's own problem. I hope\nhe... feels better soon."
+    "text": "...You're right. But the rest is\nup to Daigo-kun himself. I hope\nhe... feels better soon."
    }
   ],
   "choices": [
@@ -3895,7 +3895,7 @@
   ],
   "choices": [
    "Wanted to talk",
-   "See your face!",
+   "See your face",
    "Missed you"
   ]
  },
@@ -3945,7 +3945,7 @@
   ],
   "choices": [
    "Wanted to talk",
-   "See your face!",
+   "See your face",
    "How are you?"
   ]
  },
@@ -4321,7 +4321,7 @@
   "choices": [
    "Missed you",
    "Wanted to talk",
-   "See your face!"
+   "See your face"
   ]
  },
  "173": {
@@ -4396,7 +4396,7 @@
   "choices": [
    "Missed you",
    "Wanted to talk",
-   "See your face!"
+   "See your face"
   ]
  },
  "176": {
@@ -4570,7 +4570,7 @@
   ],
   "choices": [
    "Wanted to talk",
-   "See your face!",
+   "See your face",
    "Just because"
   ]
  },
@@ -5644,7 +5644,7 @@
    }
   ],
   "choices": [
-   "Bring 'em on",
+   "Bring it on",
    "Hate betting",
    "Let me think"
   ]
@@ -5669,7 +5669,7 @@
    }
   ],
   "choices": [
-   "See your face!",
+   "See your face",
    "Wanted to talk",
    "No real reason"
   ]
@@ -7053,7 +7053,7 @@
   "msgs": [
    {
     "speaker": "高見沢",
-    "text": "...Maiko doesn't really get\nit, but~ she'll do her best\nfor you~!!"
+    "text": "...Maiko doesn't really get\nit~ but Maiko's gonna do her\nbest for you~!!"
    },
    {
     "speaker": "高見沢",

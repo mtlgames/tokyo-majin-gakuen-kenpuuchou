@@ -174,8 +174,8 @@
   "2402": "Head for Zoujouji Temple",
   "2442": "Head straight for the pool",
   "3284": "Kyouichi's the idiot",
-  "3324": "Daigo is the idiot",
-  "3364": "They are both idiots",
+  "3324": "Daigo's the idiot",
+  "3364": "They're both idiots",
   "3404": "Can't say either way",
   "3634": "Go",
   "3674": "Don't go",
@@ -187,7 +187,7 @@
   "8402": "Don't buy it"
  },
  "s041": {
-  "596": "Go to Shiba Park",
+  "596": "Head for Shiba Park",
   "636": "Head for Aoyama Cemetery",
   "1158": "I know of the Cthulhu Mythos",
   "1198": "I don't know of the Cthulhu Mythos"
@@ -372,7 +372,7 @@
   "13076": "Don't ask anything",
   "13152": "About the tengu legend",
   "13192": "Don't ask anything",
-  "13310": "Peek in the left-side window",
+  "13310": "Peek in the left window",
   "13350": "Peek in the right window"
  },
  "s081": {

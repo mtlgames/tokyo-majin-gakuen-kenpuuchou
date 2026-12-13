@@ -2,6 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Story-pass polish (2026-12-13).** docs/polish.md rewritten: story-pass findings fixed or ruled (D18/D25/D33,
+  waivers with reasons); game-wide passes: Ward kept in 56 captions, D33 dash runs to the JP length (384 lines),
+  nee-chan/Head of the East/Bearer of the Evil Star terms, stammers capitalised. Open (7): garbled-JP in-game check,
+  Oboro music titles, chat 7-cell choices, D9 chat cuts, staff-roll names, s004-0100 とな, s062-0327 MASTER, D25
+  scope for non-Maria katakana フフフ (48 lines), hiragana laugh per character (Hinano, Amano). Story chapters
+  regenerated, manifest re-init (same round r1): 57 of 61 need a story review again (work/qa/chunks/story). rerun1
+  was running its linear tour on the old build: text changed since, so its tour/textcover are against stale text.
 - **v1.0 release prep (2026-12-13), not released.** New tools/release.py (skill template; zip
   release/TMGK_NDS_EN_v1.0.zip = xdelta + README.txt from docs/release-readme.txt), docs/jp_kept.txt (13 arm9 runs:
   code, char tables, the dead honorific table), README.md filled (status table, base ROM hashes, emulators, cold boot,

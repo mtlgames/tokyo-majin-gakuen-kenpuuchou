@@ -633,7 +633,6 @@ Speaker tags as the Japanese tag names them.
 | 仁義礼智忠信孝悌 (Satomi virtues, combo) | Benevolence, Justice, Courtesy, Wisdom, Loyalty, Faith, Piety, Brotherhood |  |
 | 九天応元雷声普化天尊《…らいていよ》 / 雷帝 | Thunder Emperor | Liu's chant (s092, s094); 雷公 = Thunder Duke, 雷母 = Thunder Mother; "your", not "thine" (kp1 playtest) |
 | 卒業アルバム | yearbook | kp1 playtest |
-| 〇〇区―――△△ (scene captions) | "Minato -- Shiba Park" | no "Ward" in captions (kp1 playtest) |
 | 桜ヶ丘中央病院 | Sakuragaoka Central Hospital | captions too (28 chars fit); "Sakuragaoka Hospital Lobby" keeps the short form |
 | 真神学園高校 (battle banners) | Magami Academy |  |
 | 関東 | Kantou |  |

@@ -577,7 +577,7 @@ Speaker tags as the Japanese tag names them.
 | 封龍 | Fonglong | ruby フォンロン; 客家封龍 = Hakka Fonglong |
 | 弦麻 | Genma | hero's father; 弦麻殿 = Genma-dono |
 | 楢崎道心 | Doushin Narasaki | 道心先生 = Doushin-sensei |
-| 凶星 | Evil Star | 《凶星の者》 = <One of the Evil Star>; 魔星 = Demon Star |
+| 凶星 | Evil Star | 《凶星の者》 = <Bearer of the Evil Star>; 魔星 = Demon Star |
 | 龍命の塔 | Tower of Ryuumei |  |
 | 式神 | shikigami | 依代 = host |
 | 日比谷公園 | Hibiya Park | 千代田区 = Chiyoda Ward; 浜離宮恩寵庭園 = Hama-rikyuu Gardens |

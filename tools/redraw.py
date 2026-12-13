@@ -273,11 +273,112 @@ def widen(p, f):
     pak.write(p, _path(f['ncgr']), bytes(g))
 
 
+def grow(p, f):
+    """f['grow'] = {"cell": [x0, x1]}: the cell's OBJs cover columns x0..x1 (inclusive, a multiple of 16 wide):
+    32x16 and 16x16 OBJs on the 16-px grid from x0 stay, 8-wide ones in the span are dropped and each gap gets a
+    new 16x16 OBJ on blank tiles appended to the NCGR (pack() later moves them into freed tiles). The cell's OAMs
+    are rewritten at the end of the OAM table (CEBK grows; the LBAL/UEXT sections after it move). For staff-roll
+    names wider than the Japanese ones."""
+    import math
+    import struct
+    import pak
+    d, g = bytearray(pak.read(p, _path(f['ncer']))), bytearray(pak.read(p, _path(f['ncgr'])))
+    ncer = nitro.NCER(bytes(d))
+    ncgr = nitro.NCGR(bytes(g))
+    assert ncgr.bpp == 4 and not ncgr.linear and ncer.mapping in (1, 2, 3), 'grow: 1D 4bpp tiles only'
+    unit = ncer.tile_unit(4)
+    base, es, oam = _ncer_table(d)
+    assert es == 16, 'grow: no cell bounds'
+    end = 0x10 + struct.unpack_from('<I', d, 0x14)[0]          # CEBK end: new OAM runs go here
+    add = bytearray()
+    for c, (x0, x1) in f['grow'].items():
+        c = int(c)
+        assert (x1 + 1 - x0) % 16 == 0, f'grow: cell {c} span not 16-px slots'
+        cnt, attr, off = struct.unpack_from('<HHI', d, base + c * es)
+        raw = [struct.unpack_from('<HHH', d, oam + off + 6 * k) for k in range(cnt)]
+        objs = list(zip(ncer.cells[c], raw))
+        inside = [(o, r) for o, r in objs if x0 <= o.x <= x1]
+        assert inside and all(o.x + o.w - 1 <= x1 and o.h == 16 and o.y == inside[0][0].y for o, _ in inside), \
+            f'grow: cell {c} OBJs do not fit the span'
+        keep = [(o, r) for o, r in objs if not x0 <= o.x <= x1 or (o.w in (16, 32) and (o.x - x0) % 16 == 0)]
+        a0, a1, a2 = inside[0][1]
+        n = (len(g) - ncgr.off) // 32
+        assert n % unit == 0 and 4 % unit == 0
+        new = []
+        for x in range(x0, x1 + 1, 16):
+            if not any(o.x <= x < o.x + o.w for o, _ in keep):
+                new.append(((a0 & 0x3FFF), (a1 & 0x3E00) | 1 << 14 | x & 0x1FF, (a2 & ~0x3FF) | n // unit))
+                g += bytes(4 * 32)                       # square shape, size 1 = 16x16: 4 blank tiles
+                n += 4
+        run = [r for _, r in keep] + new
+        mx, my, nx, ny = struct.unpack_from('<hhhh', d, base + c * es + 8)
+        mx, nx = max(mx, x1), min(nx, x0)
+        r = math.ceil(math.hypot(max(abs(mx), abs(nx)), max(abs(my), abs(ny))) / 4) & 63   # as most original cells
+        struct.pack_into('<HHIhhhh', d, base + c * es, len(run), (attr & ~63) | r, end - oam + len(add),
+                         mx, my, nx, ny)
+        add += b''.join(struct.pack('<HHH', *t) for t in run)
+    add += bytes(-len(add) % 4)
+    d[end:end] = add
+    struct.pack_into('<I', d, 0x14, end - 0x10 + len(add))
+    struct.pack_into('<I', d, 0x08, len(d))
+    size = len(g) - ncgr.off
+    struct.pack_into('<I', g, 0x08, len(g))
+    struct.pack_into('<I', g, 0x14, len(g) - 0x10)
+    struct.pack_into('<I', g, 0x28, size)
+    pak.write(p, _path(f['ncer']), bytes(d))
+    pak.write(p, _path(f['ncgr']), bytes(g))
+
+
+def pack(p, f, n0):
+    """After drawing a grown file: drop OBJs left blank, move the OBJs on appended tiles (index >= n0) into tile
+    units no OBJ uses any more, and cut the NCGR back to n0 tiles. The NCGR must not grow: the staff roll loads its
+    three NCGRs one after another into an OBJ VRAM ring, and a bigger one put the next file on top of the previous
+    one's tiles while both were on screen (garbled names, seen in game 2026-12-13)."""
+    import struct
+    import pak
+    d, g = bytearray(pak.read(p, _path(f['ncer']))), bytearray(pak.read(p, _path(f['ncgr'])))
+    ncer = nitro.NCER(bytes(d))
+    ncgr = nitro.NCGR(bytes(g))
+    unit = ncer.tile_unit(4)
+    base, es, oam = _ncer_table(d)
+    units = lambda o: range(o.tile, o.tile + -(-o.w * o.h // 64 // unit))   # noqa: E731
+    runs = []
+    for c, cell in enumerate(ncer.cells):
+        cnt, _, off = struct.unpack_from('<HHI', d, base + c * es)
+        raw = [list(struct.unpack_from('<HHH', d, oam + off + 6 * k)) for k in range(cnt)]
+        runs.append((off, [(o, r) for o, r in zip(cell, raw) if any(nitro.obj_pixels(o, ncer, ncgr).values())]))
+    used = {u for _, run in runs for o, _ in run for u in units(o)}
+    free = [u for u in range(n0 // unit) if u not in used]
+    for _, run in runs:
+        for o, r in run:
+            if o.tile * unit >= n0:
+                k = len(units(o))
+                i = next((i for i in range(len(free) - k + 1) if free[i + k - 1] - free[i] == k - 1), None)
+                assert i is not None, f"{f['ncgr']}: no free tiles for a grown OBJ, the NCGR would grow"
+                u, free[i:i + k] = free[i], []
+                a, b, size = ncgr.off + o.tile * unit * 32, ncgr.off + u * unit * 32, k * unit * 32
+                g[b:b + size] = g[a:a + size]
+                r[2] = (r[2] & ~0x3FF) | u
+    for c, (off, run) in enumerate(runs):
+        struct.pack_into('<H', d, base + c * es, len(run))
+        for k, (_, r) in enumerate(run):
+            struct.pack_into('<HHH', d, oam + off + 6 * k, *r)
+    del g[ncgr.off + n0 * 32:]
+    struct.pack_into('<I', g, 0x08, len(g))
+    struct.pack_into('<I', g, 0x14, len(g) - 0x10)
+    struct.pack_into('<I', g, 0x28, n0 * 32)
+    pak.write(p, _path(f['ncer']), bytes(d))
+    pak.write(p, _path(f['ncgr']), bytes(g))
+
+
 def apply_spec(p, spec: dict):
     import pak
     for f in spec['files']:
         if 'widen' in f:
             widen(p, f)
+        if 'grow' in f:
+            n0 = (len(pak.read(p, _path(f['ncgr']))) - nitro.NCGR(pak.read(p, _path(f['ncgr']))).off) // 32
+            grow(p, f)
         ncer = nitro.NCER(pak.read(p, _path(f['ncer'])))
         old = pak.read(p, _path(f['ncgr']))
         targets = [_path(f['ncgr'])]
@@ -304,6 +405,9 @@ def apply_spec(p, spec: dict):
                     except AssertionError as ex:
                         raise AssertionError(f"{f['ncer']} #{c}: {ex}") from None
             pak.write(p, g, bytes(ncgr.raw))
+        if 'grow' in f:
+            assert targets == [_path(f['ncgr'])], 'grow: twin NCGR not handled'
+            pack(p, f, n0)
         if 'swap' in f or 'move' in f:      # 第 N ターン -> Turn N: "Turn" into 第's cell, digits moved right
             d = pak.read(p, _path(f['ncer']))
             if 'swap' in f:

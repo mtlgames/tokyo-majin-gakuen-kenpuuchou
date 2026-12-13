@@ -5,6 +5,7 @@
    "ncer": "0/16/3",
    "ncgr": "0/16/4",
    "nclr": "0/16/5",
+   "grow": {"34": [32, 127], "54": [160, 255], "80": [32, 127], "92": [32, 127], "94": [32, 127], "96": [32, 127], "98": [32, 159]},
    "style": {
     "ink": 15,
     "shadow": 14,
@@ -337,12 +338,11 @@
       "box": [
        32,
        0,
-       95,
+       127,
        15
       ],
-      "text": "T. Akai",
-      "align": "l",
-      "full": "Takeshi Akai"
+      "text": "Takeshi Akai",
+      "align": "l"
      },
      {
       "box": [
@@ -568,12 +568,11 @@
       "box": [
        168,
        0,
-       239,
+       255,
        15
       ],
-      "text": "K. Yoshizumi",
-      "align": "l",
-      "full": "Kozue Yoshizumi"
+      "text": "Kozue Yoshizumi",
+      "align": "l"
      }
     ],
     "58": [
@@ -705,12 +704,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "Script/Dir.",
-      "align": "l",
-      "full": "Script/Direction"
+      "text": "Script/Direction",
+      "align": "l"
      }
     ],
     "82": [
@@ -754,12 +752,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "T. Kadoguchi",
-      "align": "l",
-      "full": "Tomoya Kadoguchi"
+      "text": "Tomoya Kadoguchi",
+      "align": "l"
      }
     ],
     "94": [
@@ -767,12 +764,11 @@
       "box": [
        32,
        0,
-       87,
+       127,
        15
       ],
-      "text": "T. Nagai",
-      "align": "l",
-      "full": "Takashi Nagai"
+      "text": "Takashi Nagai",
+      "align": "l"
      }
     ],
     "96": [
@@ -780,12 +776,11 @@
       "box": [
        32,
        0,
-       95,
+       127,
        15
       ],
-      "text": "T. Matsui",
-      "align": "l",
-      "full": "Takeshi Matsui"
+      "text": "Takeshi Matsui",
+      "align": "l"
      }
     ],
     "98": [
@@ -793,12 +788,11 @@
       "box": [
        32,
        0,
-       103,
+       159,
        15
       ],
-      "text": "T. Nakamoto",
-      "align": "l",
-      "full": "Takafumi Nakamoto"
+      "text": "Takafumi Nakamoto",
+      "align": "l"
      }
     ],
     "100": [
@@ -819,6 +813,7 @@
    "ncer": "0/16/7",
    "ncgr": "0/16/8",
    "nclr": "0/16/9",
+   "grow": {"6": [32, 127], "8": [32, 127], "18": [32, 127], "24": [32, 127], "26": [32, 127], "28": [32, 127], "30": [32, 127], "32": [32, 127], "34": [32, 127], "40": [32, 127], "56": [32, 159], "58": [32, 127], "78": [32, 127]},
    "style": {
     "ink": 15,
     "shadow": 14,
@@ -843,12 +838,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "S. Tsubokawa",
-      "align": "l",
-      "full": "Shoko Tsubokawa"
+      "text": "Shoko Tsubokawa",
+      "align": "l"
      }
     ],
     "8": [
@@ -856,12 +850,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "A. Yamashiro",
-      "align": "l",
-      "full": "Akemi Yamashiro"
+      "text": "Akemi Yamashiro",
+      "align": "l"
      }
     ],
     "10": [
@@ -917,12 +910,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "H. Kawabata",
-      "align": "l",
-      "full": "Hidefumi Kawabata"
+      "text": "Hidefumi Kawabata",
+      "align": "l"
      }
     ],
     "24": [
@@ -930,12 +922,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "T. Hamuro",
-      "align": "l",
-      "full": "Tomoki Hamuro"
+      "text": "Tomoki Hamuro",
+      "align": "l"
      }
     ],
     "26": [
@@ -943,12 +934,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "S. Kyogoku",
-      "align": "l",
-      "full": "Shinji Kyogoku"
+      "text": "Shinji Kyogoku",
+      "align": "l"
      }
     ],
     "28": [
@@ -956,12 +946,11 @@
       "box": [
        32,
        0,
-       87,
+       127,
        15
       ],
-      "text": "S. Ueda",
-      "align": "l",
-      "full": "Satoshi Ueda"
+      "text": "Satoshi Ueda",
+      "align": "l"
      }
     ],
     "30": [
@@ -969,12 +958,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "A. Fukushima",
-      "align": "l",
-      "full": "Atsushi Fukushima"
+      "text": "Atsushi Fukushima",
+      "align": "l"
      }
     ],
     "32": [
@@ -982,12 +970,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "Y. Takemoto",
-      "align": "l",
-      "full": "Yoshimi Takemoto"
+      "text": "Yoshimi Takemoto",
+      "align": "l"
      }
     ],
     "34": [
@@ -995,12 +982,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "M. Arayama",
-      "align": "l",
-      "full": "Munekazu Arayama"
+      "text": "Munekazu Arayama",
+      "align": "l"
      }
     ],
     "36": [
@@ -1032,12 +1018,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "Y. Arakawa",
-      "align": "l",
-      "full": "Yoichi Arakawa"
+      "text": "Yoichi Arakawa",
+      "align": "l"
      }
     ],
     "44": [
@@ -1093,12 +1078,11 @@
       "box": [
        32,
        0,
-       103,
+       159,
        15
       ],
-      "text": "T. Watanabe",
-      "align": "l",
-      "full": "Tetsuari Watanabe"
+      "text": "Tetsuari Watanabe",
+      "align": "l"
      }
     ],
     "58": [
@@ -1106,12 +1090,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "T. Nitta",
-      "align": "l",
-      "full": "Takafumi Nitta"
+      "text": "Takafumi Nitta",
+      "align": "l"
      }
     ],
     "62": [
@@ -1179,12 +1162,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "Y. Wada",
-      "align": "l",
-      "full": "Yasuhiro Wada"
+      "text": "Yasuhiro Wada",
+      "align": "l"
      }
     ]
    }
@@ -1193,6 +1175,7 @@
    "ncer": "0/16/11",
    "ncgr": "0/16/12",
    "nclr": "0/16/13",
+   "grow": {"2": [32, 127], "4": [32, 127], "20": [32, 159], "24": [32, 159], "28": [32, 127], "36": [32, 127], "40": [32, 127], "52": [32, 127], "68": [32, 223], "76": [32, 95], "88": [32, 127], "92": [32, 127], "94": [32, 127], "98": [32, 127], "100": [32, 127], "102": [32, 127], "104": [32, 127], "112": [32, 127], "116": [32, 127], "118": [32, 127], "124": [32, 127], "132": [32, 95], "142": [32, 95], "150": [32, 95]},
    "style": {
     "ink": 15,
     "shadow": 14,
@@ -1217,12 +1200,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "Y. Obuchi",
-      "align": "l",
-      "full": "Yoshihisa Obuchi"
+      "text": "Yoshihisa Obuchi",
+      "align": "l"
      }
     ],
     "4": [
@@ -1230,12 +1212,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "Y. Onishi",
-      "align": "l",
-      "full": "Yoshifumi Onishi"
+      "text": "Yoshifumi Onishi",
+      "align": "l"
      }
     ],
     "8": [
@@ -1291,12 +1272,11 @@
       "box": [
        32,
        0,
-       103,
+       159,
        15
       ],
-      "text": "T. Takashima",
-      "align": "l",
-      "full": "Toshihiro Takashima"
+      "text": "Toshihiro Takashima",
+      "align": "l"
      }
     ],
     "24": [
@@ -1304,12 +1284,11 @@
       "box": [
        32,
        0,
-       87,
+       159,
        15
       ],
-      "text": "Tachibana",
-      "align": "l",
-      "full": "Yoshitaka Tachibana"
+      "text": "Yoshitaka Tachibana",
+      "align": "l"
      }
     ],
     "26": [
@@ -1329,12 +1308,11 @@
       "box": [
        32,
        0,
-       87,
+       127,
        15
       ],
-      "text": "H. Takita",
-      "align": "l",
-      "full": "Hiroshi Takita"
+      "text": "Hiroshi Takita",
+      "align": "l"
      }
     ],
     "30": [
@@ -1366,12 +1344,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "S. Sato",
-      "align": "l",
-      "full": "Suminobu Sato"
+      "text": "Suminobu Sato",
+      "align": "l"
      }
     ],
     "40": [
@@ -1379,12 +1356,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "T. Kaneko",
-      "align": "l",
-      "full": "Tomotaka Kaneko"
+      "text": "Tomotaka Kaneko",
+      "align": "l"
      }
     ],
     "42": [
@@ -1440,12 +1416,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "H. Baba",
-      "align": "l",
-      "full": "Hiromichi Baba"
+      "text": "Hiromichi Baba",
+      "align": "l"
      }
     ],
     "56": [
@@ -1501,12 +1476,11 @@
       "box": [
        32,
        0,
-       183,
+       223,
        15
       ],
-      "text": "\"City of Wind and Water\"",
-      "align": "l",
-      "full": "\"Kaze Yomite Mizu Nagareshi Miyako\""
+      "text": "\"Kaze Yomite Mizu Nagareshi Miyako\"",
+      "align": "l"
      }
     ],
     "70": [
@@ -1538,12 +1512,11 @@
       "box": [
        32,
        0,
-       79,
+       95,
        15
       ],
-      "text": "Tanabata",
-      "align": "l",
-      "full": "\"Tanabata\""
+      "text": "\"Tanabata\"",
+      "align": "l"
      }
     ],
     "78": [
@@ -1587,12 +1560,11 @@
       "box": [
        32,
        0,
-       87,
+       127,
        15
       ],
-      "text": "Tobizuka",
-      "align": "l",
-      "full": "Tsuyoshi Tobizuka"
+      "text": "Tsuyoshi Tobizuka",
+      "align": "l"
      }
     ],
     "90": [
@@ -1612,12 +1584,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "T. Fujinaga",
-      "align": "l",
-      "full": "Takeo Fujinaga"
+      "text": "Takeo Fujinaga",
+      "align": "l"
      }
     ],
     "94": [
@@ -1625,12 +1596,11 @@
       "box": [
        32,
        0,
-       87,
+       127,
        15
       ],
-      "text": "S. Kishi",
-      "align": "l",
-      "full": "Shigekatsu Kishi"
+      "text": "Shigekatsu Kishi",
+      "align": "l"
      }
     ],
     "98": [
@@ -1638,12 +1608,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "H. Kato",
-      "align": "l",
-      "full": "Hidetoshi Kato"
+      "text": "Hidetoshi Kato",
+      "align": "l"
      }
     ],
     "100": [
@@ -1651,12 +1620,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "H. Kanbara",
-      "align": "l",
-      "full": "Hideki Kanbara"
+      "text": "Hideki Kanbara",
+      "align": "l"
      }
     ],
     "102": [
@@ -1664,12 +1632,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "M. Hamaguchi",
-      "align": "l",
-      "full": "Masaya Hamaguchi"
+      "text": "Masaya Hamaguchi",
+      "align": "l"
      }
     ],
     "104": [
@@ -1677,12 +1644,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "M. Takemoto",
-      "align": "l",
-      "full": "Miyako Takemoto"
+      "text": "Miyako Takemoto",
+      "align": "l"
      }
     ],
     "106": [
@@ -1726,12 +1692,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "A. Mitani",
-      "align": "l",
-      "full": "Akihiko Mitani"
+      "text": "Akihiko Mitani",
+      "align": "l"
      }
     ],
     "114": [
@@ -1751,12 +1716,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "Y. Nishiyama",
-      "align": "l",
-      "full": "Yoshiko Nishiyama"
+      "text": "Yoshiko Nishiyama",
+      "align": "l"
      }
     ],
     "118": [
@@ -1764,12 +1728,11 @@
       "box": [
        32,
        0,
-       103,
+       127,
        15
       ],
-      "text": "M. Otani",
-      "align": "l",
-      "full": "Masayoshi Otani"
+      "text": "Masayoshi Otani",
+      "align": "l"
      }
     ],
     "124": [
@@ -1777,12 +1740,11 @@
       "box": [
        32,
        0,
-       95,
+       127,
        15
       ],
-      "text": "Kankara",
-      "align": "l",
-      "full": "Menya Kankara"
+      "text": "Menya Kankara",
+      "align": "l"
      }
     ],
     "126": [
@@ -1802,12 +1764,11 @@
       "box": [
        32,
        0,
-       63,
+       95,
        15
       ],
-      "text": "Dev.",
-      "align": "l",
-      "full": "Development"
+      "text": "Development",
+      "align": "l"
      }
     ],
     "136": [
@@ -1827,12 +1788,11 @@
       "box": [
        32,
        0,
-       63,
+       95,
        15
       ],
-      "text": "Prod.",
-      "align": "l",
-      "full": "Produced by"
+      "text": "Produced by",
+      "align": "l"
      }
     ],
     "144": [
@@ -1852,12 +1812,11 @@
       "box": [
        32,
        0,
-       63,
+       95,
        15
       ],
-      "text": "Dir.",
-      "align": "l",
-      "full": "Directed by"
+      "text": "Directed by",
+      "align": "l"
      }
     ],
     "152": [

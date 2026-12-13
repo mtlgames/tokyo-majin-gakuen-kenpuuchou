@@ -16,9 +16,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Text fixes (a87e928). Not bugs: synopsis bottom rows wipe in over ~70 s (syn15 f010500 complete); location
   captions slide in from the left (caption.py); birthday grid ９１０１１１２ and 4 "A-Z" tabs as before; Tuesday
   line is the Japanese; newspaper 8/11, Sumida labels, red brush kanji kept as art (D23). Party popup
-  "Required to join." (5d24d75, scenes forced2). Style pass 99f501b (agent): no "--.", dash runs -> "--", ALL-CAPS
-  emphasis lowercased (~330), <Term> brackets follow JP 《》, [Paralyze]/[Confuse], Magami Academy banners (preview
-  work/qa/banners.png), "X -- Y" captions, Thunder Emperor, yearbook, US spelling: Thunder Emperor/yearbook/Five
+  "Required to join." (5d24d75, scenes forced2). Style pass 99f501b (agent); its caps/dash/"--."/caption-Ward
+  normalisation reverted per D33 (1f8728d, faithful to JP). Kept: <Term> brackets follow JP 《》, [Paralyze]/[Confuse], Magami Academy banners (preview
+  work/qa/banners.png), Sakuragaoka Central Hospital, Thunder Emperor, yearbook, US spelling: Thunder Emperor/yearbook/Five
   Colors/headline now differ from the PS1 repo (D24). Kept: speaker tags follow the Japanese (ch02w 0043, ch14w
   0083, ch16w 0034); Taiji/Taikyoku (different kanji); Thin Man/Boy, Old Woman/Villager (different JP tags); ch23
   white text (JP same); Rosenkreuz/Katsushika banner hyphens. Not done: ch6 black screen (unconfirmed); dialogue

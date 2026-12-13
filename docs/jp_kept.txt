@@ -1,0 +1,15 @@
+# jp_left.py --known for build/tmgk-en.nds (tools/release.py jp_left step). All 13 runs sit in arm9 (0x4000-0x185168).
+# Scenario and UI text is LZ11 inside main.pak, so this scan cannot see it; textcover_tl.py and the QA tours cover it.
+0x0083A7 ARM code bytes that decode as kanji
+0x02DD1A ARM code
+0x0CD239 ARM code (str r?, [r5, #...] run)
+0x0CD27F ARM code
+0x16F7CF 16-bit character-code table, not text
+0x16FEF6 16-bit character-code table
+0x1700D6 16-bit character-code table
+0x1701D2 16-bit character-code table
+0x170AD7 SJIS code table (kana in code order), not text
+0x170B25 SJIS code table
+0x175A74 センパイ: old honorific form table at 0x02171A34, dead: namehack.FORMS repoints the builder to English forms
+0x175B3C お兄チャン: same dead honorific table
+0x175BF8 ご主人様: same dead honorific table

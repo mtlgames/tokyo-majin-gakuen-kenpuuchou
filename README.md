@@ -3,14 +3,47 @@
 Unofficial English fan translation of **Tokyo Majin Gakuen Kenpuuchou** (東京魔人學園剣風帖; Nintendo DS, Marvelous
 Entertainment, 2008, Japan only): the source text and tools that build the patch.
 
-**Work in progress:** only the prologue (plus name entry, item cards, the encyclopedia and some picture text) is in
-English so far; see `docs/status.md`.
-
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
-no game data you can play; you need your own dump of the Japanese game.
+no game data you can play and there are no pre-patched ROMs; you need your own dump of the Japanese game.
 
-**Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
-helps most.
+**Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a save
+file or savestate helps most.
+
+## Translation status
+
+| Part | Status |
+|---|---|
+| Story dialogue, choices, chats, combo captions (59,112 scenario lines) | English |
+| Menus, battle, items, techniques, encyclopedia, status screens | English |
+| Name entry, profile, birthplace and birthday | English (two letters per cell) |
+| Chapter cards, battle banners, terrain badges, signboards, newspaper masthead, staff rolls | English (redrawn graphics) |
+| Opening and ending movie credits | English |
+| Oboro Kitan side stories, quiz, music player | English; BGM track titles still Japanese |
+| Voices, songs | Japanese audio (voice lines subtitled in the music player) |
+
+Left as art: logos (朧綺譚 etc.), calligraphy, school name plates, dense print in pictures. Details: `docs/status.md`.
+
+## Base ROM (No-Intro: Tokyo Majin Gakuen - Kenpuuchou (Japan))
+
+| File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|
+| `Tokyo Majin Gakuen - Kenpuuchou (Japan).nds` | 268,435,456 | `058BF870` | `c7698fb2d95069e873a802418555cbde` | `f1e62ff0ff4406d361f6856530f9f550bedcea20` |
+
+The patched ROM's size, CRC32 and SHA-1 are in the release zip's README (filled in by `tools/release.py`).
+
+## Playing
+
+- Tested in DeSmuME (automated QA) and melonDS (playtests).
+- Start from a cold boot. Savestates made with another build or the Japanese game show garbled text (the English
+  letters are drawn by code loaded at boot); in-game save files carry over.
+- Style: Japanese honorifics kept (-kun, -san, -sensei), given name first (Tatsuma Hiyuu).
+
+## Known issues
+
+- Text is drawn two letters per 12-px cell, so odd-length text pads its last cell with a 6-px space.
+- Some chat messages are condensed to fit the 3-row chat window; some staff-roll names are shortened to an initial and
+  family name where the name cell is fixed; a few long item and technique names use short forms in narrow fields.
+- A `※` after the text in later scenes is in the Japanese game too.
 
 ## What's here
 
@@ -31,14 +64,22 @@ helps most.
 Needs Python 3.12+, [xdelta3](https://github.com/jmacd/xdelta) on PATH, and your own dump of the Japanese game.
 
 ```sh
-git clone https://github.com/minhnhattonthat/tokyo-majin-gakuen-kenpuuchou
+git clone https://github.com/mtlgames/tokyo-majin-gakuen-kenpuuchou
 cd tokyo-majin-gakuen-kenpuuchou
 python -m venv .venv && .venv/Scripts/pip install -r requirements.txt   # .venv/bin/ on Linux/macOS
 # copy your dump to: rom/Tokyo Majin Gakuen - Kenpuuchou (Japan).nds
 #   (268,435,456 bytes, SHA-1 f1e62ff0ff4406d361f6856530f9f550bedcea20; the build refuses any other dump, see rom.sha1)
 .venv/Scripts/python -X utf8 tools/build.py           # -> build/tmgk-en.nds + build/tmgk-en.xdelta
 .venv/Scripts/python -X utf8 tools/check.py           # tests + text lint
+.venv/Scripts/python -X utf8 tools/release.py --version 1.0   # gates + xdelta patch + zip in release/
 ```
+
+## Credits
+
+Translation, tools and hacking: mtlgames. The story English builds on the PS1 translation
+([tokyo-majin-gakuen-kenpuuchou-psx](https://github.com/mtlgames/tokyo-majin-gakuen-kenpuuchou-psx)); terms shared with
+[the Oboro Kitan PS1 translation](https://github.com/mtlgames/tokyo-majin-gakuen-oboro-kitan-en). Fonts and their
+authors: `docs/fonts.md`.
 
 ## Support
 

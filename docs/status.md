@@ -2,6 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **v1.0 release prep (2026-12-13), not released.** New tools/release.py (skill template; zip
+  release/TMGK_NDS_EN_v1.0.zip = xdelta + README.txt from docs/release-readme.txt), docs/jp_kept.txt (13 arm9 runs:
+  code, char tables, the dead honorific table), README.md filled (status table, base ROM hashes, emulators, cold boot,
+  known issues, credits). `release.py --version 1.0`: build, check, smoke, jp_left (0 unknown runs) pass; **stops at
+  qa_gate: story pass 58/61 chapters without a current verdict** (text changed since the 2026-12-01 pass: re-run the
+  story review). Run by hand after it: flow/stress manifests ok; tour 1 not ok (lin8-s060-30 newspaper CG, waits on
+  the user); **textcover 31107/59112 shown** (was 55933: likely pair codes moved with the text edits since, old glyph
+  logs no longer match; re-tour); boxes 0 problems; **polish 13 unticked**; README placeholders none. Patch dry run
+  (scratch): re-apply ok, **patchaudit fails: carries 20.4 MB > 16** (re-encoded movies majin_kenpuu/oboro.mods
+  ~14.4 MB + main.pak): needs the owner's ruling in decisions.md to raise MAX_CARRY_MB, or another movie approach.
+  Liberation font licence still "verify before release" (docs/fonts.md). lin1 was not running at this point.
+
 - **Battle AP lettering (2026-12-13, D34):** replaced the Anton rendering in gfx/g_battle_ui.json cell 20
   with a hand-drawn 25x15 ink bitmap (tools/redraw.py style.bitmap). Mostly 2-px strokes, open counters,
   palette gradient 15..9 and black index-1 (+1,+1) shadow; total 26x16, centred with 3-px side margins.

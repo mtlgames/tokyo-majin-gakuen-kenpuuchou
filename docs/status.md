@@ -2,6 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Battle AP lettering (2026-12-13, D34):** replaced the Anton rendering in gfx/g_battle_ui.json cell 20
+  with a hand-drawn 25x15 ink bitmap (tools/redraw.py style.bitmap). Mostly 2-px strokes, open counters,
+  palette gradient 15..9 and black index-1 (+1,+1) shadow; total 26x16, centred with 3-px side margins.
+  Built ROM audit: 212 changed NCGR bytes confined to cell 20; NCER/palette unchanged. Cold-boot
+  `scenes.py battle` passed; full frame and 8x crop inspected: work/qa/ap/battle-ap-zoom.png
+  (original/new sprite comparison: work/qa/ap/comparison.png). Build/romcheck, smoke and `check.py`
+  passed (`check ok`). build/tmgk-en.nds built 2026-12-13 15:30:21 Australia/Sydney;
+  SHA-1 ef917432569b01ccd8b795c9e0d28fc2e5aed61b. No commit. No open issue for this label;
+  remaining project QA below is unchanged.
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01). Linear tour lin1 running **detached**
   (no worker console needed; next: as pages land, qa_gate init + vqa on lin pages; after lin1: relin, textcover).
 - **Session 30 (2026-12-13): playtest kp1 fixes** (work/playtest/kp1/report.md). Done: chapter-end staff roll

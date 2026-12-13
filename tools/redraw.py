@@ -10,6 +10,8 @@ Two sources: REDRAWS below (profile screens, hand-placed boxes) and the screen s
               "style": {"ink": 15, "outline": 1, "bold": true, "erase": "all"},
               "cells": {"0": "New Game", "3": [{"box": [x0, y0, x1, y1], "text": "...", "align": "l"}]}}]}
 A plain string gets an automatic box: the bounding box of the erasable pixels, text centred on it.
+For hand-drawn lettering, style.bitmap is a rectangular list of rows (# = ink, . = transparent),
+aligned in the box without scaling or bolding; the usual ink, gradient and shadow still apply.
 """
 import json
 import sys
@@ -140,6 +142,17 @@ def tiny_pixels(text, box, vertical):
     return pts
 
 
+def bitmap_pixels(rows, box, align):
+    """Place a hand-drawn ink mask at native resolution; reserve decoration space in the box's bounds."""
+    w, h = len(rows[0]), len(rows)
+    assert w and all(len(row) == w and set(row) <= {'.', '#'} for row in rows), 'invalid bitmap rows'
+    x0, y0, x1, y1 = box
+    assert w <= x1 - x0 + 1 and h <= y1 - y0 + 1, 'bitmap exceeds its box'
+    ox = x0 if align == 'l' else x1 + 1 - w if align == 'r' else x0 + (x1 - x0 + 1 - w) // 2
+    oy = y0 + (y1 - y0 + 1 - h) // 2
+    return {(ox + x, oy + y) for y, row in enumerate(rows) for x, pixel in enumerate(row) if pixel == '#'}
+
+
 def erasable(px, style, box=None):
     erase = style['erase']
     return {k for k, (v, _) in px.items() if v and (erase == 'all' or v in erase)
@@ -162,7 +175,10 @@ def draw(ncer, ncgr, cell, box, text, align, style):
             if x0 <= x <= x1 and y0 <= y <= y1:
                 val[x, y] = style['fill']
     bold = style.get('bold', False)
-    if style.get('tiny'):                          # 3x5 caps for label slots too small for the font
+    w = None
+    if style.get('bitmap'):                        # hand-drawn display lettering, no font rasterisation
+        pts = bitmap_pixels(style['bitmap'], box, align)
+    elif style.get('tiny'):                        # 3x5 caps for label slots too small for the font
         pts = tiny_pixels(text, box, style.get('vertical', False))
     else:
         w = text_width(text, bold)
@@ -179,8 +195,10 @@ def draw(ncer, ncgr, cell, box, text, align, style):
         deco |= shade
         for p in shade:
             val[p] = style['shadow']
+    ink = style['ink']                             # a list = gradient, top row to bottom row
+    ys = [y for _, y in pts] or [0]
     for p in pts:
-        val[p] = style['ink']
+        val[p] = ink[(p[1] - min(ys)) * len(ink) // (max(ys) - min(ys) + 1)] if isinstance(ink, list) else ink
     outside = [p for p in pts | deco if p not in px]
     assert not outside, f'{text!r} does not fit box {box} (width {w}): {outside[:3]}'
     write(ncgr, px, val, text)

@@ -88,6 +88,8 @@ WRITES = set()                         # every leaf path written; build.py logs 
 def write(p: Pak, path, data: bytes):
     WRITES.add(tuple(path))
     e = entry(p, path)
+    if e.flag == 1 and lz11.decompress(e.data) == data:
+        return  # unchanged: keep the original bytes, recompressed they would ship as patch data (D35)
     blob = lz11.compress(data) if e.flag == 1 else data
     e.data = blob + bytes(-len(blob) % 4)
 

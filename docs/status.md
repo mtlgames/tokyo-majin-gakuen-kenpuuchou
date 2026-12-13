@@ -13,6 +13,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (scratch): re-apply ok, **patchaudit fails: carries 20.4 MB > 16** (re-encoded movies majin_kenpuu/oboro.mods
   ~14.4 MB + main.pak): needs the owner's ruling in decisions.md to raise MAX_CARRY_MB, or another movie approach.
   Liberation font licence still "verify before release" (docs/fonts.md). lin1 was not running at this point.
+- **D35 follow-up (2026-12-13).** Patch carry: 0 verbatim original data; 35 main.pak leaves were rewritten with
+  unchanged content and recompressed (0.33 MB): pak.write now keeps the original bytes when the content is the same.
+  Carry 20.4 -> 20.1 MB (movies ~13.3 MB, main.pak ~6.8 MB); MAX_CARRY_MB = 21 (D35); dry-run patch passes
+  patchaudit. Polish: 8 of 13 ticked (text fixes in s062 s068 s100 s104 s116 s118 s134 s140 s152 s166 s174 s178
+  s210, chat 230; the rest ruled with reasons in polish.md); open: garbled-JP lines (in-game check: use the r1
+  textcover), Oboro music titles (graphics), chat choices 7 cells, D9 chat cuts, staff-roll names (engine work).
+  Liberation Sans Narrow is 1.07.5: GPL-2.0 + font exception, rendered glyphs only (docs/fonts.md). QA round r1
+  (D35, all QA): story chapters regenerated, `--new-round`, 61 chunks in work/qa/chunks/story (--size 1).
+  work/qa/rerun1.py runs detached (log work/qa/rerun1.log): scenes --all + cards -> flow, stress, linear tour
+  `--pre r1-` (~15 h at -j 3) -> work/qa/tour_r1 (old tour manifest retired), each `--new-round` with chunk lists
+  in work/qa/chunks/{flow,stress,tour}, then textcover. Next: vqa/story reviewers on the chunks, then release.py.
 
 - **Battle AP lettering (2026-12-13, D34):** replaced the Anton rendering in gfx/g_battle_ui.json cell 20
   with a hand-drawn 25x15 ink bitmap (tools/redraw.py style.bitmap). Mostly 2-px strokes, open counters,

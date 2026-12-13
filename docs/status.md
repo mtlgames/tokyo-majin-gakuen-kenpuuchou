@@ -2,6 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **D37 music titles + garbled lines (2026-12-13).** Oboro music player BGM titles (extracted since 12-01) now use
+  the PS1 Oboro repo's English (38 of 43; 9-cell field; checked in game, work/qa/scenes/music_bgm/bgm_rows.png;
+  BGM row is t40,21). Garbled/fragment JP lines: none shows; all but s174-0297 sit in each script's stale tail
+  (first CR CR LF line on, after the real end); s014 tail and s174-0297 checked in game (glyph logs in
+  work/qa/warp/frag_s014, frag_s174lin). Both polish items ticked. Normal-mode `warp --at` froze on the yin-yang
+  for s008/s032/s046/s090 (untaken branches); `--linear` reaches a live line.
 - **Story-pass Minors (2026-12-13).** All 363 r1 Minors in docs/polish.md ticked: 130 fixed, 233 waived (most
   waivers are praise notes, D18/D33 rulings or garbled lines tracked by the older item). Laughs one spelling per
   character game-wide (D36): Daigo/Inugami "Hahaha", Komaki えへへ/エヘヘ "Ehehe", Amano ふふッ "Fufu", Fujisaki

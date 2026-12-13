@@ -2,6 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **D37 chat engine (2026-12-13).** docs/re/chat.md. The D9 "wider choices freeze" was the choice centring loop
+  ((14 - len) / 2 negative -> runaway pad over the stack), never the rows. tools/chattext.py patch_arm9: no pad when
+  negative; 4 rows per message (parser reads 19 rows, row 4 of each message after the choices -> p_chatx in the hook
+  blob; display index msg*4+i; text canvas 16 px up); widen_choices: frame/bars/labels/touch rects 64 px wider,
+  CHOICE_CELLS 12. 188 PS1 chat messages restored in full, the 9 cut choices full. Every chat leaf must be in the
+  19-row layout (patch asserts all 302). Cold boot from the user save (work/chat/route_reply*.txt, ~40k frames):
+  no freeze, back to the schedule after the chat; docs/boxes/chat_d37.png (top: real build, 4-row reply + wide
+  box; bottom: test leaf with a 12-cell choice).
+
 - **D37 music titles + garbled lines (2026-12-13).** Oboro music player BGM titles (extracted since 12-01) now use
   the PS1 Oboro repo's English (38 of 43; 9-cell field; checked in game, work/qa/scenes/music_bgm/bgm_rows.png;
   BGM row is t40,21). Garbled/fragment JP lines: none shows; all but s174-0297 sit in each script's stale tail

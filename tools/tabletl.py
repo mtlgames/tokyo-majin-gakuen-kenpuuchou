@@ -6,7 +6,7 @@
 
 Input rows: id, speaker (English, `-` none), limit, Japanese (` / ` = row break), PS1 hint (`-` none).
 chat ids: LEAF:mN = reply message N (4 per leaf: the opener, then one reply per choice), LEAF:cN = choice word N.
-A chat message wraps to 3 rows after `【Speaker】`; a choice is one row of 7 cells (about 14 letters).
+A chat message wraps to 4 rows after `【Speaker】` (D37); a choice is one row of chattext.CHOICE_CELLS cells.
 combo ids: the caption row; `# ctx` lines show the cut-in's neighbouring rows. One row, centred, 21 cells.
 """
 import collections
@@ -42,7 +42,7 @@ def split():
         for i, m in enumerate(chat[k]['msgs']):
             name = sp.get(m['speaker'], m['speaker'])
             px = (chattext.ROW_CELLS - tmtables.cells(name) - 2) * glyphs.FW_PX
-            rows.append(f"{k}:m{i}\t{name}\t3 rows x {px} px\t{m['text'].replace(chr(10), ' / ')}\t"
+            rows.append(f"{k}:m{i}\t{name}\t{chattext.ROWS} rows x {px} px\t{m['text'].replace(chr(10), ' / ')}\t"
                         f"{hint.get((m['speaker'], tm.loose(m['text'])), '-')}")
         rows += [f'{k}:c{i}\t-\t{chattext.CHOICE_CELLS} cells\t{c}\t-' for i, c in enumerate(chat[k]['choices'])]
     write('chat', rows, lambda r: r.split(':')[0], 160)
@@ -101,7 +101,7 @@ def errors(batch):
             if tmtables.cells(e) > chattext.CHOICE_CELLS:
                 errs.append(f'{i}: {tmtables.cells(e)} cells > {chattext.CHOICE_CELLS}')
         elif not tmtables.chat_rows(e, meta[i][1]):
-            errs.append(f'{i}: over 3 rows')
+            errs.append(f'{i}: over {chattext.ROWS} rows')
     return errs, out
 
 

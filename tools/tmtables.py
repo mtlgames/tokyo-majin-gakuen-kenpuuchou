@@ -46,13 +46,13 @@ def cells(text):
 
 
 def chat_rows(text, name):
-    """English message -> 3 rows (row 1 after 【name】, the others indented to the same column), or None."""
+    """English message -> chattext.ROWS rows (row 1 after 【name】, the others indented to the same column), or None."""
     tag = len(glyphs.encode(glyphs.normalize(name))) // 2 + 2
     try:
         rows = glyphs.wrap(text, (chattext.ROW_CELLS - tag) * glyphs.FW_PX)
     except ValueError:
         return None
-    return '\n'.join(rows + [''] * (chattext.ROWS - len(rows))) if len(rows) <= chattext.ROWS else None
+    return '\n'.join(rows + [''] * (chattext.JA_ROWS - len(rows))) if len(rows) <= chattext.ROWS else None
 
 
 def fill_chat(sp, todo):

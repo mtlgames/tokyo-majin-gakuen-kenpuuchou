@@ -15,7 +15,7 @@
    },
    {
     "speaker": "京一",
-    "text": "Haha, fair enough. Well, just\none more year till graduation.\nLet's both take it easy."
+    "text": "Hahaha, fair enough. Well,\njust one more year till\ngraduation. Let's both take it\neasy."
    }
   ],
   "choices": [
@@ -57,7 +57,7 @@
    },
    {
     "speaker": "美里",
-    "text": "Hee hee... Thank you. Then, let\nme say it properly... I'm\ncounting on you from now on."
+    "text": "Hee hee... Thank you. Well then,\nlet me say it properly... I'm\ncounting on you from now on,\ntoo."
    },
    {
     "speaker": "美里",
@@ -90,7 +90,7 @@
    },
    {
     "speaker": "醍醐",
-    "text": "Don't look so sorry. There's\nsome unfathomable power in you.\nHave more faith in yourself."
+    "text": "Don't make such a sorry face.\nThere's some unfathomable power\nin you. Have more faith in\nyourself."
    }
   ],
   "choices": [
@@ -128,7 +128,7 @@
   "msgs": [
    {
     "speaker": "京一",
-    "text": "Man, some blossom viewing. But\nfists against a katana? You've\ngot serious guts."
+    "text": "Man, some blossom viewing that\nwas. But fists against a\nkatana? You've got serious\nguts."
    },
    {
     "speaker": "京一",
@@ -140,7 +140,7 @@
    },
    {
     "speaker": "京一",
-    "text": "Seriously...? Acting tough's\nfine, but overconfidence gets\nyou hurt. Watch yourself."
+    "text": "Seriously...? Acting tough's\nfine, but overconfidence gets\nyou badly hurt. Watch\nyourself."
    }
   ],
   "choices": [
@@ -203,7 +203,7 @@
   "msgs": [
    {
     "speaker": "小蒔",
-    "text": "...A lot happened, but the\nblossom viewing was fun, huh? I\nhope we all go again next year."
+    "text": "...A lot happened, but the\nblossom viewing was fun, huh? I\nhope we can all go again next\nyear."
    },
    {
     "speaker": "小蒔",
@@ -228,11 +228,11 @@
   "msgs": [
    {
     "speaker": "京一",
-    "text": "...Hey, that Karasu guy was\ngoing on about God. You think\nthere really is a god?"
+    "text": "...Hey, that Karasu guy was\ngoing on about God or\nwhatever. You think there\nreally is a god?"
    },
    {
     "speaker": "京一",
-    "text": "...When you're that sure, it\nalmost feels like there is\none. Well, not my business."
+    "text": "...When you're that sure, it\nalmost feels like there is\none. Well, not that it's my\nbusiness."
    },
    {
     "speaker": "京一",
@@ -253,7 +253,7 @@
   "msgs": [
    {
     "speaker": "美里",
-    "text": "I... can't stop thinking about\nwhat that Karasu said. What is\nthis power of mine......?"
+    "text": "I... can't stop thinking about\nwhat that Karasu person said.\nWhat is this power of\nmine......?"
    },
    {
     "speaker": "美里",
@@ -303,7 +303,7 @@
   "msgs": [
    {
     "speaker": "小蒔",
-    "text": "The case is solved, so we can\nfinally go to Shibuya without\nworry! Hey, where would you go?"
+    "text": "The case is solved, so we can\nfinally go to Shibuya without\nworrying! Hey, where would you\ngo?"
    },
    {
     "speaker": "小蒔",
@@ -357,11 +357,11 @@
    },
    {
     "speaker": "京一",
-    "text": "...I see. I don't really get\nit, but you had it rough too.\nHope Sagaya gets well soon."
+    "text": "...I see. I don't really get\nit, but you've had it rough\ntoo, huh. Hope Sagaya gets\nwell soon."
    },
    {
     "speaker": "京一",
-    "text": "Right. Guys like us may never\nknow his real pain. Still...\nhope he gets well soon."
+    "text": "Right. Guys like us may never\nget how much he really hurts.\nStill... hope he gets well\nsoon."
    },
    {
     "speaker": "京一",
@@ -382,7 +382,7 @@
    },
    {
     "speaker": "美里",
-    "text": "Yes... I hope so too. But he's\nnot alone now. He'll surely...\nbe all right, won't he?"
+    "text": "Yes... I hope so too. But he's\nnot alone anymore. He'll\nsurely... be all right, won't\nhe?"
    },
    {
     "speaker": "美里",
@@ -396,7 +396,7 @@
   "choices": [
    "I hope so",
    "You're kind",
-   "You OK, Aoi?"
+   "Are you OK, Aoi?"
   ]
  },
  "016": {
@@ -465,7 +465,7 @@
    },
    {
     "speaker": "雨紋",
-    "text": "...Heh, you said it. Reality over\ndreams... You've got your head on\nstraight."
+    "text": "...Heh, you said it. Saying\nreality matters more than\ndreams... You've got your head on\nstraight."
    }
   ],
   "choices": [
@@ -511,7 +511,7 @@
    },
    {
     "speaker": "藤咲",
-    "text": "...Well, most guys are like\nthat. But then, I'm sort of in\nrange too, aren't I?"
+    "text": "...Well, most guys are like\nthat, I guess. But then, I'm\nsort of in range too, aren't\nI?"
    },
    {
     "speaker": "藤咲",
@@ -540,7 +540,7 @@
    },
    {
     "speaker": "京一",
-    "text": "...Yeah? Not my place to say,\nbut your friendship won't...\nbreak over that, right?"
+    "text": "...Yeah? Not my place to butt\nin, but your friendship\nwon't... break over that much,\nright?"
    }
   ],
   "choices": [
@@ -565,7 +565,7 @@
    },
    {
     "speaker": "美里",
-    "text": "...But right now, you're living\nwith all you've got. Your heart\nwill surely heal one day."
+    "text": "...But right now, you're living\nwith all you've got. The day\nyour heart heals will surely\ncome."
    }
   ],
   "choices": [
@@ -582,7 +582,7 @@
    },
    {
     "speaker": "醍醐",
-    "text": "No, it's fine. I should\napologize, when you went out of\nyour way... I'm truly sorry."
+    "text": "No, it's fine. I should\napologize, when you went out of\nyour way to talk to me... I'm\ntruly sorry."
    },
    {
     "speaker": "醍醐",
@@ -628,7 +628,7 @@
   "msgs": [
    {
     "speaker": "雨紋",
-    "text": "Turning people to stone... One\nnasty power. ...What the hell's\ngonna happen to Tokyo now?"
+    "text": "Turning people to stone... That's\none nasty power. ...What the\nhell's gonna happen to Tokyo from\nhere on?"
    },
    {
     "speaker": "雨紋",
@@ -728,7 +728,7 @@
   "msgs": [
    {
     "speaker": "紫暮",
-    "text": "...So the case is solved. When\nyou want to unwind, drop by\nthe dojo at my house."
+    "text": "...So the case is safely\nsolved. When you want to\nunwind, drop by the dojo at my\nhouse."
    },
    {
     "speaker": "紫暮",
@@ -746,7 +746,7 @@
   "choices": [
    "I'll be there",
    "I'll pass",
-   "Karate? Not me"
+   "I can't do karate"
   ]
  },
  "030": {
@@ -940,7 +940,7 @@
    },
    {
     "speaker": "裏密",
-    "text": "...When those left behind feel\nstrongly, the soul is bound to\nthe earth~. ...Cheer up~."
+    "text": "...When the feelings of those\nleft behind are strong, the soul\nis bound to the earth~. ...Cheer\nup~."
    }
   ],
   "choices": [
@@ -957,11 +957,11 @@
    },
    {
     "speaker": "紫暮",
-    "text": "...Yes. I'll take you on\nanytime. Fight until you drop,\nand then... forget it all."
+    "text": "...Yes. I'll take you on\nanytime. We'll fight until you\ndrop, and then... forget it\nall."
    },
    {
     "speaker": "紫暮",
-    "text": "...What, gone soft? Best to\nfight till you drop and sweat\nit all out, tears and all."
+    "text": "...What, gone soft? Best thing\nis to fight till you drop and\nsweat it all out, tears and\nall."
    },
    {
     "speaker": "紫暮",
@@ -1007,7 +1007,7 @@
    },
    {
     "speaker": "美里",
-    "text": "Hee hee... so serious. I'll\nstudy too, but let's take a\nbreak and all have fun."
+    "text": "Hee hee... you're so serious.\nI'll study too, but let's take a\nlittle break and have fun with\neveryone."
    },
    {
     "speaker": "美里",
@@ -1082,7 +1082,7 @@
    },
    {
     "speaker": "雨紋",
-    "text": "Gotcha, then you're like me!\nSwimming, tanning, the sunset...\nNow that's summer, right?"
+    "text": "Gotcha, then you're just like me!\nSwimming, tanning, watching the\nsunset... Now that's summer,\nright?"
    },
    {
     "speaker": "雨紋",
@@ -1107,7 +1107,7 @@
    },
    {
     "speaker": "高見沢",
-    "text": "Yeah! I love taiyaki~!! Oh,\nbut it's hot, so ice cream's\nnumber one after all~!"
+    "text": "Yeah! I love taiyaki~!! Oh,\nbut it's hot out, so ice\ncream's number one after\nall~!"
    },
    {
     "speaker": "高見沢",
@@ -1136,7 +1136,7 @@
    },
    {
     "speaker": "藤咲",
-    "text": "...Heh heh, let's see. A white\nsundress, playing rich young\nlady... nice once in a while."
+    "text": "...Heh heh, let's see. A white\nsundress, playing the rich\nyoung lady... nice once in a\nwhile."
    },
    {
     "speaker": "藤咲",
@@ -1232,11 +1232,11 @@
    },
    {
     "speaker": "京一",
-    "text": "...But two guys alone is kinda\nsad. Eh, we're both lonely, so\nlet's go get ramen!"
+    "text": "...Still, two guys alone is\nkinda sad. Eh, we're both\nlonely guys, so let's hit a\nramen shop!"
    },
    {
     "speaker": "京一",
-    "text": "Haha, you've got a mouth on\nyou. But my wallet's feeling\nlonely. ...Lend me some money!"
+    "text": "Haha, you've got a mouth on\nyou too. But my wallet's\nfeeling lonely. ...Lend me\nsome money!"
    },
    {
     "speaker": "京一",
@@ -1282,7 +1282,7 @@
    },
    {
     "speaker": "醍醐",
-    "text": "Oh, full of confidence, huh.\nWell, I guess the only one still\nin vacation mode is Kyouichi."
+    "text": "Oh, full of confidence, huh.\nWell, I guess the only one still\nin vacation mode by now is\nKyouichi."
    },
    {
     "speaker": "醍醐",
@@ -1290,7 +1290,7 @@
    },
    {
     "speaker": "醍醐",
-    "text": "...Don't you start talking like\nKyouichi. High school's almost\nover. Let's make it count."
+    "text": "...Honestly, don't you talk like\nKyouichi too. Not much high\nschool left. Let's make it\ncount."
    }
   ],
   "choices": [
@@ -1353,7 +1353,7 @@
   "msgs": [
    {
     "speaker": "高見沢",
-    "text": "...Maiko ate too much ice\ncream, got sick, and the\nDirector got mad."
+    "text": "...The other day Maiko ate\ntoo much ice cream, got\nsick, and the Director got\nmad."
    },
    {
     "speaker": "高見沢",
@@ -1432,7 +1432,7 @@
    },
    {
     "speaker": "紫暮",
-    "text": "Ha ha ha, I see. That's\nreassuring. One of these days\nI'll ask you for a match."
+    "text": "Ha ha ha, I see. That's\nreassuring. One of these days\nI'll ask you for a match\nmyself."
    },
    {
     "speaker": "紫暮",
@@ -1511,7 +1511,7 @@
    },
    {
     "speaker": "京一",
-    "text": "Yeah... thanks. I'm the one\nwho's sorry, when you bothered\nto talk to me."
+    "text": "Yeah... thanks. I'm the one\nwho should be sorry, when you\nwent out of your way to talk\nto me."
    },
    {
     "speaker": "京一",
@@ -1521,14 +1521,14 @@
   "choices": [
    "Sorry to pry",
    "Cheer up",
-   "I'm worried"
+   "I can't leave you alone"
   ]
  },
  "061": {
   "msgs": [
    {
     "speaker": "美里",
-    "text": "...Komaki and Daigo-kun...\nthey've missed school since that\nday. ...Do you know anything?"
+    "text": "...Komaki and Daigo-kun...\nthey've been absent from school\never since that day. ...Do you\nknow anything?"
    },
    {
     "speaker": "美里",
@@ -1571,7 +1571,7 @@
   "choices": [
    "Sorry to pry",
    "Cheer up",
-   "I'm worried"
+   "I can't leave you alone"
   ]
  },
  "063": {
@@ -1807,11 +1807,11 @@
    },
    {
     "speaker": "京一",
-    "text": "Man, you're a real grown-up.\nMe, I've still got a mountain\nof stuff to tell that idiot!"
+    "text": "Man, you're a real grown-up.\nI've still got a mountain of\nstuff I wanna tell that idiot\nmyself!"
    },
    {
     "speaker": "京一",
-    "text": "Hahaha, tell him, tell him! He\nmade us worry like crazy.\nYou've earned that much!"
+    "text": "Hahaha, tell him, tell him! He\nmade us worry like crazy.\nYou've got at least that much\nright!"
    },
    {
     "speaker": "京一",
@@ -1861,7 +1861,7 @@
    },
    {
     "speaker": "醍醐",
-    "text": "...You're right. If I change\nlittle by little, maybe\nsomeday... I can forgive myself."
+    "text": "...You're right. If I change\nlittle by little, maybe\nsomeday... I'll be able to\nforgive myself."
    },
    {
     "speaker": "醍醐",
@@ -1890,7 +1890,7 @@
    },
    {
     "speaker": "小蒔",
-    "text": "That's not true... Saying\nsomething like that is wrong!!\nNobody thinks that at all."
+    "text": "That's not true... Saying\nsomething like that is just\nwrong!! Nobody thinks that at\nall."
    }
   ],
   "choices": [
@@ -1957,11 +1957,11 @@
    },
    {
     "speaker": "藤咲",
-    "text": "...So that's it. The Kidoushuu\nare really dirty. I'll never\nforgive them either!"
+    "text": "...So that's how it was. Those\nKidoushuu are really dirty.\nI'll never forgive them\neither!"
    },
    {
     "speaker": "藤咲",
-    "text": "I see... but he's a classmate,\nright? Seeing someone you know\nlike that is so... hard."
+    "text": "I see... but he's a classmate,\nright? Seeing someone you know\nend up like that is so...\nhard."
    },
    {
     "speaker": "藤咲",
@@ -1982,7 +1982,7 @@
    },
    {
     "speaker": "裏密",
-    "text": "Hee hee hee hee hee~. There's a\nkey reason I always carry this\ndoll~ but it's a secret."
+    "text": "Hee hee hee hee hee hee~.\nThere's an important reason I\nalways carry this doll~ but it's\na secret."
    },
    {
     "speaker": "裏密",
@@ -2003,11 +2003,11 @@
   "msgs": [
    {
     "speaker": "紫暮",
-    "text": "...I can't do anything, but\ntell Daigo to drop by my dojo\nif he feels like it."
+    "text": "...There's nothing I can do,\nbut tell Daigo to drop by my\ndojo whenever he feels like\nit."
    },
    {
     "speaker": "紫暮",
-    "text": "...Sorry. What else to say, or\nhow... my head just can't come\nup with anything."
+    "text": "...Sorry. What else to say, or\nhow to say it... my head\njust... can't come up with\nanything."
    },
    {
     "speaker": "紫暮",
@@ -2032,7 +2032,7 @@
    },
    {
     "speaker": "如月",
-    "text": "...Daigo-kun and I have the\nsame kind of power, and it's\ntied to you too. You'll see."
+    "text": "...Daigo-kun and I hold the\nsame kind of power. And it's\ntied to you too. You'll see in\ntime."
    },
    {
     "speaker": "如月",
@@ -2040,7 +2040,7 @@
    },
    {
     "speaker": "如月",
-    "text": "...I don't recall earning any\nthanks. How could I leave you\nalone in trouble?"
+    "text": "...I don't recall doing\nanything worth thanks. How\ncould I leave you be when\nyou're in trouble?"
    }
   ],
   "choices": [
@@ -2086,7 +2086,7 @@
    },
    {
     "speaker": "雪乃",
-    "text": "Wh-What's with you, all formal?\nI didn't do anything. But\nreally... I'm glad."
+    "text": "Wh-What's with you, all formal\nall of a sudden? I didn't do\nanything. But really... I'm\nglad."
    },
    {
     "speaker": "雪乃",
@@ -2128,15 +2128,15 @@
   "msgs": [
    {
     "speaker": "京一",
-    "text": "...Well then. We got all the\nFive-Color Orbs back. Now it's\nthe big boss. Get fired up!"
+    "text": "...Well then. With all the\nFive-Color Orbs back, it's\njust the big boss left. Get\nfired up!"
    },
    {
     "speaker": "京一",
-    "text": "Haha, that's reassuring! Then\nI'll trust you with my back.\n...Counting on you, partner."
+    "text": "Haha, that's reassuring! Then\nI'll leave my back to you.\n...I'm counting on you,\npartner."
    },
    {
     "speaker": "京一",
-    "text": "Heh, you sure know how to\ntalk!! That's probably what I\nlike about you."
+    "text": "Heh, you sure know how to\ntalk!! That side of you is\nprobably what I like about\nyou."
    },
    {
     "speaker": "京一",
@@ -2178,7 +2178,7 @@
   "msgs": [
    {
     "speaker": "醍醐",
-    "text": "...At last, all that's left is\nthe Kidoushuu's leader. Let's\nwin this fight, no matter what."
+    "text": "...At last, all that's left is\nthe leader of the Kidoushuu.\nLet's win this fight, no matter\nwhat."
    },
    {
     "speaker": "醍醐",
@@ -2203,7 +2203,7 @@
   "msgs": [
    {
     "speaker": "小蒔",
-    "text": "So next is the Kidoushuu's big\nboss, huh. Somehow... it's a\nlittle... scary."
+    "text": "Next up is finally the\nKidoushuu's big boss, huh.\nSomehow... it's a little...\nscary."
    },
    {
     "speaker": "小蒔",
@@ -2228,7 +2228,7 @@
   "msgs": [
    {
     "speaker": "雨紋",
-    "text": "Yo, looks like it's finally coming\nto a head. If you need yours\ntruly's help, anytime's fine."
+    "text": "Yo, looks like it's finally coming\nto a head. Well, if you need a\nhand from yours truly, anytime's\nfine."
    },
    {
     "speaker": "雨紋",
@@ -2282,7 +2282,7 @@
    },
    {
     "speaker": "藤咲",
-    "text": "...Fufu, impressive. But\nthat's not bravado, is it?\nShaky legs would be the worst!"
+    "text": "...Fufu, impressive. But\nthat's not just bravado, is\nit? Shaky legs would be the\nworst!"
    },
    {
     "speaker": "藤咲",
@@ -2303,15 +2303,15 @@
   "msgs": [
    {
     "speaker": "裏密",
-    "text": "Strife in heaven and earth~, an\nevil soul returns~. At the very\nend~, I sense calamity~."
+    "text": "Chaos in heaven and earth~, an\nevil soul returns~. At the very\nend~, I sense a calamity\ncoming~."
    },
    {
     "speaker": "裏密",
-    "text": "...So sure~. As tragedy falls\nlike an eclipse~, life is\nshort~; struggle, hero~. Hee~."
+    "text": "...So self-assured~. As\ntragedy's veil falls like an\neclipse~, life is short~;\nstruggle, hero~. Hee~."
    },
    {
     "speaker": "裏密",
-    "text": "...None~. Hee hee~. Those who\naccept fate, and those who defy\nit~. Which shall prevail~?"
+    "text": "...There's~ none~. Hee hee~.\nThose who accept fate, and those\nwho defy it~. Which shall\nprevail~?"
    },
    {
     "speaker": "裏密",
@@ -2332,11 +2332,11 @@
    },
    {
     "speaker": "紫暮",
-    "text": "Ha ha ha! If we were the sort\nto trade thanks, I'd never\nhave come this far with you."
+    "text": "Ha ha ha! If we were the sort\nto trade thanks, I'd never\nhave come all this way with\nyou."
    },
    {
     "speaker": "紫暮",
-    "text": "...Kind words. Leave it to me.\nI, Hyougo Shigure, will stake\nmy body as your shield."
+    "text": "...You say kind things. Leave\nit to me. I, Hyougo Shigure,\nwill stake my body as your\nshield."
    },
    {
     "speaker": "紫暮",
@@ -2428,7 +2428,7 @@
   "msgs": [
    {
     "speaker": "雛乃",
-    "text": "...We cannot know what fearsome\noni leads the Kidoushuu. Please\ntake the utmost care."
+    "text": "...We cannot know what manner of\nfearsome oni leads the\nKidoushuu. Please take the\nutmost care."
    },
    {
     "speaker": "雛乃",
@@ -2607,7 +2607,7 @@
    },
    {
     "speaker": "高見沢",
-    "text": "...Ehe, that's true. It\nmeans nobody's suffering\nfrom bad wounds or illness!"
+    "text": "...Ehe, that's true. It\nmeans nobody's suffering\nfrom terrible injuries or\nillness!"
    },
    {
     "speaker": "高見沢",
@@ -2657,15 +2657,15 @@
    },
    {
     "speaker": "裏密",
-    "text": "Hee hee~. The root of it all\nisn't resolved yet~. It's all\nstill in someone's palm~."
+    "text": "Hee hee~. The root of it all\nisn't resolved yet~. It's all\nstill playing out in someone's\npalm~."
    },
    {
     "speaker": "裏密",
-    "text": "...Hee hee~. As expected~. Yes,\nnothing has been resolved yet~.\nIt's only beginning~."
+    "text": "...Hee hee~. As expected of\nyou~. Yes, nothing has been\nresolved yet~. It's only\nbeginning~."
    },
    {
     "speaker": "裏密",
-    "text": "...Hee hee hee hee hee hee~. If\nyou think so, don't forget~. It\nall begins now~. Hee."
+    "text": "...Hee hee hee hee hee hee hee\nhee hee~. If you think so, don't\nforget~. It all begins now~.\nHee."
    }
   ],
   "choices": [
@@ -2740,7 +2740,7 @@
    },
    {
     "speaker": "アラン",
-    "text": "My school go to Hokkaido, yes.\n...Someday, trip with you and\neverybody, that would be best!!"
+    "text": "My school go to Hokkaido, yes.\n...Someday, trip with you and\neverybody too, that would be\nbest!!"
    }
   ],
   "choices": [
@@ -2778,7 +2778,7 @@
   "msgs": [
    {
     "speaker": "雛乃",
-    "text": "...The Kidoushuu are destroyed,\nthe Five-Color formation is laid\nagain. Tokyo is safe now."
+    "text": "...The Kidoushuu are destroyed\nand the Five-Color formation is\nlaid once more. Tokyo is safe\nnow."
    },
    {
     "speaker": "雛乃",
@@ -2853,7 +2853,7 @@
   "msgs": [
    {
     "speaker": "美里",
-    "text": "The school trip was fun, wasn't\nit? I hope we can all travel\nlike that again someday."
+    "text": "The school trip was fun, wasn't\nit? I hope we can all travel\ntogether like that again\nsomeday."
    },
    {
     "speaker": "美里",
@@ -2878,7 +2878,7 @@
   "msgs": [
    {
     "speaker": "醍醐",
-    "text": "Kyoto was rough, but with all\nthat, it was a very \"us\" school\ntrip. Did you have fun?"
+    "text": "Kyoto was rough, but with all\nthat happened, it was a very\n\"us\" school trip. Did you have\nfun?"
    },
    {
     "speaker": "醍醐",
@@ -2886,7 +2886,7 @@
    },
    {
     "speaker": "醍醐",
-    "text": "Regret? That mountain? Don't\ntell me it's that you didn't get\nto peek at the girls' bath."
+    "text": "Regret? You mean that mountain?\nDon't tell me it's that you\ndidn't get to peek into the\ngirls' bath."
    },
    {
     "speaker": "醍醐",
@@ -2903,7 +2903,7 @@
   "msgs": [
    {
     "speaker": "小蒔",
-    "text": "...Seriously, one rough school\ntrip. That mountain... I hope\nit's spared from development."
+    "text": "...Seriously, one rough school\ntrip. That mountain... I hope\nit'll be spared from\ndevelopment."
    },
    {
     "speaker": "小蒔",
@@ -2944,7 +2944,7 @@
    }
   ],
   "choices": [
-   "Junior? Who?",
+   "You're no junior of mine",
    "Got nothing",
    "Sorry"
   ]
@@ -2965,7 +2965,7 @@
    },
    {
     "speaker": "高見沢",
-    "text": "...Kidding, kidding, don't\nworry about it. Fun stories\nare all Maiko needs."
+    "text": "...Just kidding, just\nkidding, don't worry about\nit. Fun stories are all\nMaiko needs."
    }
   ],
   "choices": [
@@ -3007,7 +3007,7 @@
    },
    {
     "speaker": "裏密",
-    "text": "Hee hee hee hee hee hee~. An\noni~, I see an oni~. An oni\ndriven mad by revenge~. Hee~."
+    "text": "Hee hee hee hee hee hee hee\nhee~. An oni~, I see an oni~. An\noni driven mad by revenge~. Hee\nhee~."
    },
    {
     "speaker": "裏密",
@@ -3028,7 +3028,7 @@
   "msgs": [
    {
     "speaker": "紫暮",
-    "text": "Ha ha ha, I hear you guys had\nto kneel in the hall on your\ntrip. What'd you do?"
+    "text": "Ha ha ha, I hear you lot had\nto kneel in the hall on your\ntrip. What on earth did you\ndo?"
    },
    {
     "speaker": "紫暮",
@@ -3036,11 +3036,11 @@
    },
    {
     "speaker": "紫暮",
-    "text": "What, you weren't up to no\ngood? I figured you'd peeked\nat the girls' bath."
+    "text": "What, you weren't up to no\ngood? I was sure you'd peeked\nat the girls' bath or\nsomething."
    },
    {
     "speaker": "紫暮",
-    "text": "Oh, I ran into Sakurai. But\nthe details came from a\nNewspaper Club girl."
+    "text": "Oh, I ran into Sakurai the\nother day. But the details\ncame from a Newspaper Club\ngirl."
    }
   ],
   "choices": [
@@ -3057,7 +3057,7 @@
    },
    {
     "speaker": "如月",
-    "text": "...I see. Kyoto has a charm\nall its own, but it's a shame\nif you couldn't see it."
+    "text": "...I see. Kyoto has a charm\nall its own, I think, but it's\na shame if you couldn't see\nit."
    },
    {
     "speaker": "如月",
@@ -3111,7 +3111,7 @@
    },
    {
     "speaker": "雪乃",
-    "text": "Heh, busy as ever wherever you\ngo. So what trouble did you stir\nup this time?"
+    "text": "Heh, you're as busy as ever\nwherever you go. So what kind of\ntrouble did you stir up this\ntime?"
    },
    {
     "speaker": "雪乃",
@@ -3178,7 +3178,7 @@
   "msgs": [
    {
     "speaker": "京一",
-    "text": "...Jeez, short break. Now it's\nback to days where you never\nknow what'll happen."
+    "text": "...Jeez, that was a short\nvacation. Now it's back to\ndays where you never know\nwhat'll happen."
    },
    {
     "speaker": "京一",
@@ -3228,7 +3228,7 @@
   "msgs": [
    {
     "speaker": "醍醐",
-    "text": "...Seems there's something\nbigger than the Kidoushuu behind\nthis one. Stay on guard."
+    "text": "...Seems this time there's\nsomething bigger behind it than\nthe Kidoushuu. Stay on your\nguard."
    },
    {
     "speaker": "醍醐",
@@ -3253,7 +3253,7 @@
   "msgs": [
    {
     "speaker": "小蒔",
-    "text": "Looks like real peace is still a\nlong way off for us. For now...\nwe just give it our best!"
+    "text": "Looks like real peace for us is\nstill a long way off. For now...\nall we can do is give it our\nbest!"
    },
    {
     "speaker": "小蒔",
@@ -3278,7 +3278,7 @@
   "msgs": [
    {
     "speaker": "雨紋",
-    "text": "Heh heh, things are getting messy\nagain. Fine by yours truly, but\nhonestly, how 'bout you?"
+    "text": "Heh heh, looks like things are\ngetting messy again. Fine by yours\ntruly, but honestly, how 'bout\nyou?"
    },
    {
     "speaker": "雨紋",
@@ -3340,7 +3340,7 @@
    },
    {
     "speaker": "藤咲",
-    "text": "Fufu, maybe... But you're the\nsame, right? We've come this\nfar; we have to finish it."
+    "text": "Fufu, maybe... But you're the\nsame, right? We've come this\nfar; we have to see it\nthrough."
    }
   ],
   "choices": [
@@ -3378,7 +3378,7 @@
   "msgs": [
    {
     "speaker": "紫暮",
-    "text": "So the short respite is over.\nStill, days of battle aren't\nbad. Is that... in poor taste?"
+    "text": "So the short respite is over.\nStill, days of battle aren't\nso bad. Is that... in poor\ntaste?"
    },
    {
     "speaker": "紫暮",
@@ -3386,7 +3386,7 @@
    },
    {
     "speaker": "紫暮",
-    "text": "Ha ha ha ha ha!! So your\nmartial artist's blood stirs\ntoo. We're two of a kind."
+    "text": "Ha ha ha ha ha!! So your\nmartial artist's blood is\nstirring too. We're two of a\nkind."
    },
    {
     "speaker": "紫暮",
@@ -3446,7 +3446,7 @@
   "choices": [
    "Thanks",
    "You're a pal",
-   "We'll see"
+   "If I feel like it"
   ]
  },
  "138": {
@@ -3465,7 +3465,7 @@
    },
    {
     "speaker": "雪乃",
-    "text": "...Tch, pathetic. You can't\ndodge it anyway, so it's time\nyou made up your mind!"
+    "text": "...Tch, you're pathetic. You\ncan't dodge it anyway, so it's\nabout time you made up your\nmind!"
    }
   ],
   "choices": [
@@ -3545,7 +3545,7 @@
   ],
   "choices": [
    "Nerima Spirit",
-   "Love/guts/pals",
+   "Love/courage/friendship",
    "A special move"
   ]
  },
@@ -3561,11 +3561,11 @@
    },
    {
     "speaker": "黒崎",
-    "text": "Well, you're pretty strong.\nBut we're heroes of justice;\nbeating evil's our job."
+    "text": "Well, you're pretty strong\ntoo. But we're heroes of\njustice. Beating evil's our\njob."
    },
    {
     "speaker": "黒崎",
-    "text": "...What're you saying? We're\nheroes of justice! Don't hold\nback, ask for help."
+    "text": "...What are you talking about?\nWe're heroes of justice,\nright? Don't hold back, ask\nfor help."
    }
   ],
   "choices": [
@@ -3590,7 +3590,7 @@
    },
    {
     "speaker": "本郷",
-    "text": "You're... so sweet. But the\nCosmo Rangers fight for\njustice!! Problems are welcome!"
+    "text": "You're... so sweet. But the\nCosmo Rangers are heroes of\njustice!! Problems are always\nwelcome!"
    }
   ],
   "choices": [
@@ -3665,7 +3665,7 @@
    },
    {
     "speaker": "醍醐",
-    "text": "Hahaha. How many times have I\nheard that since spring? Maybe I\nreally do worry too much."
+    "text": "Hahaha. Since this spring, how\nmany times have I been told\nthat? Maybe I really do worry\ntoo much."
    }
   ],
   "choices": [
@@ -3686,7 +3686,7 @@
    },
    {
     "speaker": "小蒔",
-    "text": "I-I'm not... scared! It's\njust... after Snake Man, there\nwon't be a Lizard Man... right?"
+    "text": "I-I'm not... scared! It's\njust... after Snake Man, there\nwon't be a Lizard Man next...\nright?"
    },
    {
     "speaker": "小蒔",
@@ -3786,7 +3786,7 @@
    },
    {
     "speaker": "裏密",
-    "text": "Asking right off for the\nKabbalah prophecy of my~ own\nprinciples~... not bad~. Hee."
+    "text": "Asking right off for the\nKabbalah prophecy built on my~\nown principles~... not bad~.\nHee."
    },
    {
     "speaker": "裏密",
@@ -3836,11 +3836,11 @@
    },
    {
     "speaker": "如月",
-    "text": "They read water and steer its\nflow: Tokugawa spies of Edo.\nThe main house moved to Kyoto."
+    "text": "Reading water's force,\nsteering its flow: Edo's\nTokugawa spies. The main house\nis in Kyoto now."
    },
    {
     "speaker": "如月",
-    "text": "...I last saw him the year I\nstarted high school. Who knows\nwhat ruins he's in now..."
+    "text": "...Let's see, I last saw him\nthe year I started high\nschool. Who knows what ruins\nhe's at now..."
    }
   ],
   "choices": [
@@ -3986,11 +3986,11 @@
    },
    {
     "speaker": "黒崎",
-    "text": "If heroes of justice exist,\nthere's gotta be secret evil\ngroups too. ......Probably."
+    "text": "Well, if heroes of justice\nexist, there's gotta be secret\nevil groups too.\n......Probably."
    },
    {
     "speaker": "黒崎",
-    "text": "Sure. My folks run Kurosaki\nStore, a sports shop. Oozora\nHigh's official supplier."
+    "text": "Sure. My folks run Kurosaki\nStore, a sports shop. It's\nOozora High's official\nsupplier."
    }
   ],
   "choices": [
@@ -4053,7 +4053,7 @@
   "msgs": [
    {
     "speaker": "舞園",
-    "text": "All I can do is sing... but\nI'll try my hardest, so I hope\nwe get along from now on."
+    "text": "All I can do is sing... but\nI'll try my very hardest, so I\nhope we can get along from now\non."
    },
    {
     "speaker": "舞園",
@@ -4082,15 +4082,15 @@
    },
    {
     "speaker": "京一",
-    "text": "Okay. First, be honest. But\nmind their personality.\nHospital's your last chance."
+    "text": "Okay. First, be honest. But\nmind their personality. And\nthe hospital's your last\nchance."
    },
    {
     "speaker": "京一",
-    "text": "For friendship, bear with\ncorny lines. The key is to\nmatch their vibe."
+    "text": "If it's friendship, put up\nwith corny lines. The key is\nmatching the other person's\nvibe."
    },
    {
     "speaker": "京一",
-    "text": "This one's hardest. Read their\npersonality. Then rile or\nflatter them: your call."
+    "text": "This one's hardest. First,\nread their personality. Then\nrile them or flatter them:\nyour call."
    }
   ],
   "choices": [
@@ -4128,7 +4128,7 @@
   "msgs": [
    {
     "speaker": "醍醐",
-    "text": "Well, it's settled for now.\n...How about I tell you\nsomething about myself for once?"
+    "text": "Well, it's settled for now.\n...Let's see, how about I tell\nyou something about myself for\nonce?"
    },
    {
     "speaker": "醍醐",
@@ -4140,7 +4140,7 @@
    },
    {
     "speaker": "醍醐",
-    "text": "First year of high school...\ntakes me back. I still remember\nfighting Kyouichi for real."
+    "text": "First year of high school...\ntakes me back. I still remember\ngoing at it for real with\nKyouichi then."
    }
   ],
   "choices": [
@@ -4165,7 +4165,7 @@
    },
    {
     "speaker": "小蒔",
-    "text": "Romance, huh... Doesn't really\nclick, but there's someone I'm a\nbit curious about... maybe."
+    "text": "Romance, huh... It doesn't\nreally click, but there's\nsomeone I'm a bit curious\nabout... I think."
    }
   ],
   "choices": [
@@ -4182,11 +4182,11 @@
    },
    {
     "speaker": "雨紋",
-    "text": "Shibuya, huh... A city swirling\nwith dark desires, but to me it's\na hometown like no other."
+    "text": "Shibuya, huh... It's a city\nswirling with dark desires, but to\nme it's a hometown nothing can\nreplace."
    },
    {
     "speaker": "雨紋",
-    "text": "Way back... someone taught me.\nThere was a time I wanted to get\nstrong so bad it hurt..."
+    "text": "Back in the day... someone taught\nme. There was a time I wanted to\nget strong so bad I couldn't stand\nit..."
    },
    {
     "speaker": "雨紋",
@@ -4240,7 +4240,7 @@
    },
    {
     "speaker": "藤咲",
-    "text": "Romance, huh... fufu, let's\nsee. I never felt like it\nbefore, but now... who knows?"
+    "text": "Romance, huh... fufu, let's\nsee. I never felt like it all\nthis time, but now... who\nknows?"
    }
   ],
   "choices": [
@@ -4257,7 +4257,7 @@
    },
    {
     "speaker": "裏密",
-    "text": "Our club~ decodes old texts~ and\nbuilds curse systems on a new\nworld form~, and so on~."
+    "text": "Occult Club work~ is decoding\nold texts~, founding curse\nsystems on a new world form~,\nand so on~."
    },
    {
     "speaker": "裏密",
@@ -4282,11 +4282,11 @@
    },
    {
     "speaker": "紫暮",
-    "text": "Family? Father, the master,\nand a brother. My opposite:\nhis karate's skill over power."
+    "text": "Family? Besides Father, the\nmaster, a brother. My\nopposite: his karate's skill\nover power."
    },
    {
     "speaker": "紫暮",
-    "text": "Our home's a historic dojo. I\nthink I've done karate since\nbefore I can remember."
+    "text": "Our home's an old dojo with\nhistory. I feel I've done\nkarate since before I can\nremember."
    },
    {
     "speaker": "紫暮",
@@ -4357,15 +4357,15 @@
    },
    {
     "speaker": "雪乃",
-    "text": "Hinano's got shrine maiden\npower, and she's gentle.\nProtecting her is my job, see."
+    "text": "Hinano's got shrine maiden\npower, and she's gentle like\nthat. Protecting her is my job,\nsee."
    },
    {
     "speaker": "雪乃",
-    "text": "Oribe Shrine honors\nSusanoo-no-Mikoto. Our sacred\nobject... huh? What was it..."
+    "text": "Oribe Shrine honors\nSusanoo-no-Mikoto. Our sacred\nobject's... huh? What was\nit......"
    },
    {
     "speaker": "雪乃",
-    "text": "Wh-what's this all of a sudden?\nI'm not interested right now!\nGuys... well, some are okay."
+    "text": "Wh-what's this all of a sudden?\nI'm not interested right now!\nGuys... well, some are all\nright."
    }
   ],
   "choices": [
@@ -4461,7 +4461,7 @@
    },
    {
     "speaker": "黒崎",
-    "text": "...What, you sound like\nTakeshi too? I think burning\nfriendship matters more."
+    "text": "...What, you're talking like\nTakeshi too? Me, I think\nburning friendship matters\nmore."
    },
    {
     "speaker": "黒崎",
@@ -4546,7 +4546,7 @@
   "choices": [
    "Thanks",
    "You're kind",
-   "I have you"
+   "I'm fine with you here"
   ]
  },
  "182": {
@@ -4586,7 +4586,7 @@
    },
    {
     "speaker": "京一",
-    "text": "...Thanks. Sorry I never got\nin touch. Someday... I'll tell\nyou properly."
+    "text": "...Thanks. Sorry I didn't get\nin touch, seriously.\nSomeday... I'll tell you\nproperly."
    },
    {
     "speaker": "京一",
@@ -4778,7 +4778,7 @@
   "msgs": [
    {
     "speaker": "紫暮",
-    "text": "Houraiji came back stronger,\njust as expected. Everyone\naround you is interesting."
+    "text": "Houraiji came back stronger,\nas I expected. You're\nsurrounded by interesting\npeople."
    },
    {
     "speaker": "紫暮",
@@ -4911,7 +4911,7 @@
    },
    {
     "speaker": "マリィ",
-    "text": "...Why? No place to go home to,\nno one waiting... that's really,\nreally hard..."
+    "text": "...Why? Having no place to go\nhome to, having no one\nwaiting... that's really, really\nhard..."
    },
    {
     "speaker": "マリィ",
@@ -4965,7 +4965,7 @@
    },
    {
     "speaker": "黒崎",
-    "text": "R-Right, of course. While I'm\nhung up on stuff like this,\nI'm still only half a hero..."
+    "text": "R-Right, of course. As long as\nI'm hung up on stuff like\nthis, I'm still only half a\nhero..."
    }
   ],
   "choices": [
@@ -5003,7 +5003,7 @@
   "msgs": [
    {
     "speaker": "霧島",
-    "text": "...I'm so glad\nKyouichi-senpai's back safe!\nI was really worried too."
+    "text": "...I'm so glad\nKyouichi-senpai came back\nsafe! I was really worried\ntoo."
    },
    {
     "speaker": "霧島",
@@ -5046,7 +5046,7 @@
   "choices": [
    "To listen",
    "To sing",
-   "Prefer Maizono"
+   "I prefer Maizono"
   ]
  },
  "202": {
@@ -5090,7 +5090,7 @@
    },
    {
     "speaker": "壬生",
-    "text": "...If I weren't, I couldn't do\nthis work. Maybe my so-called\nemotions are just a little dull."
+    "text": "...If I weren't, I couldn't do\nthis kind of work. Maybe my\nso-called emotions are just a\nlittle dull."
    }
   ],
   "choices": [
@@ -5207,7 +5207,7 @@
    },
    {
     "speaker": "雨紋",
-    "text": "...The you I know is just the you\nright in front of me. The facts,\nthe past--none of it matters."
+    "text": "...The you I know is just the you\nstanding right in front of me. The\nfacts, the past--none of it\nmatters."
    },
    {
     "speaker": "雨紋",
@@ -5240,7 +5240,7 @@
    },
    {
     "speaker": "高見沢",
-    "text": "Okay, just a little... But\nyou~ have to listen to the\nstory properly, okay?"
+    "text": "Okay, just for a little\nbit... But you~ have to\nlisten to the story\nproperly, okay?"
    }
   ],
   "choices": [
@@ -5315,7 +5315,7 @@
    },
    {
     "speaker": "紫暮",
-    "text": "What a pitiful thing to say.\nThis is your own problem.\nWho'll settle it if not you?"
+    "text": "What a pitiful thing to say.\nThis is your own problem.\nWho's going to settle it if\nnot you?"
    }
   ],
   "choices": [
@@ -5328,19 +5328,19 @@
   "msgs": [
    {
     "speaker": "如月",
-    "text": "What's wrong? Master Ryuuzan\nis mid-tale. What... do you\nwant from me?"
+    "text": "What is it? You're in the\nmiddle of Master Ryuuzan's\ntale. What... do you want from\nme?"
    },
    {
     "speaker": "如月",
-    "text": "...I see. Don't take on more\nthan you need. You are you,\nand can be no one else."
+    "text": "...I see. Don't put more\nweight on yourself than you\nneed. You are you, and can be\nno one else."
    },
    {
     "speaker": "如月",
-    "text": "Confidence is self-belief:\ntruly trusting yourself, and\nyour friends, your equals."
+    "text": "Confidence is \"self-belief\":\ntruly believing in yourself\nand in your friends, your\nequals."
    },
    {
     "speaker": "如月",
-    "text": "...Do you want courage, or to\nrun away? If it's the\nlatter... count me out."
+    "text": "...Is that because you want\ncourage, or to run away? If\nit's the latter... count me\nout."
    }
   ],
   "choices": [
@@ -5382,7 +5382,7 @@
    },
    {
     "speaker": "雪乃",
-    "text": "...Then fine. You looked all\nwound up, so I got worried, even\nthough it's not like me."
+    "text": "...Then fine. You looked all\nwound up, so I ended up\nworrying, even though it's not\nlike me."
    },
    {
     "speaker": "雪乃",
@@ -5440,7 +5440,7 @@
    },
    {
     "speaker": "マリィ",
-    "text": "But it's an important talk,\nright? So just a bit. Marie's\nheart is always with you."
+    "text": "But it's an important talk,\nright? So just a little. But\nMarie's heart is always with\nyou."
    }
   ],
   "choices": [
@@ -5461,11 +5461,11 @@
    },
    {
     "speaker": "紅井",
-    "text": "Don't be stupid!! I'm not gonna\ntransform just like that with no\nbad guys around!!"
+    "text": "Don't be stupid!! I'm not gonna\ntransform just like that when\nthere aren't even any bad guys\naround!!"
    },
    {
     "speaker": "紅井",
-    "text": "...Heh heh, what's this? So you're\na fan of mine. Want to take a\npicture together?"
+    "text": "...Heh heh, what's this? So you\nwere a fan of mine. Want to take a\npicture together while we're at\nit?"
    }
   ],
   "choices": [
@@ -5507,11 +5507,11 @@
    },
    {
     "speaker": "本郷",
-    "text": "Hee hee, guarding kids' dreams\nand Tokyo's peace with the power\nof Love! My dream... I guess?"
+    "text": "Hee hee, protecting kids' dreams\nand Tokyo's peace with my power\nof Love! That's my dream... I\nguess?"
    },
    {
     "speaker": "本郷",
-    "text": "Oozora Academy's entrance exam\nis just an essay and interview!\nOnly big dreamers get in."
+    "text": "Oozora Academy's entrance exam\nis just an essay and interview!\nOnly kids with big dreams get\nin."
    },
    {
     "speaker": "本郷",
@@ -5536,7 +5536,7 @@
    },
    {
     "speaker": "霧島",
-    "text": "...I'm so happy! But another\ntime, right? You're in the\nmiddle of an important talk."
+    "text": "...I'm so happy! But another\ntime, right? You're... in\nthe middle of an important\ntalk."
    },
    {
     "speaker": "霧島",
@@ -5565,7 +5565,7 @@
    },
    {
     "speaker": "舞園",
-    "text": "Thank you very much!... Oh,\nthat sounds so businesslike!\nHee hee, but I'm happy."
+    "text": "Thank you very much!... Oh,\nthat sounds so businesslike!\nHee hee, but I'm kind of\nhappy."
    }
   ],
   "choices": [
@@ -5586,11 +5586,11 @@
    },
    {
     "speaker": "劉",
-    "text": "To study abroad, of cour-- Ah,\nain't no use tellin' more lies.\nDon't rush, I'll tell ya someday."
+    "text": "Why, to study abroad, of cour--\nAh, ain't no use tellin' more\nlies. Don't rush me, I'll tell ya\nsomeday."
    },
    {
     "speaker": "劉",
-    "text": "Two old-timers taught me sword and\nkei arts. One's Japanese; I'm\nstayin' at his place."
+    "text": "I learned swordsmanship and kei\narts from two old-timers. One's\nJapanese, and I'm stayin' at his\nplace now."
    }
   ],
   "choices": [
@@ -5703,7 +5703,7 @@
   "msgs": [
    {
     "speaker": "京一",
-    "text": "You awake? This is\nSakuragaoka. ...I'll beat that\nbastard down, I swear."
+    "text": "You awake? This is\nSakuragaoka. ...I swear I'll\nbeat that bastard into the\nground."
    },
    {
     "speaker": "京一",
@@ -5757,7 +5757,7 @@
    },
    {
     "speaker": "醍醐",
-    "text": "What're you saying at a time\nlike this? I've caused you lots\nof trouble too. Don't be silly."
+    "text": "What are you saying at a time\nlike this? I've caused you\nplenty of trouble too. Don't\ntalk nonsense."
    },
    {
     "speaker": "醍醐",
@@ -5815,7 +5815,7 @@
    },
    {
     "speaker": "雨紋",
-    "text": "What's with the weak act? Don't\nget spoiled just 'cause you're\nsick. ...Only for a bit, okay?"
+    "text": "What's with the weak act? Don't\nget spoiled just 'cause you're\nsick. ...Only for a little while,\nokay?"
    }
   ],
   "choices": [
@@ -5836,7 +5836,7 @@
    },
    {
     "speaker": "高見沢",
-    "text": "...Hehe, caught me? I could\nstill cry. But happy\ntears... are okay, right~?"
+    "text": "...Hehe, caught me? I still\nfeel like crying. But\nthey're happy tears... so\nthat's okay, right~?"
    },
    {
     "speaker": "高見沢",
@@ -5861,7 +5861,7 @@
    },
    {
     "speaker": "藤咲",
-    "text": "Geez, so flippant. But with\nthat much energy, you're fine.\nI'm really... glad."
+    "text": "Geez, you say that so lightly.\nBut with that much energy,\nyou're fine. I'm really...\nglad."
    },
    {
     "speaker": "藤咲",
@@ -5890,7 +5890,7 @@
    },
    {
     "speaker": "裏密",
-    "text": "Hee hee~. With that spirit~,\nyou're fine now~. A bit\ndisappointing~... but I'm glad~."
+    "text": "Hee hee~. With that much\nspirit~, you're fine now~. It's\na little disappointing~... but\nI'm glad~."
    }
   ],
   "choices": [
@@ -5915,7 +5915,7 @@
    },
    {
     "speaker": "紫暮",
-    "text": "...I don't mind. We all have\ntimes like that. Everyone...\nhas the right to cry."
+    "text": "...Sure, I don't mind.\nEveryone has times like that.\nEveryone... has the right to\ncry."
    }
   ],
   "choices": [
@@ -5932,11 +5932,11 @@
    },
    {
     "speaker": "如月",
-    "text": "No need for thanks. I couldn't\nsave you or protect you... I\ncouldn't do a single thing."
+    "text": "No need to thank me. I\ncouldn't save you or protect\nyou... I couldn't do a single\nthing."
    },
    {
     "speaker": "如月",
-    "text": "You needn't worry about others\neven now. Your being safe is\nenough."
+    "text": "You don't need to worry about\nothers even at a time like\nthis. Your being safe is\nenough."
    },
    {
     "speaker": "如月",
@@ -6136,7 +6136,7 @@
    },
    {
     "speaker": "霧島",
-    "text": "Don't worry about that! You\nbeing safe, Senpai, is\nenough for me and everyone!"
+    "text": "Don't worry about that! Just\nknowing you're safe, Senpai,\nis enough for me and\neveryone!"
    },
    {
     "speaker": "霧島",
@@ -6153,7 +6153,7 @@
   "msgs": [
    {
     "speaker": "舞園",
-    "text": "...Are you okay? This hospital\ntook care of Kirishima-kun\ntoo, so you'll get well soon."
+    "text": "...Are you okay? This hospital\ntook care of Kirishima-kun\ntoo, so you'll get well soon,\nright?"
    },
    {
     "speaker": "舞園",
@@ -6178,7 +6178,7 @@
   "msgs": [
    {
     "speaker": "劉",
-    "text": "...You're all right now, this is\nSakuragaoka. Whoever did this to\nyou, I ain't forgivin' 'em!!"
+    "text": "...You're all right now, this\nhere's Sakuragaoka. Whoever did\nthis to you, I ain't forgiving\n'em!!"
    },
    {
     "speaker": "劉",
@@ -6232,15 +6232,15 @@
    },
    {
     "speaker": "村雨",
-    "text": "Ha ha ha...... Kidding, I'm\nkinda worried, y'know? Well,\nglad you look okay."
+    "text": "Ha ha ha...... Kidding, I'm\nactually kinda worried,\ny'know? Well, glad you look\nokay."
    },
    {
     "speaker": "村雨",
-    "text": "...Heh, if you can mouth off\nlike that, you're fine. Looks\nlike... no need to worry."
+    "text": "...Heh, if you can still mouth\noff like that, you're fine.\nLooks like... no need to\nworry."
    },
    {
     "speaker": "村雨",
-    "text": "What're you going soft for?\nWell, sharing a little luck\nwith a guy like you ain't bad."
+    "text": "What're you going soft for?\nWell, sharing a little luck\nwith a guy like that ain't so\nbad."
    }
   ],
   "choices": [
@@ -6253,7 +6253,7 @@
   "msgs": [
    {
     "speaker": "御門",
-    "text": "...You seem to be safe. Well,\nthis hospital will heal you\nsoon, like it or not. Rest easy."
+    "text": "...You seem to be safe. Well,\nthis hospital will heal you\nsoon, like it or not. Be at\nease."
    },
    {
     "speaker": "御門",
@@ -6278,11 +6278,11 @@
   "msgs": [
    {
     "speaker": "芙蓉",
-    "text": "...I am glad you are unharmed. I\nwill call Iwayama-sensei. Please\ndo not overexert yourself."
+    "text": "...I am glad you are unharmed. I\nwill call Iwayama-sensei now, so\nplease do not overexert\nyourself."
    },
    {
     "speaker": "芙蓉",
-    "text": "...No, overexertion is\nforbidden. You are important.\nPlease take care of yourself."
+    "text": "...No, overexertion is\nforbidden. You are an important\nperson. Please take care of\nyourself."
    },
    {
     "speaker": "芙蓉",
@@ -6303,11 +6303,11 @@
   "msgs": [
    {
     "speaker": "京一",
-    "text": "This year's almost over,\nhuh... A lot went down, but\nlet's keep it up next year."
+    "text": "This year's almost over,\nhuh... A whole lot happened,\nbut let's keep it up next year\ntoo."
    },
    {
     "speaker": "京一",
-    "text": "...But try hard at what? Don't\ntell me something dumb like\ntrying to get a girlfriend."
+    "text": "...But try hard at what? Don't\ntell me something dumb like\ntrying hard to get a\ngirlfriend."
    },
    {
     "speaker": "京一",
@@ -6357,11 +6357,11 @@
    },
    {
     "speaker": "醍醐",
-    "text": "Ha ha ha, just like Kyouichi.\nBut joking aside... I'd like us\nall to graduate safely."
+    "text": "Ha ha ha, that's just like\nKyouichi. But joking aside...\nI'd like all of us to graduate\nsafely."
    },
    {
     "speaker": "醍醐",
-    "text": "...I see, college for you. Even\nif our paths split, we'll never\nforget these days."
+    "text": "...I see, you're going to\ncollege. Even if our paths\nsplit, I'm sure we'll never\nforget these days."
    },
    {
     "speaker": "醍醐",
@@ -6436,11 +6436,11 @@
    },
    {
     "speaker": "高見沢",
-    "text": "Too ba~d! Maiko lives in the\nschool's girls' dorm, so no\nboys allowed~! ...Sorry."
+    "text": "Too ba~d! Maiko lives in the\nschool's girls' dorm, so\nboys aren't allowed~!\n...Sorry."
    },
    {
     "speaker": "高見沢",
-    "text": "A shrine visit!? ...Oh, I\npromised Arisa-chan I'd go\nwith her this year~. Sorry."
+    "text": "A shrine visit!? ...Oh, come\nto think of it, I promised\nArisa-chan this year~.\nSorry."
    }
   ],
   "choices": [
@@ -6486,7 +6486,7 @@
    },
    {
     "speaker": "裏密",
-    "text": "......Hee hee~. The beast's fang\nlies at the torii's foot~. Then\nall riddles shall be solved~."
+    "text": "......Hee hee~. The beast's fang\nlies at the foot of the torii~.\nThus shall all riddles be\nsolved~."
    },
    {
     "speaker": "裏密",
@@ -6528,7 +6528,7 @@
   "msgs": [
    {
     "speaker": "如月",
-    "text": "A year... goes by fast. This\none most of all... the months\nsince I met you just flew."
+    "text": "A year... goes by fast.\nEspecially this one... the\nmonths since I met you flew\nby."
    },
    {
     "speaker": "如月",
@@ -6707,7 +6707,7 @@
    },
    {
     "speaker": "本郷",
-    "text": "Ehe, our autumn festival show\nwent over better than we\nthought. Now kids love us!"
+    "text": "Ehe, our autumn festival show\nwent over better than we\nthought. Now kids are crazy\nabout us!"
    },
    {
     "speaker": "本郷",
@@ -6740,7 +6740,7 @@
    },
    {
     "speaker": "霧島",
-    "text": "Right. The final battle\nstarts soon, huh... I'll do\nmy best to the very end too."
+    "text": "Right. The final battle\nstarts soon, doesn't it...\nI'll do my best to the end\ntoo."
    }
   ],
   "choices": [
@@ -6807,7 +6807,7 @@
    },
    {
     "speaker": "壬生",
-    "text": "...Since the Master found me as a\nchild, I've lived inside Kenbukan.\nI have... no choice."
+    "text": "...Since the Master found me as a\nchild, I've lived within\nKenbukan's walls. I have... no\nchoice."
    },
    {
     "speaker": "壬生",
@@ -6815,7 +6815,7 @@
    },
    {
     "speaker": "壬生",
-    "text": "I have... a mother. She's gravely\nill and has been in the hospital\nfor years. My only family."
+    "text": "I have... a mother. She's gravely\nill and has long been in the\nhospital, but she's my only\nfamily."
    }
   ],
   "choices": [
@@ -6828,7 +6828,7 @@
   "msgs": [
    {
     "speaker": "村雨",
-    "text": "...Cold again today. Winter's\nreally settin' in. What about\nyou, can't take the cold?"
+    "text": "...Cold again today. Winter's\nreally settin' in now. What\nabout you, can't take the\ncold?"
    },
    {
     "speaker": "村雨",
@@ -6836,11 +6836,11 @@
    },
    {
     "speaker": "村雨",
-    "text": "Yeah, winter's great. It\nsharpens my nerves. For me,\nit's the season I never lose."
+    "text": "Yeah, winter's great. My\nnerves are at their sharpest.\nFor me, it's the season I\nnever lose."
    },
    {
     "speaker": "村雨",
-    "text": "...Heh, we think alike. The\ncold sharpens my mind and gut.\nIt's my season, all right."
+    "text": "...Heh, we think alike. The\ncold sharpens my mind and\ninstincts. It's my season, all\nright."
    }
   ],
   "choices": [
@@ -6932,11 +6932,11 @@
    },
    {
     "speaker": "京一",
-    "text": "Heh, guess you're right. Same\nas always, we just pound\nwhatever's in front of us!!"
+    "text": "Heh, guess you're right. Same\nas always, we just pound\nwhatever enemy's in front of\nus!!"
    },
    {
     "speaker": "京一",
-    "text": "...Yeah, it's a promise. We\nall come back alive. Break it,\nand I'll never forgive you."
+    "text": "...Yeah, it's a promise. We\nall come back alive. If you\nbreak it... I'll never forgive\nyou."
    },
    {
     "speaker": "京一",
@@ -6978,11 +6978,11 @@
   "msgs": [
    {
     "speaker": "醍醐",
-    "text": "It's been a long road. I can't\nquite... put it into words, but\nlet's win, no matter what."
+    "text": "It's been a long road. I can't\nquite... put it into words, but\nanyway, let's win, no matter\nwhat."
    },
    {
     "speaker": "醍醐",
-    "text": "Hahaha, you're right. We win,\nand we come home safe. Come to\nthink of it, that's a given."
+    "text": "Hahaha, you're right. We win,\nand we come home safe. Come to\nthink of it, that's a given,\nhuh."
    },
    {
     "speaker": "醍醐",
@@ -7007,7 +7007,7 @@
    },
    {
     "speaker": "小蒔",
-    "text": "Right... yeah, of course! Ehehe,\nsorry for the weird question.\nWe'll totally... be fine!!"
+    "text": "Right... yeah, of course! Ehehe,\nsorry for asking something\nweird. We'll totally... be\nfine!!"
    },
    {
     "speaker": "小蒔",
@@ -7040,7 +7040,7 @@
    },
    {
     "speaker": "雨紋",
-    "text": "...I know. Don't you go overboard\neither. If you need yours truly...\nmake sure you call."
+    "text": "...I know. You're the one who\nshouldn't go overboard. If you\nneed yours truly... make sure you\ncall."
    }
   ],
   "choices": [
@@ -7078,7 +7078,7 @@
   "msgs": [
    {
     "speaker": "藤咲",
-    "text": "I don't really get the\ndetails, but if this ends it\nall, then I'll fight too."
+    "text": "I don't really get the\ndetails, but if this ends\neverything, then I'll fight\ntoo."
    },
    {
     "speaker": "藤咲",
@@ -7140,7 +7140,7 @@
    },
    {
     "speaker": "紫暮",
-    "text": "...Yes, let's win. For this\nland and for ourselves, we\nwill come back alive!"
+    "text": "...Yes, let's win for sure.\nFor this land, and for\nourselves, we will come back\nalive!"
    }
   ],
   "choices": [
@@ -7157,7 +7157,7 @@
    },
    {
     "speaker": "如月",
-    "text": "...I see. But don't be\nreckless. You still have a\nlife to live, and much to do."
+    "text": "...I see. But don't be\nreckless. You still have a\nlife to live, and much left to\ndo."
    },
    {
     "speaker": "如月",
@@ -7186,7 +7186,7 @@
    },
    {
     "speaker": "アラン",
-    "text": "Promise... Me, I love it very\nmuch. You, promises are for\nkeeping. Do not forget that."
+    "text": "Promise... Me, I love it very\nmuch. You, promises are for\nkeeping. Please do not forget\nthat."
    },
    {
     "speaker": "アラン",
@@ -7203,7 +7203,7 @@
   "msgs": [
    {
     "speaker": "雪乃",
-    "text": "So it's finally come to this.\nI've gotta avenge Grandpa too...\nso let's win, no matter what!!"
+    "text": "So it's finally come to this.\nI've gotta avenge Grandpa too...\nso let's win this, no matter\nwhat!!"
    },
    {
     "speaker": "雪乃",
@@ -7211,7 +7211,7 @@
    },
    {
     "speaker": "雪乃",
-    "text": "...Heh heh, yeah. It's a\npromise, then. We win for sure,\nand... we come back alive."
+    "text": "...Heh heh, yeah. It's a\npromise, then. We'll win for\nsure, and... we'll come back\nalive."
    },
    {
     "speaker": "雪乃",
@@ -7253,7 +7253,7 @@
   "msgs": [
    {
     "speaker": "マリィ",
-    "text": "Onii-chan, Marie's gonna try\nsuper hard too... so this year,\nlet's go to the festival!!"
+    "text": "Onii-chan, Marie's gonna try\nsuper hard too... so this year,\nlet's go to the festival\ntogether!!"
    },
    {
     "speaker": "マリィ",
@@ -7286,7 +7286,7 @@
    },
    {
     "speaker": "紅井",
-    "text": "...Ha ha, don't be shy! Cosmo Red,\nmessenger of justice and truth,\nwill defeat evil, just watch!!"
+    "text": "...Ha ha, don't be shy! Cosmo Red,\nmessenger of justice and truth,\nwill defeat evil for sure, just\nwatch!!"
    },
    {
     "speaker": "紅井",
@@ -7303,7 +7303,7 @@
   "msgs": [
    {
     "speaker": "黒崎",
-    "text": "...You've got nothing to worry\nabout. Evil never prospers in\nthis world. Justice wins!"
+    "text": "...You've got nothing to worry\nabout. Evil never prospers in\nthis world. Justice always\nwins!"
    },
    {
     "speaker": "黒崎",
@@ -7365,7 +7365,7 @@
    },
    {
     "speaker": "霧島",
-    "text": "...Thank you. I'll try not\nto be a burden to you,\nSenpai, or Kyouichi-senpai."
+    "text": "...Thank you. I'll be\ncareful not to hold you\nback, Senpai, or\nKyouichi-senpai."
    }
   ],
   "choices": [
@@ -7382,7 +7382,7 @@
    },
    {
     "speaker": "舞園",
-    "text": "Oh no, no need to thank me...\nI'll sing with all my heart.\nSo I'm counting on you."
+    "text": "Oh no, there's no need to\nthank me... I'll sing with all\nmy heart. So I'm counting on\nyou."
    },
    {
     "speaker": "舞園",
@@ -7403,7 +7403,7 @@
   "msgs": [
    {
     "speaker": "劉",
-    "text": "Fightin' with you to the end...\nit's a dream. ...Let's win-- no,\nlet's get back alive, eh?"
+    "text": "Fightin' with you to the end...\nit's a dream. ...Let's win for\nsure-- no, let's get back alive\nfor sure, eh?"
    },
    {
     "speaker": "劉",
@@ -7411,7 +7411,7 @@
    },
    {
     "speaker": "劉",
-    "text": "Yeah... it's a promise. I ain't\nlettin' you die. I've had...\nenough of losin' what matters."
+    "text": "Yeah... it's a promise. I ain't\nlettin' you die. I've had...\nenough of losin' people I care\nabout."
    },
    {
     "speaker": "劉",
@@ -7486,7 +7486,7 @@
    },
    {
     "speaker": "御門",
-    "text": "...You truly are interesting.\nUnambitious and foolish... yet\nsomehow I cannot leave you be."
+    "text": "...You truly are interesting. No\nambition at all, and a fool...\nyet somehow, I cannot leave you\nbe."
    },
    {
     "speaker": "御門",

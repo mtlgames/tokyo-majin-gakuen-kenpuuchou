@@ -17,7 +17,7 @@ import validate
 ROOT = Path(__file__).resolve().parent.parent
 FOX = 'The quick brown fox jumps over the lazy dog. Pack my box with five dozen liquor jugs. '
 FW = '　'
-CHAT_ROW = chattext.ROW_CELLS   # 22 / choice 10 froze the game at the chat (2026-11-29)
+CHAT_ROW = chattext.ROW_CELLS   # 256 px; the old choice freeze was the centring loop (D37, chattext.patch_arm9)
 CHOICE = chattext.CHOICE_CELLS
 
 

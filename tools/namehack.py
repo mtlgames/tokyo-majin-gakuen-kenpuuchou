@@ -20,6 +20,7 @@ from keystone import KS_ARCH_ARM, KS_MODE_ARM, Ks
 import birthplace
 import caption
 import charnames
+import chattext
 import encyclopedia
 import popups
 import uitext
@@ -1062,13 +1063,14 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
         'p_slotgiv': MARKERS['giv'].encode('cp932') + b'\0',
         'p_slotsur': MARKERS['sur'].encode('cp932') + b'\0',
         'p_pbuf': bytes(6 * 16),
+        **chattext.DATA,
     }
     msur, mgiv = (int.from_bytes(MARKERS[k].encode('cp932'), 'big') for k in ('sur', 'giv'))
     # keystone: no `ldr rX, =imm` pools and no `@` comments, so literals are labelled words. Data whose
     # address the code needs sits after the code at offsets computed in a first pass.
     entries = ('enter_sur', 'enter_giv', 'enter_nick', 'get_target', 'prefill', 'done_wrap', 'del_hook',
                'find_hook', 'conv_hook', 'tw_x1', 'tw_x2', 'panel_name', 'gallery_name', 'slot_first', 'slot_second',
-               'party_pad', 'gallery_text')
+               'party_pad', 'gallery_text') + chattext.ENTRIES
 
     def source(addr):
         lits = '\n'.join(f'    {k}: .word {addr.get(k, 0):#x}' for k in data)
@@ -1152,6 +1154,7 @@ def itcm_block(base: int) -> tuple[bytes, dict]:
     {CONV_ROUTINES}
     {ROUTINES}
     {FIND_ROUTINES}
+    {chattext.ROUTINES}
     gallery_name:
         ldr     r12, k_gallerypx
         b       name_fit
@@ -1459,6 +1462,7 @@ def patch_arm9(rom):
     encyclopedia.patch_arm9(data)                      # needs encyclopedia.patch(p) first
     popups.patch_arm9(data)
     uitext.patch_arm9(data)
+    chattext.patch_arm9(data, s)
     # kanji name fields: markers instead of 緋勇 / 龍麻; the converter expands them
     assert not (set(MARKERS.values()) | set(charnames.MARKS.values())) & set(glyphs.PAIRS.values()), \
         'a later pair took a marker code'

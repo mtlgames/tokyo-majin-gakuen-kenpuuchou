@@ -6,6 +6,7 @@ Reports go to work/qa/story/reports/<id>.md; the Assessment word (ok | issue) to
 Run tools/story.py and `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"` first.
 """
 import argparse
+import hashlib
 import re
 import subprocess
 import sys
@@ -60,7 +61,11 @@ def run(i, agent):
         return i, 'failed', r.stderr[-300:]
     v = verdict(rep.read_text('utf-8'))
     if v:
-        (STORY / 'verdicts' / f'{i}.tsv').write_text(f'{i}\t{v}\tstory pass, reports/{i}.md\n', 'utf-8', newline='\n')
+        # chapter hash in the note: qa_gate keeps a byte-identical verdict file's first-seen time, so a re-review
+        # that writes the same text would read as older than the changed chapter
+        h = hashlib.sha1((STORY / 'chapters' / f'{i}.txt').read_bytes()).hexdigest()[:10]
+        (STORY / 'verdicts' / f'{i}.tsv').write_text(f'{i}\t{v}\tstory pass, reports/{i}.md @{h}\n', 'utf-8',
+                                                     newline='\n')
     return i, v or 'no verdict', ''
 
 

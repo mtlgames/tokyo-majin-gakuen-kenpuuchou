@@ -2,6 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Story-pass Minors (2026-12-13).** All 363 r1 Minors in docs/polish.md ticked: 130 fixed, 233 waived (most
+  waivers are praise notes, D18/D33 rulings or garbled lines tracked by the older item). Laughs one spelling per
+  character game-wide (D36): Daigo/Inugami "Hahaha", Komaki えへへ/エヘヘ "Ehehe", Amano ふふッ "Fufu", Fujisaki
+  "Hee hee", Mizuki フフフ "Heh heh heh". storyminors.py keeps ticks that carry an appended note. PS1 sync rows for
+  the other agent: work/qa/d43_sync_nds.tsv (126). Story chapters regenerated, manifest re-init: 56 of 61 changed.
 - **Story-pass polish (2026-12-13).** docs/polish.md rewritten: story-pass findings fixed or ruled (D18/D25/D33,
   waivers with reasons); game-wide passes: Ward kept in 56 captions, D33 dash runs to the JP length (384 lines),
   nee-chan/Head of the East/Bearer of the Evil Star terms, stammers capitalised. Open (7): garbled-JP in-game check,

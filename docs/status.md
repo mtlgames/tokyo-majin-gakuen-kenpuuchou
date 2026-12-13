@@ -11,6 +11,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   no freeze, back to the schedule after the chat; docs/boxes/chat_d37.png (top: real build, 4-row reply + wide
   box; bottom: test leaf with a 12-cell choice).
 
+- **D37 staff-roll names (2026-12-13).** gfx/h_staff.json: the 44 cut cells now show the full text (38 names,
+  Script/Direction, Development, Produced by, Directed by, "City of Wind and Water" (as the PS1 credits), "Tanabata"), same
+  font. tools/redraw.py `grow` gives a cell 16x16 OBJs over a span, `pack` drops blank OBJs and moves the new ones
+  into freed tiles so each NCGR keeps its size: the staff roll loads its 3 NCGRs into an OBJ VRAM ring (orig: file 1
+  at 0, file 2 at 0xC700, file 3 at 0); a bigger file 1 put file 2 at 0 and file 3 then garbled file 2's last rows.
+  Full roll checked in game vs `--orig` (scenes.py --step 197 --route "30 -;36000 -"): work/qa/staff_full/.
 - **D37 music titles + garbled lines (2026-12-13).** Oboro music player BGM titles (extracted since 12-01) now use
   the PS1 Oboro repo's English (38 of 43; 9-cell field; checked in game, work/qa/scenes/music_bgm/bgm_rows.png;
   BGM row is t40,21). Garbled/fragment JP lines: none shows; all but s174-0297 sit in each script's stale tail

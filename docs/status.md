@@ -67,8 +67,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   passed (`check ok`). build/tmgk-en.nds built 2026-12-13 15:30:21 Australia/Sydney;
   SHA-1 ef917432569b01ccd8b795c9e0d28fc2e5aed61b. No commit. No open issue for this label;
   remaining project QA below is unchanged.
-- **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01). Linear tour lin1 running **detached**
-  (no worker console needed; next: as pages land, qa_gate init + vqa on lin pages; after lin1: relin, textcover).
+- **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-12-01). **Round r2 (2026-12-15):** rerun1
+  died at 19:58 12-13 after 6 tour scripts; text + namehack/chattext changed since, so all QA re-runs:
+  work/qa/rerun2.py detached (log work/qa/rerun2.log; scenes, cards, flow, stress, linear tour `--pre r2-` ->
+  work/qa/tour_r2/manifest.tsv, textcover) on build cd55ec5c. Story gate 61/61 ok, polish.md 0 open. Next: vqa.py
+  on flow, stress, tour_r2 manifests as each lands; textcover; then release.py (phase 9).
 - **Session 30 (2026-12-13): playtest kp1 fixes** (work/playtest/kp1/report.md). Done: chapter-end staff roll
   (e28185c: 46 pre-rendered tile pages (0,15,12..59), not font text; (0,15,62) is their unused source text;
   tools/credpages.py + script/en/credpages.json, drawn via bgtext.map_pic `clear`; seen in game at the ch3 end,

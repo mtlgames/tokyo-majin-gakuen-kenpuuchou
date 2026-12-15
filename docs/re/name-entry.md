@@ -84,9 +84,11 @@ screen ("Tatsuma"), nickname screen ("Hi-chan"); typing "Kyouichi" packs to `Ky 
   name branch (the reading branch passes the nickname init its name banner object and the game crashes).
 - Pre-fill (0x020EF144) converts *target to the field, sets mode 3 and puts the cursor after the last cell.
   Confirm (0x020EC354, 0x020EE348) writes *target.
-- Keyboard pages 001/008/022-026 hold Ａ-Ｚ, ・ (space), －. Mode 0 (kanji picker) is never entered.
-- `norm` (every frame, via the is-done wrapper) folds typed letters into pair cells with automatic capitals and
-  squeezes out empty cells; `del_hook` (backspace body 0x020EE460) removes one letter.
+- Keyboard pages 001/008/023, 025, 026 (hiragana, katakana, alphanumeric tabs): one page, Ａ-Ｚ rows then ａ-ｚ
+  rows, ・ (space) and －; only the alphanumeric tab is labelled (A-Z), the others blank (D42, 2026-12-15; was
+  4 x "A-Z" with automatic capitals). Mode 0 (kanji picker) is never entered.
+- `norm` (every frame, via the is-done wrapper) folds typed letters into pair cells, keeping each key's case (all
+  55 x 56 pairs are typeable and pinned in font/name_pairs.json), and squeezes out empty cells; `del_hook` (backspace body 0x020EE460) removes one letter.
 - No letter pair has a font glyph (since 2026-10-16, second session): `find_hook` on NNS_G2dFontFindGlyphIndex
   (0x0201060C) binary-searches every pair code (`pair_tables`) and draws the pair into the next of 64 rotating
   blank scratch glyphs of that font, turned 90 degrees when CGLP flags bit 0 is set (caption font (1,8,17), also

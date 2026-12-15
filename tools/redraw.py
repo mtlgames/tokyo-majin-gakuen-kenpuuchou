@@ -32,7 +32,7 @@ SPACE = 3
 # (ncer, ncgr) leaf numbers in PAK (1, 1, n) -> list of (cell, box, text, align, style)
 # align: 'l' = start at x0, 'c' = centred in the box.
 TAB = (2, 2, 45, 13)
-TABS = ['A-Z', 'A-Z', 'A-Z', 'A-Z', 'End', 'Home', 'Month', 'Day', 'Blood']   # 終了 = End, as on the help bar
+TABS = ['', '', '', 'A-Z', 'End', 'Home', 'Month', 'Day', 'Blood']   # 終了 = End, as on the help bar
 REDRAWS = {
     # profile form: #2 出身地 [box]; #3 [mm]月 [dd]日生まれ [blood]型 -> [mm] / [dd] Blood [blood]
     (69, 70): [(2, (0, 0, 31, 15), 'Home', 'l', 'form'), (3, (32, 0, 47, 15), '/', 'c', 'form'),

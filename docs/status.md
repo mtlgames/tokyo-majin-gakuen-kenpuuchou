@@ -2,6 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **D42 name-entry case (2026-12-15).** One keyboard page with both cases (every tab; only "A-Z" labelled, others
+  blank); key case kept, no auto capitals (namehack keychar/first_idx/second_idx; KEYBOARD; redraw.TABS). All 55x56 pairs pinned
+  (font/name_pairs.json; pin_pairs asserts every typeable pair is pinned). Checked cold boot: work/qa/kb2 (route
+  work/qa/kbroute.txt). Old saves: names keep their codes. Not checked: a mixed-case name in dialogue.
+
 - **D37 chat engine (2026-12-13).** docs/re/chat.md. The D9 "wider choices freeze" was the choice centring loop
   ((14 - len) / 2 negative -> runaway pad over the stack), never the rows. tools/chattext.py patch_arm9: no pad when
   negative; 4 rows per message (parser reads 19 rows, row 4 of each message after the choices -> p_chatx in the hook

@@ -7,7 +7,7 @@ profile every frame (tools/debug/pokes.lua), then the named scenes into work/qa/
     .venv/Scripts/python -X utf8 tools/vqa.py work/qa/stress/manifest.tsv work/qa/stress/verdicts \
         --note "$(.venv/Scripts/python -X utf8 -c 'import sys; sys.path.insert(0,"tools/debug"); import stress; print(stress.NOTE)')"
 
-Names are the widest letters the name screen can type (auto capitals: capital first, then lowercase), as the
+Names are the widest letters the name screen can type (every letter is 6 px at most, either case), as the
 pinned name pair codes (font/name_pairs.json) a save holds.
 """
 import json

@@ -7,8 +7,8 @@ name displays read those fields.
 
 Typing: the keyboard pages hold full-width letters (Ａ-Ｚ), ・ (space) and －. The game stores the key in the
 next cell as usual; `norm` (run every frame from the screen's is-done check) folds it into the previous cell when
-that cell holds one letter, else turns it into a one-letter cell. Capitals are automatic: first letter and the
-letter after a space; lowercase after a letter, `-` or `'`. Backspace (`del_hook`) removes one letter.
+that cell holds one letter, else turns it into a one-letter cell. Letters keep the case of their key (one page
+with both cases, see KEYBOARD_FILES), so every FIRST x SECOND pair is typeable. Backspace (`del_hook`) removes one letter.
 The field label (Last / First / Nick) is swapped in OBJ VRAM by `label`, also every frame.
 """
 import json
@@ -55,7 +55,7 @@ BLANK = ' '               # empty second half of a one-letter cell (own code, 
 UPPER = [chr(c) for c in range(65, 91)]
 LOWER = [chr(c) for c in range(97, 123)]
 FIRST = UPPER + LOWER + [' ', '-', "'"]                     # 55: index = first letter of a cell
-SECOND = LOWER + [' ', '-', "'", BLANK] + UPPER              # 56: index 29 = BLANK, 30.. = capitals after a space
+SECOND = LOWER + [' ', '-', "'", BLANK] + UPPER              # 56: index 29 = BLANK, 30.. = capitals
 KEYS = {0x30FB: ' ', 0xFF0D: '-'}            # ・ (space) －; Ａ-Ｚ and ａ-ｚ are letters (every font has these)
 
 _ks = Ks(KS_ARCH_ARM, KS_MODE_ARM)
@@ -68,13 +68,6 @@ def asm(code: str, addr: int) -> bytes:
 
 def bl(src: int, dst: int) -> bytes:
     return asm(f'bl {dst:#x}', src)
-
-
-def valid(a: str, b: str) -> bool:
-    """Pairs the auto-capital rules can produce."""
-    if b == BLANK:
-        return True
-    return b in UPPER if a == ' ' else b not in UPPER
 
 
 def _latin():
@@ -104,7 +97,10 @@ def pin_pairs():
     other codes instead of shifting these (29677ea's new skill names turned a saved 'Hiyuu' into 'Hih:u')."""
     import glyphs
     pinned = {k: chr(int(v, 16)) for k, v in json.loads(NAME_PAIRS.read_text('utf-8')).items()}
-    assert not {ord(c) for c in pinned.values()} & glyphs.RESERVED, 'a pinned name pair is now a real glyph'
+    spare = {ord(c) for c in glyphs.SPARE}                          # font kanji no text uses: pair codes too
+    assert not {ord(c) for c in pinned.values()} & (glyphs.RESERVED - spare), 'a pinned name pair is now a real glyph'
+    missing = {a + b for a in FIRST for b in SECOND} - set(pinned) - {'  '}   # '  ': birthplace pins it
+    assert not missing, f'typeable name pairs not pinned in {NAME_PAIRS.name}: {sorted(missing)[:5]}'
     glyphs.PAIRS.update(pinned)
     birthplace.pin()
 
@@ -117,8 +113,7 @@ def reserve_pairs() -> list:
     _latin()
     for a in FIRST:
         for b in SECOND:
-            if valid(a, b):
-                glyphs.pair_code(a + b)
+            glyphs.pair_code(a + b)
     for v in DEFAULTS.values():
         encode_name(v)
     for pr in birthplace.pairs():                # space-padded grid cells: codes before the scratch ones
@@ -163,12 +158,12 @@ def pair_tables() -> bytes:
 
 
 def pair_table() -> bytes:
-    """u16[55][56]: UTF-16 code of pair (FIRST[i], SECOND[j]), 0 where invalid."""
+    """u16[55][56]: UTF-16 code of pair (FIRST[i], SECOND[j])."""
     import glyphs
     out = bytearray()
     for a in FIRST:
         for b in SECOND:
-            out += struct.pack('<H', ord(glyphs.PAIRS[a + b]) if valid(a, b) else 0)
+            out += struct.pack('<H', ord(glyphs.PAIRS[a + b]))
     return bytes(out)
 
 
@@ -182,7 +177,7 @@ ROUTINES = """
         ldr     r1, k_ff21
         sub     r2, r0, r1
         cmp     r2, #26
-        addlo   r0, r2, #0x61
+        addlo   r0, r2, #0x41
         bxlo    lr
         ldr     r1, k_ff3f
         cmp     r0, r1
@@ -232,12 +227,9 @@ ROUTINES = """
         cmp     r0, #0x27
         moveq   r0, #54
         bxeq    lr
-        sub     r0, r0, #0x61
-        cmp     r1, #0
-        beq     fi_done
-        cmp     r1, #0x20
-        addne   r0, r0, #26
-    fi_done:
+        cmp     r0, #0x61
+        subhs   r0, r0, #0x47
+        sublo   r0, r0, #0x41
         bx      lr
     second_idx:
         cmp     r0, #0x20
@@ -249,9 +241,9 @@ ROUTINES = """
         cmp     r0, #0x27
         moveq   r0, #28
         bxeq    lr
-        sub     r0, r0, #0x61
-        cmp     r1, #0x20
-        addeq   r0, r0, #30
+        cmp     r0, #0x61
+        subhs   r0, r0, #0x61
+        sublo   r0, r0, #0x23
         bx      lr
     norm:
         push    {r4-r11, lr}
@@ -991,9 +983,9 @@ CARD_FMT = '\n\n\n\n'.join(['%s' + '　' * 6 + '%s'] * 3)
 
 
 def sjis_pairs() -> bytes:
-    """[55][56] SJIS pair codes, big-endian (lead byte first), 0 where the pair is invalid."""
+    """[55][56] SJIS pair codes, big-endian (lead byte first)."""
     import glyphs
-    return b''.join(glyphs.PAIRS[a + b].encode('cp932') if valid(a, b) else b'\0\0' for a in FIRST for b in SECOND)
+    return b''.join(glyphs.PAIRS[a + b].encode('cp932') for a in FIRST for b in SECOND)
 
 
 def forms_blob() -> tuple[bytes, dict]:
@@ -1520,11 +1512,17 @@ def patch_arm9(rom):
 
 # Keyboard pages (001/008): Shift-JIS rows, '\n' after each row, NUL at the end. 17-column pages serve the
 # hiragana / katakana / alphanumeric tabs, 11-column ones the kanji tab and the old reading screen.
+# One page with both cases on every tab (D42); only the alphanumeric tab is labelled (redraw.TABS), the other
+# tabs are blank and show the same page. The kanji tab is never entered.
+_UP = ['ＡＢＣＤＥ　ＦＧＨＩＪ　ＫＬＭＮＯ', 'ＰＱＲＳＴ　ＵＶＷＸＹ　Ｚ・－　　']
+_LO = ['ａｂｃｄｅ　ｆｇｈｉｊ　ｋｌｍｎｏ', 'ｐｑｒｓｔ　ｕｖｗｘｙ　ｚ・－　　']
+_BL17 = '　' * 17
 KEYBOARD = {
-    17: ['ＡＢＣＤＥ　ＦＧＨＩＪ　ＫＬＭＮＯ', 'ＰＱＲＳＴ　ＵＶＷＸＹ　Ｚ・－　　'] + ['　' * 17] * 4,
-    11: ['ＡＢＣＤＥ　ＦＧＨＩＪ', 'ＫＬＭＮＯ　ＰＱＲＳＴ', 'ＵＶＷＸＹ　Ｚ・－　　'] + ['　' * 11] * 3,
+    'mixed': _UP + [_BL17] + _LO + [_BL17],
+    'eleven': ['ＡＢＣＤＥ　ＦＧＨＩＪ', 'ＫＬＭＮＯ　ＰＱＲＳＴ', 'ＵＶＷＸＹ　Ｚ・－　　'] + ['　' * 11] * 3,
 }
-KEYBOARD_FILES = {(1, 8, 22): 11, (1, 8, 23): 17, (1, 8, 24): 11, (1, 8, 25): 17, (1, 8, 26): 17}
+KEYBOARD_FILES = {(1, 8, 22): 'eleven', (1, 8, 23): 'mixed', (1, 8, 24): 'eleven', (1, 8, 25): 'mixed',
+                  (1, 8, 26): 'mixed'}
 
 
 def font_extra() -> dict:
@@ -1543,9 +1541,9 @@ def patch_pak(p):
     birthplace.patch_pak(p)
     caption.patch_pak(p)
     charnames.patch_pak(p, MARKERS)
-    for path, cols in KEYBOARD_FILES.items():
-        rows = KEYBOARD[cols]
-        assert all(len(r) == cols for r in rows), cols
+    for path, page in KEYBOARD_FILES.items():
+        rows = KEYBOARD[page]
+        assert len({len(r) for r in rows}) == 1, page
         old = pak.read(p, path)
         assert old.count(b'\n') == len(rows), path
         pak.write(p, path, ''.join(r + '\n' for r in rows).encode('cp932') + b'\0')

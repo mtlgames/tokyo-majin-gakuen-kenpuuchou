@@ -111,6 +111,15 @@ screen ("Tatsuma"), nickname screen ("Hi-chan"); typing "Kyouichi" packs to `Ky 
   <= 4 codes; six 9-letter names use a condensed shi/chi cell. Checked in game: Fukushima, Kagoshima, Mie,
   Yamaguchi store bytes equal to their own table record. Value box draws cells 14 px apart (font spacing 2;
   the spacing arg is unsigned, -2 broke it), so "Ka go shi ma" shows small gaps.
+- Grid columns (2026-12-15): each row is one proportional string (cell = advance + 2 px, `~` 6 px), so English
+  columns drifted off the highlight boxes (x 60*col..+53). D44: left-aligned. Entries have no leading `~` (short
+  names end in blank pairs; table records follow), and the unstored 5th cell of each column is a blank spacer
+  (`birthplace.SPACERS`, 0-8 px font cells, CWDH advance only; 6 px = `~`) putting first ink at x 63/122/181
+  (column 0: 2). First ink sits 6 px after an entry's pen (fit to a shot). The screen default (0x020E1C68) now
+  stores 4 codes from two literal words (2 per word). Scratch glyph codes now skip `glyphs.TAKEN` (they had
+  landed on the spacers). Checked in game: work/qa/bpgrid/after_left.png; SAVE+0x3416 after default Tokyo and a
+  picked Gifu = their table records (work/qa/bpgrid/dump.lua). Saves from before D44 with a 2-3 cell pick no
+  longer match (no bonus).
 - Birthday line: `[mm] / [dd] Blood [type]`; Month/Day/Blood tabs; digits are the game's full-width ones.
 - QA: after the nickname, R through the dialogue reaches the birthplace screen (A enters the grid, D-pad
   moves, A picks, LEFT+A = Yes); R again reaches the birthday screen. States `m15_bp.dst`, `m15_bd.dst`.

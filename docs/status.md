@@ -2,6 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Birthplace grid columns (2026-12-15, D44).** Left-aligned via spacer cells, short names padded at the end
+  (docs/re/name-entry.md "Grid columns"). Bonus match checked for default Tokyo and picked Gifu. Cold-boot route
+  to the grid: work/qa/bpgrid/route2.txt (~f15150; use a ROM copy not named tmgk-en, or DeSmuME loads the
+  playtest battery save); from state work/states/bpgrid.dst tap t103,40 to open the grid. Old saves with a short
+  birthplace lose the bonus (accepted).
+
 - **D42 name-entry case (2026-12-15).** One keyboard page with both cases (every tab; only "A-Z" labelled, others
   blank); key case kept, no auto capitals (namehack keychar/first_idx/second_idx; KEYBOARD; redraw.TABS). All 55x56 pairs pinned
   (font/name_pairs.json; pin_pairs asserts every typeable pair is pinned). Checked cold boot: work/qa/kb2 (route

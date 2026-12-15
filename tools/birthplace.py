@@ -1,7 +1,8 @@
 """Birthplace picker (出身地) in English: the 47-prefecture grid page and the arm9 name table.
 
 The grid page is parsed into rows of 20 UTF-16 cells; entry (row, col) is cells 5*col .. 5*col+3 (4 cells,
-0x020E0CDC..), a leading `~` dropped, stored as Shift-JIS at SAVE+0x3416. 0x02060A84 maps that string back to
+0x020E0CDC..), a leading `~` dropped (English entries have none: short names end in blank pairs, so the grid is
+left-aligned), stored as Shift-JIS at SAVE+0x3416. 0x02060A84 maps that string back to
 a prefecture number with memcmp(9) against the NUL-padded 9-byte records at 0x02167398; the number picks the
 stat bonuses. So an entry is at most 4 codes (8 letters), and grid and table encode identically. The six
 9-letter names fit by drawing their "shi" / "chi" as one condensed 3-letter cell (TRIPLES).
@@ -34,6 +35,24 @@ TRIPLES = {}                  # 'shi'/'chi' -> code char, set by pin
 # Saves hold the picked entry's codes and the stat bonus memcmps them with the table, so these keep the codes
 # they had in build 213a824 (cp932 bytes; the letter pairs are pinned in font/name_pairs.json).
 PINNED = {'  ': '9d8c', 'shi': '9dd0', 'chi': '9dd3'}
+# The grid is one proportional string per row (cells = advance + 2 px font spacing, '~' 6 px), so columns drift.
+# The 5th cell of a column (not stored) becomes a blank spacer that starts the next name's ink at x PITCH*col + LEFT,
+# like column 0 (highlight boxes x 60*col .. +53). Spacer codes are not in saves, so they are taken fresh in pin().
+# 6 px is the game's own '~'.
+SPACER_PX = (0, 1, 2, 3, 4, 5, 7, 8)
+SPACERS = {}                  # px -> code char, set by pin
+PITCH, LEFT = 59, 4           # column 0's ink starts x 2; 63/122/181 fit the widest names and keep column 3
+                              # off the scroll bar (x 234)
+INK = 6                       # in columns 1-3 first ink is 6 px after the entry's first cell (fit to a 2026-12-15 shot)
+# Screen default 0x020E1C68: was strh '~', lit1, lit2, lit3, 0 to obj+0xA6..0xAE. Now two literal words each hold
+# two codes: ldr, strh, lsr #16, strh (x2), then the 0.
+DEFAULT_CODE = 0x020E1C68
+DEFAULT_OLD = bytes.fromhex('7e00a0e3b60ac7e1' '20129fe5' '20029fe5' 'b81ac7e1' 'ba0ac7e1' '18129fe5' '0000a0e3'
+                            'bc1ac7e1' 'be0ac7e1')
+DEFAULT_NEW = b''.join(w.to_bytes(4, 'little') for w in (
+    0xE59F0228, 0xE1C70AB6, 0xE1A00820, 0xE1C70AB8,       # ldr r0,lit1; strh A6; lsr #16; strh A8
+    0xE59F021C, 0xE1C70ABA, 0xE1A00820, 0xE1C70ABC,       # ldr r0,lit2; strh AA; lsr #16; strh AC
+    0xE3A00000, 0xE1C70ABE))                               # mov r0,#0; strh AE
 
 
 def units(name: str) -> list:
@@ -54,16 +73,43 @@ def pairs() -> set:
 
 
 def entry(name: str) -> bytes:
-    """The 4 cells the screen reads (one leading `~` is dropped, anything else is stored): 4-cell names fill
-    them, 3-cell names follow a `~` as in the Japanese, 2-cell names also get a blank pair."""
-    n = len(units(name))
-    return (b'~' if n < 4 else b'') + encode(name) + glyphs.pair_code('  ').encode('cp932') * (3 - n if n < 3 else 0)
+    """The 4 cells the screen reads and stores: the name, then blank pairs."""
+    return encode(name) + glyphs.pair_code('  ').encode('cp932') * (4 - len(units(name)))
+
+
+def _px(u: str) -> int:
+    return 12 if len(u) == 3 else sum(glyphs.LATIN[c].advance for c in u)
+
+
+def _cells(name: str) -> list:
+    """Advance of each cell entry(name) takes: the units, blank pairs."""
+    u = units(name)
+    return [_px(k) for k in u] + [12] * (4 - len(u))
+
+
+def _ink(name: str) -> int:
+    u = units(name)
+    return sum(_px(k) + 2 for k in u) - 2 - (_px(' ') if u[-1].endswith(' ') else 0) - 1
+
+
+def spacer(c: int, pen: int) -> int:
+    """Spacer px before column c (c >= 1), pen = px drawn so far in the row."""
+    gap = PITCH * c + LEFT - INK - pen - 2
+    return min(SPACER_PX + (6,), key=lambda v: abs(v - gap))
 
 
 def grid() -> bytes:
     rows = []
     for r in range(0, len(PREFS), 4):
-        rows.append(b'~'.join(entry(name) for name in PREFS[r:r + 4]) + b'\n')    # 5th cell of a column: '~'
+        row, pen = b'', 0
+        for c, name in enumerate(PREFS[r:r + 4]):
+            if c:                                              # 5th cell of a column: a spacer
+                px = spacer(c, pen)
+                row += b'~' if px == 6 else SPACERS[px].encode('cp932')
+                pen += px + 2
+            row += entry(name)
+            pen += sum(p + 2 for p in _cells(name))
+        rows.append(row + b'\n')
     return b''.join(rows) + b'\0'
 
 
@@ -84,6 +130,9 @@ def pin():
     glyphs.PAIRS['  '] = codes['  ']
     TRIPLES.update({k: codes[k] for k in TRIPLE_ROWS})
     glyphs.TAKEN.update(TRIPLES.values())           # later pairs skip them
+    used = set(glyphs.PAIRS.values()) | glyphs.TAKEN
+    SPACERS.update(zip(SPACER_PX, (c for c in glyphs.free_codes() if c not in used)))
+    glyphs.TAKEN.update(SPACERS.values())
 
 
 def patch_pak(p):
@@ -104,17 +153,23 @@ def patch_arm9(data: bytearray):
     from namehack import log_write
     log_write(data, o, len(t), 'birthplace table')
     data[o:o + len(t)] = t
-    # screen default (0x020E1C68..): obj+0xA6.. = '~' 東 京 都 from three literal-pool words
-    for addr, old, ch in zip(DEFAULT_LITS, '東京都', entry('Tokyo').decode('cp932')[1:]):
+    # screen default (DEFAULT_CODE): obj+0xA6.. = the 4 codes of entry('Tokyo'), two per literal word (lit3 unused)
+    a = DEFAULT_CODE - 0x02000000
+    assert bytes(data[a:a + len(DEFAULT_OLD)]) == DEFAULT_OLD, 'birthplace default code moved'
+    log_write(data, a, len(DEFAULT_NEW), 'birthplace default code')
+    data[a:a + len(DEFAULT_NEW)] = DEFAULT_NEW
+    codes = [ord(ch) for ch in entry('Tokyo').decode('cp932')]
+    for addr, old, (lo, hi) in zip(DEFAULT_LITS, '東京', (codes[:2], codes[2:])):
         a = addr - 0x02000000
         assert int.from_bytes(data[a:a + 4], 'little') == ord(old), hex(addr)
         log_write(data, a, 4, 'birthplace default')
-        data[a:a + 4] = ord(ch).to_bytes(4, 'little')
+        data[a:a + 4] = (lo | hi << 16).to_bytes(4, 'little')
 
 
 def font_extra() -> dict:
-    """{code char: 12x12 stroke rows} for font.patch_all: the shi/chi cells."""
-    return {TRIPLES[k]: rows for k, rows in TRIPLE_ROWS.items()}
+    """{code char: 12x12 stroke rows, or (rows, fonts, CWDH)} for font.patch_all: shi/chi cells, spacers."""
+    return {**{TRIPLES[k]: rows for k, rows in TRIPLE_ROWS.items()},
+            **{c: (['.' * 12] * 12, None, (0, 0, px)) for px, c in SPACERS.items()}}
 
 
 if __name__ == '__main__':
@@ -124,8 +179,17 @@ if __name__ == '__main__':
     assert units('Kagoshima') == ['Ka', 'go', 'shi', 'ma'] and units('Yamaguchi')[-1] == 'chi'
     assert units('Iwate') == ['Iw', 'at', 'e ']
     TRIPLES.update({'shi': '鬱', 'chi': '鬲'})
+    SPACERS.update(zip(SPACER_PX, '鬯鬮鬼魁魄魅魍魎'))
+    for r in range(0, len(PREFS), 4):                     # columns 1-3: left edge = column 0's, off the scroll bar
+        pen = sum(p + 2 for p in _cells(PREFS[r]))
+        for c, name in enumerate(PREFS[r + 1:r + 4], 1):
+            px = spacer(c, pen)
+            x = pen + px + 2 + INK
+            assert abs(x - (PITCH * c + LEFT)) <= 1 and x + _ink(name) <= 234, (name, x)
+            pen += px + 2 + sum(p + 2 for p in _cells(name))
+    assert len(DEFAULT_NEW) == len(DEFAULT_OLD)
     assert all(len(entry(n).decode('cp932')) == 4 for n in PREFS)
     assert all(len(r.decode('cp932')) <= 19 for r in grid().split(b'\n'))
-    assert PREFS[29] == 'Mie' and table()[9 * 29:9 * 30] == encode('Mie') + glyphs.pair_code('  ').encode('cp932') + b'\0' * 3
+    assert PREFS[29] == 'Mie' and table()[9 * 29:9 * 30] == encode('Mie') + glyphs.pair_code('  ').encode('cp932') * 2 + b'\0'
     print('\n'.join(TRIPLE_ROWS['shi']))
     print('ok')

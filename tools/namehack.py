@@ -118,7 +118,7 @@ def reserve_pairs() -> list:
         encode_name(v)
     for pr in birthplace.pairs():                # space-padded grid cells: codes before the scratch ones
         glyphs.pair_code(pr)
-    used = set(glyphs.PAIRS.values())
+    used = set(glyphs.PAIRS.values()) | glyphs.TAKEN
     SCRATCH_CODES[:] = [c for c in glyphs.POOL if ord(c) not in glyphs.RESERVED and c not in used][:SCRATCH]
     assert len(SCRATCH_CODES) == SCRATCH, 'pair code pool exhausted'
     return SCRATCH_CODES

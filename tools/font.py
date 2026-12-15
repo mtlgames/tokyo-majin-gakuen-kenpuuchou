@@ -195,7 +195,7 @@ def patch_all(p, only=None, blank=(), extra=None):
     """Add a glyph for every letter pair in glyphs.PAIRS to every text font.
     only: {pair: font paths} limits a pair to those fonts (fonts sit in RAM; too many glyphs crash the game).
     blank: extra codes that get an empty 12-wide glyph (scratch cells the name hook draws into at run time).
-    extra: {code char: 12x12 stroke rows, or (rows, font paths)}, more cells (birthplace shi / chi, name
+    extra: {code char: 12x12 stroke rows, or (rows, font paths[, CWDH left/width/advance])}, more cells (birthplace shi / chi, name
     markers, system-dialog pairs limited to some fonts)."""
     only = only or {}
     done = []
@@ -203,10 +203,10 @@ def patch_all(p, only=None, blank=(), extra=None):
         h = info(x)[1]
         new = {ord(ch): (pair_glyph(path, pair, h), 0, 12, 12) for pair, ch in glyphs.PAIRS.items()
                if pair not in only or path in only[pair]}
-        for ch, rows in (extra or {}).items():
-            rows, fonts = rows if isinstance(rows, tuple) else (rows, None)
+        for ch, v in (extra or {}).items():
+            rows, fonts, cwdh = (v + (None,))[:3] if isinstance(v, tuple) else (v, None, None)
             if fonts is None or path in fonts:
-                new[ord(ch)] = (render(rows, 12, h), 0, 12, 12)
+                new[ord(ch)] = (render(rows, 12, h), *(cwdh or (0, 12, 12)))
         new.update({ord(ch): (render(['.' * 12] * 12, 12, h), 0, 12, 12) for ch in blank})
         pak.write(p, path, add_glyphs(x, new))
         done.append(path)

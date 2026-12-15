@@ -34,5 +34,12 @@ def test_encode_rows_are_full_width_and_capped():
     glyphs.reset()
 
 
+def test_name_hash_and_az_layout():
+    assert E.name_hash('dictionary_a.txt') == 0x72479E3A          # (1,7) Pak.hash in the Japanese ROM
+    arts = {'1': ('Tengu', True), '2': ('Akai', False), '3': ('Abe', True), '4': ('Silver', True),
+            '5': ('Shaman', True), '6': ('3 Sacred', True), '7': ('Zero', True)}
+    assert E.layout(arts) == {(6, 2): ['1'], (0, 0): ['6', '3', '2'], (6, 1): ['4'], (6, 0): ['5'], (8, 2): ['7']}
+
+
 if __name__ == '__main__':
     util.run(globals())

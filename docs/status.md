@@ -2,6 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Encyclopedia A-Z (2026-12-15, D45).** tools/encyclopedia.py rebuilds (1,7): leaves named by Java hash of
+  DICTIONARY_<STEM><K>.TXT; 9 tabs A D G J M P S U X, 3 buttons each (S Si T / U V W / X Y Z); short and _ex lists
+  each A-Z (_ex articles own files, arm9 0x020F9CC8 nop); per-stem list counts patched (obj+0x2a/0x2e immediates).
+  User bug: tapping an empty button row then a list line froze the game (missing article). Fixed in arm9: row/tab
+  clamp 3 rows, tabs wrap 0-8; button rows 4-5 taps ignored; the kana empty-button checks (list tap, A key) rebuilt
+  from the layout (tab 10 + short U); short U gets a blank article file. Checked in game (_ex mode, scenes.py --step
+  15): empty-row tap ignored, tab 10 list/A ignored, U V W and T lists open. User bug: Chimera scrolled past its end
+  (one scroll table, max of short/_ex article per slot): now a lookup at the old table init (0x020F6C90) called by
+  both list builders, one table per list; Chimera, Chaos, Causality stop at their last line. Not checked: short-list
+  mode.
+
 - **Birthplace grid columns (2026-12-15, D44).** Left-aligned via spacer cells, short names padded at the end
   (docs/re/name-entry.md "Grid columns"). Bonus match checked for default Tokyo and picked Gifu. Cold-boot route
   to the grid: work/qa/bpgrid/route2.txt (~f15150; use a ROM copy not named tmgk-en, or DeSmuME loads the

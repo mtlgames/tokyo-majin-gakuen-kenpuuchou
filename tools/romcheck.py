@@ -134,8 +134,9 @@ def main():
 
     op, np_ = pak.parse(o.files[pak_id]), pak.parse(n.files[pak_id])
     ol, nl = dict(walk(op)), dict(walk(np_))
-    if ol.keys() != nl.keys():
-        errs.append(f'pak tree changed: {len(ol.keys() - nl.keys())} leaves gone, {len(nl.keys() - ol.keys())} new')
+    fixed = lambda keys: {k for k in keys if k[:2] != (1, 7)}      # the encyclopedia is rebuilt with new leaves (D45)
+    if fixed(ol) != fixed(nl):
+        errs.append(f'pak tree changed: {len(fixed(ol) - fixed(nl))} leaves gone, {len(fixed(nl) - fixed(ol))} new')
     wlog = build.OUT / 'pak_writes.txt'
     written = {tuple(map(int, ln.split(','))) for ln in wlog.read_text('utf-8').split()} if wlog.exists() else set()
     per = collections.Counter()

@@ -15,7 +15,14 @@ FW_PX = 12
 TOKEN = re.compile(r'\{(pr\d+|pm|pn|pa)\}')
 _SPLIT = re.compile(r'(\{(?:pr\d+|pm|pn|pa)\})')
 NAME_PX = {'pm': 4 * FW_PX, 'pn': 4 * FW_PX, 'pa': 4 * FW_PX}  # ponytail: assumes names <= 4 chars
-PR_PX = 7 * FW_PX                                              # ponytail: longest cast name is 7 chars
+PR_PX = 7 * FW_PX                                              # a {prNN} not in PR_LETTERS
+# {prNN} = character NN's address form for the player, picked by affinity (builder 0x0207A0EC, namehack.FORMS):
+# letters of its longest form, a name counted as 8 letters like NAME_PX ("%s-senpai" = 8 + 7). Folded with the
+# name into pair cells, so a form takes ceil(letters / 2) cells.
+PR_LETTERS = {0: 8, 1: 12, 2: 8, 3: 12, 4: 12, 5: 12, 6: 12, 7: 14, 8: 8, 9: 12, 10: 8, 11: 12, 12: 13, 13: 9,
+              14: 13, 15: 8, 16: 12, 17: 15, 18: 12, 19: 8, 20: 12, 21: 8, 22: 12, 23: 13, 24: 12, 26: 12, 27: 12,
+              28: 8, 29: 8, 32: 8, 34: 12, 35: 8, 36: 8, 37: 8}
+NAME_PX.update({f'pr{n:02d}': FW_PX * -(-k // 2) for n, k in PR_LETTERS.items()})
 NORMALIZE = str.maketrans({'‘': "'", '’': "'", '“': '"', '”': '"', '—': '--', '–': '-',
                            '…': '...', ' ': ' '})
 

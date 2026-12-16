@@ -310,7 +310,7 @@ Speaker tags as the Japanese tag names them.
 | 組員 | Yakuza |
 | 目付きの悪い男 | Shifty-Eyed Man |
 | 異形の者 | Twisted One |
-| 男生徒Ｄ | Boy D |
+| 男生徒Ｄ | Student D |
 | 男子生徒 | Schoolboy |
 | 生徒 | Student |
 | 御門・村雨 | Mikado & Murasame |

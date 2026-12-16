@@ -140,6 +140,10 @@ screen ("Tatsuma"), nickname screen ("Hi-chan"); typing "Kyouichi" packs to `Ky 
   After 0x7f, conv_hook folds ASCII letters into pair codes together with a half-filled last name cell, so
   {pr26} shows "Hiyuu-kun" with no gap (checked in the s002-1480 warp tour). Game text uses ASCII letters as
   control codes, so folding without the 0x7f start byte froze the game after New Game.
+  Builder layout: one 0x3C-byte record per character NN (= {prNN}), 2-4 13-byte forms (sprintf of surname 0x0218B9F5,
+  given 0x0218B9FC or nickname 0x0218BA1D) then 4 affinity thresholds (u16 at +0x34). Wrapping (2026-12-16) reserves
+  each token's longest form with an 8-letter name (glyphs.PR_LETTERS; was 7 cells for every token), the same
+  8-letter cap {pm}/{pn} assume: names of 9-12 letters can overflow a full row (not tested).
 
 Still to do: see the status screen and save list in game (needs a save past the prologue); the save list
 expands markers with the loaded profile's name, not the save's own. Full name 0x0206066C not checked.

@@ -59,7 +59,9 @@ def test_width():
     assert glyphs.width('abc') == 24
     assert glyphs.width('{pm}') == 48
     assert glyphs.width('ab{pm}c') == 12 + 48 + 12
-    assert glyphs.width('{pr02}') == 84
+    assert glyphs.width('{pr02}') == 48         # Daigo: the bare name
+    assert glyphs.width('{pr17}') == 96         # "%s-senpai": 15 letters
+    assert glyphs.width('{pr25}') == 84         # no form known: fallback
 
 
 def test_wrap():

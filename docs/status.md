@@ -2,6 +2,28 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **QA round r7 (2026-12-16, done: build c2679b85, gate tour_r7n 0 not ok, waived per D47).** Fast check: 3 of the 15
+  reworded scripts toured (crops ok); the rest and the 7 fixes checked offline with the wrap model only (s106-0750
+  is 2 full boxes, intended). Not seen in game: those 12 scripts' reworded lines and the 7 fixes. r6 tour (8 scripts) + r4/r5 open issues: 89 not ok, mostly a player
+  name alone on row 2. Cause: every {prNN} reserved 7 cells. Now glyphs.PR_LETTERS: each character's longest
+  address form from the ROM builder 0x0207A0EC (docs/re/name-entry.md), name = 8 letters like {pm}/{pn}
+  (12-letter names can overflow a full row: not tested; capping name entry at 8 letters would make it exact).
+  Offline layout lint (scratch lint.py): lone-name rows 509 -> 179, one-word pages 191 -> 156. ~55 flagged lines
+  reworded to fit one box (s022 s026 s038 s054 s060 s066 s074 s080 s086 s092 s100 s104 s106 s116 s120 s122 s124 s126
+  s134 s138 s146 s154 s158 s164 s170); glossary 男生徒Ｄ = Student D (D46). 837 lines re-wrap in 66 scripts.
+  Build 33a400f2: scenes, cards, flow, stress (0 not ok) passed (work/qa/rerun4.log). Tour trimmed (D47): r7 tour
+  stopped after 23/66 scripts; the 15 with reworded lines re-toured (work/qa/rerun5.log); only crops whose white
+  text pixels differ from earlier ok pages get vqa (work/qa/newcrops.py -> work/qa/tour/pages_r7n, gate
+  work/qa/tour_r7n, log work/qa/vqa_r7n.log; 875 crops / 46 pages for the 23). Next: newcrops.py on the 15, init +
+  vqa + check tour_r7n; fix any issue and widen the tour to that script; then waive the rest of tour_r4.
+  vqa of the 23: 8 of 46 pages not ok. Fixed (re-tour s068 s086 s106 s122 s144, then newcrops + vqa): s068-1210
+  trailing \n like JA (※ row clipped), s086-0553, s106-0755, s122-0369/0650, s144-0464/0482 (lone name/word rows).
+  False alarms: s154 f214380 tag is Kyouichi (zoomed); s054-0858 manual break kept (without it the name splits
+  across rows). Unverified, need zoom or --orig: s060-0984 / s138-1000 ※ run
+  after the last line (JA cut too), s062-0397 empty Raikaku box, s072-0099/0100 missing tag, s146-0709 Higa tag on Satomi line, s160 "NeVer"/"Evën", s176-0110 / s098-0603 row 2 flush left
+  (s098-27 f121680 confirmed on r4), s144 clipped 【. Old QA build copy: work/qa/old-2fd9712a.nds.
+  `warp.py --at` runs showed no dialogue within 2700 frames (7 tries): use linear tours.
+
 - **Encyclopedia A-Z (2026-12-15, D45).** tools/encyclopedia.py rebuilds (1,7): leaves named by Java hash of
   DICTIONARY_<STEM><K>.TXT; 9 tabs A D G J M P S U X, 3 buttons each (S Si T / U V W / X Y Z); short and _ex lists
   each A-Z (_ex articles own files, arm9 0x020F9CC8 nop); per-stem list counts patched (obj+0x2a/0x2e immediates).

@@ -10,7 +10,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   advances + 1 px hair spaces; wrap budget unchanged. Checked in game (s018: Daigo, Kyouichi, Amano, Man's Voice
   to the pixel). Chat messages (chattext.py) keep their own layout, not checked. Old tour_r4 issues: 76 re-reviewed
   in r7n, 22 text fixed (wrap model), 10 false alarms at zoom, 6 lines got JA's trailing newline (※ run).
-  Open: s062-0397 (narration after picture in019) draws an empty Raikaku box; --orig run timing differed, unresolved.
+  s062 "empty Raikaku box": native, the tag shows during the w70 wait before 0398 (JA run: same moment, typing
+  starts). s062-0397 is an unused copy of 0376 (shown; JA skips 0397 too), not a cut: PS1 S12_2-0374 is the one
+  line. Comparison sheet work/qa/compare.png. Gates waived for build 0e9b6048 (D47 fastest path), story delta ok.
   Release prep (commit 3b78047): flow, stress, tour_r4 waived for c2679b85; release.py still stops at the story
   gate (31 of 61 chapters changed since their review verdicts). r6 tour (8 scripts) + r4/r5 open issues: 89 not ok, mostly a player
   name alone on row 2. Cause: every {prNN} reserved 7 cells. Now glyphs.PR_LETTERS: each character's longest

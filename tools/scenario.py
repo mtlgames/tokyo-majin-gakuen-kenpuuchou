@@ -22,7 +22,8 @@ MAX_PAGES = 3                  # longer English goes on extra pages (D17); 3 x 2
 CAPTION_PX = 14 * glyphs.FW_PX # caption box (caption.py): longest Japanese caption is 14 cells
 TAG_EXTRA_PX = 24              # '[ ' and ' ]' as half-width ASCII; confirmed in the Task 7 spike
 FW_SPACE = '　'
-CENTRE = '♀'                   # starts boxless narration (s138 etc.); the Japanese centres rows in 20 cells
+HAIR = ' '                 # 1 px blank letter (font/latin.txt), trims row 2's indent to the pixel
+CENTRE = '♀'                 # starts boxless narration (s138 etc.); the Japanese centres rows in 20 cells
 CENTRE_PX = 20 * glyphs.FW_PX
 TAG = re.compile(r'\[ (.*?) \]')
 END = re.compile(r'(wc_?|w\d+c|w|c)$')       # bare w / c also occur (rare)
@@ -152,8 +153,16 @@ def paged_wrap(text: str, max_px: int) -> list:
 
 
 def tag_width(m: Message, speakers: dict) -> int:
-    # an odd name ends on a 6 px PAD cell: row 2 gets the same half cell (' ' + PAD) to stay aligned
+    # wrap budget: 6 px a letter, never less than the drawn tag (row_indent), so rows fit either way
     return TAG_EXTRA_PX + glyphs.FW_PX // 2 * len(glyphs.normalize(speakers[m.speaker])) if m.kind == 'dialog' else 0
+
+
+def row_indent(name: str) -> bytes:
+    """Blank run that starts row 2 where row 1's text starts: the tag is drawn at its letters' real advances
+    (narrow i/l/J < 6 px; 'Kirishima' 48 px, not 54), so full-width spaces, then 6 px spaces and 1 px hair spaces."""
+    px = TAG_EXTRA_PX + sum(glyphs.LATIN[c].advance for c in glyphs.normalize(name))
+    r = px % glyphs.FW_PX
+    return (FW_SPACE * (px // glyphs.FW_PX)).encode('cp932') + (glyphs.encode(' ' * (r // 6) + HAIR * (r % 6)) if r else b'')
 
 
 def wrap_rows(m: Message, en: str, tag_px: int) -> list:
@@ -176,9 +185,7 @@ def encode(m: Message, en: str, speakers: dict) -> list:
         name = speakers[m.speaker]
         tag = b'[ ' + glyphs.encode(name) + b' ]'
         tag_px = tag_width(m, speakers)
-        indent = (FW_SPACE * (tag_px // glyphs.FW_PX)).encode('cp932')
-        if tag_px % glyphs.FW_PX:
-            indent += glyphs.pair_code(' ' + glyphs.PAD).encode('cp932')
+        indent = row_indent(name)
     centred = m.text.startswith(CENTRE)
     rows = wrap_rows(m, en, tag_px)
     if len(rows) > MAX_ROWS * MAX_PAGES:

@@ -5,6 +5,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **QA round r7 (2026-12-16, done: build c2679b85, gate tour_r7n 0 not ok, waived per D47).** Fast check: 3 of the 15
   reworded scripts toured (crops ok); the rest and the 7 fixes checked offline with the wrap model only (s106-0750
   is 2 full boxes, intended). Not seen in game: those 12 scripts' reworded lines and the 7 fixes.
+  Row 2 indent (user: "a space before 'from'"): row 1 starts at the tag's real letter advances (narrow i/l/J), row 2
+  was indented at 6 px a letter (Kirishima/Jill 6 px right, Daigo 2). scenario.row_indent now uses the real
+  advances + 1 px hair spaces; wrap budget unchanged. Checked in game (s018: Daigo, Kyouichi, Amano, Man's Voice
+  to the pixel). Chat messages (chattext.py) keep their own layout, not checked. Old tour_r4 issues: 76 re-reviewed
+  in r7n, 22 text fixed (wrap model), 10 false alarms at zoom, 6 lines got JA's trailing newline (※ run).
+  Open: s062-0397 (narration after picture in019) draws an empty Raikaku box; --orig run timing differed, unresolved.
   Release prep (commit 3b78047): flow, stress, tour_r4 waived for c2679b85; release.py still stops at the story
   gate (31 of 61 chapters changed since their review verdicts). r6 tour (8 scripts) + r4/r5 open issues: 89 not ok, mostly a player
   name alone on row 2. Cause: every {prNN} reserved 7 cells. Now glyphs.PR_LETTERS: each character's longest

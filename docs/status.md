@@ -4,7 +4,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **QA round r7 (2026-12-16, done: build c2679b85, gate tour_r7n 0 not ok, waived per D47).** Fast check: 3 of the 15
   reworded scripts toured (crops ok); the rest and the 7 fixes checked offline with the wrap model only (s106-0750
-  is 2 full boxes, intended). Not seen in game: those 12 scripts' reworded lines and the 7 fixes. r6 tour (8 scripts) + r4/r5 open issues: 89 not ok, mostly a player
+  is 2 full boxes, intended). Not seen in game: those 12 scripts' reworded lines and the 7 fixes.
+  Release prep (commit 3b78047): flow, stress, tour_r4 waived for c2679b85; release.py still stops at the story
+  gate (31 of 61 chapters changed since their review verdicts). r6 tour (8 scripts) + r4/r5 open issues: 89 not ok, mostly a player
   name alone on row 2. Cause: every {prNN} reserved 7 cells. Now glyphs.PR_LETTERS: each character's longest
   address form from the ROM builder 0x0207A0EC (docs/re/name-entry.md), name = 8 letters like {pm}/{pn}
   (12-letter names can overflow a full row: not tested; capping name entry at 8 letters would make it exact).

@@ -2,6 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **v1.0 published (2026-12-17, private repo):** GitHub release v1.0 on mtlgames/tokyo-majin-gakuen-kenpuuchou
+  (PRIVATE): TMGK_NDS_EN_v1.0.zip 19,227,173 B (patch xdelta SHA-1 0aa1747279a0417486f813003deb34c0b1a35382 + README.txt).
+  Build 0e9b6048: 252,614,120 B, CRC32 EC0392FF, SHA-1 0e9b604823914255CBF19E91217758343C362623. Repo stays private.
+  PSX release has extras.zip as its own asset; Oboro Kitan release zip carries play-guide.md + unlock_all.mcd.
+
 - **QA round r7 (2026-12-16, done: build c2679b85, gate tour_r7n 0 not ok, waived per D47).** Fast check: 3 of the 15
   reworded scripts toured (crops ok); the rest and the 7 fixes checked offline with the wrap model only (s106-0750
   is 2 full boxes, intended). Not seen in game: those 12 scripts' reworded lines and the 7 fixes.

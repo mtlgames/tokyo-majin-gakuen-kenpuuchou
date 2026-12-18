@@ -9,6 +9,15 @@ no game data you can play and there are no pre-patched ROMs; you need your own d
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a save
 file or savestate helps most.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/01-dialogue.png" alt="Dialogue" width="49%">
+  <img src="docs/screenshots/02-schedule.png" alt="Schedule" width="49%">
+  <img src="docs/screenshots/03-battle.png" alt="Battle" width="49%">
+  <img src="docs/screenshots/04-encyclopedia.png" alt="Encyclopedia" width="49%">
+</p>
+
 ## Translation status
 
 | Part | Status |

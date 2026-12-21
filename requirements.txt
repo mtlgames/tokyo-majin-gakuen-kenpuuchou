@@ -1,3 +1,4 @@
 ndspy
 Pillow
+numpy
 keystone-engine==0.9.2

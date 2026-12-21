@@ -2,6 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **OPEN issue #1 (2026-12-21): v1.0 white screen at boot on NDS Lite, Acekard 2, AKAIO 1.9. Likely cause fixed in
+  build.py, not confirmed on hardware.** User: assume the Japanese ROM works there. AKAIO 1.9.0's savelist.bin
+  (flashcarts/flashcard-archive) finds the save type by title + game code + header CRC: MAJINGAKUEN/YYMJ/CA72 = type 4
+  (512 Kbit). v1.0's CRC is 7BB5, so AKAIO treats the save as unknown. That this alone gives the white screen is
+  not proven (AKAIO's loader source is not public; DeSmuME boots with any save size). build.match_dump now keeps the
+  dump's CRC (2 reserved bytes at 0xBE), zeroes ndspy's word at 0x1000 and pads to 256 MiB; romcheck checks the CRC.
+  No full build run: work/movies and tools/mobipeg were cleaned. Test patch = v1.0 + that:
+  build/hwtest/header.xdelta (SHA-1 bfb5895f, ROM 2dcfbc58; zero padding, 0xFF would break patchaudit's 21 MB limit).
+  Sent to luffymib 2026-12-21 with the zip attached (issuecomment-7904562193; via the Orca browser, as gh --attach takes
+  images and video only). Waiting for the reply: reporter sets Save type 64K/512K on v1.0, then tries the test patch; if both are white,
+  data.xdelta and code.xdelta. Checked against the original:
+  header, logo and banner CRCs valid, files 512-aligned, module params and 3-block autoload list sane, do_autoload flushes
+  caches per block, SDK code unchanged but for the arena literal and two text hooks (0x0201060C, 0x0201A848; text only).
+  Junk in the hook reserve (0x0218E880+0xA000) is harmless in DeSmuME. Loader source read (flashcarts/akrpg, woodrpg:
+  relatives, AKAIO's own source not found): it zeroes RAM and its ARM9/ARM7 scans hit the same words in both ROMs. No
+  anti-piracy entry for YYMJ there or in nds-bootstrap. Test patches: `tools/debug/hwtest.py BUILD header|data|code`
+  (all boot to the title movie in DeSmuME). Only data boots: ARM9 patch. Only code boots: file data/layout.
+
 - **v1.0 published (2026-12-17, private repo):** GitHub release v1.0 on mtlgames/tokyo-majin-gakuen-kenpuuchou
   (PRIVATE): TMGK_NDS_EN_v1.0.zip 19,227,173 B (patch xdelta SHA-1 0aa1747279a0417486f813003deb34c0b1a35382 + README.txt).
   Build 0e9b6048: 252,614,120 B, CRC32 EC0392FF, SHA-1 0e9b604823914255CBF19E91217758343C362623. Repo stays private.

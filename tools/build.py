@@ -2,6 +2,7 @@
 from pathlib import Path
 
 import ndspy.rom
+from ndspy._common import crc16
 
 import banners
 import bgtext
@@ -121,6 +122,34 @@ def patch(p, markers: bool = False):
     print(f'{len(glyphs.PAIRS)} letter pairs; patched fonts:', fonts)
 
 
+def crc_fill(head: bytes, tail: bytes, want: int) -> bytes:
+    """The 2 bytes that make CRC-16 (0xA001, init 0xFFFF) of head + them + tail equal `want`."""
+    def back(c, bits):
+        for _ in range(bits):
+            c = ((c ^ 0xA001) << 1 | 1) if c & 0x8000 else c << 1
+        return c
+    for b in reversed(tail):
+        want = back(want, 8) ^ b
+    return (back(want, 16) ^ crc16(head)).to_bytes(2, 'little')
+
+
+def match_dump(out: Path, jp: Path):
+    """Undo what ndspy changes around the data, for flashcarts (issue #1): AKAIO's savelist.bin finds the save type
+    by title + game code + header CRC, so the CRC stays the dump's (via 2 reserved zero bytes at 0xBE)."""
+    with open(jp, 'rb') as f, open(out, 'r+b') as g:
+        want = int.from_bytes(f.read(0x160)[0x15E:], 'little')
+        h = g.read(0x15E)
+        g.seek(0xBE)
+        g.write(crc_fill(h[:0xBE], h[0xC0:], want))
+        g.seek(0x15E)
+        g.write(want.to_bytes(2, 'little'))
+        f.seek(0x1000)                                               # ndspy stores its signature offset here
+        g.seek(0x1000)
+        g.write(f.read(4))
+        g.seek(0, 2)
+        g.write(bytes(jp.stat().st_size - g.tell()))                 # ndspy trims; patchaudit counts 0xFF as carried
+
+
 def main():
     check_rom.check()
     rom, p = load()
@@ -133,6 +162,7 @@ def main():
     (OUT / 'pak_writes.txt').write_text(''.join(f'{",".join(map(str, w))}\n' for w in sorted(pak.WRITES)), 'utf-8')
     out = OUT / 'tmgk-en.nds'
     rom.saveToFile(str(out))
+    match_dump(out, rom_path())
     subprocess.run(['xdelta3', '-e', '-f', '-s', str(rom_path()), str(out),
                     str(OUT / 'tmgk-en.xdelta')], check=True)
     print('wrote', out)

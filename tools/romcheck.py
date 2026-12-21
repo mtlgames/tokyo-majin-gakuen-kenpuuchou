@@ -89,6 +89,10 @@ def main():
     o = ndspy.rom.NintendoDSRom.fromFile(str(build.rom_path()))
     n = ndspy.rom.NintendoDSRom.fromFile(new_path)
     errs = []
+    with open(build.rom_path(), 'rb') as f, open(new_path, 'rb') as g:
+        oh, nh = f.read(0x160), g.read(0x160)
+    if not oh[0x15E:] == nh[0x15E:] == build.crc16(nh[:0x15E]).to_bytes(2, 'little'):
+        errs.append('header CRC is not the dump\'s: flashcarts look the save type up by it (build.match_dump)')
     if o.arm7 != n.arm7:
         errs.append('arm7 changed')
     if len(o.files) != len(n.files):

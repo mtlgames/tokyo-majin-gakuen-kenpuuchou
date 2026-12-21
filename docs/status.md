@@ -7,7 +7,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   but one of the other things match_dump restores (header CRC: AKAIO may key other per-game settings on it; ndspy's
   word at 0x1000; the trimmed size). Not separated, all three stay. v1.1 (D49) = that tested patch:
   release/TMGK_NDS_EN_v1.1.zip, ROM 268,435,456 B, CRC32 9F934320, SHA-1 2dcfbc58. Publish: user runs gh release
-  create (guard). Older notes:
+  create (guard). PUBLISHED 2026-12-22 as GitHub release v1.1 (Latest); issue #1 closed. Older notes:
   (2026-12-21) v1.0 white screen at boot on NDS Lite, Acekard 2, AKAIO 1.9. User: assume the Japanese ROM works there. AKAIO 1.9.0's savelist.bin
   (flashcarts/flashcard-archive) finds the save type by title + game code + header CRC: MAJINGAKUEN/YYMJ/CA72 = type 4
   (512 Kbit). v1.0's CRC is 7BB5, so AKAIO treats the save as unknown. That this alone gives the white screen is

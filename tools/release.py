@@ -128,7 +128,9 @@ def make_patch(scripts, orig, built, out):
     if kind == "bps":
         cmd = PY + [f"{scripts}/bps.py", "make", str(orig), str(built), str(out)]
     else:  # -B: by default xdelta only matches within 64 MB, and a disc patch came out 994 MB instead of 8 MB
-        cmd = [xdelta(), "-f", "-e", "-9", "-B", str(max(orig.stat().st_size, 1 << 20)), "-s", str(orig), str(built), str(out)]
+        # -W: with the default 8 MB windows it missed copies and put 0.7 MB of the movies' original sound in the patch
+        cmd = [xdelta(), "-f", "-e", "-9", "-W", str(1 << 20), "-B", str(max(orig.stat().st_size, 1 << 20)), "-s", str(orig),
+               str(built), str(out)]
     return subprocess.run(cmd, cwd=ROOT).returncode and "patch tool failed"
 
 

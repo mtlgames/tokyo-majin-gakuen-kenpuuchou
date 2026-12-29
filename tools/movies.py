@@ -13,8 +13,10 @@ build.py and the debug builds swap in patched.mods (swap(rom)); a stale or missi
 """
 import hashlib
 import json
+import struct
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -55,8 +57,84 @@ def ff(*args):
         raise SystemExit(f'ffmpeg {args}: {r.stderr[-2000:]}')
 
 
+def tables(data):
+    """Offsets of the sound codebooks and the key frame table, number of key frames."""
+    return struct.unpack_from('<III', data, 0x24)
+
+
+def chunks(data):
+    """[(sound blocks, body)] of a .mods file, one per picture. Body: picture, 4 bytes more in a key frame, sound."""
+    pos, out = struct.unpack_from('<I', data, tables(data)[1] + 4)[0], []
+    for _ in range(struct.unpack_from('<I', data, 8)[0]):
+        info, = struct.unpack_from('<I', data, pos)
+        out.append((info & 0x3FFF, data[pos + 4:pos + 4 + (info >> 14)]))
+        pos += 4 + (info >> 14)
+    return out
+
+
+def is_key(body):
+    return body[1] >> 7
+
+
+def rebuilt(data, new):
+    """The .mods file with these chunks in place of its own (header and sound codebooks stay)."""
+    books, keys, _ = tables(data)
+    out, table = bytearray(data[:struct.unpack_from('<I', data, keys + 4)[0]]), []
+    for i, (blocks, body) in enumerate(new):
+        if is_key(body):
+            table.append((i, len(out)))
+        out += struct.pack('<I', len(body) << 14 | blocks) + body
+    struct.pack_into('<IIII', out, 0x20, max(len(b) for _, b in new) + 4, len(out), len(out) + keys - books, len(table))
+    return bytes(out + data[books:keys] + b''.join(struct.pack('<II', *t) for t in table))
+
+
+def padded(data):
+    """The film with 4 zero bytes after every chunk, the only way mobipeg may read one: it takes a chunk that happens to
+    end like its own encoder's size mark for marked (10 chunks of majin_oboro) and cuts picture and sound in the wrong
+    place. v1.0 and v1.1 lost 53 s of sound to that, and 339 pictures were damaged."""
+    return rebuilt(data, [(n, b + bytes(4)) for n, b in chunks(data)])
+
+
+def picture_ends(data):
+    """Per chunk, how many bytes the picture takes: the player reads the sound from there on."""
+    with tempfile.TemporaryDirectory() as d:
+        tmp = Path(d, 'padded.mods')
+        tmp.write_bytes(padded(data))
+        r = subprocess.run([str(FFMPEG.with_name('ffprobe.exe')), '-v', 'error', '-select_streams', 'v', '-show_entries',
+                            'frame_tags=mobiclip_consumed_bytes', '-of', 'csv=p=0', str(tmp)], capture_output=True, text=True)
+    ends = [int(x.strip(', ')) for x in r.stdout.split()]
+    if r.stderr.strip() or len(ends) != len(chunks(data)):
+        raise SystemExit(f'ffprobe: {len(ends)} of {len(chunks(data))} pictures decoded; {r.stderr[-500:]}')
+    return ends
+
+
+def with_sound(old, old_ends, video):
+    """The film `old` with the pictures `video`, its own sound right behind each (a key frame: 4 bytes in between)."""
+    new = []
+    for (blocks, was), end, pic in zip(chunks(old), old_ends, video, strict=True):
+        word, sound = (was[end:end + 4], was[end + 4:]) if is_key(was) else (bytes(4), was[end:])
+        body = pic + (word if is_key(pic) else b'') + sound
+        new.append((blocks, body + bytes(-len(body) % 4)))
+    return rebuilt(old, new)
+
+
+def sound_faults(old, old_ends, new, new_ends):
+    """What is wrong with the sound of film `new`: nothing if every chunk has the sound packet of `old`, byte for byte,
+    where the player looks for it."""
+    a, b = chunks(old), chunks(new)
+    faults = [] if len(a) == len(b) else [f'{len(b)} chunks, the original has {len(a)}']
+    if old[slice(*tables(old)[:2])] != new[slice(*tables(new)[:2])]:
+        faults.append('other sound codebooks')
+    bad = []
+    for i, ((n, was), end, (m, now), at) in enumerate(zip(a, old_ends, b, new_ends)):
+        sound, rest = was[end + 4 * is_key(was):], now[at + 4 * is_key(now):]
+        if n != m or not rest.startswith(sound) or rest[len(sound):].strip(b'\0'):
+            bad.append(i)
+    return faults + ([f'wrong or no sound in {len(bad)} of {len(a)} chunks, first {bad[0]}, last {bad[-1]}'] if bad else [])
+
+
 def orig(name):
-    """work/movies/NAME/orig.mods (from the original ROM) and orig.yuv (raw YCgCo 4:2:0 frames)."""
+    """work/movies/NAME/orig.mods (from the original ROM) and clean.yuv (raw YCgCo 4:2:0 frames)."""
     d = WORK / name
     d.mkdir(parents=True, exist_ok=True)
     if not (d / 'orig.mods').exists():
@@ -64,8 +142,9 @@ def orig(name):
         import build
         r = ndspy.rom.NintendoDSRom.fromFile(str(build.rom_path()))
         (d / 'orig.mods').write_bytes(r.getFileByName(name))
-    if not (d / 'orig.yuv').exists():
-        ff('-i', d / 'orig.mods', '-map', '0:v', '-f', 'rawvideo', '-pix_fmt', 'yuv420p', d / 'orig.yuv')
+    if not (d / 'clean.yuv').exists():
+        (d / 'orig.padded.mods').write_bytes(padded((d / 'orig.mods').read_bytes()))
+        ff('-i', d / 'orig.padded.mods', '-map', '0:v', '-f', 'rawvideo', '-pix_fmt', 'yuv420p', d / 'clean.yuv')
     return d
 
 
@@ -241,7 +320,7 @@ def static_frames(frame, card):
 
 def redrawn(name, entry):
     d = orig(name)
-    raw = np.memmap(d / 'orig.yuv', np.uint8, 'r')
+    raw = np.memmap(d / 'clean.yuv', np.uint8, 'r')
     edited = {}
 
     def frame(k):
@@ -275,11 +354,9 @@ def enc_input(y, cg, co):
 
 def make(name, entry):
     """Tested in game (SDK 1.0.2 player, 2026-12-09): planes go in through enc_input (the encoder's own colour
-    conversion lifted blacks ~13 and turned YCgCo fed as-is purple); audio must be codebook re-encoded from PCM
-    (ADPCM: movie skipped; copied codebook ran fast); no B-frames, one ref, keyframes every 42 (original: 55)."""
+    conversion lifted blacks ~13 and turned YCgCo fed as-is purple); no B-frames, one ref, keyframes every 42 (original:
+    55). mobipeg only does the pictures: the sound is the original's, byte for byte (with_sound)."""
     d, raw, edited, frame = redrawn(name, entry)
-    if not (d / 'orig.wav').exists():
-        ff('-i', d / 'orig.mods', '-map', '0:a', '-c:a', 'pcm_s16le', d / 'orig.wav')
     q = W * H // 4
     with open(d / 'new.yuv', 'wb') as f:
         for k in range(len(raw) // FS):
@@ -291,8 +368,12 @@ def make(name, entry):
                           fr[W * H + q:].reshape(H // 2, W // 2))
             f.write(enc_input(*planes))
     ff('-f', 'rawvideo', '-pix_fmt', 'yuv420p', '-s', f'{W}x{H}', '-r', 15, '-i', d / 'new.yuv',
-       '-i', d / 'orig.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'mobiclip', '-mobiclip', 2, '-moflex', 0,
-       '-bf', 0, '-refs', 1, '-g', 42, '-sc_threshold', 0, '-mo_audio', 'codebook', d / 'patched.mods')
+       '-c:v', 'mobiclip', '-mobiclip', 2, '-moflex', 0,
+       '-bf', 0, '-refs', 1, '-g', 42, '-sc_threshold', 0, '-an', '-mo_audio', 'none', d / 'video.mods')
+    old, new = (d / 'orig.mods').read_bytes(), (d / 'video.mods').read_bytes()
+    # cut at the picture's end: the encoder pads it with zeros, which the player would take for sound
+    video = [b[:e] for (_, b), e in zip(chunks(new), picture_ends(new))]
+    (d / 'patched.mods').write_bytes(with_sound(old, picture_ends(old), video))   # romcheck.py checks the sound
     # header u32 at 0x20 = largest packet: the player's buffer seems sized for the originals (Oboro at 0x6CB4 crashed
     # the game as the movie started; scene-cut keyframes made those packets)
     big = [int.from_bytes((d / f).read_bytes()[0x20:0x24], 'little') for f in ('orig.mods', 'patched.mods')]

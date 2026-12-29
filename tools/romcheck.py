@@ -102,8 +102,10 @@ def main():
     owned = {pak_id} | {o.filenames.idOf(m) for m in movies.spec()}
     errs += [f'file {i} changed' for i in range(len(o.files)) if i not in owned and o.files[i] != n.files[i]]
     for m in movies.spec():
-        if n.files[o.filenames.idOf(m)] != (movies.WORK / m / 'patched.mods').read_bytes():
+        was, now = (bytes(r.files[o.filenames.idOf(m)]) for r in (o, n))
+        if now != (movies.WORK / m / 'patched.mods').read_bytes():
             errs.append(f'{m}: not the patched movie')
+        errs += [f'{m}: {e}' for e in movies.sound_faults(was, movies.picture_ends(was), now, movies.picture_ends(now))]
     for k in ('arm9OverlayTable', 'arm7OverlayTable', 'iconBanner', 'name', 'idCode', 'arm9EntryAddress'):
         if getattr(o, k) != getattr(n, k):
             errs.append(f'header {k} changed')

@@ -37,6 +37,9 @@ STEPS = {
     "debug_off": [],    # build.py has no debug option: warp/scenes/markers write build/debug.nds, never BUILT
     "finalize": [],
 }
+# Owner's ruling D50 (docs/decisions.md), v1.2 only: the screen tour's records were cleaned after v1.0. {gate: SHA-1 of
+# the one build it is waived for}; any other build runs the gate.
+WAIVED = dict.fromkeys(["qa_gate", "textcover"], "e2bc25e2d26c0f105b227d7867030fb4108dc182")
 # ---- end of CONFIG ----
 
 
@@ -197,6 +200,9 @@ def main(argv=None):
               ("finalize", lambda s: run("finalize", s))]
     for name, step in chain:
         print(f"== {name}", flush=True)
+        if name in WAIVED and sums(BUILT)[2] == WAIVED[name]:
+            print(f"WAIVED {name}: not run, accepted for this build only (docs/decisions.md, D50)")
+            continue
         err = step(scripts)
         if err:
             sys.exit(f"release stopped at {name}: {err}")

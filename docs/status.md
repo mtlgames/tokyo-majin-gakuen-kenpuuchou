@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Oboro film sound FIXED, not released (2026-12-29, branch fix/oboro-film-sound, local only).** v1.0 and v1.1 play
+- **v1.2 (2026-12-29) = the Oboro film's sound and nothing else.** release/TMGK_NDS_EN_v1.2.zip, ROM below. The tour gates
+  (qa_gate, textcover) are waived for this ROM's SHA-1 only (D50); **the next build needs a new screen tour**. v1.0 and v1.1 play
   majin_oboro.mods silent from 16.5 to 60.8 s, 45 s early from 62.5 s and without sound from 213.7 s to the end (266.5 s);
   pictures 938-1267 and 1397-1406 have wrong blocks. Cause and format: docs/re/movies.md (mobipeg cuts 10 original chunks in
   the wrong place). tools/movies.py now reads a padded copy and keeps the original sound packets in both films; romcheck.py
@@ -12,10 +13,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   libretro. Not tested: real hardware, the natural way into the Oboro film (its name was swapped in RAM).
   release.py now packs with `-W 1048576`: with xdelta's default windows the patch carried 0.7 MB of the original sound and
   patchaudit failed; patch, re-apply and patchaudit pass on this build (14,603,169 B, carries 15.0 MB).
-  **v1.2 needs:** the owner's go; a QA ruling, as work/qa has no manifest.tsv, tour logs or verdicts left (cleaned), so
-  release.py stops at qa_gate and textcover (full tour, or a waiver like D47/D49: text and code are v1.1's byte for byte);
-  tools/desmume-qa fetched again for the smoke step; v1.1's README changes and thanks merged into
-  docs/release-readme.txt + a v1.2 line; ideally a listen on hardware.
+  docs/release-readme.txt now holds the change list (add a line per version). Open: a listen on real hardware. The skill's
+  newer NDS gates (nullread, melonds) are not in this repo's release.py yet: merge them in with the next tour.
 - **Issue #1 fix CONFIRMED on hardware (luffymib, 2026-12-21): the test patch boots on the NDS Lite + Acekard 2 +
   AKAIO 1.9; v1.0 with the save type set to 64K/512K by hand still white-screens.** So the cause is not the save type
   but one of the other things match_dump restores (header CRC: AKAIO may key other per-game settings on it; ndspy's

@@ -29,7 +29,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   not proven (AKAIO's loader source is not public; DeSmuME boots with any save size). build.match_dump now keeps the
   dump's CRC (2 reserved bytes at 0xBE), zeroes ndspy's word at 0x1000 and pads to 256 MiB; romcheck checks the CRC.
   No full build run: work/movies and tools/mobipeg were cleaned. Test patch = v1.0 + that:
-  build/hwtest/header.xdelta (SHA-1 bfb5895f, ROM 2dcfbc58; zero padding, 0xFF would break patchaudit's 21 MB limit).
+  release/v1.1/TMGK_NDS_EN_v1.1.xdelta (was build/hwtest/header.xdelta; SHA-1 bfb5895f, ROM 2dcfbc58; zero padding, 0xFF would break patchaudit's 21 MB limit).
   Sent to luffymib 2026-12-21 with the zip attached (issuecomment-7904562193; via the Orca browser, as gh --attach takes
   images and video only). Waiting for the reply: reporter sets Save type 64K/512K on v1.0, then tries the test patch; if both are white,
   data.xdelta and code.xdelta. Checked against the original:

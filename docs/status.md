@@ -15,6 +15,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   patchaudit failed; patch, re-apply and patchaudit pass on this build (14,603,169 B, carries 15.0 MB).
   docs/release-readme.txt now holds the change list (add a line per version). Open: a listen on real hardware. The skill's
   newer NDS gates (nullread, melonds) are not in this repo's release.py yet: merge them in with the next tour.
+  PUBLISHED 2026-12-29 by the user (guard) as GitHub release v1.2 (Latest), tag at 12ed4d2. Checked after: the downloaded
+  zip equals the local one (SHA-256 7bfb72e3), and its patch on the clean Japanese ROM gives SHA-1 e2bc25e2.
 - **Issue #1 fix CONFIRMED on hardware (luffymib, 2026-12-21): the test patch boots on the NDS Lite + Acekard 2 +
   AKAIO 1.9; v1.0 with the save type set to 64K/512K by hand still white-screens.** So the cause is not the save type
   but one of the other things match_dump restores (header CRC: AKAIO may key other per-game settings on it; ndspy's
